@@ -4,6 +4,7 @@
   python3 card_check.py <site repo> <slug> <official.txt> <engine output.txt> <odds-feed json>
 T4: 14 bouts in the official order with the official names, no grading_window_index, raw_csv exactly when
     data/cards/<slug>.csv exists, 5 rounds on bouts 1-2 only, ARCHIVE numbers equal to the engine output.
+T6: no em dash in the card text, and the card file passes the site's scan_public patterns.
 T5: every bout joins the official list (card guard matcher) and the odds feed (official-close matcher, both fighters).
 Exit 0 = all pass. Fails while any FILL IN marker from trio_skeleton.py is left; --skeleton allows them (dry runs)."""
 import json, sys
@@ -33,7 +34,12 @@ feed = [(x['fighter_a']['name'], x['fighter_b']['name']) for x in json.load(open
 need(all(sum((OC.gsame(fa, f['fighters'][0]['name']) and OC.gsame(fb, f['fighters'][1]['name'])) or
              (OC.gsame(fa, f['fighters'][1]['name']) and OC.gsame(fb, f['fighters'][0]['name'])) for fa, fb in feed) == 1 for f in F),
      'T5 each bout joins exactly one odds-feed bout on both fighters (official-close matcher)')
-left = json.dumps(card, ensure_ascii=False).count('FILL IN')
+import scan_public as SP  # noqa: E402  (the site's own public-scan patterns, read from the site checkout)
+txt = json.dumps(card, ensure_ascii=False)
+need('\u2014' not in txt, f"T6 no em dash in the card text (found {txt.count(chr(0x2014))}); scan_public does not check em dashes")
+hits = SP.scan([f'data/cards/{slug}.json'])   # SP.REPO is the site checkout, so its allow list applies as on a commit
+need(not hits, f'T6 card file passes scan_public ({len(hits)} hits: ' + ', '.join(sorted({h[2] for h in hits})) + ')')
+left = txt.count('FILL IN')
 if '--skeleton' in sys.argv: print(f'note: {left} FILL IN markers left (allowed with --skeleton, dry runs only)')
 else: need(left == 0, f'T4 no FILL IN markers left from trio_skeleton.py (found {left})')
 print(f'{len(fails)} failed'); sys.exit(1 if fails else 0)
