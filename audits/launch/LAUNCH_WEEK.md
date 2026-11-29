@@ -36,14 +36,32 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 | 3 | **Fighter disambiguation + Bruno Silva (MW) label** | Branch fighter-disambig: splits the two Bruno Silvas; fixes wrong bios (Jean Silva shows DOB 1977, real 1996; Mike Davis, Michael McDonald, Anthony Romero, Victor Valenzuela). Needs Sean's OK on the public label "Bruno Silva (MW)" and a full build_form.py run with the private sheet ID (UFC_SHEET_ID), which only Sean's environment has. | Sean (label + ID); C1 builds/merges | 2 h | Tue Dec 1 |
 | 4 | **Grading page + audit-locks** | C4 branch c4/grading-page-patch (full 10-card window, pre-start close as market; updated Nov 29). The published Brier/record numbers should be reproducible: lock C4's grade_window.py + out.json on audit-locks (new allowlist path) before the page goes public. | C4 builds; Kirk allowlist go; C1 merges | 2 h | Wed Dec 2 |
 | 5 | **Odds-feed guard** | Done: merged Nov 28 (14680204), Friday dry run green at steps 0, 1, 1b. Nothing left. | - | - | Done |
-| 6 | **Mobile / UX check, whole site** | Embeds were checked at 390 px; the site pages were not. Check home, cards, card, fight, fighter, search, Model, Duration, grading, Labs, About, Corrections at 390 px; fix layout bugs (CSS-only where possible). | C1 | half day | Mon Nov 30 to Tue Dec 1 |
+| 6 | **Mobile / UX check, whole site** | **Done on branch mobile-fixes 96ab9963 (Nov 29).** Checked 36 pages at 390 px; none scrolled sideways even before the fix. Fixed: header plus nav took 230 px (now 105, one scrolling row), clipped stat values, a squeezed bout column, scroll shadows on wide tables, judges' score spacing, the favicon 404. Rerun clean; desktop unchanged. Report: audits/launch/mobile_check_2026-11-29.md. Needs a merge go. | C1 | done on branch | merge Mon Nov 30 |
 | 7 | **Methodology page** | #/methodology covers only the Markov sim; About carries the sheet model and bet rules (current through v4.9). A launch needs one public "How the numbers work" covering Form Figure / Form Line, the sheet model (B42 fixed offset, 80%+ floor), grading and sources, with nothing from the private sheet. | C1 drafts; Sean approves wording | half day | Wed Dec 2 |
 | 8 | **Price-freshness workflow failing** | Failed every fight-weekend run since Nov 21 for two reasons, both reported as "stale price": numpy not installed (the check imports build_form, which imports form_model), and an IndexError when no card is upcoming. **Fixed on branch launch-week (Nov 29):** numpy installed, clean skip with no upcoming card, and a crash now reports as a crash, never as a stale price. Tested locally on all three cases. Needs a merge go. | C1 | done on branch | merge Mon Nov 30 |
 | 9 | **Repo private flip** | Planned Nov 22, not done. Private repo + free Actions minutes: the card-night odds loop used ~1,000 min/week; Pro has 3,000/month with a $0 spending limit, so workflows could stop mid-card. Decide flip timing (after launch) or budget. | Sean | 10 min | Sean's call |
 | 10 | **Dec 5 card live** | UFC.com check, rename data/official/2026-12-05.DRAFT.txt, confirm times, merge branch dec5-golive, Sean publishes from the sheet, Friday refresh, rehearsal, spread lock. | Sean + Kirk; C1 runs | Fri | Fri Dec 4 |
 | 11 | **Closing-line basis** | **Done on the data side:** US books + reference book is official. The backtest found no better book: 0 of 7 candidates passed, every gap was under 0.001 nats, and every interval crossed zero. Left to do: lock the scripts on audit-locks (Kirk's go) so the grading page and the backtest numbers are reproducible. Sean also needs to settle the public wording and the fight-page line (Needs Sean 7 and 8). | C1/C4; Kirk lock go | 30 min | Wed Dec 2, with row 4 |
 
-**Order:** 2 done; 8 and 6 (Mon), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
+**Order:** 2 done; 8 and 6 merge (Mon, both done on branch), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
+
+## Wednesday Dec 2 go/no-go (Kirk runs it at 6 pm ET; any NO-GO in a "blocks" row moves the launch, it does not get waived)
+
+| # | Gate | How it is checked | Pass | Blocks launch? |
+|---|---|---|---|---|
+| G1 | Data current | Newest fight date in live search.json | Nov 21 (now true) | Yes |
+| G2 | Fighter identities | Bruno Silva page split; Jean Silva DOB 1996; Mitchell/Yousaf links filled | All three on live pages | Yes |
+| G3 | Grading page | Grading page shows the 10-card window on the official basis; its numbers locked on audit-locks (C4's combined lock) | Page = locked out.json, 0 mismatches | Yes |
+| G4 | Methodology page | "How the numbers work" draft approved by Sean | Sean's OK in writing | Yes |
+| G5 | Mobile | mobile_check.py on live main | 0 overflow, 0 console errors, 36 pages | Yes |
+| G6 | Workflows green | Price freshness, odds bot, post-card rebuild, card sync: last run of each | All green, no false "stale price" | Yes |
+| G7 | Public hygiene | scan_public.py and served-set check on main | 0 hits; no offshore book named on any page; no sheet ID | Yes |
+| G8 | Close wording | Pages and posts say "US books plus one sharp reference book"; fight pages show a US-only current line | Matches Sean's answer to Needs Sean 7/8 | Yes |
+| G9 | Dec 5 card ready | Official list confirmed on UFC.com (Tue/Wed); DRAFT renamed; times in cards.yml | Card guard PASS on the dec5-golive merge tree | No, the site can launch with "no upcoming card"; it blocks Friday |
+| G10 | Search visibility | Sean's noindex decision | Decision recorded by Wed; flip Thu | No, launch can go out still unindexed |
+| G11 | Repo private flip | Sean's call | Decision recorded | No |
+
+If G1 to G8 pass Wednesday, Thursday is the noindex flip (if Sean wants it) and Friday is the Dec 5 card go-live.
 
 ## Needs Sean (one line each, so a yes is enough)
 1. ~~Read-only sheet reads~~: answered OK, Nov 29.
