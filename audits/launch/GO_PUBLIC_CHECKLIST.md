@@ -1,6 +1,6 @@
 # GO PUBLIC CHECKLIST: UFC Fight Form, before the Dec 5 card
 
-Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean; updated 06:45 ET to C4's new heads 07:20 ET with step 1b (pages-exclude) 07:45 ET with C4's card-notes rewording 08:00 ET with C4's Dec 5 dry-run fixes and 10:50 ET with C4's name-join fix (step 6 c4/grading-launch d528be90), the slot-7 lock 8c4ed501 and the Dec 5 UFC.com order (step 9 dec5-golive 6f609282). Runbook branch 4494ba17 optional. One-screen summary for Kirk and Sean: claude/GO_PUBLIC.md (project). Main is 6e2d8a25 (live). Nothing below is merged yet unless it says done. LAUNCH_WEEK.md has the background; this is the to-do list.
+Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean; updated 06:45 ET to C4's new heads 07:20 ET with step 1b (pages-exclude) 07:45 ET with C4's card-notes rewording 08:00 ET with C4's Dec 5 dry-run fixes and 12:10 ET with the n/window wording fixes on prepublic-qa (b631073c, final tree 9e995af5), 10:50 ET with C4's name-join fix (step 6 c4/grading-launch d528be90), the slot-7 lock 8c4ed501 and the Dec 5 UFC.com order (step 9 dec5-golive 6f609282). Runbook branch 4494ba17 optional. One-screen summary for Kirk and Sean: claude/GO_PUBLIC.md (project). Main is 6e2d8a25 (live). Nothing below is merged yet unless it says done. LAUNCH_WEEK.md has the background; this is the to-do list.
 
 ## 1. Final order: history rewrite first, then merges (each step's cache line)
 Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewrite dry run applied, in exactly this order, using the heads in the table. Nothing was pushed.
@@ -18,7 +18,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 5 | public-claims (rewritten) | ef51ff3c (= remote bbbd9af0 + local 159b5190) | none; app.js changes, so **set v41** | **v41** / v27 | Sean's wording OK |
 | 6 | c4/grading-launch (C4's single unit: page-patch + after-window + short-labels; don't merge those separately) | **d528be90 or newer** (fast-forward chain: 12794280 raw_csv; 43ecb0e7 card-notes rewording; f96f8eff Dec 5 dry-run fixes: official close retries the card's own names on after-window cards, preflight uses the same join, post_card_rebuild writes results into "awaiting_results" events; d528be90 live-price name join in app.js: both fighters, or one only when unique, never surname alone; Dec 5 14/14 priced, past cards 215/218; app.js stays v43) | index.html: **keep v43** | **v43** / v27 | audit-locks fast-forward to **8c4ed501** first (step 7); BOOK_REF_VENUE secret before Dec 6 |
 | 7 | **C4's locked after-window grader mode: no main merge.** The locked grader (grade_after_window.py + its check script, sha256 3b8de647... / 7d0df411...) lives on audit-locks; this step is the fast-forward of audit-locks to **8c4ed501** (item 5), done before step 6. **C1's call: 8c4ed501, not 268ac808.** It is a fast-forward of 268ac808 that only adds 13 files and appends MANIFEST lines (0 deletions; the window out.json b3b3e083 and the after-window grader files are unchanged), so G3 and the after-window check read the same locked numbers. It also locks window_spelling_check.py, the source of the "two spelling bouts" figure in C4's draft disclosure line, which would otherwise be unreproducible if Sean publishes it. C4's runbook branch c4/card11-grading-runbook 4494ba17 is optional for main (C4's call): it also merges clean after step 6 with no version change, and every check below passes either way | n/a | n/a | v43 / v27 | Kirk fast-forwards audit-locks (4b483497 to 8c4ed501); after step 6, rerun G3 and the locked check_after_window.js with `--after-json` |
-| 8 | prepublic-qa (local; pre-public QA fixes) | 42a7e0c5 | none | **v44** / v27 (set v44 on the branch before merging; the replay bumped it) | Kirk go; push needed first (local only) |
+| 8 | prepublic-qa (local; pre-public QA fixes, plus the 12:10 ET n/window wording fixes: D-code glossary entry, sample sizes on six Labs log ROI rows) | b631073c | none | **v44** / v27 (set v44 on the branch before merging; the replay bumped it) | Kirk go; push needed first (local only) |
 | 9 | dec5-golive (contains dec5-cards-entry, so no cards.yml conflict) | **38eb8564** (local; DRAFT list and odds/D-code draft in UFC.com order; golive README points to C4's Tue/Wed Markov runbook) | none | unchanged | Tue/Wed UFC.com recheck, then the DRAFT rename; Fri |
 | 10 | noindex-flip-prep (local): allow list for noindex.py, ships empty, so no served page changes | fa85fec2 | none (dry-merged onto the final tree) | unchanged | Kirk go; push first. Can go any time |
 | 11 | The flip itself (option A: index.html + form/corrections.html), its own commit | built Thu from noindex_flip_runbook.md | n/a | unchanged (no app.js change) | Sean's yes + option; after step 0 and steps 1 to 9; Thu Dec 3 |
@@ -34,7 +34,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 - 159b5190 (two more post-hoc labels, see section 2) is local and unpushed. If Sean approves it, push it to public-claims **before** the rewrite and use its SHA in the force-with-lease line. Otherwise drop it and keep bbbd9af0.
 - The rewrite must happen before steps 4 and 5. After either one merges, main's history would need rewriting too.
 
-## 2. Replay results (final tree 6b7de090; da92b66a after the 11:15 ET doc-only commits, same served output; scratch, Nov 29 ~15:50Z; steps 0 to 10 incl. 1b, step 7 being audit-locks only, locked numbers from 8c4ed501)
+## 2. Replay results (final tree 6b7de090; da92b66a after the 11:15 ET doc-only commits, same served output; rerun 12:10 ET on **9e995af5** with prepublic-qa b631073c: same conflicts and versions, and G3 incl. the reference-name check, the locked after-window check A to E, scan 0 hits, served_scan 0 of 3,732, noindex 59/59, card guard, 13 + 2 Python tests, overlay 9/9, R1/R3 (509 paths 404) and the phone check 36/36 all pass; scratch, Nov 29 ~15:50Z; steps 0 to 10 incl. 1b, step 7 being audit-locks only, locked numbers from 8c4ed501)
 
 | Check | Result |
 |---|---|
@@ -77,7 +77,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
   - 5 judge links that opened a bare banner;
   - wrong browser titles on 4 legacy widget pages.
 - **Left, cosmetic:**
-  - two clipped "%" labels in the per-fight embeds at 390 px (embed builder);
+  - ~~two clipped "%" labels in the per-fight embeds at 390 px~~: rechecked 11:40 ET, a false positive (screen-reader-only text inside a 1 px hidden box; no sideways scroll);
   - favicon 404 when standalone iframe pages are opened directly;
   - judges.json is 1.1 MB raw (217 KB gzipped).
 
@@ -97,7 +97,8 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 **Still Sean's call (one line each):**
 - Run the history rewrite (step 0), or don't.
 - Approve the methodology wording (#/how, Markov page; G4).
-- Approve the public-claims wording, including local commit 159b5190.
+- Approve the public-claims wording, including local commit 159b5190 and the n/window fixes on prepublic-qa b631073c (Public_Claims_n_Window_Pass_2026-11-29.md).
+- Small-sample note outside the grading page (Model sheet-tracker sub-tables with 5 to 19 fights, Model "Underdogs 6-14", Labs title fights 98): **C1 rec: yes, one standing sentence under the Model and Labs headers ("Groups under 100 fights are too small to judge alone"), added on prepublic-qa, no new version.**
 - Close wording: "US books plus one sharp reference book"; fight pages US-only (G8).
 - Footer "prototype" and the sheet tables / ARCHIVE block on Duration pages. (The 3 internal card notes: Kirk picked option 2; C4 reworded them on step 6.)
 - Merge go for steps 1 to 3 (1 today).
@@ -105,7 +106,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 - BOOK_REF_VENUE repository secret before Dec 6.
 - noindex decision (G10): option A, B or C in noindex_flip_runbook.md (A recommended); repo private flip (G11).
 - Spread-tracker guard diff; T1/T2 addendum; Amosov D-code veto (letter vs spirit).
-- **Kirk:** go for step 1b (pages-exclude, push first; no Sean wording involved); fast-forward audit-locks to **8c4ed501** (it contains 268ac808 and fa86146a, and is a fast-forward of audit-locks 4b483497) before step 6; push the local prepublic-qa branch when you want it in the order.
+- **Kirk:** go for step 1b (pages-exclude, push first; no Sean wording involved); fast-forward audit-locks to **8c4ed501** (it contains 268ac808 and fa86146a, and is a fast-forward of audit-locks 4b483497) before step 6; push the local prepublic-qa branch (now **b631073c**) when you want it in the order.
 - **C4:** done: `raw_csv: true` on card 8 and in both converters (12794280), the card-notes rewording (43ecb0e7), the Dec 5 dry-run fixes (f96f8eff), the live-price name join (d528be90), the name-join lock (8c4ed501) and the UFC.com read of Dec 5; every check passes on the merged tree 6b7de090.
 
 ## 4. Items still needed (detail)
