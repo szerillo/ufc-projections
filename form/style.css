@@ -168,3 +168,16 @@ footer{border-top:1px solid var(--hair);background:var(--paper2);padding:13px 22
 html[data-embed] .mast,html[data-embed] .nav,html[data-embed] .search,html[data-embed] .crumbs,html[data-embed] footer{display:none !important}
 html[data-embed] .wrap{box-shadow:none;padding-bottom:10px}
 @media print{.mast{background:none;color:#000;border-bottom:1px solid #000}.brand{display:none}}
+/* Nov 29 launch item 6 (mobile check at 390 px): compact header and one-row scrolling nav on phones; long stat values wrap
+   instead of being clipped; the bout column of card tables keeps a readable width; scroll shadows show a table scrolls sideways */
+@media(max-width:600px){
+  .mast{padding:10px 12px 8px}.mast .kicker,.mast .tag{display:none}.mast h1{margin:4px 0 0}
+  .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+  .nav a{flex:0 0 auto;padding:12px 12px}
+  .stats div b{overflow-wrap:break-word;font-size:15px;line-height:1.2}
+  td.name{min-width:150px}
+  .tw{background:linear-gradient(90deg,#fff 30%,rgba(255,255,255,0)) 0 0/40px 100% no-repeat local,
+       linear-gradient(270deg,#fff 30%,rgba(255,255,255,0)) 100% 0/40px 100% no-repeat local,
+       radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.18),transparent) 0 0/12px 100% no-repeat scroll,
+       radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.18),transparent) 100% 0/12px 100% no-repeat scroll}
+}
