@@ -7,7 +7,7 @@
 
 Anything that implies an edge the locked tests did not show is reworded. This is a DRAFT; Sean approves the wording.
 
-The branch sits on methodology-page (a8681c6f). In the merge order it goes right after methodology-page, so app.js becomes v41 there and every later step moves up one (final v44).
+The branch sits on methodology-page (a8681c6f). In the merge order it goes right after methodology-page, so app.js becomes v41 there. C4's combined grading branch (c4/grading-launch) then takes v43, the final version.
 
 ## Pages checked and what changed
 
@@ -43,8 +43,8 @@ The branch sits on methodology-page (a8681c6f). In the merge order it goes right
 - **Labs per-angle tables** (age, reach, position, late-booked, judges, refs) each show n and are covered by the new Labs header label.
 
 ## Checks (full merge-order rehearsal with this branch, scratch tree)
-- **Merge order:** dec5-cards-entry, launch-week, mobile-fixes, methodology-page, public-claims, c4/grading-page-patch, c4/grading-after-window, c4/grading-short-labels, dec5-golive.
-- **Conflicts:** only the index.html cache line. Final app.js v44, css v27.
+- **Merge order:** dec5-cards-entry, launch-week, mobile-fixes, methodology-page, public-claims, c4/grading-launch (C4's single merge unit), dec5-golive.
+- **Conflicts:** only the index.html cache line. Final app.js v43, css v27 (rerun ~11:00Z with c4/grading-launch 075268dc).
 - **G3:** grading page vs the staged lock passes, 0 mismatches; reference book not named.
-- **Hygiene:** noindex 59/59; 0 of 4,125 served files name an offshore book; every scripts/test_*.py passes.
+- **Hygiene:** noindex 59/59; 0 of 4,129 served files name an offshore book; every scripts/test_*.py passes.
 - **Phone check:** 37 pages at 390 px, no sideways scroll, nothing sticking out, no console errors.
