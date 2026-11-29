@@ -12,7 +12,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 0 | **History rewrite of 35607e60** (HISTORY_REWRITE_35607e60.md): methodology-page squashed to one commit (tree = a8681c6f); public-claims rebased on top (same trees) | dry-run refs mp-clean 4ac130be (tree = a8681c6f), pc-clean ef51ff3c (tree = local 159b5190) | n/a | n/a | Sean decides; Kirk runs (force-push) |
 | 1 | dec5-cards-entry | 9cc4e721 | none | v38 / v26 | Go; merge today (polling only) |
 | 1b | **pages-exclude** (local): `_config.yml` exclude list so Pages stops publishing audits/, scripts/, tests/, markov/, data/official/, cards.yml and every .md (internal_notes/README.md); post_merge_check checks excluded paths for 404; test_pages_exclude.py; main_guard.served_scan (G7) follows the real served set and scans code; Jekyll 3's default excludes repeated (C4 point 2) | 8f7459d5 | none | v38 / v26 (no app.js or css change) | Kirk go; push first. Merge early: the exposure is live now (offshore book names in served scripts/*.py; raw .md with no noindex). Placed before launch-week so the launch audit docs are never published |
-| 2 | launch-week | local e4fdd69b (remote 40dd07bc + checklist docs only) | none | v38 / v26 | Go |
+| 2 | launch-week | local head (remote 40dd07bc + launch docs only; replay used 39c9d8df) | none | v38 / v26 | Go |
 | 3 | mobile-fixes | 96ab9963 | none | **v39 / v27** | Go |
 | 4 | methodology-page (rewritten) | 4ac130be | index.html: **keep v40** | **v40** / v27 | Sean's wording OK (G4) |
 | 5 | public-claims (rewritten) | ef51ff3c (= remote bbbd9af0 + local 159b5190) | none; app.js changes, so **set v41** | **v41** / v27 | Sean's wording OK |
