@@ -215,13 +215,26 @@ async function overlayLive(ev) {
   if (ev.status !== "upcoming" || !ev.bp_file || ev.__live) return;
   try { const d = await fetch(ev.bp_file + "?t=" + Math.floor(Date.now() / 6e5)).then(r => r.json());
     const nm = (x) => (x || "").toLowerCase().normalize("NFD").replace(/[^a-z ]/g, "");
-    for (const bf of d.fights || []) { const sel = (bf.markets || {}).moneyline || []; if (sel.length < 2) continue;
-      // match on names, not n: the feed numbers bouts itself and can disagree with the card order
-      const fa = bf.fighter_a && bf.fighter_a.name, fb = bf.fighter_b && bf.fighter_b.name;
-      const one = (x, y) => !!y && (sameFighter(x, y) || nm(x).replace(/ /g, "") === nm(y).replace(/ /g, ""));  // one fighter is enough: nobody is on two bouts
-      const f = ev.fights.find(x => one(x.a.name, fa) || one(x.a.name, fb) || one(x.b.name, fa) || one(x.b.name, fb)); if (!f) continue;
-      const pick = (name) => { const l = last(nm(name)); const s_ = sel.find(z => nm(z.label).includes(l)); return s_ && s_.books && s_.books.consensus ? s_.books.consensus.cost : null; };
-      const ma = pick(f.a.name), mb = pick(f.b.name); if (ma != null && mb != null && bf.status !== "live") f.live = { ma, mb }; }
+    // Match on names, not n: the feed numbers bouts itself and can disagree with the card order.
+    // A fighter matches on the full name (spaces and word order ignored) or on the same first initial with a surname at
+    // most one letter off (Spivak/Spivac, Brenner/Brener); a surname alone is never enough (Dec 5 has Mairon and Gabriel
+    // Santos). A card bout takes the feed bout that matches both fighters; a feed bout that matches only one fighter
+    // (late replacement, renamed fighter: Yana Santos listed as Yana Kunitskaya) is used only when it is the one feed bout
+    // pointing at that card bout and no feed bout matches it on both.
+    const links = [];
+    for (const bf of d.fights || []) { const sel = (bf.markets || {}).moneyline || []; if (sel.length < 2 || bf.status === "live") continue;
+      const fa = bf.fighter_a && bf.fighter_a.name, fb = bf.fighter_b && bf.fighter_b.name; if (!fa || !fb) continue;
+      const side = (x) => liveNear(x, fa) ? "a" : liveNear(x, fb) ? "b" : null;
+      const cand = ev.fights.map(x => { const sa = side(x.a.name), sb = side(x.b.name); return (sa || sb) && sa !== sb ? { x, two: !!(sa && sb), flip: sa === "b" || sb === "a" } : null; }).filter(Boolean);
+      const two = cand.filter(c => c.two), hit = two.length ? two : cand; if (hit.length !== 1) continue;
+      // the bout's own label first (feeds also carry stray alternates: "Chase Gibson" beside "Cody Gibson"), then looser tiers
+      const price = (name) => { for (const ok of [(l) => nm(l).replace(/ /g, "") === nm(name).replace(/ /g, ""), (l) => liveFull(l, name), (l) => liveNear(l, name)]) {
+          const t_ = sel.filter(z => ok(z.label)); if (t_.length) return t_.length === 1 && t_[0].books && t_[0].books.consensus ? t_[0].books.consensus.cost : null; }
+        return null; };
+      const { x: f, flip, two: both } = hit[0], ma = price(flip ? fb : fa), mb = price(flip ? fa : fb);
+      if (ma != null && mb != null) links.push({ f, both, ma, mb }); }
+    for (const f of ev.fights) { const L = links.filter(l => l.f === f), B2 = L.filter(l => l.both), use = B2.length ? B2 : L;
+      if (use.length === 1) f.live = { ma: use[0].ma, mb: use[0].mb }; }
     ev.__live = d.updated_at; ev.odds_updated = d.updated_at; } catch (e) { /* keep baked odds */ }
 }
 /* ---------- live model sheet overlay (upcoming card) ---------- */
@@ -234,6 +247,17 @@ const pf = (v) => { v = (v || "").trim(); if (!v || v === "-") return null; cons
 const pmlv = (v) => { const x = parseInt((v || "").replace("+", ""), 10); return isFinite(x) ? x : null; };
 const nm = (x) => (x || "").toLowerCase().normalize("NFD").replace(/[^a-z ]/g, "").trim();
 const sameFighter = (a, b) => { const A = nm(a).split(" "), B = nm(b).split(" "); return A[A.length - 1] === B[B.length - 1] || nm(a) === nm(b); };
+// Live-odds join (overlayLive): full name (spaces and word order ignored, or the longer name keeps every word of the shorter one with
+// the same first name), or same first initial and a surname at most one letter off.
+const liveFull = (a, b) => { const A = nm(a).split(" ").filter(Boolean), B = nm(b).split(" ").filter(Boolean);
+  if (A.join("") === B.join("") || A.slice().sort().join(" ") === B.slice().sort().join(" ")) return true;
+  const [S, L] = A.length <= B.length ? [A, B] : [B, A];  // "Jose Montanha" = "Jose Montanha Da Silva": same first name, every word kept
+  return S.length >= 2 && S[0] === L[0] && S.every(t => L.includes(t)); };
+const liveEd1 = (a, b) => { if (a === b) return true; if (Math.abs(a.length - b.length) > 1 || Math.min(a.length, b.length) < 4) return false;
+  let i = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  return a.slice(i + 1) === b.slice(i + 1) || a.slice(i) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i); };
+const liveNear = (a, b) => { if (!a || !b) return false; if (liveFull(a, b)) return true; const A = nm(a).split(" "), B = nm(b).split(" ");
+  return A[0][0] === B[0][0] && liveEd1(A[A.length - 1], B[B.length - 1]); };
 async function overlaySheet(ev) {
   const S = null; if (!S) return; // sheet is read at build time only; its ID is never shipped to the browser
   try {

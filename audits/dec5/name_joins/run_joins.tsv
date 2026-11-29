@@ -1,0 +1,269 @@
+J1	1	PASS	('Israel Adesanya', 'Sharaputdin Magomedov')
+J2	1	PASS	bot names 1 hit, card names 1 hit
+J4	1	PASS	Israel Adesanya -> Israel Adesanya (expected Israel Adesanya)
+J4	1	PASS	Sharaputdin Magomedov -> Shara Magomedov (expected Shara Magomedov)
+J5	1	PASS	Israel Adesanya -> Israel Adesanya
+J5	1	PASS	Sharaputdin Magomedov -> Sharaputdin Magomedov
+J6	1	PASS	event "Israel Adesanya vs Shara Magomedov" -> [('Israel Adesanya', 'Shara Magomedov')]
+J7a	1	PASS	Israel Adesanya: file True, official has file True
+J7b	1	PASS	Israel Adesanya -> ['Israel Adesanya']
+J7a	1	PASS	Shara Magomedov: file True, official has file True
+J7b	1	PASS	Shara Magomedov -> ['Shara Magomedov']
+J7c	1	PASS	{'f1': -172, 'f2': 139}
+J8	1	PASS	Israel Adesanya/Israel Adesanya, Shara Magomedov/Shara Magomedov
+J9	1	PASS	1 event bouts
+J10	1	PASS	card_overrides OFF "Israel Adesanya vs Shara Magomedov": 1
+J10	1	PASS	check_site_projections OFF "Israel Adesanya vs Shara Magomedov": 1
+J10	1	PASS	card_overrides BFO "Israel Adesanya vs Shara Magomedov": 1
+J10	1	PASS	check_site_projections BFO "Israel Adesanya vs Shara Magomedov": 1
+J11	1	PASS	BFO [['Israel Adesanya', 'Shara Magomedov']] vs keys ['Israel Adesanya', 'Shara Magomedov']
+J1	2	PASS	('Ian Garry', 'Yaroslav Amosov')
+J2	2	PASS	bot names 1 hit, card names 1 hit
+J4	2	PASS	Ian Garry -> Ian Machado Garry (expected Ian Machado Garry)
+J4	2	PASS	Yaroslav Amosov -> Yaroslav Amosov (expected Yaroslav Amosov)
+J5	2	PASS	Ian Garry -> Ian Garry
+J5	2	PASS	Yaroslav Amosov -> Yaroslav Amosov
+J6	2	PASS	event "Ian Machado Garry vs Yaroslav Amosov" -> [('Ian Machado Garry', 'Yaroslav Amosov')]
+J7a	2	PASS	Ian Machado Garry: file True, official has file True
+J7b	2	PASS	Ian Machado Garry -> ['Ian Machado Garry']
+J7a	2	PASS	Yaroslav Amosov: file True, official has file True
+J7b	2	PASS	Yaroslav Amosov -> ['Yaroslav Amosov']
+J7c	2	PASS	{'f1': -182, 'f2': 145}
+J8	2	PASS	Ian Machado Garry/Ian Machado Garry, Yaroslav Amosov/Yaroslav Amosov
+J9	2	PASS	1 event bouts
+J10	2	PASS	card_overrides OFF "Ian Machado Garry vs Yaroslav Amosov": 1
+J10	2	PASS	check_site_projections OFF "Ian Machado Garry vs Yaroslav Amosov": 1
+J10	2	PASS	card_overrides BFO "Ian Machado Garry vs Yaroslav Amosov": 1
+J10	2	PASS	check_site_projections BFO "Ian Machado Garry vs Yaroslav Amosov": 1
+J11	2	PASS	BFO [['Ian Machado Garry', 'Yaroslav Amosov']] vs keys ['Ian Machado Garry', 'Yaroslav Amosov']
+J1	3	PASS	('Sergey Spivak', 'Mario Pinto')
+J2	3	FALLBACK	bot names 0 hit, card names 1 hit
+J4	3	PASS	Sergey Spivak -> Serghei Spivac (expected Serghei Spivac)
+J4	3	PASS	Mario Pinto -> Mario Pinto (expected Mario Pinto)
+J5	3	PASS	Sergey Spivak -> Sergey Spivak
+J5	3	PASS	Mario Pinto -> Mario Pinto
+J6	3	PASS	event "Serghei Spivac vs Mario Pinto" -> [('Serghei Spivac', 'Mario Pinto')]
+J7a	3	PASS	Serghei Spivac: file True, official has file True
+J7b	3	PASS	Serghei Spivac -> ['Serghei Spivac']
+J7a	3	PASS	Mario Pinto: file True, official has file True
+J7b	3	PASS	Mario Pinto -> ['Mario Pinto']
+J7c	3	PASS	{'f1': 257, 'f2': -335}
+J8	3	PASS	Serghei Spivac/Serghei Spivac, Mario Pinto/Mario Pinto
+J9	3	PASS	1 event bouts
+J10	3	PASS	card_overrides OFF "Serghei Spivac vs Mario Pinto": 1
+J10	3	PASS	check_site_projections OFF "Serghei Spivac vs Mario Pinto": 1
+J10	3	PASS	card_overrides BFO "Mario Pinto vs Serghei Spivac": 1
+J10	3	PASS	check_site_projections BFO "Mario Pinto vs Serghei Spivac": 1
+J11	3	PASS	BFO [['Mario Pinto', 'Serghei Spivac']] vs keys ['Serghei Spivac', 'Mario Pinto']
+J1	4	PASS	('Levan Chokheli', 'Islam Dulatov')
+J2	4	PASS	bot names 1 hit, card names 1 hit
+J4	4	PASS	Levan Chokheli -> Levan Chokheli (expected Levan Chokheli)
+J4	4	PASS	Islam Dulatov -> Islam Dulatov (expected Islam Dulatov)
+J5	4	PASS	Levan Chokheli -> Levan Chokheli
+J5	4	PASS	Islam Dulatov -> Islam Dulatov
+J6	4	PASS	event "Levan Chokheli vs Islam Dulatov" -> [('Levan Chokheli', 'Islam Dulatov')]
+J7a	4	PASS	Levan Chokheli: file True, official has file True
+J7b	4	PASS	Levan Chokheli -> ['Levan Chokheli']
+J7a	4	PASS	Islam Dulatov: file True, official has file True
+J7b	4	PASS	Islam Dulatov -> ['Islam Dulatov']
+J7c	4	PASS	{'f1': 151, 'f2': -187}
+J8	4	PASS	Levan Chokheli/Levan Chokheli, Islam Dulatov/Islam Dulatov
+J9	4	PASS	1 event bouts
+J10	4	PASS	card_overrides OFF "Levan Chokheli vs Islam Dulatov": 1
+J10	4	PASS	check_site_projections OFF "Levan Chokheli vs Islam Dulatov": 1
+J10	4	PASS	card_overrides BFO "Islam Dulatov vs Levan Chokheli": 1
+J10	4	PASS	check_site_projections BFO "Islam Dulatov vs Levan Chokheli": 1
+J11	4	PASS	BFO [['Islam Dulatov', 'Levan Chokheli']] vs keys ['Levan Chokheli', 'Islam Dulatov']
+J1	5	PASS	('Mairon Santos', 'Akbar Abdullaev')
+J2	5	PASS	bot names 1 hit, card names 1 hit
+J4	5	PASS	Mairon Santos -> Mairon Santos (expected Mairon Santos)
+J4	5	PASS	Akbar Abdullaev -> None (expected None)
+J5	5	PASS	Mairon Santos -> Mairon Santos
+J5	5	PASS	Akbar Abdullaev -> Akbar Abdullaev
+J6	5	PASS	event "Mairon Santos vs Akbar Abdullaev" -> [('Mairon Santos', 'Akbar Abdullaev')]
+J7a	5	PASS	Mairon Santos: file True, official has file True
+J7b	5	PASS	Mairon Santos -> ['Mairon Santos']
+J7a	5	PASS	Akbar Abdullaev: file False, official has file False
+J7b	5	PASS	Akbar Abdullaev -> ['Akbar Abdullaev']
+J7c	5	PASS	{'f1': 235, 'f2': -307}
+J8	5	PASS	Mairon Santos/Mairon Santos, Akbar Abdullaev/Akbar Abdullaev
+J9	5	PASS	1 event bouts
+J10	5	PASS	card_overrides OFF "Mairon Santos vs Akbar Abdullaev": 1
+J10	5	PASS	check_site_projections OFF "Mairon Santos vs Akbar Abdullaev": 1
+J10	5	PASS	card_overrides BFO "Akbar Abdullaev vs Mairon Santos": 1
+J10	5	PASS	check_site_projections BFO "Akbar Abdullaev vs Mairon Santos": 1
+J11	5	PASS	BFO [['Akbar Abdullaev', 'Mairon Santos']] vs keys ['Mairon Santos', 'Akbar Abdullaev']
+J1	6	PASS	('Magomed Tuchalov', 'Ion Cutelaba')
+J2	6	PASS	bot names 1 hit, card names 1 hit
+J4	6	PASS	Magomed Tuchalov -> Magomed Tuchalov (expected Magomed Tuchalov)
+J4	6	PASS	Ion Cutelaba -> Ion Cutelaba (expected Ion Cutelaba)
+J5	6	PASS	Magomed Tuchalov -> Magomed Tuchalov
+J5	6	PASS	Ion Cutelaba -> Ion Cutelaba
+J6	6	PASS	event "Magomed Tuchalov vs Ion Cutelaba" -> [('Magomed Tuchalov', 'Ion Cutelaba')]
+J7a	6	PASS	Magomed Tuchalov: file True, official has file True
+J7b	6	PASS	Magomed Tuchalov -> ['Magomed Tuchalov']
+J7a	6	PASS	Ion Cutelaba: file True, official has file True
+J7b	6	PASS	Ion Cutelaba -> ['Ion Cutelaba']
+J7c	6	PASS	{'f1': -185, 'f2': 148}
+J8	6	PASS	Magomed Tuchalov/Magomed Tuchalov, Ion Cutelaba/Ion Cutelaba
+J9	6	PASS	1 event bouts
+J10	6	PASS	card_overrides OFF "Magomed Tuchalov vs Ion Cutelaba": 1
+J10	6	PASS	check_site_projections OFF "Magomed Tuchalov vs Ion Cutelaba": 1
+J10	6	PASS	card_overrides BFO "Ion Cutelaba vs Magomed Tuchalov": 1
+J10	6	PASS	check_site_projections BFO "Ion Cutelaba vs Magomed Tuchalov": 1
+J11	6	PASS	BFO [['Ion Cutelaba', 'Magomed Tuchalov']] vs keys ['Magomed Tuchalov', 'Ion Cutelaba']
+J1	7	PASS	('Bruno Silva', 'Jafel Filho')
+J2	7	PASS	bot names 1 hit, card names 1 hit
+J4	7	PASS	Bruno Silva -> Bruno Silva (expected Bruno Silva)
+J4	7	PASS	Jafel Filho -> Jafel Filho (expected Jafel Filho)
+J5	7	PASS	Bruno Silva -> Bruno Silva
+J5	7	PASS	Jafel Filho -> Jafel Filho
+J6	7	PASS	event "Bruno Silva vs Jafel Filho" -> [('Bruno Silva', 'Jafel Filho')]
+J7a	7	PASS	Bruno Silva: file True, official has file True
+J7b	7	PASS	Bruno Silva -> ['Bruno Silva']
+J7a	7	PASS	Jafel Filho: file True, official has file True
+J7b	7	PASS	Jafel Filho -> ['Jafel Filho']
+J7c	7	PASS	{'f1': 116, 'f2': -144}
+J8	7	PASS	Bruno Silva/Bruno Silva, Jafel Filho/Jafel Filho
+J9	7	PASS	1 event bouts
+J10	7	PASS	card_overrides OFF "Bruno Silva vs Jafel Filho": 1
+J10	7	PASS	check_site_projections OFF "Bruno Silva vs Jafel Filho": 1
+J10	7	PASS	card_overrides BFO "Gabriel Santos vs Luke Riley": 1
+J10	7	PASS	check_site_projections BFO "Gabriel Santos vs Luke Riley": 1
+J11	7	PASS	BFO [['Bruno Silva', 'Jafel Filho']] vs keys ['Bruno Silva', 'Jafel Filho']
+J1	8	PASS	('Uran Satybaldiev', 'Ivan Gnizditskiy')
+J2	8	PASS	bot names 1 hit, card names 1 hit
+J4	8	PASS	Uran Satybaldiev -> Uran Satybaldiev (expected Uran Satybaldiev)
+J4	8	PASS	Ivan Gnizditskiy -> None (expected None)
+J5	8	PASS	Uran Satybaldiev -> Uran Satybaldiev
+J5	8	PASS	Ivan Gnizditskiy -> Ivan Gnizditskiy
+J6	8	PASS	event "Uran Satybaldiev vs Ivan Gnizditskiy" -> [('Uran Satybaldiev', 'Ivan Gnizditskiy')]
+J7a	8	PASS	Uran Satybaldiev: file True, official has file True
+J7b	8	PASS	Uran Satybaldiev -> ['Uran Satybaldiev']
+J7a	8	PASS	Ivan Gnizditskiy: file False, official has file False
+J7b	8	PASS	Ivan Gnizditskiy -> ['Ivan Gnizditskiy']
+J7c	8	PASS	{'f1': -128, 'f2': 102}
+J8	8	PASS	Uran Satybaldiev/Uran Satybaldiev, Ivan Gnizditskiy/Ivan Gnizditskiy
+J9	8	PASS	1 event bouts
+J10	8	PASS	card_overrides OFF "Uran Satybaldiev vs Ivan Gnizditskiy": 1
+J10	8	PASS	check_site_projections OFF "Uran Satybaldiev vs Ivan Gnizditskiy": 1
+J10	8	PASS	card_overrides BFO "Bruno Silva vs Jafel Filho": 1
+J10	8	PASS	check_site_projections BFO "Bruno Silva vs Jafel Filho": 1
+J11	8	PASS	BFO [['Ivan Gnizditskiy', 'Uran Satybaldiev']] vs keys ['Uran Satybaldiev', 'Ivan Gnizditskiy']
+J1	9	PASS	('Marco Tulio', 'Jun Yong Park')
+J2	9	PASS	bot names 1 hit, card names 1 hit
+J4	9	PASS	Marco Tulio -> Marco Tulio (expected Marco Tulio)
+J4	9	PASS	Jun Yong Park -> JunYong Park (expected JunYong Park)
+J5	9	PASS	Marco Tulio -> Marco Tulio
+J5	9	PASS	Jun Yong Park -> Jun Yong Park
+J6	9	PASS	event "Marco Tulio vs JunYong Park" -> [('Marco Tulio', 'JunYong Park')]
+J7a	9	PASS	Marco Tulio: file True, official has file True
+J7b	9	PASS	Marco Tulio -> ['Marco Tulio']
+J7a	9	PASS	JunYong Park: file True, official has file True
+J7b	9	PASS	JunYong Park -> ['JunYong Park']
+J7c	9	PASS	{'f1': -175, 'f2': 142}
+J8	9	PASS	Marco Tulio/Marco Tulio, JunYong Park/JunYong Park
+J9	9	PASS	1 event bouts
+J10	9	PASS	card_overrides OFF "Marco Tulio vs JunYong Park": 1
+J10	9	PASS	check_site_projections OFF "Marco Tulio vs JunYong Park": 1
+J10	9	PASS	card_overrides BFO "Junyong Park vs Marco Tulio": 1
+J10	9	PASS	check_site_projections BFO "Junyong Park vs Marco Tulio": 1
+J11	9	EXACT-MISS	BFO [['Junyong Park', 'Marco Tulio']] vs keys ['Marco Tulio', 'JunYong Park']
+J1	10	PASS	('Pavel Andrusca', 'Mehemmedeli Osmanli')
+J2	10	PASS	bot names 1 hit, card names 1 hit
+J4	10	PASS	Pavel Andrusca -> Pavel Andrusca (expected Pavel Andrusca)
+J4	10	PASS	Mehemmedeli Osmanli -> Mahammadali Osmanli (expected Mahammadali Osmanli)
+J5	10	PASS	Pavel Andrusca -> Pavel Andrusca
+J5	10	PASS	Mehemmedeli Osmanli -> Mehemmedeli Osmanli
+J6	10	PASS	event "Pavel Andrusca vs Mahammadali Osmanli" -> [('Pavel Andrusca', 'Mahammadali Osmanli')]
+J7a	10	PASS	Pavel Andrusca: file True, official has file True
+J7b	10	PASS	Pavel Andrusca -> ['Pavel Andrusca']
+J7a	10	PASS	Mahammadali Osmanli: file True, official has file True
+J7b	10	PASS	Mahammadali Osmanli -> ['Mahammadali Osmanli']
+J7c	10	PASS	{'f1': -141, 'f2': 117}
+J8	10	PASS	Pavel Andrusca/Pavel Andrusca, Mahammadali Osmanli/Mahammadali Osmanli
+J9	10	PASS	1 event bouts
+J10	10	PASS	card_overrides OFF "Pavel Andrusca vs Mahammadali Osmanli": 1
+J10	10	PASS	check_site_projections OFF "Pavel Andrusca vs Mahammadali Osmanli": 1
+J10	10	PASS	card_overrides BFO "Mahammadali Osmanli vs Pavel Andrusca": 1
+J10	10	PASS	check_site_projections BFO "Mahammadali Osmanli vs Pavel Andrusca": 1
+J11	10	PASS	BFO [['Mahammadali Osmanli', 'Pavel Andrusca']] vs keys ['Pavel Andrusca', 'Mahammadali Osmanli']
+J1	11	PASS	('Modestino Rodrigues', 'Matthieu Letho Duclos')
+J2	11	PASS	bot names 1 hit, card names 1 hit
+J4	11	PASS	Modestino Rodrigues -> None (expected None)
+J4	11	PASS	Matthieu Letho Duclos -> Matthieu Duclos (expected Matthieu Duclos)
+J5	11	PASS	Modestino Rodrigues -> Modestino Rodrigues
+J5	11	PASS	Matthieu Letho Duclos -> Matthieu Letho Duclos
+J6	11	PASS	event "Modestino Rodrigues vs Matthieu Duclos" -> [('Modestino Rodrigues', 'Matthieu Duclos')]
+J7a	11	PASS	Modestino Rodrigues: file False, official has file False
+J7b	11	PASS	Modestino Rodrigues -> ['Modestino Rodrigues']
+J7a	11	PASS	Matthieu Duclos: file True, official has file True
+J7b	11	PASS	Matthieu Duclos -> ['Matthieu Duclos']
+J7c	11	PASS	{'f1': 116, 'f2': -143}
+J8	11	PASS	Modestino Rodrigues/Modestino Rodrigues, Matthieu Duclos/Matthieu Duclos
+J9	11	PASS	1 event bouts
+J10	11	PASS	card_overrides OFF "Modestino Rodrigues vs Matthieu Duclos": 1
+J10	11	PASS	check_site_projections OFF "Modestino Rodrigues vs Matthieu Duclos": 1
+J10	11	PASS	card_overrides BFO "Matthieu Duclos vs Modestino Rodrigues": 1
+J10	11	PASS	check_site_projections BFO "Matthieu Duclos vs Modestino Rodrigues": 1
+J11	11	PASS	BFO [['Matthieu Duclos', 'Modestino Rodrigues']] vs keys ['Modestino Rodrigues', 'Matthieu Duclos']
+J1	12	PASS	('Abdul Hussein', 'Hecher Sosa')
+J2	12	PASS	bot names 1 hit, card names 1 hit
+J4	12	PASS	Abdul Hussein -> Abdul Hussein (expected Abdul Hussein)
+J4	12	PASS	Hecher Sosa -> Hecher Sosa (expected Hecher Sosa)
+J5	12	PASS	Abdul Hussein -> Abdul Hussein
+J5	12	PASS	Hecher Sosa -> Hecher Sosa
+J6	12	PASS	event "Abdul Hussein vs Hecher Sosa" -> [('Abdul Hussein', 'Hecher Sosa')]
+J7a	12	PASS	Abdul Hussein: file True, official has file True
+J7b	12	PASS	Abdul Hussein -> ['Abdul Hussein']
+J7a	12	PASS	Hecher Sosa: file True, official has file True
+J7b	12	PASS	Hecher Sosa -> ['Hecher Sosa']
+J7c	12	PASS	{'f1': -182, 'f2': 144}
+J8	12	PASS	Abdul Hussein/Abdul Hussein, Hecher Sosa/Hecher Sosa
+J9	12	PASS	1 event bouts
+J10	12	PASS	card_overrides OFF "Abdul Hussein vs Hecher Sosa": 1
+J10	12	PASS	check_site_projections OFF "Abdul Hussein vs Hecher Sosa": 1
+J10	12	PASS	card_overrides BFO "Abdul Hussein vs Hecher Sosa": 1
+J10	12	PASS	check_site_projections BFO "Abdul Hussein vs Hecher Sosa": 1
+J11	12	PASS	BFO [['Abdul Hussein', 'Hecher Sosa']] vs keys ['Abdul Hussein', 'Hecher Sosa']
+J1	13	PASS	('Luke Riley', 'Gabriel Santos')
+J2	13	PASS	bot names 1 hit, card names 1 hit
+J4	13	PASS	Luke Riley -> Luke Riley (expected Luke Riley)
+J4	13	PASS	Gabriel Santos -> Gabriel Santos (expected Gabriel Santos)
+J5	13	PASS	Luke Riley -> Luke Riley
+J5	13	PASS	Gabriel Santos -> Gabriel Santos
+J6	13	PASS	event "Luke Riley vs Gabriel Santos" -> [('Luke Riley', 'Gabriel Santos')]
+J7a	13	PASS	Luke Riley: file True, official has file True
+J7b	13	PASS	Luke Riley -> ['Luke Riley']
+J7a	13	PASS	Gabriel Santos: file True, official has file True
+J7b	13	PASS	Gabriel Santos -> ['Gabriel Santos']
+J7c	13	PASS	{'f1': -143, 'f2': 116}
+J8	13	PASS	Luke Riley/Luke Riley, Gabriel Santos/Gabriel Santos
+J9	13	PASS	1 event bouts
+J10	13	PASS	card_overrides OFF "Luke Riley vs Gabriel Santos": 1
+J10	13	PASS	check_site_projections OFF "Luke Riley vs Gabriel Santos": 1
+J10	13	PASS	card_overrides BFO "Ivan Gnizditskiy vs Uran Satybaldiev": 1
+J10	13	PASS	check_site_projections BFO "Ivan Gnizditskiy vs Uran Satybaldiev": 1
+J11	13	PASS	BFO [['Gabriel Santos', 'Luke Riley']] vs keys ['Luke Riley', 'Gabriel Santos']
+J1	14	PASS	('Mateusz Rebecki', 'Elves Brenner')
+J2	14	FALLBACK	bot names 0 hit, card names 1 hit
+J4	14	PASS	Mateusz Rebecki -> Mateusz Rebecki (expected Mateusz Rebecki)
+J4	14	PASS	Elves Brenner -> Elves Brener (expected Elves Brener)
+J5	14	PASS	Mateusz Rebecki -> Mateusz Rebecki
+J5	14	PASS	Elves Brenner -> Elves Brenner
+J6	14	PASS	event "Mateusz Rebecki vs Elves Brener" -> [('Mateusz Rebecki', 'Elves Brener')]
+J7a	14	PASS	Mateusz Rebecki: file True, official has file True
+J7b	14	PASS	Mateusz Rebecki -> ['Mateusz Rebecki']
+J7a	14	PASS	Elves Brener: file True, official has file True
+J7b	14	PASS	Elves Brener -> ['Elves Brener']
+J7c	14	PASS	{'f1': -135, 'f2': 112}
+J8	14	PASS	Mateusz Rebecki/Mateusz Rebecki, Elves Brener/Elves Brener
+J9	14	PASS	1 event bouts
+J10	14	PASS	card_overrides OFF "Mateusz Rebecki vs Elves Brener": 1
+J10	14	PASS	check_site_projections OFF "Mateusz Rebecki vs Elves Brener": 1
+J10	14	PASS	card_overrides BFO "Elves Brener vs Mateusz Rebecki": 1
+J10	14	PASS	check_site_projections BFO "Elves Brener vs Mateusz Rebecki": 1
+J11	14	PASS	BFO [['Elves Brener', 'Mateusz Rebecki']] vs keys ['Mateusz Rebecki', 'Elves Brener']
+XF	13	WRONG	FEED "Mairon Santos" ~ "Gabriel Santos" by gsame
+XF	13	WRONG	REF "Mairon Santos" ~ "Gabriel Santos" by gsame
+XF	13	WRONG	OFF "Mairon Santos" ~ "Gabriel Santos" by gsame
