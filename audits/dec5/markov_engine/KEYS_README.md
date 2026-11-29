@@ -18,4 +18,4 @@ Tue/Wed, before the engine run:
 3. `order` moves every block's entries into the official order and renumbers `# bout N`. The staged block is in UFC.com
    order since Nov 29.
 
-Tests: `python3 -I audits/dec5/markov_engine/test_engine_keys.py` (17/17). Today's BFO draft fills 14/14.
+Tests: `python3 -I audits/dec5/markov_engine/test_engine_keys.py` (19/19). Today's BFO draft fills 14/14.

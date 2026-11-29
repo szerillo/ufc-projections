@@ -87,8 +87,9 @@ def check(B, official=None):
                 if nm not in fighters:
                     probs.append(f'official list name "{nm}" is not an exact ufc_stats key' + (f' (block has "{canon(nm, fighters)}")' if canon(nm, fighters) else ''))
         if B['fights_raw']:
-            order = [f'{A} vs {Bn}' for A, Bn in official]
-            if list(B['fights_raw']) != order and set(B['fights_raw']) == set(order):
+            order = [frozenset((A, Bn)) for A, Bn in official]   # either corner first (Nov 21 keyed A = underdog)
+            got = [frozenset(k.split(' vs ')) for k in B['fights_raw']]
+            if got != order and set(got) == set(order):
                 probs.append('fights_raw is not in the official order (the Duration page numbers bouts in this order); run `order`')
             want = {f'{A} vs {Bn}' for A, Bn in official} | {f'{Bn} vs {A}' for A, Bn in official}
             for fk in B['fights_raw']:
@@ -138,7 +139,7 @@ def reorder(path, official):
     """Rewrite every data block's entries into the official order (fights_raw/market_odds by bout key, the fighter
     blocks A then B per bout) and renumber ufc_stats "# bout N;" comments. Entry text is moved, never edited."""
     text = '\n' + Path(path).read_text()
-    pos = {f'{A} vs {Bn}': i for i, (A, Bn) in enumerate(official)}
+    pos = {f'{x} vs {y}': i for i, (A, Bn) in enumerate(official) for x, y in ((A, Bn), (Bn, A))}  # either corner first
     fpos = {n: (i, j) for i, pair in enumerate(official) for j, n in enumerate(pair)}
     for b in BLOCKS:
         a, z = _span(text, b)

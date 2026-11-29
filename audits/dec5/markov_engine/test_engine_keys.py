@@ -99,4 +99,17 @@ with tempfile.TemporaryDirectory() as d:
     t_('order: every ufc_stats "# bout N" is the official position', all(int(nums[n]) == i + 1 for i, pr in enumerate(OFF) for n in pr))
     t_('order: a fighter not on the list refuses, nothing written', _refuses(p))
 
+# --- orientation (Nov 29): keys may name either corner first (Nov 21 keyed A = underdog); order logic must not care
+with tempfile.TemporaryDirectory() as d:
+    p = Path(d) / 'block.py'; shutil.copy(BLOCK, p)
+    t = p.read_text(); a, z = EK._span('\n' + t, 'fights_raw')
+    flip = [(y, x) if i % 2 else (x, y) for i, (x, y) in enumerate(DRAFT_ORDER)]
+    fr = 'fights_raw = {\n' + ''.join(f'    "{x} vs {y}": {{"wc": "X", "rounds": 3, "f1": "", "f2": ""}},\n' for x, y in flip) + '}\n'
+    p.write_text((('\n' + t)[:a] + fr + ('\n' + t)[z:])[1:])
+    t_('check: dog-first keys out of order still fail on order', any('not in the official order' in q for q in EK.check(EK.load_blocks(p), OFF)))
+    EK.reorder(p, OFF); after = EK.load_blocks(p)
+    t_('order: dog-first keys move into official order, orientation kept, check passes',
+       [frozenset(k.split(' vs ')) for k in after['fights_raw']] == [frozenset(x) for x in OFF] and not EK.check(after, OFF)
+       and set(after['fights_raw']) == {f'{x} vs {y}' for x, y in flip})
+
 print(f'{ok}/{ok} passed')
