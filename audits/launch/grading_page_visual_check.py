@@ -4,7 +4,7 @@ from a local folder through request interception (no web server). Rules, set bef
 
   V1 no sideways scroll: page scrollWidth <= viewport; no element sticks out past the viewport outside a scroll box
   V2 no console errors and no page errors
-  V3 no offshore book named: rendered text and every file the page fetched (scan_public's offshore pattern)
+  V3 no offshore book named: rendered text and every file the page fetched (pattern read from scripts/scan_public.py)
   V4 no unit stake in the rendered text (scan_public's "unit stake" pattern; signed results such as +4.52u allowed)
   V5 after-window section: no better-or-worse wording against the close (better, worse, beat(s), outperform,
      underperform, edge over, ahead of)
@@ -19,8 +19,13 @@ Exit 0 PASS, 1 FAIL.
 import argparse, asyncio, json, mimetypes, os, re, sys
 from playwright.async_api import async_playwright
 
-OFFSHORE = re.compile(r"\b(pinnacle|bovada|betonline(?:ag)?|lowvig|mybookie|betus|sportsbetting\.ag|everygame|betanysports)\b", re.I)
-STAKE = re.compile(r"(?<![+\-\d.])(?!1u\b)\d+(\.\d+)?u\b")
+def scan_patterns():  # the offshore and stake patterns come from scripts/scan_public.py, so no book name is written here
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'scripts', 'scan_public.py'), encoding='utf-8').read()
+    i = src.index('PAT = {'); j = src.index('\n}\n', i) + 3; ns = {'re': re}; exec(src[i:j], ns)
+    return ns['PAT']['offshore'], ns['PAT']['unit stake']
+
+
+OFFSHORE, STAKE = scan_patterns()
 BW = re.compile(r"\b(better|worse|beats?|beating|outperform\w*|underperform\w*|edge over|ahead of)\b", re.I)
 JS = r"""() => { const W = innerWidth, out = [];
   const inScroll = el => { for (let p = el.parentElement; p; p = p.parentElement) { const s = getComputedStyle(p); if (/(auto|scroll)/.test(s.overflowX) && p.scrollWidth > p.clientWidth + 1) return true; } return false; };
