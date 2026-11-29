@@ -11,7 +11,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 |---|---|---|---|---|---|
 | 0 | **History rewrite of 35607e60** (HISTORY_REWRITE_35607e60.md): methodology-page squashed to one commit (tree = a8681c6f); public-claims rebased on top (same trees) | dry-run refs mp-clean 4ac130be (tree = a8681c6f), pc-clean ef51ff3c (tree = local 159b5190) | n/a | n/a | Sean decides; Kirk runs (force-push) |
 | 1 | dec5-cards-entry | 9cc4e721 | none | v38 / v26 | Go; merge today (polling only) |
-| 2 | launch-week | 40dd07bc | none | v38 / v26 | Go |
+| 2 | launch-week | local e4fdd69b (remote 40dd07bc + checklist docs only) | none | v38 / v26 | Go |
 | 3 | mobile-fixes | 96ab9963 | none | **v39 / v27** | Go |
 | 4 | methodology-page (rewritten) | 4ac130be | index.html: **keep v40** | **v40** / v27 | Sean's wording OK (G4) |
 | 5 | public-claims (rewritten) | ef51ff3c (= remote bbbd9af0 + local 159b5190) | none; app.js changes, so **set v41** | **v41** / v27 | Sean's wording OK |
