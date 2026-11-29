@@ -3,6 +3,8 @@
 Source: BestFightOdds event "UFC Saudi Arabia" (ufc-saudi-arabia-4453), Sean's Chrome, 2026-11-27 ~09:35 UTC. All 14 bouts on
 the draft list are on the page. Raw prices: bfo_raw_2026-11-27.txt. Table: fn_adesanya_magomedov_odds_dcode.DRAFT.txt (build_odds_dcode.py).
 
+**Nov 29: fight numbers now follow the UFC.com order** (data/official/2026-12-05.DRAFT.txt, reordered from C4's UFC.com read). Rebuild: `python3 -I build_odds_dcode.py bfo_raw_2026-11-27.txt ../markov_inputs/fn_adesanya_magomedov_sherdog.txt ../markov_inputs/fn_adesanya_magomedov_kdstats.txt fn_adesanya_magomedov_odds_dcode.DRAFT ../../../data/official/2026-12-05.DRAFT.txt` (after the rename, pass 2026-12-05.txt). Checks: the same 28 rows with identical prices, no-vig and D-code (D1); every fight number equals its line in the list (D2); without the list the output is byte-identical to Nov 27 (D3). The bet card runs first prelim to main event, i.e. fight 14 up to fight 1.
+
 - **Moneylines:** pipeline 4-book median (FanDuel, Caesars, BetRivers, Unibet). Caesars has not posted 4 bouts (Cutelaba-Tuchalov,
   Gnizditskiy-Satybaldiev, Brener-Rebecki), so those use the median of 3 books. BetMGM and DraftKings have posted nothing yet.
   Exchange columns are kept in the raw file but not used. No-vig % is a display de-vig only; the sheet does its own.
