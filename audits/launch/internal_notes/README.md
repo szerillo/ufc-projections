@@ -145,3 +145,10 @@ Branch pages-exclude, local, not pushed. Pass rules were committed first: PREREG
 | G-R3 | served_set_check exit 0 (it now also reports main's five scripts as "still present unchanged" until this merges; report only); scan_public exit 0; noindex 59/59; tests 10/10 (branch) and 12/12 (final tree a23918b8) |
 
 merge_main.sh runs main_guard from the branch being merged. Merging this branch therefore scans a tree that already has the exclude list, and every later merge does too.
+
+## C4's relay (claude/C4_Served_Files_For_C1_2026-11-29.md), checked against this branch (Nov 29)
+| C4 point | Result |
+|---|---|
+| 1 no `.nojekyll` anywhere | PASS: none on this branch, main, or any launch or c4/* branch. test_pages_exclude.py fails if one appears. On the built site `_audit/locks_history.json` and `scripts/__pycache__/*.pyc` (2 tracked) return 404 |
+| 2 Jekyll 3 replaces the default exclude list | **Was missing; fixed in 0b57cfa0.** Gemfile, Gemfile.lock, node_modules, vendor/bundle/, vendor/cache/, vendor/gems/ and vendor/ruby/ are now in the list, and the test checks them. None exists in the repo today. GitHub Pages' own default is `["CNAME"]`, which it re-adds itself. Rebuilt: R1/R3 still PASS on main (398 gone, 402 paths 404) |
+| 3 markov/ and audits/ excluded; data/ card files and the manifest still served | PASS on the final launch tree 4b0184d6: all 12 data/cards files and data/manifest.json return 200. markov/UFC_334_sheet_inputs.csv, the markov output .md and its .html return 404. C4 found no inbound links into markov/ or audits/ (site, 119 Action Network articles back to Aug, web search) |
