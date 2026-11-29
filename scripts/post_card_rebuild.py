@@ -2,7 +2,7 @@
 """Post-card rebuild (Sean approved Nov 25 2026): the day after a card, fought cards leave the upcoming slot.
 Idempotent; touches only cards dated before today that still say "upcoming".
 
-1 form/data/events/<date>-*.json: results from --results (UFCStats, "date|kind|winner|loser|method|round|time" per line;
+1 form/data/events/<date>-*.json (status upcoming or awaiting_results): results from --results (UFCStats, "date|kind|winner|loser|method|round|time" per line;
   kind win or draw, winner first) are written into each bout's "result"; status -> "final" when every bout has a result,
   else "awaiting_results" (never "upcoming" again).
 2 form/data/index.json: past entries leave "upcoming" and go to the top of "events".
@@ -50,8 +50,11 @@ def main(argv=None):
         except ValueError:
             continue
         ev = json.load(open(p, encoding="utf-8"))
-        if ev.get("status") != "upcoming" or d >= today:
+        # Fought events still open: "upcoming" (flipped here) or "awaiting_results" (flipped by an earlier run, results
+        # added now from --results). "final" and today-or-later events are never touched.
+        if ev.get("status") not in ("upcoming", "awaiting_results") or d >= today:
             continue
+        before = json.dumps(ev, sort_keys=True)
         n_new = 0
         for f in ev.get("fights", []):
             A, B = f["a"]["name"], f["b"]["name"]
@@ -67,6 +70,8 @@ def main(argv=None):
                 n_new += 1
         done = all(f.get("result") for f in ev.get("fights", []))
         ev["status"] = "final" if done else "awaiting_results"
+        if json.dumps(ev, sort_keys=True) == before:
+            continue  # an awaiting_results event with nothing new is not rewritten
         dump(p, ev, a.dry_run)
         changed.append(f"event {os.path.basename(p)}: {n_new}/{len(ev.get('fights', []))} results written, status -> {ev['status']}")
     ip = os.path.join(R, "form", "data", "index.json")

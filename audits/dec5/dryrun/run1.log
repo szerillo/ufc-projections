@@ -1,0 +1,119 @@
+sandbox built: ufc-fight-night-adesanya-vs-magomedov 14 bouts; bot file with feed spellings committed
+== D1 preflight
+python3: can't open file '/tmp/d5run/repo/scripts/official_close_preflight.py': [Errno 2] No such file or directory
+   exit=2
+== D2 flip
+post-card rebuild (2026-12-06): 3 change(s)
+  event 2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json: 0/14 results written, status -> awaiting_results
+  index.json: 2026-12-05-ufc-fight-night-adesanya-vs-magomedov moved from upcoming to events
+  manifest: ufc-fight-night-adesanya-vs-magomedov -> graded
+   exit=0
+== D2 guard
+0
+   exit=0
+== D3 official close
+FAIL: 2 bout(s) on fought cards have no official close. Nothing was written.
+  MISSING ufc-fight-night-adesanya-vs-magomedov #1 Mateusz Rebecki vs Elves Brener: no reference-book quote at or before the scheduled start (US books only: written only with --allow-missing)
+  MISSING ufc-fight-night-adesanya-vs-magomedov #12 Serghei Spivac vs Mario Pinto: no reference-book quote at or before the scheduled start (US books only: written only with --allow-missing)
+Fix the source, or rerun with --allow-missing "<reason>" to write the rest.
+   exit=2
+   status: null
+   #1  Mateusz Rebecki vs Elves Brener              p_a=None books=None ref=None  card A odds -125
+   #2  Luke Riley vs Gabriel Santos                 p_a=None books=None ref=None  card A odds 200
+   #3  Abdul Hussein vs Hecher Sosa                 p_a=None books=None ref=None  card A odds 150
+   #4  Modestino Rodrigues vs Matthieu Duclos       p_a=None books=None ref=None  card A odds -110
+   #5  Pavel Andrusca vs Mahammadali Osmanli        p_a=None books=None ref=None  card A odds 120
+   #6  Marco Tulio vs JunYong Park                  p_a=None books=None ref=None  card A odds -160
+   #7  Uran Satybaldiev vs Ivan Gnizditskiy         p_a=None books=None ref=None  card A odds 105
+   #8  Bruno Silva vs Jafel Filho                   p_a=None books=None ref=None  card A odds -140
+   #9  Magomed Tuchalov vs Ion Cutelaba             p_a=None books=None ref=None  card A odds 110
+   #10 Mairon Santos vs Akbar Abdullaev             p_a=None books=None ref=None  card A odds -300
+   #11 Levan Chokheli vs Islam Dulatov              p_a=None books=None ref=None  card A odds -200
+   #12 Serghei Spivac vs Mario Pinto                p_a=None books=None ref=None  card A odds 130
+   #13 Ian Machado Garry vs Yaroslav Amosov         p_a=None books=None ref=None  card A odds -120
+   #14 Israel Adesanya vs Shara Magomedov           p_a=None books=None ref=None  card A odds -150
+On branch c4/grading-launch
+Your branch is ahead of 'origin/c4/grading-launch' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+== D4 results
+post-card rebuild (2026-12-06): 0 change(s)
+   exit=0
+On branch c4/grading-launch
+Your branch is ahead of 'origin/c4/grading-launch' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+== D5 card state
+Card state: ufc-fight-night-adesanya-vs-magomedov (2026-12-05, 14 bouts)
+  ok   S1 in manifest and graded (graded)
+  ok   S2 outside the locked window (grading_window_index=None)
+  FAIL S3 official close ran (no close_official_status: post-card step has not processed this card)
+  ok   S4 event file found (2026-12-05-ufc-fight-night-adesanya-vs-magomedov)
+  FAIL S4 event final (awaiting_results)
+  FAIL S4 every bout has a result (0/14: Mateusz Rebecki vs Elves Brener (no result); Luke Riley vs Gabriel Santos (no result); Abdul Hussein vs Hecher Sosa (no result); Modestino Rodrigues vs Matthieu Duclos (no result); Pavel Andrusca vs Mahammadali Osmanli (no result); Marco Tulio vs JunYong Park (no result); Uran Satybaldiev vs Ivan Gnizditskiy (no result); Bruno Silva vs Jafel Filho (no result); Magomed Tuchalov vs Ion Cutelaba (no result); Mairon Santos vs Akbar Abdullaev (no result); Levan Chokheli vs Islam Dulatov (no result); Serghei Spivac vs Mario Pinto (no result); Ian Machado Garry vs Yaroslav Amosov (no result); Israel Adesanya vs Shara Magomedov (no result))
+Expected on the page: after-window section with this card; 0 bouts with an official close (minimum for colour is 100).
+NOT READY: 3 item(s)
+   exit=1
+== D6 G3
+G3 grading page vs locked out.json (repo ., form/app.js?v=43)
+  ok   graded fights                        page 125      locked 125
+  ok   shrunk (official, n)                 page 109      locked 109
+  ok   shrunk Brier (official)              page 0.2496   locked 0.2496
+  ok   official close Brier                 page 0.2393   locked 0.2393
+  ok   raw (official, n)                    page 97       locked 97
+  ok   raw Brier                            page 0.2839   locked 0.2839
+  ok   official close Brier on raw fights   page 0.2361   locked 0.2361
+  ok   P(dec) n                             page 111      locked 111
+  ok   P(dec) Brier                         page 0.2390   locked 0.2390
+  ok   market GTD Brier                     page 0.2265   locked 0.2265
+  ok   secondary all-books n                page 114      locked 114
+  ok   secondary shrunk                     page 0.2490   locked 0.2490
+  ok   secondary all-books close            page 0.2297   locked 0.2297
+  ok   D-code record                        page 9-16     locked 9-16
+  ok   D-code units                         page +4.52u   locked +4.52u
+  ok   public close wording "US books plus one sharp reference book" on the page
+  ok   reference book not named on the page
+PASS: page = locked out.json, 0 mismatches
+   exit=0
+== D7 grader
+after-window: 0 card(s), 0 graded fights, 0 with an official close (below the pre-set 100: too few to judge alone)
+   exit=0
+== D7 A-E
+After-the-window check (.)
+  ok   A locked 15 unchanged with later cards present (G3) (PASS: page = locked out.json, 0 mismatches)
+  FAIL B after-window section rendered
+  ok   B window tiles hold no after-window tile (10 window tiles)
+FAIL: 1 item(s)
+   exit=1
+== D7 visual
+dec5 @ 390px: page height 5380 px, small taps 0, window note names the stub cards: True
+  ok   V1 no sideways scroll (scrollWidth 390, sticking out 0)
+  ok   V2 no console or page errors
+  ok   V3 no offshore book named (page text + fetched files) (29 files fetched)
+  ok   V4 no unit stake in the page text
+  skip V5-V7: no after-window section on this site
+dec5 @ 1280px: page height 4683 px, small taps 0, window note names the stub cards: True
+  ok   V1 no sideways scroll (scrollWidth 1280, sticking out 0)
+  ok   V2 no console or page errors
+  ok   V3 no offshore book named (page text + fetched files) (29 files fetched)
+  ok   V4 no unit stake in the page text
+  skip V5-V7: no after-window section on this site
+PASS
+   exit=0
+On branch c4/grading-launch
+Your branch is ahead of 'origin/c4/grading-launch' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+== D8 rerun flip
+post-card rebuild (2026-12-06): 0 change(s)
+   exit=0
+== D8 rerun close
+FAIL: 2 bout(s) on fought cards have no official close. Nothing was written.
+  MISSING ufc-fight-night-adesanya-vs-magomedov #1 Mateusz Rebecki vs Elves Brener: no reference-book quote at or before the scheduled start (US books only: written only with --allow-missing)
+  MISSING ufc-fight-night-adesanya-vs-magomedov #12 Serghei Spivac vs Mario Pinto: no reference-book quote at or before the scheduled start (US books only: written only with --allow-missing)
+Fix the source, or rerun with --allow-missing "<reason>" to write the rest.
+   exit=2
+D8 files changed by the rerun: 0
