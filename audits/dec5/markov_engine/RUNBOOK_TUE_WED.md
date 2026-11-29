@@ -47,7 +47,11 @@ Main Card / Prelims AP and AQ) are Sean's step.
 - Paste fights_raw keyed `"<A> vs <B>"` with the official names, in UFC.com order. Either corner may come first; the
   Nov 21 card keyed the underdog first. Use the weight class from UFC.com
   and `"rounds": 5` for bouts 1 and 2.
-- Momentum in career_context comes from the BFO L5 history (skill step 1.2). It was 0.0 on Nov 29.
+- Momentum in career_context comes from the BFO L5 history (skill step 1.2), cleaned first:
+  `python3 -I audits/dec5/markov_engine/l5_clean.py <bfo rows> [extra pages] --ufcstats <bouts> --event ufc-saudi-arabia-4453 --date 2026-12-05`.
+  The rules are R0 to R4 (header of l5_clean.py). Hand-check only the NONE / MISSING / CHECK flags. Pass Park's full
+  page (/fighters/jun-yong-park-9312) as an extra file, because the card links his stub. The Nov 29 pull and
+  output are in l5_2026-11-29/.
 
 ## 4. Key check (must PASS before the run)
 `python3 -I audits/dec5/markov_engine/engine_keys.py check <work>/sim.py --official <work>/official.txt`
