@@ -10,7 +10,7 @@ Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The onl
 | Step | Branch (head) | What it ships | Conflict | app.js / css after | Needs |
 |---|---|---|---|---|---|
 | 1 | dec5-cards-entry (9cc4e721) | Dec 5 cards.yml entry: the odds bot starts polling | none | v38 / v26 | Go (merge today; polling only) |
-| 2 | launch-week (54ed8b19) | Price-freshness workflow fix, launch docs | none | v38 / v26 | Go |
+| 2 | launch-week (latest head; docs only after 4abd9478) | Price-freshness workflow fix, launch docs | none | v38 / v26 | Go |
 | 3 | mobile-fixes (96ab9963) | Phone header/nav, stat wrap, scroll shadows, favicon | none | **v39 / v27** | Go |
 | 4 | methodology-page (a8681c6f) | #/how page, About slimmed, card notes off public pages | index.html, set to v40 | **v40** / v27 | Sean's wording OK (G4) |
 | 5 | public-claims (044c0269) | Post hoc / forward / in-sample labels; edge claims reworded | none | **v41** / v27 | Sean's wording OK |
