@@ -39,6 +39,8 @@ leak = [f for f in files if not pages_excluded(f, pats) and not public(f)]
 check("every published tracked file is in the public set", not leak, f"{len(leak)}: {leak[:8]}")
 hidden_public = [f for f in files if pages_excluded(f, pats) and public(f)]
 check("no public file is excluded", not hidden_public, f"{hidden_public[:8]}")
+DEFAULTS = ["Gemfile", "Gemfile.lock", "node_modules", "vendor/bundle/", "vendor/cache/", "vendor/gems/", "vendor/ruby/"]
+check("Jekyll 3 default excludes are repeated (a user list replaces them)", all(d in pats for d in DEFAULTS), [d for d in DEFAULTS if d not in pats])
 md = [f for f in files if f.endswith(".md") and not pages_excluded(f, pats)]
 check("no .md is published", not md, f"{md[:8]}")
 
