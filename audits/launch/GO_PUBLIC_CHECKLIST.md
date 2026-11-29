@@ -5,7 +5,7 @@ Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean. Main is 6e2d8a25 (live).
 ## 1. Final order: history rewrite first, then merges (each step's cache line)
 Replayed Nov 29 ~11:40Z on a scratch copy of main 6e2d8a25, with the rewrite dry run applied, in exactly this order. Nothing was pushed.
 
-**Rule:** every merge that changes form/app.js gets the next version number, so phones never keep an old app.js. The final versions are **app.js?v=43 / style.css?v=27**, matching C4's README.
+**Rule:** every merge that changes form/app.js gets the next version number, so phones never keep an old app.js. After C4's unit the version is **app.js?v=43 / style.css?v=27** (C4's README). The two steps added after it each take the next number when they change app.js, so the final is **v44 or v45**; style.css stays v27.
 
 | Step | What | Head used in the replay | Conflict | app.js / css after | Needs |
 |---|---|---|---|---|---|
@@ -15,8 +15,10 @@ Replayed Nov 29 ~11:40Z on a scratch copy of main 6e2d8a25, with the rewrite dry
 | 3 | mobile-fixes | 96ab9963 | none | **v39 / v27** | Go |
 | 4 | methodology-page (rewritten) | 4ac130be | index.html: **keep v40** | **v40** / v27 | Sean's wording OK (G4) |
 | 5 | public-claims (rewritten) | 393374b2 (= remote bbbd9af0 + local 159b5190) | none; app.js changes, so **set v41** | **v41** / v27 | Sean's wording OK |
-| 6 | c4/grading-launch (C4's single unit: page-patch + after-window + short-labels; don't merge those separately) | 075268dc | index.html: **keep v43** | **v43** / v27 | audit-locks fast-forward first; BOOK_REF_VENUE secret before Dec 6 |
-| 7 | dec5-golive (contains dec5-cards-entry, so no cards.yml conflict) | 5fadde27 | none | v43 / v27 | UFC.com check, DRAFT renamed; Fri |
+| 6 | c4/grading-launch (C4's single unit: page-patch + after-window + short-labels; don't merge those separately) | 075268dc in the replay; 4895e847 in the QA build (C4 added name aliases) | index.html: **keep v43** | **v43** / v27 | audit-locks fast-forward first; BOOK_REF_VENUE secret before Dec 6 |
+| 7 | **Slot: C4's locked after-window grader mode** (branch to come) | n/a | expected index.html only | next number if it changes app.js (**v44**), otherwise unchanged | C4 builds; rerun G3 + check_after_window.js after it |
+| 8 | prepublic-qa (local; pre-public QA fixes) | head at QA: 42a7e0c5 | none expected (the replay merged it cleanly on top of step 6) | next number: **v44**, or **v45** if step 7 changed app.js | Kirk go; push needed first (local only) |
+| 9 | dec5-golive (contains dec5-cards-entry, so no cards.yml conflict) | 5fadde27 | none | unchanged | UFC.com check, DRAFT renamed; Fri |
 
 **Each real merge:**
 - merge origin/main into the branch first;
@@ -59,6 +61,18 @@ Replayed Nov 29 ~11:40Z on a scratch copy of main 6e2d8a25, with the rewrite dry
   - the Research robustness line ("0.1% of fights", under the post hoc Research header).
 - **Remaining "edge" words** are either negations ("not a tested edge", "not a proven edge") or per-fight model edge columns, which are model opinions rather than record claims.
 
+## 2b. Pre-public QA (Nov 29, local launch build; report prepublic_qa_2026-11-29.md on local prepublic-qa)
+- **Scope:** 121 pages at 390 px and at 1280 px; 2,349 links checked against the router and the data files.
+- **Clean:** 0 sideways scroll, 0 failed requests, 0 broken images, 0 stake figures, 0 stub or placeholder text, 0 dead-end links after the fixes.
+- **Fixed on prepublic-qa:**
+  - dead CSV links on 9 tape pages (the link now needs `raw_csv: true` in the card file; **C4: set it on card 8**);
+  - 5 judge links that opened a bare banner;
+  - wrong browser titles on 4 legacy widget pages.
+- **Left, cosmetic:**
+  - two clipped "%" labels in the per-fight embeds at 390 px (embed builder);
+  - favicon 404 when standalone iframe pages are opened directly;
+  - judges.json is 1.1 MB raw (217 KB gzipped).
+
 ## 3. Cleared vs still Sean's call
 **Cleared (no Sean needed):**
 - Merge order and versions are fixed and replayed, final v43/v27.
@@ -68,6 +82,7 @@ Replayed Nov 29 ~11:40Z on a scratch copy of main 6e2d8a25, with the rewrite dry
 - The dec5-golive cards.yml conflict is pre-resolved.
 - G2 full-build checker and runbook are ready.
 - The go/no-go runner is ready.
+- The pre-public QA crawl is clean after the prepublic-qa fixes.
 
 **Still Sean's call (one line each):**
 - Run the history rewrite (step 0), or don't.
@@ -80,7 +95,8 @@ Replayed Nov 29 ~11:40Z on a scratch copy of main 6e2d8a25, with the rewrite dry
 - BOOK_REF_VENUE repository secret before Dec 6.
 - noindex decision (G10); repo private flip (G11).
 - Spread-tracker guard diff; T1/T2 addendum; Amosov D-code veto (letter vs spirit).
-- **Kirk:** fast-forward audit-locks to the combined lock before step 6.
+- **Kirk:** fast-forward audit-locks to the combined lock before step 6; push the local prepublic-qa branch when you want it in the order.
+- **C4:** `raw_csv: true` on card 8 (and in markov_md_to_json.py), and the after-window grader mode for slot 7.
 
 ## 4. Items still needed (detail)
 
