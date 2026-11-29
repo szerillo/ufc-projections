@@ -15,6 +15,7 @@ FILE: one "A vs B" per line, # comments allowed (the data/official list format).
 """
 import argparse, collections, datetime as dt, glob, gzip, json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import official_close_card as OC
 from official_close_card import same, gsame
 
 
@@ -72,6 +73,10 @@ def main(argv=None):
     sched = {k: e for k, e in sched.items() if 0 <= (dt.date.fromisoformat(e['start'][:10]) - day).days <= 1}
     nq = ref_quotes(a.sharp, venue, set(sched))
     bf, bot = bot_fights(a.repo, a.ref, day)
+    # The post-card step's own join (odds bot history, bot-name schedule join, card-name fallback for cards after the
+    # window), so this preflight cannot say READY when the step would fail.
+    if bf:
+        oref, osched = OC.load_ref(a.sharp, venue); obot = OC.load_bot(a.repo, a.ref)
     problems = []
     print(f'Official-close preflight {a.date}: {len(bouts)} list bouts | reference schedule {len(sched)} bouts | '
           f'odds bot {"file " + bf + " with " + str(len(bot)) + " bouts" if bf else "NO FILE for this date at " + a.ref}')
@@ -88,6 +93,10 @@ def main(argv=None):
             if len(bh) != 1: notes.append(f'odds-bot matches {len(bh)}')
         clash = [j for j, (C, D) in enumerate(bouts, 1) if j != i and ((gsame(A, C) and gsame(B, D)) or (gsame(A, D) and gsame(B, C)))]
         if clash: notes.append('list bout also matches #' + ','.join(map(str, clash)))
+        if bf:
+            rec, why = OC.close_for(obot, oref, osched, A, B, day, name_fallback=True)
+            if why and not (rec and 'no reference-book quote' in why and not q):
+                notes.append('post-card step: ' + why)
         if notes: problems.append((i, A, B, notes))
         print(f'  {"ok  " if not notes else "FIX "} #{i:<2} {A} vs {B} | ref quotes {q}' + (' | ' + '; '.join(notes) if notes else ''))
     extra = [e for e in sched.values() if not any((same(e['home_team']['displayName'], A) and same(e['away_team']['displayName'], B))

@@ -24,7 +24,9 @@ def setup(t, quotes=True, bot=True, bot_names=None):
     git('init', '-q'); open(f'{repo}/data/README', 'w').write('x'); git('add', '.'); git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'init')
     if bot:
         for names in (bot_names or [[('Ana Silva', 'Bea Costa'), ('Cid Santos', 'Dan Moura')]]):
-            d = {'fights': [{'scheduled_utc': '2026-12-05 15:00:00', 'fighter_a': {'name': a}, 'fighter_b': {'name': b}} for a, b in names]}
+            bk = lambda o: {k: {'cost': o, 'updated': '2026-11-29 12:00:00'} for k in ('draftkings', 'fanduel', 'betmgm', 'caesars')}
+            d = {'fights': [{'scheduled_utc': '2026-12-05 15:00:00', 'fighter_a': {'name': a}, 'fighter_b': {'name': b},
+                             'markets': {'moneyline': [{'label': a, 'books': bk(-150)}, {'label': b, 'books': bk(130)}]}} for a, b in names]}
             json.dump(d, open(f'{repo}/data/fn_test_odds.json', 'w')); git('add', '.'); git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'bot')
     return sharp, repo
 

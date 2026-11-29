@@ -13,6 +13,12 @@ import json, re, sys, datetime as dt
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
+def set_raw_csv(card, cards_dir):
+    """raw_csv: true exactly when data/cards/<slug>.csv exists (the tape page shows its download link only then)."""
+    if (cards_dir / f"{card['slug']}.csv").exists(): card["raw_csv"] = True
+    else: card.pop("raw_csv", None)
+    return card
+
 sys.path.insert(0, str(REPO / "scripts"))
 from build_form import norm, slugify, name_match  # noqa: E402
 
@@ -119,11 +125,14 @@ def main():
             d = json.load(open(full[0]))
             have = {norm(f["bout"]) for f in d["fights"]}
             add = [dict(f, partial=True) for f in card["fights"] if norm(f["bout"]) not in have]
+            flag0 = d.get("raw_csv")
             if add and not d.get("_merged_from_doc"):
                 d["fights"] = sorted(d["fights"] + add, key=lambda f: f["order"]); d["_merged_from_doc"] = card["source_doc"]
+                set_raw_csv(d, out); json.dump(d, open(full[0], "w"), indent=1)
+            elif set_raw_csv(d, out).get("raw_csv") != flag0:
                 json.dump(d, open(full[0], "w"), indent=1)
             continue
-        json.dump(card, open(out / f"{card['slug']}.json", "w"), indent=1)
+        json.dump(set_raw_csv(card, out), open(out / f"{card['slug']}.json", "w"), indent=1)
     today = dt.date.today().isoformat()
     cards = []
     for p in out.glob("*.json"):

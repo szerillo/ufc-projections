@@ -1,0 +1,125 @@
+sandbox built: ufc-fight-night-adesanya-vs-magomedov 14 bouts; bot file with feed spellings committed
+== D1 preflight
+Official-close preflight 2026-12-05: 14 list bouts | reference schedule 14 bouts | odds bot file data/fn_adesanya_magomedov_odds.json with 14 bouts
+  ok   #1  Israel Adesanya vs Shara Magomedov | ref quotes 232
+  ok   #2  Ian Machado Garry vs Yaroslav Amosov | ref quotes 232
+  ok   #3  Serghei Spivac vs Mario Pinto | ref quotes 232
+  ok   #4  Levan Chokheli vs Islam Dulatov | ref quotes 232
+  ok   #5  Mairon Santos vs Akbar Abdullaev | ref quotes 232
+  ok   #6  Magomed Tuchalov vs Ion Cutelaba | ref quotes 232
+  ok   #7  Bruno Silva vs Jafel Filho | ref quotes 232
+  ok   #8  Uran Satybaldiev vs Ivan Gnizditskiy | ref quotes 232
+  ok   #9  Marco Tulio vs JunYong Park | ref quotes 232
+  ok   #10 Pavel Andrusca vs Mahammadali Osmanli | ref quotes 232
+  ok   #11 Modestino Rodrigues vs Matthieu Duclos | ref quotes 232
+  ok   #12 Abdul Hussein vs Hecher Sosa | ref quotes 232
+  ok   #13 Luke Riley vs Gabriel Santos | ref quotes 232
+  ok   #14 Mateusz Rebecki vs Elves Brener | ref quotes 232
+READY (the reference quote count keeps growing until the start; rerun Friday)
+   exit=0
+== D2 flip
+post-card rebuild (2026-12-06): 3 change(s)
+  event 2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json: 0/14 results written, status -> awaiting_results
+  index.json: 2026-12-05-ufc-fight-night-adesanya-vs-magomedov moved from upcoming to events
+  manifest: ufc-fight-night-adesanya-vs-magomedov -> graded
+   exit=0
+== D2 guard
+0
+   exit=0
+== D3 official close
+ufc-fight-night-adesanya-vs-magomedov: official close updated (15 change(s) incl. status)
+   exit=0
+   status: {"run": "2026-12-06", "missing": [], "override": null}
+   #1  Mateusz Rebecki vs Elves Brener              p_a=0.5312 books=5 ref=True  card A odds -125
+   #2  Luke Riley vs Gabriel Santos                 p_a=0.3189 books=5 ref=True  card A odds 200
+   #3  Abdul Hussein vs Hecher Sosa                 p_a=0.3826 books=5 ref=True  card A odds 150
+   #4  Modestino Rodrigues vs Matthieu Duclos       p_a=0.5011 books=5 ref=True  card A odds -110
+   #5  Pavel Andrusca vs Mahammadali Osmanli        p_a=0.4351 books=5 ref=True  card A odds 120
+   #6  Marco Tulio vs JunYong Park                  p_a=0.5891 books=5 ref=True  card A odds -160
+   #7  Uran Satybaldiev vs Ivan Gnizditskiy         p_a=0.4667 books=5 ref=True  card A odds 105
+   #8  Bruno Silva vs Jafel Filho                   p_a=0.5587 books=5 ref=True  card A odds -140
+   #9  Magomed Tuchalov vs Ion Cutelaba             p_a=0.4556 books=5 ref=True  card A odds 110
+   #10 Mairon Santos vs Akbar Abdullaev             p_a=0.7177 books=5 ref=True  card A odds -300
+   #11 Levan Chokheli vs Islam Dulatov              p_a=0.6377 books=5 ref=True  card A odds -200
+   #12 Serghei Spivac vs Mario Pinto                p_a=0.4158 books=5 ref=True  card A odds 130
+   #13 Ian Machado Garry vs Yaroslav Amosov         p_a=0.5217 books=5 ref=True  card A odds -120
+   #14 Israel Adesanya vs Shara Magomedov           p_a=0.5745 books=5 ref=True  card A odds -150
+== D4 results
+post-card rebuild (2026-12-06): 1 change(s)
+  event 2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json: 14/14 results written, status -> final
+   exit=0
+== D5 card state
+Card state: ufc-fight-night-adesanya-vs-magomedov (2026-12-05, 14 bouts)
+  ok   S1 in manifest and graded (graded)
+  ok   S2 outside the locked window (grading_window_index=None)
+  ok   S3 official close ran (run 2026-12-06)
+  ok   S3 every bout closed or listed missing (14 closed, 0 listed missing)
+  ok   S3 missing bouts carry an override reason (none needed)
+  ok   S4 event file found (2026-12-05-ufc-fight-night-adesanya-vs-magomedov)
+  ok   S4 event final (final)
+  ok   S4 every bout has a result (14/14)
+Expected on the page: after-window section with this card; 14 bouts with an official close (minimum for colour is 100).
+READY
+   exit=0
+== D6 G3
+G3 grading page vs locked out.json (repo ., form/app.js?v=43)
+  ok   graded fights                        page 125      locked 125
+  ok   shrunk (official, n)                 page 109      locked 109
+  ok   shrunk Brier (official)              page 0.2496   locked 0.2496
+  ok   official close Brier                 page 0.2393   locked 0.2393
+  ok   raw (official, n)                    page 97       locked 97
+  ok   raw Brier                            page 0.2839   locked 0.2839
+  ok   official close Brier on raw fights   page 0.2361   locked 0.2361
+  ok   P(dec) n                             page 111      locked 111
+  ok   P(dec) Brier                         page 0.2390   locked 0.2390
+  ok   market GTD Brier                     page 0.2265   locked 0.2265
+  ok   secondary all-books n                page 114      locked 114
+  ok   secondary shrunk                     page 0.2490   locked 0.2490
+  ok   secondary all-books close            page 0.2297   locked 0.2297
+  ok   D-code record                        page 9-16     locked 9-16
+  ok   D-code units                         page +4.52u   locked +4.52u
+  ok   public close wording "US books plus one sharp reference book" on the page
+  ok   reference book not named on the page
+PASS: page = locked out.json, 0 mismatches
+   exit=0
+== D7 grader
+after-window: 1 card(s), 13 graded fights, 13 with an official close; shrunk 0.2487 vs close 0.2448 (below the pre-set 100: too few to judge alone)
+   exit=0
+== D7 A-E
+After-the-window check (.)
+  ok   A locked 15 unchanged with later cards present (G3) (PASS: page = locked out.json, 0 mismatches)
+  ok   B after-window section rendered
+  ok   B window tiles hold no after-window tile (10 window tiles)
+  ok   C every tile states its count (9 tiles)
+  ok   C every tile past the first states its cards
+  ok   D no colour below 100 fights (13 now) (0 coloured)
+  ok   D small-sample note present
+  ok   E page equals the locked after-window grader (9 tiles + counts)
+PASS: after-window section is separate, counted, neutral, and the locked 15 hold
+   exit=0
+== D7 visual
+dec5 @ 390px: page height 6426 px, small taps 0, window note names the stub cards: True
+  ok   V1 no sideways scroll (scrollWidth 390, sticking out 0)
+  ok   V2 no console or page errors
+  ok   V3 no offshore book named (page text + fetched files) (29 files fetched)
+  ok   V4 no unit stake in the page text
+  ok   V5 after-window: no better-or-worse wording
+  ok   V6 after-window: counts on every tile, note shown, no colour (9 tiles, 0 coloured)
+  ok   V7 no stub card in the after-window section
+dec5 @ 1280px: page height 5393 px, small taps 0, window note names the stub cards: True
+  ok   V1 no sideways scroll (scrollWidth 1280, sticking out 0)
+  ok   V2 no console or page errors
+  ok   V3 no offshore book named (page text + fetched files) (29 files fetched)
+  ok   V4 no unit stake in the page text
+  ok   V5 after-window: no better-or-worse wording
+  ok   V6 after-window: counts on every tile, note shown, no colour (9 tiles, 0 coloured)
+  ok   V7 no stub card in the after-window section
+PASS
+   exit=0
+== D8 rerun flip
+post-card rebuild (2026-12-06): 0 change(s)
+   exit=0
+== D8 rerun close
+official close: every fought card has been processed; nothing to do
+   exit=0
+D8 files changed by the rerun: 0

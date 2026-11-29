@@ -87,6 +87,12 @@ def ref_close(ref, sched, A, B, cut):
     return None
 
 
+def sched_has(sched, A, B):
+    """True when the reference schedule has a bout matching A and B with the strict builder matcher."""
+    return any((same(e['home_team']['displayName'], A) and same(e['away_team']['displayName'], B))
+               or (same(e['home_team']['displayName'], B) and same(e['away_team']['displayName'], A)) for e in sched.values())
+
+
 def load_bot(repo, gitref):
     files = [f for f in subprocess.check_output(['git', '-C', repo, 'ls-tree', '--name-only', gitref, 'data/']).decode().split() if f.endswith('_odds.json')]
     bot = {}
@@ -109,7 +115,7 @@ def load_bot(repo, gitref):
     return bot
 
 
-def close_for(bot, ref, sched, A, B, card_date):
+def close_for(bot, ref, sched, A, B, card_date, name_fallback=False):
     """Returns (record or None, reason). record = dict for fighter A as listed on the card."""
     hit = [(r, False) for (a, b), r in bot.items() if gsame(a, A) and gsame(b, B)]
     hit += [(r, True) for (a, b), r in bot.items() if gsame(a, B) and gsame(b, A) and not (gsame(a, A) and gsame(b, B))]
@@ -118,6 +124,12 @@ def close_for(bot, ref, sched, A, B, card_date):
         return None, 'no US-book close in the odds bot history' if not hit else 'more than one odds-bot bout matches'
     r, flip = hit[0]
     rows = dict(r['per']); rc = ref_close(ref, sched, r['a'], r['b'], P(r['sched']))
+    if name_fallback and rc is None and not sched_has(sched, r['a'], r['b']):
+        # Cards after the locked window only (cards 1-10 keep the locked builder's join exactly).
+        # The odds bot's spelling is not in the reference schedule (e.g. "Sergey Spivak" vs "Serghei Spivac"): retry with
+        # the card's official names, then turn the result back to the bot's fighter_a.
+        rc2 = ref_close(ref, sched, A, B, P(r['sched']))
+        if rc2: rc = ((1 - rc2[0]) if flip else rc2[0], rc2[1])
     if rc: rows['REF'] = rc[0]
     if len(rows) < 2: return None, 'fewer than 2 books' + ('' if rc else ' (no reference-book quote at or before the scheduled start)')
     p_bot_a = st.median(rows.values())  # for the bot's fighter_a
@@ -156,7 +168,8 @@ def main(argv=None):
         cd = dt.date.fromisoformat(c['date']); t = p.read_text(); n = 0; miss_here = []
         for f in d['fights']:
             A, B = f['fighters'][0]['name'], f['fighters'][1]['name']
-            rec, why = close_for(bot, ref, sched, A, B, cd)
+            g = d.get('grading_window_index')
+            rec, why = close_for(bot, ref, sched, A, B, cd, name_fallback=not (isinstance(g, int) and 1 <= g <= 10))
             if why:
                 missing.append(f"{c['slug']} #{f['order']} {f['bout']}: {why}"); miss_here.append(f"#{f['order']} {f['bout']}: {why}")
             if rec is None or (why and not a.allow_missing):

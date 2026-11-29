@@ -18,7 +18,7 @@ git clone -q https://github.com/szerillo/ufc-projections.git MAIN
 
 | # | Must be true | Owner | Check |
 |---|---|---|---|
-| 0.1 | c4/grading-launch merged at its tip, b9dc28f9 or later (step 4 of the merge order, app.js v43) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
+| 0.1 | c4/grading-launch merged at its tip, **f96f8eff or later** (app.js v43): it carries the Dec 5 dry-run fixes (reference join for feed spellings; results after the daily flip) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
 | 0.2 | audit-locks fast-forwarded to **268ac808** (c4/audit-locks-after-window-2026-11-29: the window lock fa86146a plus the after-window grader) | Kirk | `git show origin/audit-locks:analysis/markov_grading_2026-11-29/out.json \| sha256sum` starts b3b3e083, and `analysis/markov_after_window_2026-11-29/` exists |
 | 0.3 | Odds bot collecting Dec 5 (dec5-cards-entry / cards.yml on main) | Kirk go, C1 merges | `data/fn_adesanya_magomedov_odds.json` exists on main |
 | 0.4 | Repository secret BOOK_REF_VENUE set | Sean | the official-close step is not red for "BOOK_REF_VENUE is not set" |
@@ -52,7 +52,7 @@ then writes the official close into the card file.
   real (no quote existed), rerun the workflow by hand with `allow_missing` = a one-line reason. That writes the rest
   and logs the reason in audits/official_close/overrides.log. Never edit close values by hand.
 
-**2.2 Results (C1).** Pull the UFCStats results and run `python3 -I scripts/post_card_rebuild.py --results <file>`,
+**2.2 Results (C1).** Works after the daily flip only with c4/grading-launch f96f8eff or later (before that, post_card_rebuild ignored "awaiting_results" events; found in the Dec 5 dry run). Pull the UFCStats results and run `python3 -I scripts/post_card_rebuild.py --results <file>`,
 as on Nov 25 (audits/post_card/results_ufcstats_<date>.txt). The event goes final. Until this lands, the grading page
 shows no card 11 rows at all (no result, no row). That is expected, not a failure.
 
@@ -180,3 +180,8 @@ not fast-forwarded yet) and using the synthetic card 11 test site as MAIN.
 - **Main merge order:** unchanged. c4/grading-launch, at **4895e847** or later, is step 4 and takes app.js v43. The
   after-window grader has no main slot; it lives only on audit-locks.
 - **Tools branch** for the Dec 6 steps: c4/card11-grading-runbook. Its sha is in Kirk's hand-off; it is never merged.
+
+## End-to-end dry run (Nov 29, after the fixes)
+audits/dec5/dryrun/: the whole path on a synthetic card 11 with the live feed spellings and real reference quotes.
+Run 2 passed every step: preflight READY, flip, 14/14 official closes with the reference book, 14/14 results, card state
+READY, G3, locked grader, A-E, visual check, idempotent rerun. Run 1 (before the fixes) is kept for the record.

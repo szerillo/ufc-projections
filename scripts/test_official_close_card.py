@@ -19,7 +19,7 @@ def git(repo, *args, date=None):
 def book(cost, upd): return {'cost': cost, 'updated': upd}
 
 
-def build(tmp, ref_rows, us_updated='2026-12-05 17:00:00', bout2_us=None):
+def build(tmp, ref_rows, us_updated='2026-12-05 17:00:00', bout2_us=None, bot_c='Charlie Three'):
     repo = Path(tmp) / 'repo'; sharp = Path(tmp) / 'sharp'
     (repo / 'data' / 'cards').mkdir(parents=True); (sharp / 'data' / 'mma' / 'live').mkdir(parents=True)
     git(repo, 'init', '-q')
@@ -38,7 +38,7 @@ def build(tmp, ref_rows, us_updated='2026-12-05 17:00:00', bout2_us=None):
             {'label': A, 'books': {k: book(v[0], us_updated) for k, v in us.items()}},
             {'label': B, 'books': {k: book(v[1], us_updated) for k, v in us.items()}}]}}
     odds = {'card': 'Test', 'fights': [bout('Alpha One', 'Bravo Two', '2026-12-05 19:00:00', us1),
-                                       bout('Delta Four', 'Charlie Three', '2026-12-05 18:00:00', {k: (v[1], v[0]) for k, v in us2.items()})]}
+                                       bout('Delta Four', bot_c, '2026-12-05 18:00:00', {k: (v[1], v[0]) for k, v in us2.items()})]}
     (repo / 'data' / 'test_odds.json').write_text(json.dumps(odds))
     git(repo, 'add', '-A'); git(repo, 'commit', '-q', '-m', 'odds pull', date='2026-12-05T17:30:00+00:00')
     odds2 = json.loads(json.dumps(odds)); odds2['fights'][0]['markets']['moneyline'][0]['books']['fanduel']['cost'] = -400
@@ -124,6 +124,20 @@ with tempfile.TemporaryDirectory() as t:  # 5. US prices updated after the start
 
 with tempfile.TemporaryDirectory() as t:  # 6. secret not set
     repo, sharp, *_ = build(t, FULL)
+    # Fallback (Dec 5 dry run): the odds bot spells a fighter differently from the card and the reference schedule
+    # ("Charlie Assu" vs "Charlie Asu"; joined to the card by the grader alias, but the strict schedule join misses).
+    with tempfile.TemporaryDirectory() as t0:
+        r0, s0, _, _ = build(t0, FULL); run(r0, s0); want = card(r0)['fights'][1]['close_official']
+    for wi, label in ((None, 'card after the window'), (5, 'window card')):
+        with tempfile.TemporaryDirectory() as t1:
+            r1, s1, _, _ = build(t1, FULL, bot_c='Charlie Assu')
+            cp = r1 / 'data' / 'cards' / 'test-card.json'; cj = json.loads(cp.read_text().replace('Charlie Three', 'Charlie Asu'))
+            if wi: cj['grading_window_index'] = wi
+            cp.write_text(json.dumps(cj, indent=1) + '\n')
+            sp = s1 / 'data' / 'mma' / 'schedule.json'; sp.write_text(sp.read_text().replace('Charlie Three', 'Charlie Asu'))
+            rc = run(r1, s1); got = card(r1)['fights'][1].get('close_official')
+            if wi: check('bot spelling not in the reference schedule, window card: no fallback, fails loud', rc == 2 and got is None)
+            else: check('bot spelling not in the reference schedule, card after the window: card-name fallback gives the same close', rc == 0 and got == want, f'{got} vs {want}')
     from official_close_card import gsame
     check('Dec 5 feed spellings join the card names (Sergey Spivak, Elves Brenner)', gsame('Serghei Spivac', 'Sergey Spivak') and gsame('Elves Brener', 'Elves Brenner') and not gsame('Serghei Spivac', 'Mario Pinto'))
     check('no BOOK_REF_VENUE fails loud when a card needs it', run(repo, sharp, venue=None) == 2 and 'close_official' not in card(repo)['fights'][0])
