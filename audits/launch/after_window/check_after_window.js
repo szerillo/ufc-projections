@@ -4,15 +4,16 @@
 //   B  an "After the window" section is rendered, apart from the window tiles (no window tile label starts with it);
 //   C  every after-window tile states its count (fights / flags / dogs), and every tile past the first states its cards;
 //   D  under the pre-set minimum (100 fights with an official close): no pos/neg colour anywhere in the section,
-//      and the note says the sample is too small to judge alone.
-// usage: node check_after_window.js --locked <out.json> --root <site copy>     (needs jsdom; NODE_PATH or JSDOM_PATH)
+//      and the note says the sample is too small to judge alone;
+//   E  (with --after-json) every tile equals the locked after-window grader's output (grade_after_window.py).
+// usage: node check_after_window.js --locked <out.json> --root <site copy> [--after-json <grader out>] [--g3 <grading_page_check.js>]     (needs jsdom; NODE_PATH or JSDOM_PATH)
 const fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
 let JSDOM; try { ({ JSDOM } = require(process.env.JSDOM_PATH || 'jsdom')); } catch (e) { console.log('CANNOT RUN: jsdom missing'); process.exit(2); }
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
-const ROOT = arg('--root'), LOCKED = arg('--locked'), MIN = 100;
+const ROOT = arg('--root'), LOCKED = arg('--locked'), AJ = arg('--after-json'), MIN = 100;
 if (!ROOT || !LOCKED) { console.log('usage: node check_after_window.js --locked <out.json> --root <site copy>'); process.exit(2); }
 let bad = 0; const ok = (name, pass, extra = '') => { if (!pass) bad++; console.log(`  ${pass ? 'ok  ' : 'FAIL'} ${name}${extra ? ' (' + extra + ')' : ''}`); };
-const g3 = spawnSync(process.execPath, [path.join(__dirname, '..', 'grading_page_check.js'), '--locked', LOCKED, '--root', ROOT], { encoding: 'utf8', env: process.env });
+const g3 = spawnSync(process.execPath, [arg('--g3') || path.join(__dirname, '..', 'grading_page_check.js'), '--locked', LOCKED, '--root', ROOT], { encoding: 'utf8', env: process.env });
 const g3last = (g3.stdout || '').trim().split('\n').pop();
 console.log('After-the-window check (' + ROOT + ')');
 ok('A locked 15 unchanged with later cards present (G3)', g3.status === 0, g3last);
@@ -41,6 +42,16 @@ const get = (u) => { const p = path.join(ROOT, u.split('?')[0]); return fs.exist
     ok(`D no colour below ${MIN} fights (${n} now)`, coloured === 0, coloured + ' coloured');
     ok('D small-sample note present', /too few to judge alone/.test(note) && note.includes(String(MIN)));
   } else console.log(`  skip D: ${n} fights, at or past the pre-set ${MIN}`);
+  if (AJ) {
+    const O = JSON.parse(fs.readFileSync(AJ, 'utf8')), v = [...sec.querySelectorAll('div > b')].map((x) => x.textContent);
+    const f4 = (x) => x == null ? '\u2014' : Number(x).toFixed(4), sg = (x) => (x > 0 ? '+' : '') + x.toFixed(2) + 'u';
+    const want = [String(O.n_cards), f4(O.win_official.shrunk), f4(O.win_official.close_official), f4(O.pdec_gtd.pdec), f4(O.pdec_gtd.mkt_gtd),
+      `${O.flags.w}-${O.flags.l}`, O.flags.n ? sg(O.flags.units) : '\u2014', `${O.vetoes.w}-${O.vetoes.n - O.vetoes.w}`, O.vetoes.n ? sg(O.vetoes.units) : '\u2014'];
+    const names = ['cards', 'shrunk Brier', 'close Brier', 'P(dec) Brier', 'GTD Brier', 'flags W-L', 'flag units', 'vetoes W-L', 'veto units'];
+    const nOk = (tl[0].match(/\((\d+) fights?\)/) || [])[1] === String(O.n_fights_graded) && n === O.win_official.n;
+    const diff = names.filter((_, i) => v[i] !== want[i]).map((k) => `${k}: page ${v[names.indexOf(k)]} vs locked ${want[names.indexOf(k)]}`);
+    ok('E page equals the locked after-window grader', !diff.length && nOk, diff.length ? diff.join('; ') : (nOk ? `${names.length} tiles + counts` : 'fight counts differ'));
+  }
   console.log(bad ? `FAIL: ${bad} item(s)` : 'PASS: after-window section is separate, counted, neutral, and the locked 15 hold');
   process.exit(bad ? 1 : 0);
 })();

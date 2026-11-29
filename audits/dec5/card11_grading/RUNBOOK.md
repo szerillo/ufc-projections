@@ -19,7 +19,7 @@ git clone -q https://github.com/szerillo/ufc-projections.git MAIN
 | # | Must be true | Owner | Check |
 |---|---|---|---|
 | 0.1 | c4/grading-launch merged at its tip, 4895e847 or later (step 4 of the merge order, app.js v43) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
-| 0.2 | audit-locks fast-forwarded to the combined lock (out.json sha256 b3b3e083...) | Kirk | `git show origin/audit-locks:analysis/markov_grading_2026-11-29/out.json \| sha256sum` starts b3b3e083 |
+| 0.2 | audit-locks fast-forwarded to **268ac808** (c4/audit-locks-after-window-2026-11-29: the window lock fa86146a plus the after-window grader) | Kirk | `git show origin/audit-locks:analysis/markov_grading_2026-11-29/out.json \| sha256sum` starts b3b3e083, and `analysis/markov_after_window_2026-11-29/` exists |
 | 0.3 | Odds bot collecting Dec 5 (dec5-cards-entry / cards.yml on main) | Kirk go, C1 merges | `data/fn_adesanya_magomedov_odds.json` exists on main |
 | 0.4 | Repository secret BOOK_REF_VENUE set | Sean | the official-close step is not red for "BOOK_REF_VENUE is not set" |
 | 0.5 | Card 11 card file built from the Markov trio, **with no grading_window_index** (the flags.json must not carry one) | C4 | `card_state_check.py` S2 ok (run it once the card file exists; S1/S3/S4 fail until after the card, as expected) |
@@ -81,7 +81,29 @@ Pass: `PASS: after-window section is separate, counted, neutral, and the locked 
 - C: every tile states its fights (or flags or dogs) and cards;
 - D: below 100 fights, no colour and the small-sample note.
 
-**2.6 Record.** Save the outputs of 2.3 to 2.5 as `audits/dec5/card11_grading/run_2026-12-06.txt` on a C4 branch,
+**2.6 Grade card 11 with the locked grader (C4).** Take the grader from audit-locks and check its hash before running it:
+```
+mkdir -p /tmp/aw && cd /tmp/aw && for f in grade_after_window.py check_after_window.js; do
+  git -C MAIN show origin/audit-locks:analysis/markov_after_window_2026-11-29/$f > $f; done
+git -C MAIN show origin/audit-locks:analysis/MANIFEST.txt | grep 'markov_after_window_2026-11-29/\(grade_after_window.py\|check_after_window.js\)$' \
+  | sed 's#markov_after_window_2026-11-29/##' | sha256sum -c
+python3 -I grade_after_window.py --repo MAIN --out card11_out.json
+```
+Pass: both hashes `OK`; the grader prints 1 card and its counts match 2.3. It refuses a tree without exactly 10 window
+tags (exit 2): that means c4/grading-launch is not merged or a card file lost its tag. Fix the tree, not the grader.
+
+**2.7 Page equals the locked grader (check E).**
+```
+node /tmp/aw/check_after_window.js --locked /tmp/locked_out.json --root MAIN --after-json /tmp/aw/card11_out.json --g3 TOOLS/audits/launch/grading_page_check.js
+```
+Pass: A to E all ok; E reads "page equals the locked after-window grader (9 tiles + counts)".
+
+**2.8 Lock card 11's output (Kirk's go for the audit-locks commit).** Add `card11_out.json` and the 2.3 to 2.7 log
+under `analysis/markov_after_window_2026-11-29/card11_2026-12-06/` with MANIFEST lines, as in the Nov 29 lock. Only
+after that commit can card 11's Briers and unit results be quoted, and quoting them stays Sean's call. Until then the
+page section is display-only.
+
+**2.9 Record.** Save the outputs of 2.3 to 2.7 as `audits/dec5/card11_grading/run_2026-12-06.txt` on a C4 branch,
 with the main commit they ran on. Do not merge it.
 
 ## 3. What the page shows at about 11 fights
@@ -99,12 +121,16 @@ with the main commit they ran on. Do not merge it.
 - A table of card 11's bouts under it. The window tiles and table above are unchanged.
 
 ## 4. Quoting card 11 numbers
-The page computes the after-window values itself; no locked script does yet. Per the reproducibility rule, card 11
-Briers, flag results and veto results are **NOT REPRODUCIBLE** in any doc, post or pod until a script and its output
-are locked on audit-locks with sha256 lines in MANIFEST. Counts (bouts, closes, results) from card_state_check.py may
-be quoted. **Open for Kirk:** either (a) C4 adds an after-window mode to grade_window.py, locks it and its output
-before card 11 is quoted, and adds a page-vs-lock check like G3; or (b) the after-window section stays display-only and
-its numbers are never quoted. C4 recommends (a) if card 11 numbers are wanted for the Dec 6 to 8 posts or pods.
+- **Locked grader (Nov 29):** analysis/markov_after_window_2026-11-29/grade_after_window.py on branch
+  c4/audit-locks-after-window-2026-11-29 **268ac808**, sha256 3b8de647....
+  - The rules were written before the script.
+  - On the synthetic card 11 it equals the page's after-window tiles (check E), and card 10's entries in the locked
+    window out.json (7/7).
+  - The window grader and its out.json are unchanged.
+- **The order is fixed:** grader output (2.6), then E passes (2.7), then the output is locked (2.8), then numbers may be
+  quoted, on Sean's call. Counts from card_state_check.py may be quoted at any time.
+- **Small-sample rule:** below 100 fights with an official close, there is no better-or-worse reading against the close,
+  in posts as on the page.
 
 ## 5. If something is off
 
@@ -117,6 +143,8 @@ its numbers are never quoted. C4 recommends (a) if card 11 numbers are wanted fo
 | G3 FAIL after card 11 | card 11 counted in the window | check grading_window_index on its card file; must be absent or above 10 |
 | check_after_window B fails | no card 11 rows yet (no results) or the page is not v43 | finish 2.2; check 0.1 |
 | check_after_window D fails | colour or note changed | do not publish; C4 fixes the page |
+| grader exit 2 "need 10" | window tags missing (c4/grading-launch not merged, or a card file rebuilt without its tag) | fix the tree; never edit the locked grader |
+| check E fails | page and locked grader disagree | do not quote; C4 finds which side is wrong before anything is locked |
 
 ## Tools on this branch
 - `card_state_check.py` (new). Synthetic card 11: READY. Card 10: fails S2 (it is window card 10). No official close:
@@ -135,3 +163,20 @@ synthetic card 11 (card 10 under a new slug, no window index). Step 2.4 used `--
 | 2.3 card_state_check | READY (11 bouts with an official close, 12/12 results) |
 | 2.4 G3 | PASS, 0 mismatches |
 | 2.5 check_after_window | PASS |
+
+## Dry run of steps 2.6 and 2.7 (Nov 29, after the grader lock)
+The commands were run as written, reading the staged lock branch c4/audit-locks-after-window-2026-11-29 (audit-locks is
+not fast-forwarded yet) and using the synthetic card 11 test site as MAIN.
+
+| Step | Result |
+|---|---|
+| hash check | both files OK against MANIFEST |
+| grade | 1 card; output byte-identical to the locked out_test_site_card11.json |
+| E | PASS |
+
+## For C1 (GO_PUBLIC_CHECKLIST)
+- **Item 5:** the audit-locks fast-forward goes to **268ac808**, not fa86146a. It contains fa86146a plus the after-window
+  grader (two commits: PUBLIC_OK, then the lock). It is still a fast-forward of audit-locks 4b483497.
+- **Main merge order:** unchanged. c4/grading-launch, at **4895e847** or later, is step 4 and takes app.js v43. The
+  after-window grader has no main slot; it lives only on audit-locks.
+- **Tools branch** for the Dec 6 steps: c4/card11-grading-runbook. Its sha is in Kirk's hand-off; it is never merged.
