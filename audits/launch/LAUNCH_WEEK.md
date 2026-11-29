@@ -40,12 +40,17 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 | 7 | **Methodology page** | **Drafted on branch methodology-page a8681c6f (Nov 29); Sean approves the wording (G4).** New #/how "How the numbers work" (market line, Form Figure/Elo/Form Line, projection model and v4.9 bet rules, Duration Model, grading, sources). About points to it and no longer names offshore books. Duration "Card notes" are off public pages. Four stale or unlocked claims on #/methodology were fixed. Review doc audits/launch/methodology_review_2026-11-29.md lists 5 wording calls for Sean. | C1 drafts; Sean approves wording | done on branch | Wed Dec 2 |
 | 8 | **Price-freshness workflow failing** | Failed every fight-weekend run since Nov 21 for two reasons, both reported as "stale price": numpy not installed (the check imports build_form, which imports form_model), and an IndexError when no card is upcoming. **Fixed on branch launch-week (Nov 29):** numpy installed, clean skip with no upcoming card, and a crash now reports as a crash, never as a stale price. Tested locally on all three cases. Needs a merge go. | C1 | done on branch | merge Mon Nov 30 |
 | 9 | **Repo private flip** | Planned Nov 22, not done. Private repo + free Actions minutes: the card-night odds loop used ~1,000 min/week; Pro has 3,000/month with a $0 spending limit, so workflows could stop mid-card. Decide flip timing (after launch) or budget. | Sean | 10 min | Sean's call |
-| 10 | **Dec 5 card live** | UFC.com check, rename data/official/2026-12-05.DRAFT.txt, confirm times, merge branch dec5-golive, Sean publishes from the sheet, Friday refresh, rehearsal, spread lock. | Sean + Kirk; C1 runs | Fri | Fri Dec 4 |
+| 10 | **Dec 5 card live** | UFC.com check, rename data/official/2026-12-05.DRAFT.txt, confirm times, merge branch dec5-golive, Sean publishes from the sheet, Friday refresh, rehearsal, spread lock. Nov 29 pre-check from search results: audits/dec5/precheck_2026-11-29.md on dec5-golive d7dd4979. It matches the DRAFT on the main event, the co-main (5 rounds) and main card order; no changes reported. It flags the two 5R bouts and Amosov's D-code veto by the letter of the rule. | Sean + Kirk; C1 runs | Fri | Fri Dec 4 |
 | 11 | **Closing-line basis** | **Done on the data side:** US books + reference book is official. The backtest found no better book: 0 of 7 candidates passed, every gap was under 0.001 nats, and every interval crossed zero. Left to do: lock the scripts on audit-locks (Kirk's go) so the grading page and the backtest numbers are reproducible. Sean also needs to settle the public wording and the fight-page line (Needs Sean 7 and 8). | C1/C4; Kirk lock go | 30 min | Wed Dec 2, with row 4 |
 
 **Order:** 2 done; 8 and 6 merge (Mon, both done on branch), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
 
 ## Wednesday Dec 2 go/no-go (proposed; Kirk and Sean set the time and decide on any NO-GO)
+
+**Runner:** `python3 -I audits/launch/gonogo.py --mobile` (branch gate-g2-prep f20637fe) checks G1 to G8 against live in one table; G4 and G9 to G11 print as MANUAL.
+- **Nov 29 dry run:** G1 and G7 PASS.
+- **NO-GO, each already on the plan:** G2 (Tuesday build), G5 (favicon, fixed by mobile-fixes), G6 (price freshness, fixed by launch-week), G8 (wording merges).
+- **NOT RUN:** G3, until C4's check script and the lock land.
 
 | # | Gate | How it is checked | Pass | Blocks launch? |
 |---|---|---|---|---|
