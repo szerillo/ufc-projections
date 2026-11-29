@@ -28,6 +28,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - run: pip install numpy   # Nov 29: check_price_freshness imports build_form -> form_model (numpy); missing since Nov 20
       - name: check every 30 minutes inside the window
         env:
           MAX_MIN: ${{ inputs.max_minutes || '340' }}
@@ -35,11 +36,17 @@ jobs:
         run: |
           set -uo pipefail
           inwin() { python3 -c "import datetime as d, zoneinfo as z, sys; n=d.datetime.now(z.ZoneInfo('America/New_York')); w=n.weekday(); sys.exit(0 if (w==4 or w==5 or (w==6 and n.hour<2)) else 1)"; }
-          EV=$(python3 -c "import json; i=json.load(open('form/data/index.json')); print('form/data/events/' + i['upcoming'][0]['slug'] + '.json')")
+          # Nov 29: no upcoming card (between cards) used to crash here (IndexError) and read as a stale price; now a clean skip
+          EV=$(python3 -c "import json; u=json.load(open('form/data/index.json')).get('upcoming') or []; print('form/data/events/' + u[0]['slug'] + '.json' if u else '')")
+          [ -z "$EV" ] && { echo "no upcoming card in form/data/index.json; nothing to check"; exit 0; }
           end=$(( $(date +%s) + MAX_MIN * 60 )); fail=0
           while [ "$(date +%s)" -lt "$end" ]; do
             if inwin || [ "$FORCE" = "true" ]; then
+              before=$(date -u +%Y-%m-%dT%H:%M:%SZ)
               python3 -I scripts/check_price_freshness.py --event "$EV" --download --status data/embeds/price_freshness_status.json || fail=1
+              # a crash (no fresh status file written by this run) is reported as a crash, never as a stale price
+              fresh=$(python3 -c "import json,sys; s=json.load(open('data/embeds/price_freshness_status.json')); print('1' if s.get('checked_at','') >= sys.argv[1] else '0')" "$before" 2>/dev/null || echo 0)
+              [ "$fresh" = "0" ] && { echo "::error::price freshness check crashed (no status written this run); not a stale-price result"; exit 1; }
               git config user.name "price-freshness-bot"; git config user.email "price-freshness-bot@users.noreply.github.com"
               git add data/embeds/price_freshness_status.json && git commit -qm "price freshness $(date -u +%Y-%m-%dT%H:%MZ)" && (git pull -q --rebase && git push -q || echo "push failed")
               [ "$fail" = "1" ] && { echo "::error::stale price on the next card; see data/embeds/price_freshness_status.json"; exit 1; }
