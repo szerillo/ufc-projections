@@ -27,7 +27,7 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
   serve one). The repo is still public (github.com/szerillo/ufc-projections answers 200); the private flip planned for Nov 22
   has not happened.
 
-**Go-public to-do list:** audits/launch/GO_PUBLIC_CHECKLIST.md (21 items with owner, status, evidence and deadline; merge order with the app.js version after each step, final v43 with C4's c4/grading-launch). **History rewrite for 35607e60:** prepared, not run, in audits/launch/HISTORY_REWRITE_35607e60.md. **Accuracy pass on public claims:** branch public-claims 044c0269.
+**Go-public to-do list:** audits/launch/GO_PUBLIC_CHECKLIST.md (21 items with owner, status, evidence and deadline; merge order with the app.js version after each step, final app.js v44 / css v27: C4's c4/grading-launch v43, then prepublic-qa v44). **History rewrite for 35607e60:** prepared, not run, in audits/launch/HISTORY_REWRITE_35607e60.md. **Accuracy pass on public claims:** branch public-claims 044c0269.
 
 ## Blockers to a public launch
 
