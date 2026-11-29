@@ -13,7 +13,7 @@ Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The onl
 | 2 | launch-week (latest head; docs only after 4abd9478) | Price-freshness workflow fix, launch docs | none | v38 / v26 | Go |
 | 3 | mobile-fixes (96ab9963) | Phone header/nav, stat wrap, scroll shadows, favicon | none | **v39 / v27** | Go |
 | 4 | methodology-page (a8681c6f) | #/how page, About slimmed, card notes off public pages | index.html, set to v40 | **v40** / v27 | Sean's wording OK (G4) |
-| 5 | public-claims (044c0269) | Post hoc / forward / in-sample labels; edge claims reworded | none | **v41** / v27 | Sean's wording OK |
+| 5 | public-claims (bbbd9af0) | Post hoc / forward / in-sample labels; edge claims reworded | none | **v41** / v27 | Sean's wording OK |
 | 6 | c4/grading-launch (075268dc) = C4's merge unit: grading-page-patch + grading-after-window + grading-short-labels | 10-card grading page on the official close (window fixed, later cards in their own section), short-label option, post-card official close step | index.html, set to v43 | **v43** / v27 | audit-locks fast-forward (combined lock) before it goes public; BOOK_REF_VENUE secret before Dec 6. **Do not merge the three C4 branches separately** |
 | 7 | dec5-golive (5fadde27) | Dec 5 card files, DRAFT list, spread dry run | none (cards.yml pre-resolved Nov 29) | v43 / v27 | UFC.com check, DRAFT renamed, Fri |
 
