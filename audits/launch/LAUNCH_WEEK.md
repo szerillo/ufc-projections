@@ -1,7 +1,15 @@
 # LAUNCH WEEK: UFC Fight Form public launch (Nov 30 to Dec 4 2026, ahead of the Dec 5 card)
 
 Written 2026-11-29 by C1 for Kirk and Sean. State checked the same day: main 14680204, live site
-https://szerillo.github.io/ufc-projections/ (HTTP 200).
+https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Sean's Nov 29 answers: main is now 6e2d8a25.
+
+## Sean's answers (Nov 29, via Kirk)
+- **ufcstats-refresh: GO.** Merged and live (row 2).
+- **Read-only reads of the projections sheet: OK.** Reads only, never writes, and the ID still goes in no file, commit or page.
+- **Official closing-line basis: US books + Sean's named sharp reference book,** used everywhere (grading page, replays, posts). Per fight it is the median no-vig across DraftKings, FanDuel, BetMGM, Caesars and the reference book, with 2+ books needed. C4's grading branch already uses it.
+  - Public files and pages call it "US books plus one sharp reference book" and don't name the book (see Needs Sean 7).
+  - The tests already registered (T1/T2, T4, the DK 5R test) keep the close they were registered on. Changing it would change a registration.
+- **Book-accuracy backtest: done.** It was registered first (d6020af4), then scored. No candidate beats the official basis, so the basis stands (row 11).
 
 ## What exists now (live on main)
 - **Fight Form site (single-page app, form/app.js):** home, cards list and card pages (#/cards, #/card/...), fight pages
@@ -24,7 +32,7 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200).
 | # | Blocker | What is needed | Owner | Effort | Lands |
 |---|---|---|---|---|---|
 | 1 | **Go public: noindex** | Sean's call that "public launch" means indexable. Then: drop noindex from served pages and builders, turn scripts/noindex.py from "must have" into "must not have" (or retire it), add a sitemap if wanted. Search Console request after. | Sean decides; C1 builds | 1-2 h | Thu Dec 3 (decision by Wed) |
-| 2 | **Data freshness** | Merge branch ufcstats-refresh-2026-11-27 (Nov 14 + Nov 21 fights into 50 fighter files, search, event stats; UFCStats only, no sheet fields). Rebase on main, round-18 check, merge_main. | Kirk/Sean go; C1 merges | 1 h | Mon Nov 30 |
+| 2 | **Data freshness** | **Done Nov 29:** merged to main 6e2d8a25 after the round-18 check, with the pin moved to 14680204, merge_main.sh MERGE READY, and the post-merge check passing on 56 files. **Live data moved:** latest fight on the site went from 2026-11-07 to 2026-11-21 (search.json, 2,785 fighters; Last-Modified 07:53 UTC Nov 29). The index.json "built" stamp still reads Nov 10, because this refresh patched files rather than running a full rebuild. The next full build (row 3) resets it. | C1 | - | Done |
 | 3 | **Fighter disambiguation + Bruno Silva (MW) label** | Branch fighter-disambig: splits the two Bruno Silvas; fixes wrong bios (Jean Silva shows DOB 1977, real 1996; Mike Davis, Michael McDonald, Anthony Romero, Victor Valenzuela). Needs Sean's OK on the public label "Bruno Silva (MW)" and a full build_form.py run with the private sheet ID (UFC_SHEET_ID), which only Sean's environment has. | Sean (label + ID); C1 builds/merges | 2 h | Tue Dec 1 |
 | 4 | **Grading page + audit-locks** | C4 branch c4/grading-page-patch (full 10-card window, pre-start close as market; updated Nov 29). The published Brier/record numbers should be reproducible: lock C4's grade_window.py + out.json on audit-locks (new allowlist path) before the page goes public. | C4 builds; Kirk allowlist go; C1 merges | 2 h | Wed Dec 2 |
 | 5 | **Odds-feed guard** | Done: merged Nov 28 (14680204), Friday dry run green at steps 0, 1, 1b. Nothing left. | - | - | Done |
@@ -33,13 +41,17 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200).
 | 8 | **Price-freshness workflow failing** | Failed every fight-weekend run since Nov 21 for two reasons, both reported as "stale price": numpy not installed (the check imports build_form, which imports form_model), and an IndexError when no card is upcoming. **Fixed on branch launch-week (Nov 29):** numpy installed, clean skip with no upcoming card, and a crash now reports as a crash, never as a stale price. Tested locally on all three cases. Needs a merge go. | C1 | done on branch | merge Mon Nov 30 |
 | 9 | **Repo private flip** | Planned Nov 22, not done. Private repo + free Actions minutes: the card-night odds loop used ~1,000 min/week; Pro has 3,000/month with a $0 spending limit, so workflows could stop mid-card. Decide flip timing (after launch) or budget. | Sean | 10 min | Sean's call |
 | 10 | **Dec 5 card live** | UFC.com check, rename data/official/2026-12-05.DRAFT.txt, confirm times, merge branch dec5-golive, Sean publishes from the sheet, Friday refresh, rehearsal, spread lock. | Sean + Kirk; C1 runs | Fri | Fri Dec 4 |
+| 11 | **Closing-line basis** | **Done on the data side:** US books + reference book is official. The backtest found no better book: 0 of 7 candidates passed, every gap was under 0.001 nats, and every interval crossed zero. Left to do: lock the scripts on audit-locks (Kirk's go) so the grading page and the backtest numbers are reproducible. Sean also needs to settle the public wording and the fight-page line (Needs Sean 7 and 8). | C1/C4; Kirk lock go | 30 min | Wed Dec 2, with row 4 |
 
-**Order:** 8 and 6 (Mon), 2 (Mon after the go), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
+**Order:** 2 done; 8 and 6 (Mon), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
 
 ## Needs Sean (one line each, so a yes is enough)
-1. **Read-only sheet reads:** yes. Allow read-only Sheets reads (no writes, ID never written anywhere) so grading and replays use live data instead of the Nov 24 export.
-2. **ufcstats-refresh merge:** yes. Merge after the round-18 check; it carries UFCStats data only and touches no sheet field.
+1. ~~Read-only sheet reads~~: answered OK, Nov 29.
+2. ~~ufcstats-refresh merge~~: answered GO; merged Nov 29.
 3. **Spread-tracker guard diff:** yes. Apply it and re-lock spread_track.py on audit-locks (new MANIFEST line) before the Dec 4 spread lock, so test rows can never reach a real lock file.
 4. **Fighter disambiguation:** yes to the label "Bruno Silva (MW)", and run the full build with the sheet ID (or set UFC_SHEET_ID as an environment secret) on Tue Dec 1.
 5. **T1/T2 addendum:** let the Nov 24 registration win. If the walkout snapshot misses a card, score it on the registered fallback (bot close + sheet rows, labelled); a dated correction note records that the addendum's "not counted" line was stricter than the bars allow.
 6. **noindex (go public):** decide by Wed whether launch means indexable by search; C1 needs a day to flip it safely.
+7. **Public wording for the close:** yes to "US books plus one sharp reference book" on pages and posts, without naming the book. That fits the standing rule against naming offshore books; say so if you want it named instead.
+8. **Fight-page "current line":** keep it US books only, so the price shown is one a US bettor can actually get, and grade every result on the official basis. The alternative is the official basis on fight pages too.
+9. **For Kirk, lock go:** put score_book_accuracy.py, out.json and run.txt (branch book-accuracy-prereg 9d020972) on audit-locks with C4's grading scripts, so those numbers become reproducible.
