@@ -216,3 +216,33 @@ b4b9414b362db8ba0e815acb3e239705a517c7e81b03d9ee814fbfd857973c3f  model_review_2
 c1d5acfeddaf959ce449e0376b08a58ec591d59345b92f22d5f77b1bc2e46f88  exchamps_2026-11-25/exchamps_chart.csv
 9c405e9d13383d23a890b3b8d5c0073ce76032255a3af507a2e73fa0640d0d37  exchamps_2026-11-25/exchamps_fights.csv
 685e288da84d1ed6976bf4a157bb0a716cc6fc41c89f3d98409db82946fcfb84  exchamps_2026-11-25/exchamps_out.txt
+
+# Markov grading window cards 1-10 + official closing-line basis (C4, Nov 27-29 2026). Run on ufc-projections origin/main 14680204 and sharp-tracker 9871f02c; US-only close = model_review_2026-11-24/close.json. grade_window.py v3 output byte-identical on two runs; close_official.json byte-identical before and after the reference key moved to the private config. NOTE the official basis was set by Sean on Nov 29 after the US-only and all-books numbers had been seen (disclosed in the grading doc).
+# PRIVATE input, not committed: book_ref.env (BOOK_REF_KEY, BOOK_REF_VENUE)
+c5b267dc04e8446cd7e66b04527b3f87100e18958f250f3638476319528b271b  PRIVATE:book_ref.env
+119356193fad5cebbe71f3bba604d64d7f9865219c71cdacf24735e5843b7b0a  markov_grading_2026-11-29/README.md
+9a2fbf53c33fe5b7c8135cc11999a9ad9eedbc68053fe835b66bf4b97707eeb5  markov_grading_2026-11-29/UFC_FN_Prochazka_vs_Stirling_V41b_Output.md
+bcbf085d968df79854a1232c38b78c34e4afc9877d6a9535f5773802c8bdd5f3  markov_grading_2026-11-29/arch/c01_ufc331.gtd
+40ac74b3094fb0dd0258d539871e12c78e07b1fd3e9bdcc06029440711b0059a  markov_grading_2026-11-29/arch/c01_ufc331.tsv
+dc05a300f5f38c5a48e770c492d5ac332413d7db49092e99fb9d8791f60b487d  markov_grading_2026-11-29/arch/c02_rosas.gtd
+04435ae0acb21b8b0a10470aad243a187188ac6a8d0f028055c2ecbc1895d087  markov_grading_2026-11-29/arch/c02_rosas.tsv
+34ed0bc7c7f59b0d8a60cf6067ecc8b059afc91347831928f699be8ca0f597de  markov_grading_2026-11-29/arch/c03_ufc332.gtd
+b96493c733cad1055326c6d81e9dbe0c16b434fca05dba86bd87b059775f4bbe  markov_grading_2026-11-29/arch/c03_ufc332.tsv
+7238f2fddd188ca13a7cf0afad6195b3b63f57fb4c0ecfde4890783c40934c41  markov_grading_2026-11-29/arch/c04_allen.gtd
+ceeefbb7bf61afff19c559f461573dbd7530378dede8091891fa9f63063fff30  markov_grading_2026-11-29/arch/c04_allen.tsv
+f4fdb709c78693b32043b907e7150afda6da7e9a6c303ec2b7553dbbd3a2aac8  markov_grading_2026-11-29/arch/c06_ufc333.gtd
+cabe5ae9b4893e73de5d660684e741de6f1208b0b2fe16c10c3246faaf868bd8  markov_grading_2026-11-29/arch/c06_ufc333.tsv
+68daf23ec481d97fb44c203e84b2d6c2398aeaed13865920d14b25f4d4062dfc  markov_grading_2026-11-29/attach_official_close.py
+ede22112f55aa99c09d9e2597265ed4216d5dde82dddd97709350d7b78e73568  markov_grading_2026-11-29/build_close_official.py
+ac4d14eb616e3defc32b200df5e290f9566824249209f73389df4cdca410bb1c  markov_grading_2026-11-29/close_official.json
+225e7147e96fd51efb6bb6c3bb1ae7ed44693906b465921cf72c2f01646e21b2  markov_grading_2026-11-29/grade_window.py
+b3b3e083e342d186587acf1a255056c991a0c705791e91bb3681f1a273e820d9  markov_grading_2026-11-29/out.json
+
+# Book-accuracy backtest (C1, Nov 29 2026). PREREG committed d6020af4 (02:56 ET, before scoring, unchanged since); results 9d020972 (02:58 ET). Copied byte for byte from branch book-accuracy-prereg 565f2690 (audits/book_accuracy/); hashes match its README. Run with BOOK_REF_KEY from the same private config.
+190c3ee6bcc87ee8710426e02e577cf6b4450bc09150bca5e013fc154a223d26  book_accuracy_2026-11-29/PREREG_book_accuracy_2026-11-29.md
+23b47d7e20f80365c74585d43b7a751b236804a2903d68502f905b982017ac3b  book_accuracy_2026-11-29/README.md
+fecab5ffe94f3144b42c92fe182257dc5682a91a5bc8ea54564c8c0cf9e8ee98  book_accuracy_2026-11-29/RESULTS_book_accuracy_2026-11-29.md
+1c9787e901c4da186be43b2e50cddd9aa3486088e9405317283f39129f89ff9b  book_accuracy_2026-11-29/coverage.py
+b1439ceb2d52376348be3fabf60cf30cce335dad092fcb2718b9631ceedf62ea  book_accuracy_2026-11-29/out.json
+97bdc730e8f4badb914e9b5320a8d09e199fad9955f1b8a02d06cf662592d277  book_accuracy_2026-11-29/run.txt
+343f8663fd64bfee6a8635aa581cc52e6933245ec594f659f6f20e2ee861a036  book_accuracy_2026-11-29/score_book_accuracy.py
