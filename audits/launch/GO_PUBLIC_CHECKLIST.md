@@ -46,7 +46,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | Locked grade_after_window.py (sha256 3b8de647..., matches MANIFEST on 268ac808) | Synthetic card 11: output equals the locked out_test_site_card11.json. Real tree: 0 cards, 0 fights |
 | C4 grading_page_visual_check.py, 390 px + desktop | PASS, exit 0, on the final tree (V1 to V4) and on the synthetic card 11 copy (V1 to V7) |
 | C4 raw_csv/tape_check.py, 390 + 1280 px, with prepublic-qa's real rule | R4 PASS, exit 0: card 8 shows the CSV link and it loads; the other 9 show none |
-| Local GitHub Pages build (github-pages 233), with vs without step 1b | R1: only the 465+ planned internal files disappear, every other output byte-identical; R3: 475 excluded paths 404 on a local serve, public sample 200. G3, the after-window check A to E, the visual check and the tape check also PASS on the built output |
+| Local GitHub Pages build (github-pages 233), with vs without step 1b | R1: only the planned internal files disappear, every other output byte-identical; R3: 475 excluded paths 404 on a local serve, public sample 200. G3, the after-window check A to E, the visual check and the tape check also PASS on the built output |
 | scan_public.py vs origin/main | exit 0; 524 files, 0 hits (final tree incl. 1b and 10) |
 | Served files naming an offshore book (main_guard.served_scan) | 0 of 4,135 |
 | Same order with the runbook branch 4494ba17 merged after step 6 (tree cf1a355d) | same versions; every check above passes; scan 330 files, 0 hits; 11 of 11 test files |
