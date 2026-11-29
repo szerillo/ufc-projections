@@ -1,6 +1,6 @@
 # Final launch build: phone check (G5) and QA crawl on the Pages output (C1, Nov 29 2026)
 
-**Tree:** final launch tree 35a1c4f5 (scratch replay of steps 0 to 10, incl. 1b pages-exclude 8f7459d5 and c4/grading-launch f96f8eff). Built with github-pages 233 (the version GitHub Pages runs) and served locally, so every page loads exactly the files Pages would publish. Nothing was pushed or deployed.
+**Tree:** final launch tree 35a1c4f5 (scratch replay of steps 0 to 10, incl. 1b pages-exclude 8f7459d5 and c4/grading-launch f96f8eff). **Rerun on 6b7de090** (step 6 d528be90 with the live-price join in app.js, step 9 dec5-golive 6f609282): same results, G5 36/36, crawl 242 loads with 0 failed requests. Built with github-pages 233 (the version GitHub Pages runs) and served locally, so every page loads exactly the files Pages would publish. Nothing was pushed or deployed.
 
 | Check | Result |
 |---|---|
