@@ -31,3 +31,22 @@ were kept off the repo, the card file was built in a throwaway checkout and rese
   dog-first keys (the Nov 21 convention) would have skipped the check.
 - **Pitfall:** c4/grading-launch tracks scripts/__pycache__/*.pyc, so `rm -rf scripts/__pycache__` deletes
   tracked files there. Use `git checkout -- .` to restore them.
+
+## BFO pull, timed (Nov 29 16:49:59 to 16:51:10 UTC, read-only; nothing written into the card)
+- **71 s end to end** with the skill's snippets: event page ufc-saudi-arabia-4453 (28 moneylines, 28 fighter links,
+  0 props posted yet), L5 history for all 28 fighters (11.6 s of fetches), and 8 read-out slices of about 950
+  characters each (returns cut off past about 1,000).
+- **L5 rows need a hand check before momentum is computed** (check each against UFCStats; plan about 10 min). Of
+  the 28 fighters, these 10 need it:
+  - **Not real fights:** Adesanya has 3 rows dated Dec 31 2025 (vs Strickland, Du Plessis, Chimaev) and
+    Magomedov has 1 dated Dec 30 2025 (vs Tsarukyan). These are hypothetical-matchup lines.
+  - **Duplicates:**
+    - Gabriel Santos: Sep 7 2024 listed twice (Yizha / Zha Yi);
+    - Jafel Filho: Apr 25 2026 listed twice (Durden / Lucas Rocha, a replacement);
+    - Abdullaev: Sep 15/16 2026 (Ednilson Barros / Ednilson Santos, one day apart, so the same-date script misses it).
+  - **Short or missing history:**
+    - Park has 1 row: the "Junyong Park" page looks like a stub, so find his full page;
+    - Osmanli has none, because BFO does not list his UFC debut;
+    - Rodrigues and Gnizditskiy have none (DWCS / debut), so momentum stays 0.0 unless set by hand.
+- **Budget for the step:** about 1.5 min for the pull plus about 10 min of L5 checks (replaces the 15 min guess).
+  Props (GTD, O4.5) post later in the week, so re-pull them Thu/Fri.

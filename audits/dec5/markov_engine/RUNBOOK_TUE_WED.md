@@ -89,8 +89,10 @@ Main Card / Prelims AP and AQ) are Sean's step.
 - Hand off to C1 with the sha256 of every file, like the Nov 21 RUN_LOG. Sheet values go to Sean.
 
 ## Timed dry run, Nov 29 (dryrun_2026-11-29/RECORD.md)
-Steps 0-7 ran end to end in 156 s offline (two engine runs about 77 s each). Add about 8 min of web pulls and
-about 2 h of hand work.
+Steps 0-7 ran end to end in 156 s offline (two engine runs about 77 s each). Add the web pulls (UFC.com about
+2 min, BFO 71 s measured plus about 10 min of L5 checks, Oddsbreaker about 6 min) and about 2 h of hand work.
+L5 traps to check every card: hypothetical-matchup rows, duplicate rows for one bout, stub pages with short
+history (see dryrun_2026-11-29/RECORD.md).
 
 ## Rehearsal, Nov 29 (sandbox, nothing published or committed into data/cards; numbers not quotable)
 - Inputs:
