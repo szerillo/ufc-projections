@@ -43,6 +43,8 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 | 10 | **Dec 5 card live** | UFC.com check, rename data/official/2026-12-05.DRAFT.txt, confirm times, merge branch dec5-golive, Sean publishes from the sheet, Friday refresh, rehearsal, spread lock. Nov 29 pre-check from search results: audits/dec5/precheck_2026-11-29.md on dec5-golive d7dd4979. It matches the DRAFT on the main event, the co-main (5 rounds) and main card order; no changes reported. It flags the two 5R bouts and Amosov's D-code veto by the letter of the rule. | Sean + Kirk; C1 runs | Fri | Fri Dec 4 |
 | 11 | **Closing-line basis** | **Done on the data side:** US books + reference book is official. The backtest found no better book: 0 of 7 candidates passed, every gap was under 0.001 nats, and every interval crossed zero. Left to do: lock the scripts on audit-locks (Kirk's go) so the grading page and the backtest numbers are reproducible. Sean also needs to settle the public wording and the fight-page line (Needs Sean 7 and 8). | C1/C4; Kirk lock go | 30 min | Wed Dec 2, with row 4 |
 
+**Merge rehearsal (Nov 29, scratch tree, nothing pushed):** launch-week, mobile-fixes, methodology-page and c4/grading-page-patch merge together on main 6e2d8a25. The only conflict is the app.js cache line, resolved to v42. On the combined tree G3 (vs the staged lock), G5, G7, G8, noindex, the public scan and every repo test pass. Report: audits/launch/merge_rehearsal_2026-11-29.md (gate-g2-prep 939f20ad).
+
 **Order:** 2 done; 8 and 6 merge (Mon, both done on branch), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
 
 ## Wednesday Dec 2 go/no-go (proposed; Kirk and Sean set the time and decide on any NO-GO)
