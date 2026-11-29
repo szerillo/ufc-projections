@@ -11,6 +11,8 @@ refresh dry run (same day) already showed steps 0, 1 and 1b green on the live fe
 On this branch: odds guard tests 23/23, card guard PASS.
 
 Friday order once Sean has published (Kirk):
+**Tue/Wed before Friday (C4):** the Markov card 11 run follows C4's runbook on c4/dec5-card11-staging 074a5c70, `audits/dec5/markov_engine/RUNBOOK_TUE_WED.md`. Plan about 2 hours: there is no generic builder for the analysis doc, raw CSV, flags or sheet inputs.
+
 1. UFC.com check, then `git mv data/official/2026-12-05.DRAFT.txt data/official/2026-12-05.txt` (the card guard needs that name).
    The DRAFT already follows UFC.com order as read Nov 29 (main event first). On the recheck, compare the order as well as the pairs, because the card guard matches pairs only. If it moved, reorder the list and rebuild the odds/D-code draft with the list as the 5th argument (audits/dec5/odds_draft/README.DRAFT.md). After Sean publishes, the site card must show the same order (ufc-site-card-sync ORDER step: reorder `fights`, never renumber `n`).
 2. Confirm first_fight_utc / main_event_utc in cards.yml against UFC.com.
