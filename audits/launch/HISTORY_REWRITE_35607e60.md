@@ -16,6 +16,10 @@ Sean decides; Kirk runs it. It is a destructive remote action (force-push), so n
 | Any other branch, tag or PR ref | no (`git branch -r --contains`, no tags, no PR refs) | none |
 | main, audit-locks | no | none |
 
+## Before running
+- **public-claims has a local, unpushed commit 159b5190** (two more post-hoc labels). If Sean approves it, push it first. Then recheck the head and use its full SHA in the step 1 check and the force-with-lease line. Otherwise the remote head bbbd9af0 stays as written.
+- **Replay with this rewrite applied (Nov 29 ~11:40Z):** squashed methodology-page 4ac130be and rebased public-claims 393374b2, both built with commit-tree in the local repo and never pushed. Then the full launch order merged on a scratch copy of main. Trees identical; 35607e60 not in the merged history; the stake figure appears 0 times. Results are in GO_PUBLIC_CHECKLIST.md section 2.
+
 ## Dry run (Nov 29, throwaway clone, nothing pushed)
 - **methodology-page:** 1 commit; tree identical to a8681c6f; the stake figure appears 0 times in its history.
 - **public-claims:** its commits on top of the squashed one; tree identical to the original head (dry run on 044c0269); the stake figure appears 0 times; 35607e60 is no longer an ancestor.
