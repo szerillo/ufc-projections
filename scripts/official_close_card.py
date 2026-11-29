@@ -42,7 +42,8 @@ def same(x, y):
 
 # Bout join (card fighter names to odds-bot names): the grader's matcher and alias list (grade_window.py), so a new
 # card is joined exactly as cards 1-10 were. The reference-book schedule join keeps the builder's strict same().
-ALIAS = {'assu': 'asu', 'gato': 'gatto', 'darya': 'daria', 'zheleznyakova': 'zhelezniakova', 'lourenco': 'lorenco',
+ALIAS = {'spivak': 'spivac', 'brenner': 'brener',  # Dec 5 odds-feed spellings (Sergey Spivak, Elves Brenner); cards 1-10 unchanged
+         'assu': 'asu', 'gato': 'gatto', 'darya': 'daria', 'zheleznyakova': 'zhelezniakova', 'lourenco': 'lorenco',
          'kunitskaya': 'santos', 'kalinn': 'khaos', 'heili': 'alatengheili', 'alateng': ''}
 
 
