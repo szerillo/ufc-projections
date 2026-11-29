@@ -43,7 +43,7 @@ async function getText(u) {
   const app = await getText(appSrc);
   if (!app.ok) { console.log('CANNOT RUN: ' + appSrc + ' ' + app.status); process.exit(2); }
   const html = idx.body.replace(/<script[^>]*src="[^"]*"[^>]*><\/script>/g, '');
-  const dom = new JSDOM(html, { url: 'https://site.test/ufc-projections/', runScripts: 'outside-only', pretendToBeVisual: true });
+  const dom = new JSDOM(html, { url: 'https://site.test/ufc-projections/' + (process.argv.includes('--short') ? '?labels=short' : ''), runScripts: 'outside-only', pretendToBeVisual: true });
   const w = dom.window;
   w.fetch = async (u) => { const rel = String(u).replace(/^https:\/\/site\.test\/ufc-projections\//, ''); const r = await getText(rel);
     return { ok: r.ok, status: r.status, json: async () => JSON.parse(r.body), text: async () => r.body }; };
@@ -56,18 +56,22 @@ async function getText(u) {
     const a = w.document.getElementById('app'); txt = a ? a.textContent : ''; tiles = a ? [...a.querySelectorAll('.stats div')] : [];
     if (tiles.length >= 8) break; }
   if (tiles.length < 8) { console.log('FAIL: grading page did not render (' + tiles.length + ' tiles)' + (errs.length ? '; errors: ' + errs.join(' | ') : '')); process.exit(1); }
-  const T = tiles.map((d) => ({ v: (d.querySelector('b') || {}).textContent || '', l: (d.querySelector('span') || {}).textContent || '' }));
-  const find = (re) => T.find((t) => re.test(t.l)) || { v: '', l: '' };
+  const T = tiles.map((d) => ({ k: d.getAttribute('data-k') || '', n: d.getAttribute('data-n') || '', c: d.getAttribute('data-c') || '',
+    v: (d.querySelector('b') || {}).textContent || '', l: (d.querySelector('span') || {}).textContent || '' }));
+  const keyed = T.some((t) => t.k);
+  if (process.argv.includes('--dump')) { for (const t of T) console.log(`TILE ${t.v} | ${t.l}`); }
+  // Tiles carry data-k / data-n / data-c (any label wording); older pages are read from the long label text.
+  const find = (k, re) => (keyed ? T.find((t) => t.k === k) : T.find((t) => re.test(t.l))) || { v: '', l: '', n: '', c: '' };
   const num = (s, re) => ((s.match(re) || [])[1] || '');
-  const sh = find(/^Win % Brier · shrunk/), cl = find(/^Win % Brier · official close/), rw = find(/^Win % Brier · raw/);
-  const pd = find(/^P\(dec\) Brier/), gt = find(/^GTD Brier/), dc = find(/^D-code vetoed/), du = find(/^Shadow result/);
+  const sh = find('shrunk', /^Win % Brier · shrunk/), cl = find('close', /^Win % Brier · official close/), rw = find('raw', /^Win % Brier · raw/);
+  const pd = find('pdec', /^P\(dec\) Brier/), gt = find('gtd', /^GTD Brier/), dc = find('veto', /^D-code vetoed/), du = find('vetou', /^Shadow result/);
   const sec = txt.match(/Secondary close basis \(all books in the Fight Form feed\): shrunk (\d\.\d{4}) vs close (\d\.\d{4}) on (\d+) fights/) || [];
   const got = {
     'graded fights': num(txt, /(\d+) graded fights over/),
-    'shrunk (official, n)': num(sh.l, /\((\d+) fights with an official close\)/), 'shrunk Brier (official)': sh.v,
+    'shrunk (official, n)': (keyed ? sh.n : num(sh.l, /\((\d+) fights with an official close\)/)), 'shrunk Brier (official)': sh.v,
     'official close Brier': cl.v,
-    'raw (official, n)': num(rw.l, /\((\d+) fights;/), 'raw Brier': rw.v, 'official close Brier on raw fights': num(rw.l, /close on the same fights (\d\.\d{4})/),
-    'P(dec) n': num(pd.l, /same (\d+) fights/), 'P(dec) Brier': pd.v, 'market GTD Brier': gt.v,
+    'raw (official, n)': (keyed ? rw.n : num(rw.l, /\((\d+) fights;/)), 'raw Brier': rw.v, 'official close Brier on raw fights': (keyed ? rw.c : num(rw.l, /close on the same fights (\d\.\d{4})/)),
+    'P(dec) n': (keyed ? pd.n : num(pd.l, /same (\d+) fights/)), 'P(dec) Brier': pd.v, 'market GTD Brier': gt.v,
     'secondary all-books n': sec[3] || '', 'secondary shrunk': sec[1] || '', 'secondary all-books close': sec[2] || '',
     'D-code record': dc.v, 'D-code units': du.v,
   };
