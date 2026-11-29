@@ -64,3 +64,8 @@ the index.html app.js line at steps 3 and 4. After step 4, all of these pass:
 Do not merge c4/grading-page-patch, c4/grading-after-window or c4/grading-short-labels separately. They stay as
 review branches. If C1 has already merged c4/grading-page-patch at v42, merge c4/grading-launch next and take v43.
 Short labels stay off by default (`?labels=short` previews them) until Sean picks the wording.
+
+**Merge the tip of c4/grading-launch.** Commits after 075268dc (no app.js change; still v43):
+- official-close join aliases spivak and brenner, for the Dec 5 feed spellings (Sergey Spivak, Elves Brenner). Without them card 11's
+  official close misses Spivac vs Pinto and Rebecki vs Brener. Cards 8-10 recompute unchanged (0 of 39 closes move);
+  tests 20/20.

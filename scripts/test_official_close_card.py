@@ -124,6 +124,8 @@ with tempfile.TemporaryDirectory() as t:  # 5. US prices updated after the start
 
 with tempfile.TemporaryDirectory() as t:  # 6. secret not set
     repo, sharp, *_ = build(t, FULL)
+    from official_close_card import gsame
+    check('Dec 5 feed spellings join the card names (Sergey Spivak, Elves Brenner)', gsame('Serghei Spivac', 'Sergey Spivak') and gsame('Elves Brener', 'Elves Brenner') and not gsame('Serghei Spivac', 'Mario Pinto'))
     check('no BOOK_REF_VENUE fails loud when a card needs it', run(repo, sharp, venue=None) == 2 and 'close_official' not in card(repo)['fights'][0])
     run(repo, sharp)  # process the card with the secret set
     check('no BOOK_REF_VENUE and nothing to do: green (exit 0)', run(repo, sharp, venue=None) == 0)
