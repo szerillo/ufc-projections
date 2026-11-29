@@ -7,3 +7,4 @@ $ node overlay_regress.js <app.js@1b16156d> <app.js@f9da862a> overlay_regress_pa
 node scripts/test_overlay_live.js @f9da862a: 9/9 passed
 python3 -I audits/dec5/markov_engine/test_engine_keys.py @9372dd15: 13/13 passed
 engine_keys fill on BFO draft (origin/dec5-odds-draft) into a copy of the staged block: market_odds written: 14 bouts PASS: 0 fights_raw, 28 fighters, 14 market_odds; every key joins exactly 
+$ BOOK_REF_VENUE=<private> python3 -I window_spelling_check.py <repo@f9da862a> <sharp-tracker 54c581f4> f9da862a > window_spelling_check.txt
