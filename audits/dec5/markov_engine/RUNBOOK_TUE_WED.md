@@ -44,7 +44,8 @@ Main Card / Prelims AP and AQ) are Sean's step.
   - Records looked behind UFCStats for Osmanli (0-1), Dulatov (1-0) and Sosa (1-0). Check whether the app has caught up;
     if not, note it in the MANUAL INPUTS section.
 - Matchups still missing get SYN rows from UFCStats, labelled SYN in every output (skill step 1.3).
-- Paste fights_raw keyed `"<A> vs <B>"` with the official names, in UFC.com order. Use the weight class from UFC.com
+- Paste fights_raw keyed `"<A> vs <B>"` with the official names, in UFC.com order. Either corner may come first; the
+  Nov 21 card keyed the underdog first. Use the weight class from UFC.com
   and `"rounds": 5` for bouts 1 and 2.
 - Momentum in career_context comes from the BFO L5 history (skill step 1.2). It was 0.0 on Nov 29.
 
@@ -69,6 +70,9 @@ Main Card / Prelims AP and AQ) are Sean's step.
 ## 6. Trio, flags, sheet inputs (hand step, about 2 h)
 - `parse_out.py` (copied here; same file as the Nov 21 lock, sha aa6bfa0d) turns the output into JSON. Every fight
   must pass its sum checks.
+- `python3 audits/dec5/markov_engine/trio_skeleton.py parsed.json <work>/sim.py UFC_FN_Adesanya_vs_Magomedov "UFC Fight Night: Adesanya vs Magomedov" "Dec 5, 2026 | Riyadh"`
+  writes the three files with every number filled from the engine output and every prose section marked FILL IN.
+  Fill the FILL INs (about 2 h); the market GTD column comes from the BFO props.
 - The analysis MD, Raw_Stats CSV, flags JSON and sheet_inputs CSV follow the skill template (step 4). The Nov 21
   build_outputs.py and build_md.py were written for that card only, so the prose (mechanisms, vetoes, D-code, 5R
   rule, MANUAL INPUTS) is written fresh.
@@ -79,8 +83,14 @@ Main Card / Prelims AP and AQ) are Sean's step.
 ## 7. Card file (for C1)
 - Run `python3 -I scripts/markov_card_build.py markov/<Stem>_V41b_Output.md --slug ufc-fight-night-adesanya-vs-magomedov --title "UFC Fight Night: Adesanya vs Magomedov"`
   on a branch.
-- The card file's 14 bouts must be the official names. raw_csv must be set only if the CSV exists.
+- Then run `python3 -I audits/dec5/markov_engine/card_check.py <site checkout> ufc-fight-night-adesanya-vs-magomedov <work>/official.txt <work>/<engine output> <odds-feed json>`.
+  It must report 0 failed: 14 bouts in the official order with official names, no grading_window_index, raw_csv
+  only if the CSV exists, 5 rounds on bouts 1-2 only, ARCHIVE = engine output, and both joins.
 - Hand off to C1 with the sha256 of every file, like the Nov 21 RUN_LOG. Sheet values go to Sean.
+
+## Timed dry run, Nov 29 (dryrun_2026-11-29/RECORD.md)
+Steps 0-7 ran end to end in 156 s offline (two engine runs about 77 s each). Add about 8 min of web pulls and
+about 2 h of hand work.
 
 ## Rehearsal, Nov 29 (sandbox, nothing published or committed into data/cards; numbers not quotable)
 - Inputs:
