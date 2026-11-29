@@ -8,6 +8,7 @@ data literal is written, by `fill`.
 
   python3 engine_keys.py check <sim_or_data_block.py> [--official data/official/2026-12-05.DRAFT.txt]
   python3 engine_keys.py fill  <bfo_odds.txt> <sim_or_data_block.py> --official <list>   # rewrites market_odds only
+  python3 engine_keys.py order <sim_or_data_block.py> --official <list>   # moves entries into the official order, renumbers '# bout N'
 
 Exit 0 = every key joins exactly; 1 = a problem is listed; 2 = usage or parse error.
 """
@@ -86,6 +87,9 @@ def check(B, official=None):
                 if nm not in fighters:
                     probs.append(f'official list name "{nm}" is not an exact ufc_stats key' + (f' (block has "{canon(nm, fighters)}")' if canon(nm, fighters) else ''))
         if B['fights_raw']:
+            order = [f'{A} vs {Bn}' for A, Bn in official]
+            if list(B['fights_raw']) != order and set(B['fights_raw']) == set(order):
+                probs.append('fights_raw is not in the official order (the Duration page numbers bouts in this order); run `order`')
             want = {f'{A} vs {Bn}' for A, Bn in official} | {f'{Bn} vs {A}' for A, Bn in official}
             for fk in B['fights_raw']:
                 if fk not in want:
@@ -130,17 +134,52 @@ def write_market_odds(path, mo, note):
     Path(path).write_text((('\n' + text)[:a] + body + ('\n' + text)[z:])[1:])
 
 
+def reorder(path, official):
+    """Rewrite every data block's entries into the official order (fights_raw/market_odds by bout key, the fighter
+    blocks A then B per bout) and renumber ufc_stats "# bout N;" comments. Entry text is moved, never edited."""
+    text = '\n' + Path(path).read_text()
+    pos = {f'{A} vs {Bn}': i for i, (A, Bn) in enumerate(official)}
+    fpos = {n: (i, j) for i, pair in enumerate(official) for j, n in enumerate(pair)}
+    for b in BLOCKS:
+        a, z = _span(text, b)
+        lines = text[a:z].split('\n')
+        head, body, tail = lines[0], lines[1:-2], lines[-2:]
+        lead, ents, cur = [], [], None
+        for l in body:
+            m = re.match(r'^    "([^"]+)": \{', l)
+            if m: cur = [m.group(1), [l]]; ents.append(cur)
+            elif cur is None: lead.append(l)
+            else: cur[1].append(l)
+        if not ents: continue
+        key = (lambda e: pos[e[0]]) if b in ('fights_raw', 'market_odds') else (lambda e: fpos[e[0]])
+        missing = [e[0] for e in ents if (e[0] not in pos if b in ('fights_raw', 'market_odds') else e[0] not in fpos)]
+        if missing: raise SystemExit(f'{b}: not on the official list, nothing written: {missing}')
+        ents.sort(key=key)
+        if b == 'ufc_stats':
+            for e in ents: e[1][0] = re.sub(r'# bout \d+;', f'# bout {fpos[e[0]][0] + 1};', e[1][0])
+        text = text[:a] + '\n'.join([head] + lead + [l for e in ents for l in e[1]] + tail) + text[z:]
+    Path(path).write_text(text[1:])
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest='cmd', required=True)
     c = sp.add_parser('check'); c.add_argument('engine'); c.add_argument('--official')
     f = sp.add_parser('fill'); f.add_argument('bfo'); f.add_argument('engine'); f.add_argument('--official', required=True)
+    o = sp.add_parser('order'); o.add_argument('engine'); o.add_argument('--official', required=True)
     a = ap.parse_args(argv)
     try:
         B = load_blocks(a.engine)
     except Exception as e:
         print('PARSE ERROR:', e); return 2
     off = official_pairs(a.official) if a.official else None
+    if a.cmd == 'order':
+        before = {k: dict(v) for k, v in B.items()}
+        reorder(a.engine, off)
+        B = load_blocks(a.engine)
+        if B != before:
+            print('FAIL: values changed while reordering'); return 1
+        print('order: every block now follows the official list; values unchanged')
     if a.cmd == 'fill':
         mo, probs = fill_market_odds(B, read_bfo(a.bfo), off)
         if probs:

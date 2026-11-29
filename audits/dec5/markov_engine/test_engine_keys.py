@@ -9,7 +9,8 @@ import engine_keys as EK  # noqa: E402
 
 R = H.parents[2]
 BLOCK = H / 'fn_adesanya_magomedov_data_block.py'
-OFF = EK.official_pairs(R / 'data/official/2026-12-05.DRAFT.txt')
+# Official order = UFC.com (audits/dec5/ufccom_check_2026-11-29.md); this branch's DRAFT file still has the old order
+OFF = [tuple(l.split(' vs ')) for l in (R / 'audits/dec5/ufccom_check_2026-11-29.md').read_text().split('```')[1].strip().splitlines()]
 # The BFO pull as it reads (BFO's own bout order and spellings: "Junyong Park")
 BFO = [(('Israel Adesanya', -166), ('Shara Magomedov', 132)), (('Ian Machado Garry', -182), ('Yaroslav Amosov', 145)),
        (('Mario Pinto', -348), ('Serghei Spivac', 258)), (('Islam Dulatov', -177), ('Levan Chokheli', 142)),
@@ -73,5 +74,29 @@ with tempfile.TemporaryDirectory() as d:
     a0, z0 = EK._span('\n' + before, 'market_odds'); a1, z1 = EK._span('\n' + after, 'market_odds')
     t('fill CLI: exit 0, and only the market_odds literal changed', rc == 0 and ('\n' + before)[:a0] == ('\n' + after)[:a1] and ('\n' + before)[z0:] == ('\n' + after)[z1:])
     t('fill CLI: written block loads back with 14 bouts', len(EK.load_blocks(p)['market_odds']) == 14)
+
+
+import re
+t_ = t
+def _refuses(p):
+    try: EK.reorder(p, OFF[:13]); return False
+    except SystemExit as e: return 'not on the official list' in str(e)
+
+# --- order (Nov 29): the Duration page numbers bouts in fights_raw order, which must be the official (UFC.com) order
+DRAFT_ORDER = OFF[:2] + [OFF[3], OFF[2]] + OFF[4:6] + OFF[7:13] + [OFF[6], OFF[13]]   # the pre-UFC.com DRAFT order
+with tempfile.TemporaryDirectory() as d:
+    p = Path(d) / 'block.py'; shutil.copy(BLOCK, p)
+    EK.reorder(p, DRAFT_ORDER)                       # put the block back into the old order
+    t = p.read_text(); a, z = EK._span('\n' + t, 'fights_raw')
+    fr = 'fights_raw = {\n' + ''.join(f'    "{x} vs {y}": {{"wc": "X", "rounds": 3, "f1": "", "f2": ""}},\n' for x, y in DRAFT_ORDER) + '}\n'
+    p.write_text((('\n' + t)[:a] + fr + ('\n' + t)[z:])[1:])
+    t_('check: fights_raw in the old DRAFT order fails on order', any('not in the official order' in q for q in EK.check(EK.load_blocks(p), OFF)))
+    before = EK.load_blocks(p)
+    EK.reorder(p, OFF); after = EK.load_blocks(p)
+    t_('order: same values, fights_raw now official order, check passes',
+       {k: dict(v) for k, v in after.items()} == {k: dict(v) for k, v in before.items()} and list(after['fights_raw']) == [f'{x} vs {y}' for x, y in OFF] and not EK.check(after, OFF))
+    nums = dict(re.findall(r'^    "([^"]+)": \{"slpm".*# bout (\d+);', p.read_text(), re.M))
+    t_('order: every ufc_stats "# bout N" is the official position', all(int(nums[n]) == i + 1 for i, pr in enumerate(OFF) for n in pr))
+    t_('order: a fighter not on the list refuses, nothing written', _refuses(p))
 
 print(f'{ok}/{ok} passed')

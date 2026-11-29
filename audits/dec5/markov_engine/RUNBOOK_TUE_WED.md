@@ -10,6 +10,11 @@ Main Card / Prelims AP and AQ) are Sean's step.
 ## 0. Before you start
 - Use a c4/dec5-card11-staging checkout at 21a23b32 or later, so it has engine_keys.py, the UFC.com report and this file.
 - Copy the project's engine file to `<work>/sim.py`. Never edit engine logic, constants, hazards or clamps.
+- The project copy's data blocks are still in the old DRAFT order (Spivac 3rd, Riley 13th). After writing
+  `<work>/official.txt` (step 1), run
+  `python3 -I audits/dec5/markov_engine/engine_keys.py order <work>/sim.py --official <work>/official.txt`.
+  It moves entries into the official order and renumbers the `# bout N` comments; values are unchanged. Rerunning
+  build_dec5_engine.py also writes the old order, so run `order` after any rebuild.
 - **Run the engine without `-I`.** `python3 -I` ignores PYTHONHASHSEED, which makes the run unseeded and unrepeatable.
   The other scripts here do use `-I`.
 
@@ -50,6 +55,7 @@ Main Card / Prelims AP and AQ) are Sean's step.
     engine silently runs that fighter on division means);
   - any market_odds key the engine would never read;
   - any official bout missing from fights_raw.
+  - fights_raw not in the official order. The Duration page numbers bouts in this order; `order` fixes it.
 
 ## 5. Run
 - Run: `cd <work> && PYTHONHASHSEED=0 python3 sim.py > fn_adesanya_magomedov_sim_v41b_output.txt`. It takes about
