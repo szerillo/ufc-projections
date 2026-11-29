@@ -11,7 +11,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 |---|---|---|---|---|---|
 | 0 | **History rewrite of 35607e60** (HISTORY_REWRITE_35607e60.md): methodology-page squashed to one commit (tree = a8681c6f); public-claims rebased on top (same trees) | dry-run refs mp-clean 4ac130be (tree = a8681c6f), pc-clean ef51ff3c (tree = local 159b5190) | n/a | n/a | Sean decides; Kirk runs (force-push) |
 | 1 | dec5-cards-entry | 9cc4e721 | none | v38 / v26 | Go; merge today (polling only) |
-| 1b | **pages-exclude** (local): `_config.yml` exclude list so Pages stops publishing audits/, scripts/, tests/, markov/, data/official/, cards.yml and every .md (internal_notes/README.md); post_merge_check checks excluded paths for 404; test_pages_exclude.py | 61b5907d | none | v38 / v26 (no app.js or css change) | Kirk go; push first. Merge early: the exposure is live now (offshore book names in served scripts/*.py; raw .md with no noindex). Placed before launch-week so the launch audit docs are never published |
+| 1b | **pages-exclude** (local): `_config.yml` exclude list so Pages stops publishing audits/, scripts/, tests/, markov/, data/official/, cards.yml and every .md (internal_notes/README.md); post_merge_check checks excluded paths for 404; test_pages_exclude.py; main_guard.served_scan (G7) follows the real served set and scans code | 97e57d62 | none | v38 / v26 (no app.js or css change) | Kirk go; push first. Merge early: the exposure is live now (offshore book names in served scripts/*.py; raw .md with no noindex). Placed before launch-week so the launch audit docs are never published |
 | 2 | launch-week | local e4fdd69b (remote 40dd07bc + checklist docs only) | none | v38 / v26 | Go |
 | 3 | mobile-fixes | 96ab9963 | none | **v39 / v27** | Go |
 | 4 | methodology-page (rewritten) | 4ac130be | index.html: **keep v40** | **v40** / v27 | Sean's wording OK (G4) |
@@ -34,7 +34,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 - 159b5190 (two more post-hoc labels, see section 2) is local and unpushed. If Sean approves it, push it to public-claims **before** the rewrite and use its SHA in the force-with-lease line. Otherwise drop it and keep bbbd9af0.
 - The rewrite must happen before steps 4 and 5. After either one merges, main's history would need rewriting too.
 
-## 2. Replay results (final tree beea524b, scratch, Nov 29 ~12:20Z; steps 0 to 10 incl. 1b, step 7 being audit-locks only)
+## 2. Replay results (final tree a23918b8, scratch, Nov 29 ~12:20Z; steps 0 to 10 incl. 1b, step 7 being audit-locks only)
 
 | Check | Result |
 |---|---|
@@ -47,8 +47,8 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | C4 grading_page_visual_check.py, 390 px + desktop | PASS, exit 0, on the final tree (V1 to V4) and on the synthetic card 11 copy (V1 to V7) |
 | C4 raw_csv/tape_check.py, 390 + 1280 px, with prepublic-qa's real rule | R4 PASS, exit 0: card 8 shows the CSV link and it loads; the other 9 show none |
 | Local GitHub Pages build (github-pages 233), with vs without step 1b | R1: only the planned internal files disappear, every other output byte-identical; R3: 475 excluded paths 404 on a local serve, public sample 200. G3, the after-window check A to E, the visual check and the tape check also PASS on the built output |
-| scan_public.py vs origin/main | exit 0; 524 files, 0 hits (final tree incl. 1b and 10) |
-| Served files naming an offshore book (main_guard.served_scan) | 0 of 4,135 |
+| scan_public.py vs origin/main | exit 0; 335 files, 0 hits (final tree incl. 1b and 10) |
+| Served files naming an offshore book (main_guard.served_scan, now exclude-aware and scanning code too; step 1b) | 0 of 3,732 on the final tree. The same scan finds 5 on main today (served scripts/*.py), which the old scan skipped |
 | Same order with the runbook branch 4494ba17 merged after step 6 (tree cf1a355d) | same versions; every check above passes; scan 330 files, 0 hits; 11 of 11 test files |
 | noindex-flip-prep (step 10) on top | merges clean; noindex 59/59, list empty |
 | noindex.py --check | exit 0; 59/59 |
