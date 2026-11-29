@@ -1,0 +1,55 @@
+# After-window grader lock: run log (Nov 29 2026, C4)
+sha256 3b8de647d561b76e6aac7f2aafce93683d931fc2d2e143626befb2cc8bc14b5f  grade_after_window.py
+sha256 1a3629e60b51873c038616924f2ff4ec375ca13fb80be4cf23ddbdb592385254  grade_after_window_v1_preguard.py
+sha256 a7898b859fe1d2554567941a399170efa0c6792c1fe4444213f95d2b0c6923b2  PREREG.md
+sha256 7d0df411b6ca11570953f3f1df41399f59025d9ae8d4402d89c828c61e303104  check_after_window.js
+sha256 10364689360c7fe864132c922acffc6392c9c35c8f7305cee63aec1450306566  make_c11.sh
+Inputs: c4/grading-launch 4895e847 (the merge unit); test site = make_c11.sh on it (card 10 under slug zz-synthetic-card-11, no window index); locked window out.json b3b3e083 (staged lock fa86146a).
+
+## L1 c4/grading-launch 4895e847 (no card after the window)
+after-window: 0 card(s), 0 graded fights, 0 with an official close (below the pre-set 100: too few to judge alone)
+exit=0
+## Guard (added after the first run): main 6e2d8a25 has no window tags yet, so it is refused
+CANNOT RUN: 3 card files carry grading_window_index 1-10 (need 10). Run on a tree with c4/grading-launch merged.
+exit=2
+
+## L2/L3 test site
+after-window: 1 card(s), 12 graded fights, 11 with an official close; shrunk 0.2189 vs close 0.2378 (below the pre-set 100: too few to judge alone)
+rerun byte-identical to out_test_site_card11.json
+L3 ok   win n    grader 11  locked out.json card10 11
+L3 ok   shrunk   grader 0.2189  locked out.json card10 0.2189
+L3 ok   close    grader 0.2378  locked out.json card10 0.2378
+L3 ok   raw      grader 0.208  locked out.json card10 0.208
+L3 ok   gtd n    grader 11  locked out.json card10 11
+L3 ok   pdec     grader 0.2957  locked out.json card10 0.2957
+L3 ok   mkt gtd  grader 0.2445  locked out.json card10 0.2445
+L3 PASS 7/7
+
+## L2/E page vs grader
+After-the-window check (/tmp/aw_site)
+  ok   A locked 15 unchanged with later cards present (G3) (PASS: page = locked out.json, 0 mismatches)
+  ok   B after-window section rendered
+  ok   B window tiles hold no after-window tile (10 window tiles)
+  ok   C every tile states its count (9 tiles)
+  ok   C every tile past the first states its cards
+  ok   D no colour below 100 fights (11 now) (0 coloured)
+  ok   D small-sample note present
+  ok   E page equals the locked after-window grader (9 tiles + counts)
+PASS: after-window section is separate, counted, neutral, and the locked 15 hold
+
+## L5 negative (grader output edited: shrunk 0.2201, vetoes 3-1)
+  FAIL E page equals the locked after-window grader (shrunk Brier: page 0.2189 vs locked 0.2201; vetoes W-L: page 2-2 vs locked 3-1)
+FAIL: 1 item(s)
+
+## L4 with the pre-guard grader (v1), as registered
+L4a synthetic card given window index 10:
+after-window: 0 card(s), 0 graded fights, 0 with an official close (below the pre-set 100: too few to judge alone)
+L4b window index removed from cards 1-9:
+after-window: 10 card(s), 125 graded fights, 109 with an official close; shrunk 0.2496 vs close 0.2393
+## L4 with the final grader: both inputs refused (stricter: exactly 10 window tags required)
+CANNOT RUN: 11 card files carry grading_window_index 1-10 (need 10). Run on a tree with c4/grading-launch merged.
+exit=2
+CANNOT RUN: 1 card files carry grading_window_index 1-10 (need 10). Run on a tree with c4/grading-launch merged.
+exit=2
+## v1 and final agree on the test site
+byte-identical
