@@ -45,7 +45,7 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 
 **Order:** 2 done; 8 and 6 merge (Mon, both done on branch), 3 (Tue after the ID), 4 and 7 (Wed), 1 (Thu, after Sean's decision), 10 (Fri).
 
-## Wednesday Dec 2 go/no-go (Kirk runs it at 6 pm ET; any NO-GO in a "blocks" row moves the launch, it does not get waived)
+## Wednesday Dec 2 go/no-go (proposed; Kirk and Sean set the time and decide on any NO-GO)
 
 | # | Gate | How it is checked | Pass | Blocks launch? |
 |---|---|---|---|---|
