@@ -135,3 +135,13 @@ Branch pages-exclude, local, not pushed. Pass rules were committed first: PREREG
 | markov/UFC_FN_Prochazka_vs_Stirling_V41b_Output.md | - | data/cards/ufc-fight-night-prochazka-vs-stirling.json (named only, not a link) |
 | scripts/apps_script/stale_input_guard_HOOKS.md | - | none |
 | scripts/collect/README.md | - | none |
+
+## Addendum A results: G7's served scan (main_guard.served_scan) follows the real served set
+| Rule | Result |
+|---|---|
+| G-R1 main 6e2d8a25, no `_config.yml` | Old scan: 4,081 served, 0 hits. New scan: 4,081 served, 5 hits (the five scripts above). The gap is real and now caught |
+| G-R2 main + this branch | 3,727 served, 0 hits; the served set equals the tracked files in the local Pages build, as a set |
+| G-R2 launch tree + this branch (beea524b) | 3,732 served, 0 hits; same set equality |
+| G-R3 | served_set_check exit 0 (it now also reports main's five scripts as "still present unchanged" until this merges; report only); scan_public exit 0; noindex 59/59; tests 10/10 (branch) and 12/12 (final tree a23918b8) |
+
+merge_main.sh runs main_guard from the branch being merged. Merging this branch therefore scans a tree that already has the exclude list, and every later merge does too.
