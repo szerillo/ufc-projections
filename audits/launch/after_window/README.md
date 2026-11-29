@@ -13,8 +13,9 @@ at the locked 10 (Kirk: right for launch; Sean confirms).
 - Every tile states its count and its cards, e.g. "win % Brier, shrunk (11 fights, 1 card with an official close)",
   "flag result, 1u each (3 flags, 1 card)", "veto shadow result (4 dogs, 1 card)".
 - **Small-sample rule, set before any after-window card exists:** below **100 fights with an official close** the
-  section has no pos/neg colour and a note reads "11 fights over 1 card: too few to judge alone. No colour and no
-  better-or-worse reading against the close until 100 fights...". There is no better/worse wording at any n.
+  section has no pos/neg colour and a note reads "11 fights over 1 card: too few to judge alone. No colour, and no
+  reading of the model against the close, until 100 fights...". The section never says better or worse at any n
+  (checked by grading_page_visual_check.py V5).
 - **Why 100:** about the size of the locked window itself (109 fights with an official close), and even there the
   shrunk-vs-close interval crossed zero. A smaller after-window sample cannot say more than the window did. At the
   usual 11 to 12 graded fights per card, 100 is about card 19 or 20. Changing it needs a dated note here first.
