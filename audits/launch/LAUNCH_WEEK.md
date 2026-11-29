@@ -72,4 +72,4 @@ If G1 to G8 pass Wednesday, Thursday is the noindex flip (if Sean wants it) and 
 6. **noindex (go public):** decide by Wed whether launch means indexable by search; C1 needs a day to flip it safely.
 7. **Public wording for the close:** yes to "US books plus one sharp reference book" on pages and posts, without naming the book. That fits the standing rule against naming offshore books; say so if you want it named instead.
 8. **Fight-page "current line":** keep it US books only, so the price shown is one a US bettor can actually get, and grade every result on the official basis. The alternative is the official basis on fight pages too.
-9. **For Kirk, lock go:** put score_book_accuracy.py, out.json and run.txt (branch book-accuracy-prereg 9d020972) on audit-locks with C4's grading scripts, so those numbers become reproducible.
+9. ~~Lock go~~: Kirk, Nov 29. C4 makes one combined audit-locks commit covering its grading scripts and book-accuracy-prereg (565f2690, whose README lists every hash).
