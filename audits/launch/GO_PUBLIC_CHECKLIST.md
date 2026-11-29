@@ -2,37 +2,87 @@
 
 Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean. Main is 6e2d8a25 (live). Nothing below is merged yet unless it says done. LAUNCH_WEEK.md has the background; this is the to-do list.
 
-## 1. Branch merge order and the app.js version after each step
-Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The only conflict is the cache-version line in index.html.
+## 1. Final order: history rewrite first, then merges (each step's cache line)
+Replayed Nov 29 ~11:40Z on a scratch copy of main 6e2d8a25, with the rewrite dry run applied, in exactly this order. Nothing was pushed.
 
-**Rule:** every merge that changes form/app.js gets the next version number, even when there is no conflict, so phones never keep an old app.js. That supersedes "the last merge keeps v42". With public-claims in the order and C4's combined grading branch, the final number is **v43**, the same final version C4's README gives.
+**Rule:** every merge that changes form/app.js gets the next version number, so phones never keep an old app.js. The final versions are **app.js?v=43 / style.css?v=27**, matching C4's README.
 
-| Step | Branch (head) | What it ships | Conflict | app.js / css after | Needs |
+| Step | What | Head used in the replay | Conflict | app.js / css after | Needs |
 |---|---|---|---|---|---|
-| 1 | dec5-cards-entry (9cc4e721) | Dec 5 cards.yml entry: the odds bot starts polling | none | v38 / v26 | Go (merge today; polling only) |
-| 2 | launch-week (latest head; docs only after 4abd9478) | Price-freshness workflow fix, launch docs | none | v38 / v26 | Go |
-| 3 | mobile-fixes (96ab9963) | Phone header/nav, stat wrap, scroll shadows, favicon | none | **v39 / v27** | Go |
-| 4 | methodology-page (a8681c6f) | #/how page, About slimmed, card notes off public pages | index.html, set to v40 | **v40** / v27 | Sean's wording OK (G4) |
-| 5 | public-claims (bbbd9af0) | Post hoc / forward / in-sample labels; edge claims reworded | none | **v41** / v27 | Sean's wording OK |
-| 6 | c4/grading-launch (075268dc) = C4's merge unit: grading-page-patch + grading-after-window + grading-short-labels | 10-card grading page on the official close (window fixed, later cards in their own section), short-label option, post-card official close step | index.html, set to v43 | **v43** / v27 | audit-locks fast-forward (combined lock) before it goes public; BOOK_REF_VENUE secret before Dec 6. **Do not merge the three C4 branches separately** |
-| 7 | dec5-golive (5fadde27) | Dec 5 card files, DRAFT list, spread dry run | none (cards.yml pre-resolved Nov 29) | v43 / v27 | UFC.com check, DRAFT renamed, Fri |
+| 0 | **History rewrite of 35607e60** (HISTORY_REWRITE_35607e60.md): methodology-page squashed to one commit (tree = a8681c6f); public-claims rebased on top (same trees) | dry-run refs mp-clean 4ac130be, pc-clean 393374b2 (local) | n/a | n/a | Sean decides; Kirk runs (force-push) |
+| 1 | dec5-cards-entry | 9cc4e721 | none | v38 / v26 | Go; merge today (polling only) |
+| 2 | launch-week | 40dd07bc | none | v38 / v26 | Go |
+| 3 | mobile-fixes | 96ab9963 | none | **v39 / v27** | Go |
+| 4 | methodology-page (rewritten) | 4ac130be | index.html: **keep v40** | **v40** / v27 | Sean's wording OK (G4) |
+| 5 | public-claims (rewritten) | 393374b2 (= remote bbbd9af0 + local 159b5190) | none; app.js changes, so **set v41** | **v41** / v27 | Sean's wording OK |
+| 6 | c4/grading-launch (C4's single unit: page-patch + after-window + short-labels; don't merge those separately) | 075268dc | index.html: **keep v43** | **v43** / v27 | audit-locks fast-forward first; BOOK_REF_VENUE secret before Dec 6 |
+| 7 | dec5-golive (contains dec5-cards-entry, so no cards.yml conflict) | 5fadde27 | none | v43 / v27 | UFC.com check, DRAFT renamed; Fri |
 
-**Each step:**
-- merge origin/main into the branch first (the C4 branches are based on 7cf625ba);
+**Each real merge:**
+- merge origin/main into the branch first;
 - round-18 served-set check and MAIN_AT_CHECK re-pin;
-- `merge_main.sh` from that branch's worktree;
+- `merge_main.sh` from the branch worktree;
 - push on Kirk's go;
 - `post_merge_check.py`.
 
-**Combined-tree checks after step 7 (rehearsal, Nov 29 ~11:00Z, from main 6e2d8a25):**
-- G3 grading page vs the staged lock passes (0 mismatches; reference book not named);
-- C4's after-window check passes A (locked 15 unchanged). B fails only because no card 11 exists yet; it needs C4's synthetic card 11 (after_window/README.md);
-- noindex 59/59;
-- 0 of 4,129 served files name an offshore book;
-- every scripts/test_*.py passes;
-- the phone check passes on 37 pages.
+**Order inside step 0 and step 5:**
+- 159b5190 (two more post-hoc labels, see section 2) is local and unpushed. If Sean approves it, push it to public-claims **before** the rewrite and use its SHA in the force-with-lease line. Otherwise drop it and keep bbbd9af0.
+- The rewrite must happen before steps 4 and 5. After either one merges, main's history would need rewriting too.
 
-## 2. Items still needed
+## 2. Replay results (final tree 451d0a4f, scratch, Nov 29)
+
+| Check | Result |
+|---|---|
+| Conflicts | Only the index.html cache line, at steps 4 and 6 |
+| Final versions | app.js?v=43, style.css?v=27 |
+| Rewrite effect | 35607e60 not in the merged history; the stake figure appears 0 times in origin/main..HEAD |
+| G3 grading page vs staged lock (fa86146a, out.json b3b3e083) | PASS, 0 mismatches (default and short labels); wording present; reference book not named |
+| C4 check_after_window.js (synthetic card 11 via make_c11.sh) | PASS: locked 15 hold, section separate, counted, neutral below 100 fights |
+| G3 with synthetic card 11 | PASS |
+| scan_public.py vs origin/main | 312 files, 0 hits |
+| Served files naming an offshore book | 0 of 4,129 |
+| noindex.py | 59/59 |
+| Card guard | PASS |
+| Repo tests | scripts/test_*.py 9/9 files pass; tests/ 2 passed. audits/round29/test_guard.js needs the Apps Script loader file, which isn't in the repo, so not run; no branch in the order touches apps_script |
+| Phone check | 37 pages at 390 px: no sideways scroll, nothing sticking out, no console errors |
+
+**Wording re-scan of the merged app.js** (edge words plus hard-coded figures in static text):
+- **Fixed on public-claims locally (159b5190):**
+  - the price board's "2% edges broke even in the backtest here", now labelled post hoc;
+  - the Markov discipline layer's "Rules learned from the five-year data", now "drawn from five years of past data (post hoc, not pre-registered)".
+- **Left as is, descriptive or rule settings, no edge implied:**
+  - the bet-rule thresholds;
+  - the 15% Markov pull;
+  - the corrections record (+5.17u to +4.68u);
+  - "Beat the closing line", which is a CLV count with its n;
+  - the Labs judging trend ("about 2% since 2024", under the post hoc Labs header);
+  - the Research robustness line ("0.1% of fights", under the post hoc Research header).
+- **Remaining "edge" words** are either negations ("not a tested edge", "not a proven edge") or per-fight model edge columns, which are model opinions rather than record claims.
+
+## 3. Cleared vs still Sean's call
+**Cleared (no Sean needed):**
+- Merge order and versions are fixed and replayed, final v43/v27.
+- The rewrite dry run removes the stake figure and keeps every tree identical.
+- G3, the after-window check, the public scan, the offshore-name scan, noindex, card guard and repo tests pass on the final tree.
+- The phone check passes on 37 pages.
+- The dec5-golive cards.yml conflict is pre-resolved.
+- G2 full-build checker and runbook are ready.
+- The go/no-go runner is ready.
+
+**Still Sean's call (one line each):**
+- Run the history rewrite (step 0), or don't.
+- Approve the methodology wording (#/how, Markov page; G4).
+- Approve the public-claims wording, including local commit 159b5190.
+- Close wording: "US books plus one sharp reference book"; fight pages US-only (G8).
+- Footer "prototype", the sheet tables / ARCHIVE block on Duration pages, internal card notes in the served JSON.
+- Merge go for steps 1 to 3 (1 today).
+- "Bruno Silva (MW)" label and the sheet-ID full build (G2), Tue.
+- BOOK_REF_VENUE repository secret before Dec 6.
+- noindex decision (G10); repo private flip (G11).
+- Spread-tracker guard diff; T1/T2 addendum; Amosov D-code veto (letter vs spirit).
+- **Kirk:** fast-forward audit-locks to the combined lock before step 6.
+
+## 4. Items still needed (detail)
 
 | # | Item | Owner | Status | Evidence | Deadline |
 |---|---|---|---|---|---|
