@@ -46,7 +46,7 @@
 | Costa-Gordon | **48.7** | 39.3 | **+9.4** | 25.6 | 17.0 | 8.8 | | | 10.3 |
 | Mesquita-Chiasson | **60.6** | 33.3 | **+27.3** | 18.5 | 13.4 | 7.5 | | | 11.5 |
 | Sanches-Elder [SYN] | 39.0 | 43.1 | −4.1 | 31.9 | 19.8 | 9.4 | | | 9.2 |
-| Alatengheili-Diaz (no line) | 75.5 | — | — | 11.0 | 8.6 | 5.0 | | | 12.9 |
+| Alatengheili-Diaz (no line) | 75.5 | n/a | n/a | 11.0 | 8.6 | 5.0 | | | 12.9 |
 
 **5R rule check:** neither title fight fires the standing 5R GTD bet, because both have a listed GTD below 40% (34.0% and 38.2%). The O4.5 standing over can't be checked until totals post. The HW GTD lean is paused under v4.7, so it is display only.
 

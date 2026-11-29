@@ -51,7 +51,7 @@ def table(txt, start_pat):
 
 def convert(fp: Path):
     txt = fp.read_text(encoding="utf-8")
-    title = re.sub(r"\s+—.*", "", txt.splitlines()[0].lstrip("# ").strip()).title().replace("Ufc", "UFC").replace(" Vs ", " vs ")
+    title = re.sub(r"(\s+—|,\s+V4\.1b MARKOV OUTPUT).*", "", txt.splitlines()[0].lstrip("# ").strip()).title().replace("Ufc", "UFC").replace(" Vs ", " vs ")
     head = txt.splitlines()[1]
     m = re.search(r"([A-Z][a-z]{2})[a-z]*\s+(\d{1,2}).*?(\d{4})", head)
     date = dt.date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2))).isoformat() if m else None

@@ -1,8 +1,8 @@
-# UFC FIGHT NIGHT: BUCKLEY vs MALOTT — V4.1b MARKOV OUTPUT
+# UFC FIGHT NIGHT: BUCKLEY vs MALOTT, V4.1b MARKOV OUTPUT
 **Oct 17, 2026 | Edmonton | V4.1b + §1d | 100K sims | market-blind | dual shrunk/RAW archived**
 7 real Oddsbreaker matchups + 6 synthetic (Nelson-Perez, Jourdain-Cuamba, Leblanc-Galanti, Mahjoub-Faglier, Cerminara-Stiller, Chovancek-You). §1d active on 11 fighters. Layoff notes: Cerminara (Chookagian) 2.6y at 37.8, Koslow 3.9y, Anheliger 2y, Boser returning.
 
-## SHEET INPUT TABLE — DOG WIN % + DECISION SHARE OF EACH FIGHTER'S WINS
+## SHEET INPUT TABLE: DOG WIN % + DECISION SHARE OF EACH FIGHTER'S WINS
 
 | Fight | Underdog | Dog Win % (shrunk) | Dog Win % (raw sim) | Dog DEC% of wins | Fav DEC% of wins |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | 12 | Chandler (+230) | 39.7% | 19.1% | 56% | Croden 74% |
 | 13 | You (+114) [SYN] | 46.4% | 38.1% | 68% | Chovancek 52% |
 
-**D-code vetoes:** Leblanc +435, Stiller +220, Mahjoub +100 (marginal — pickem, true debut, minor feeder). Nallo exempt (Bellator = major), and he's the favorite anyway.
+**D-code vetoes:** Leblanc +435, Stiller +220, Mahjoub +100 (marginal: pickem, true debut, minor feeder). Nallo exempt (Bellator = major), and he's the favorite anyway.
 
 ## 1. P(DECISION) + ROUND DISTRIBUTION
 
@@ -41,29 +41,29 @@
 | Chovancek-You [SYN] | 59.4 | 53.8 | +5.6 | 19.3 | 13.7 | 7.6 | | | 11.3 |
 
 **Duration flags with mechanism:**
-- **Croden-Chandler GTD −130** (+14.6): women's BW base rate plus Croden's control wrestling (3.05 proj TDs, 85%/57% for 1+/2+) — control makes rounds. Chandler's 25% TDD feeds it. Best-priced real-data duration flag on the card.
+- **Croden-Chandler GTD −130** (+14.6): women's BW base rate plus Croden's control wrestling (3.05 proj TDs, 85%/57% for 1+/2+): control makes rounds. Chandler's 25% TDD feeds it. Best-priced real-data duration flag on the card.
 - **Anheliger-Koslow GTD +138** (+12.4): Koslow's all-sub offense comes off a 3.9-year layoff; Anheliger is a decision-rate veteran. Both sides' finish paths are stale. Plus-money GTD with a real mechanism.
-- Nelson-Perez +19.7 is the biggest number but rides synthetic positional data and a 2-UFC-fight favorite — GTD +390 sprinkle-grade only.
-- Main event: model says MORE finish than market (P(dec) 22.0 vs 37.3) — ITD side, guardrail-suppressed. The expression that survives: **Malott −3.5 (59.6% cover)** — compare price to Malott-ITD (-205-ish territory) and take the cheaper; model has Malott finishing 54.1% outright.
+- Nelson-Perez +19.7 is the biggest number but rides synthetic positional data and a 2-UFC-fight favorite: GTD +390 sprinkle-grade only.
+- Main event: model says MORE finish than market (P(dec) 22.0 vs 37.3): ITD side, guardrail-suppressed. The expression that survives: **Malott −3.5 (59.6% cover)**: compare price to Malott-ITD (-205-ish territory) and take the cheaper; model has Malott finishing 54.1% outright.
 
 ## 2-7. KEY PROPS
-TD props: **Koslow 5.76 proj** (85/57/30 — all-sub wrestler vs Anheliger's 46% TDD... note his layoff), **Croden 3.05** (85/57), Stiller 2.15 (85/57, vs Cerminara's fading 23% TD att), You 1.37, Perez 1.23, Buckley 1.19.
+TD props: **Koslow 5.76 proj** (85/57/30: all-sub wrestler vs Anheliger's 46% TDD... note his layoff), **Croden 3.05** (85/57), Stiller 2.15 (85/57, vs Cerminara's fading 23% TD att), You 1.37, Perez 1.23, Buckley 1.19.
 P(KD): Nallo 40%*, Croden 40%*, Galanti 40%*, Chovancek 37%, Malott 34%, Jourdain 33% (*clamped).
-Violence index: Nallo-Landwehr 78.9% ITD with 47.2% ending R1 (both off KO losses, Landwehr on 3 straight) — the Price-Shahbazyan of this card; method props not totals.
+Violence index: Nallo-Landwehr 78.9% ITD with 47.2% ending R1 (both off KO losses, Landwehr on 3 straight): the Price-Shahbazyan of this card; method props not totals.
 SS: Jourdain 58.4 mean (7.3 SLpM §1d volume read); Blanchfield 57.5 over 13.2 min; mean-set lines → under rule as always.
 Spread dog re-skins: Jasudavicius +3.5 (84.7%), Stiller +3.5 (85.2%), Chandler +3.5 (70.2%), Landwehr +3.5 (55.0%).
 
 ## 8. ML (β=0.15; ≥8pt + mechanism)
 **Mechanism-backed flags:**
-- **Malott −134** (73.6 shrunk / 76.3 raw vs market 55.6%): both columns strongly agree. Mechanism: Malott's 0.97 KD/15 power into Buckley's declining durability; Buckley has zero finishes at WW and is on two straight losses. Counter (state it to the sheet): Buckley's sample is Usman/Covington/Brady/Thompson-grade, Malott's is Burns-and-down — the opponent-quality blindness cuts against the model here, but this is a favorite flag, not a dog, so the base rates don't fight it.
+- **Malott −134** (73.6 shrunk / 76.3 raw vs market 55.6%): both columns strongly agree. Mechanism: Malott's 0.97 KD/15 power into Buckley's declining durability; Buckley has zero finishes at WW and is on two straight losses. Counter (state it to the sheet): Buckley's sample is Usman/Covington/Brady/Thompson-grade, Malott's is Burns-and-down: the opponent-quality blindness cuts against the model here, but this is a favorite flag, not a dog, so the base rates don't fight it.
 - **Boser +198** (60.6 / 68.1 vs 28.6%): biggest gap on the card and both columns agree. Mechanism: Boser's 0.13 KD-absorbed/15 chin vs Diniz finished in both career losses. Counter: Boser is 35, returning from a KO loss himself. Flag per rule, size with the counter in mind.
-- **Anheliger +129** (+8.3, columns agree at ~49.5): Koslow off a 3.9-year layoff AND a TKO loss. Marginal — Anheliger is 39.9 with his own 2-year layoff. Coin-flip read vs -162.
-- **Stiller side (Cerminara fade, −17.9)**: the model's layoff/age read on Cerminara (37.8, 2.6y out, zero finishes in 11 UFC wins) is real — but Stiller is **D-code vetoed** (debut, LFA feeder). System says: no bet, let the GTD/props express nothing here either. Watch how it grades.
-- Artifacts: Leblanc +21.3 (raw 13.3 sides with market — pure anchor), Nelson +15.4 (raw 29.1 near market), Cuamba raw-shrunk split noted (raw 86.4 Jourdain — volume read on §1d data).
+- **Anheliger +129** (+8.3, columns agree at ~49.5): Koslow off a 3.9-year layoff AND a TKO loss. Marginal: Anheliger is 39.9 with his own 2-year layoff. Coin-flip read vs -162.
+- **Stiller side (Cerminara fade, −17.9)**: the model's layoff/age read on Cerminara (37.8, 2.6y out, zero finishes in 11 UFC wins) is real, but Stiller is **D-code vetoed** (debut, LFA feeder). System says: no bet, let the GTD/props express nothing here either. Watch how it grades.
+- Artifacts: Leblanc +21.3 (raw 13.3 sides with market: pure anchor), Nelson +15.4 (raw 29.1 near market), Cuamba raw-shrunk split noted (raw 86.4 Jourdain: volume read on §1d data).
 
-**Band favorites (70-90%, early + shopped):** Blanchfield (77.0), Perez (78.5), Galanti (86.9), Croden (75.5), Nallo (74.2), Cerminara (73.5), Diniz (71.4). Model agrees with the first five, actively fades the last two — the Archive scores it.
+**Band favorites (70-90%, early + shopped):** Blanchfield (77.0), Perez (78.5), Galanti (86.9), Croden (75.5), Nallo (74.2), Cerminara (73.5), Diniz (71.4). Model agrees with the first five, actively fades the last two: the Archive scores it.
 
-## ARCHIVE (paste block — fight, P(A) shrunk, P(A) RAW, P(dec), exp_min, R1-R5)
+## ARCHIVE (paste block: fight, P(A) shrunk, P(A) RAW, P(dec), exp_min, R1-R5)
 ```
 Joaquin Buckley vs Mike Malott	26.4	23.7	22.0	11.6	31.8	22.8	12.6	6.3	4.5
 Erin Blanchfield vs Jasmine Jasudavicius	70.7	73.0	79.5	13.2	8.9	7.2	4.3	0.0	0.0
