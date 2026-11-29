@@ -87,4 +87,19 @@ with tempfile.TemporaryDirectory() as d:
     t('MD ARCHIVE block = parsed archive lines, in order', md.split('```')[1].strip().split('\n') == [p['archive'] for p in P])
     t('MD prose is marked FILL IN; flags file has no grading_window_index',
       'FILL IN' in md and 'grading_window_index' not in (d / 'T_V41b_Output.flags.json').read_text())
+# Frozen for Dec 5: C1's compare_dcode_vetoes.py reads this header and the two note strings. A change here is a C1 change.
+FROZEN_HEADER = ['fight', 'bout', 'dog', 'fav', 'Calc J dog win % (shrunk)', 'dog win % raw (archive only)', 'fav win % (shrunk)',
+                 'fav win % raw', 'tab AP dog DEC% of wins', 'tab AQ fav DEC% of wins', 'dog P(win by DEC)', 'dog P(win by KO)',
+                 'dog P(win by SUB)', 'fav P(win by DEC)', 'fav P(win by KO)', 'fav P(win by SUB)', 'P(dec) fight', 'note']
+with tempfile.TemporaryDirectory() as d:
+    d = Path(d)
+    (d / 'sim.py').write_text(SIM.replace('{"f1": -200, "f2": 165}', '{"f1": -105, "f2": -115}'))
+    (d / 'parsed.json').write_text(json.dumps(P)); (d / 'mi.md').write_text(DCODE)
+    r = subprocess.run([sys.executable, str(H / 'trio_skeleton.py'), 'parsed.json', 'sim.py', 'T', 'Test Card', 'Jan 1, 2027 | X',
+                        '--label', 'TEST', '--dcode', 'mi.md'], cwd=d, capture_output=True, text=True)
+    hdr = next(csv.reader(open(d / 'T_sheet_inputs.csv')))
+    t('FROZEN: sheet_inputs header is the 18 columns C1 reads, in order', hdr == FROZEN_HEADER)
+    S = list(csv.DictReader(open(d / 'T_sheet_inputs.csv')))
+    t('FROZEN: both-minus prices give the note "near pickem (dog -105 / fav -115)"', S[0]['note'] == 'near pickem (dog -105 / fav -115)')
+    t('FROZEN: the D-code note is exactly "D-code dog (veto)", joined to others with "; "', S[1]['note'].split('; ')[0] == 'D-code dog (veto)')
 print(f'{ok}/{ok} passed')
