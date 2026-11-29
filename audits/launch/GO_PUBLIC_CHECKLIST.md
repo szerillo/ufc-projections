@@ -122,7 +122,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 9 | Public-claims wording approval | Sean | Draft | public_claims_2026-11-29.md | Wed Dec 2 |
 | 10 | Public close wording ("US books plus one sharp reference book") and the US-only fight-page line (G8) | Sean | Queued | Needs Sean 7 and 8 | Wed Dec 2 |
 | 11 | Footer "prototype", sheet tables / ARCHIVE block on Duration card pages, internal card notes still in served JSON | Sean decides (footer, ARCHIVE block); C4 owns the card JSON | Card notes done: Kirk picked option 2, C4 reworded the 3 notes on c4/grading-launch 43ecb0e7 (Card_Notes_Reworded_2026-11-29.md; old wording 0 times in the served files on the final tree). Footer and ARCHIVE block still open | methodology_review open items 2 to 4 | Wed Dec 2 |
-| 12 | Go/no-go run | Kirk runs `gonogo.py --mobile` | Runner ready | gonogo_runbook.md; G6 known-gap line included | Wed Dec 2 |
+| 12 | Go/no-go run | Kirk runs `gonogo.py --mobile` | Runner ready; G7 fixed (gate-g2-prep 55a038f6, local; push to use it) | gonogo_runbook.md; G6 known-gap line included; G7 now checks the real served set and live 404s (NO-GO on live until step 1b; PASS on the fixed build served locally) | Wed Dec 2 |
 | 13 | noindex decision (G10), flip if yes | Sean decides; C1 flips | Prep done (noindex-flip-prep fa85fec2, local) | noindex_flip_runbook.md: options A/B/C, dry run on the launch tree passes, 14/14 tests | Decide Wed; flip Thu Dec 3 |
 | 14 | History rewrite for 35607e60 (stake figure on two branches) | Sean decides; Kirk runs | Prepped, not run | HISTORY_REWRITE_35607e60.md | Before noindex comes off |
 | 15 | Repo private flip (G11) | Sean | Open | LAUNCH_WEEK row 9 (Actions minutes) | Sean's call |

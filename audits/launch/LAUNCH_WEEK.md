@@ -53,7 +53,7 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 ## Wednesday Dec 2 go/no-go (proposed; Kirk and Sean set the time and decide on any NO-GO)
 
 **Runner:** `python3 -I audits/launch/gonogo.py --mobile` (branch gate-g2-prep f20637fe) checks G1 to G8 against live in one table; G4 and G9 to G11 print as MANUAL.
-- **Nov 29 dry run:** G1 and G7 PASS.
+- **Nov 29 dry run:** G1 PASS. G7 read PASS but that was a false pass (it skipped .py and ignored what Pages publishes). **G7 fixed on gate-g2-prep 55a038f6 (local):** it now scans the real served set, code included, and checks live that internal paths answer 404. Live today: NO-GO (5 served scripts name offshore books; SHEET_MAP and others answer 200), as expected until step 1b merges. A locally served build of the fixed launch tree passes.
 - **NO-GO, each already on the plan:** G2 (Tuesday build), G5 (favicon, fixed by mobile-fixes), G6 (price freshness, fixed by launch-week), G8 (wording merges).
 - **NOT RUN:** G3, until C4's check script and the lock land.
 
@@ -65,7 +65,7 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 | G4 | Methodology page | "How the numbers work" draft approved by Sean | Sean's OK in writing | Yes |
 | G5 | Mobile | mobile_check.py on live main | 0 overflow, 0 console errors, 36 pages | Yes |
 | G6 | Workflows green | Price freshness, odds bot, post-card rebuild, card sync: last run of each. If a card has a bout with no official-close quote, the scheduled run goes red: check the named bouts, then rerun by hand with a reason (allow_missing) | All green, no false "stale price" | Yes |
-| G7 | Public hygiene | scan_public.py and served-set check on main | 0 hits; no offshore book named on any page; no sheet ID | Yes |
+| G7 | Public hygiene | scan_public.py; served set of main (its _config.yml exclude list, code included) scanned for offshore names; live sample of internal paths (SHEET_MAP, scripts/build_form.py, audits/MAIN_AT_CHECK.txt, cards.yml, _audit) | 0 hits; every internal sample 404; no sheet ID | Yes |
 | G8 | Close wording | Pages and posts say "US books plus one sharp reference book"; fight pages show a US-only current line | Matches Sean's answer to Needs Sean 7/8 | Yes |
 | G9 | Dec 5 card ready | Official list confirmed on UFC.com (Tue/Wed); DRAFT renamed; times in cards.yml | Card guard PASS on the dec5-golive merge tree | No, the site can launch with "no upcoming card"; it blocks Friday |
 | G10 | Search visibility | Sean's noindex decision | Decision recorded by Wed; flip Thu | No, launch can go out still unindexed |
