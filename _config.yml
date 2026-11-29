@@ -1,0 +1,14 @@
+# GitHub Pages build settings (C1, Nov 29 2026; audits/launch/internal_notes/PREREG.md).
+# Internal notes, scripts, tests and audit files stay in the repo but are not published on the site.
+# Public: index.html and the root widget pages, form/, data/ (except data/official/), embeds/.
+# scripts/test_pages_exclude.py fails if a tracked file outside the public set would be published.
+# Setting exclude replaces Jekyll's default list (Gemfile, node_modules, vendor/...); none of those are in this repo.
+exclude:
+  - "*.md"
+  - audits/
+  - analysis/
+  - scripts/
+  - tests/
+  - markov/
+  - data/official/
+  - cards.yml
