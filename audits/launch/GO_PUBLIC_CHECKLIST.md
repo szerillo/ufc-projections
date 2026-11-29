@@ -1,6 +1,6 @@
 # GO PUBLIC CHECKLIST: UFC Fight Form, before the Dec 5 card
 
-Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean; updated 06:45 ET to C4's new heads 07:20 ET with step 1b (pages-exclude) and 07:45 ET with C4's card-notes rewording on step 6 (c4/grading-launch 43ecb0e7, runbook 4494ba17, after-window lock 268ac808). Main is 6e2d8a25 (live). Nothing below is merged yet unless it says done. LAUNCH_WEEK.md has the background; this is the to-do list.
+Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean; updated 06:45 ET to C4's new heads 07:20 ET with step 1b (pages-exclude) 07:45 ET with C4's card-notes rewording and 08:00 ET with C4's Dec 5 dry-run fixes on step 6 (c4/grading-launch f96f8eff, runbook 4494ba17, after-window lock 268ac808). Main is 6e2d8a25 (live). Nothing below is merged yet unless it says done. LAUNCH_WEEK.md has the background; this is the to-do list.
 
 ## 1. Final order: history rewrite first, then merges (each step's cache line)
 Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewrite dry run applied, in exactly this order, using the heads in the table. Nothing was pushed.
@@ -16,7 +16,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 3 | mobile-fixes | 96ab9963 | none | **v39 / v27** | Go |
 | 4 | methodology-page (rewritten) | 4ac130be | index.html: **keep v40** | **v40** / v27 | Sean's wording OK (G4) |
 | 5 | public-claims (rewritten) | ef51ff3c (= remote bbbd9af0 + local 159b5190) | none; app.js changes, so **set v41** | **v41** / v27 | Sean's wording OK |
-| 6 | c4/grading-launch (C4's single unit: page-patch + after-window + short-labels; don't merge those separately) | **43ecb0e7** (12794280 raw_csv, plus C4's card-notes rewording, item 11 option 2: 3 internal notes in 2 card files and their flags.json now neutral text; data and markov only, no app.js change) | index.html: **keep v43** | **v43** / v27 | audit-locks fast-forward to **268ac808** first; BOOK_REF_VENUE secret before Dec 6 |
+| 6 | c4/grading-launch (C4's single unit: page-patch + after-window + short-labels; don't merge those separately) | **f96f8eff or newer** (replay used f96f8eff: 12794280 raw_csv; 43ecb0e7 card-notes rewording; f96f8eff Dec 5 dry-run fixes: official close retries with the card's own names on after-window cards, preflight runs the same join, post_card_rebuild writes results into "awaiting_results" events. No app.js change) | index.html: **keep v43** | **v43** / v27 | audit-locks fast-forward to **268ac808** first; BOOK_REF_VENUE secret before Dec 6 |
 | 7 | **C4's locked after-window grader mode: no main merge.** The locked grader (grade_after_window.py + its check script, sha256 3b8de647... / 7d0df411...) lives on audit-locks; this step is the fast-forward of audit-locks to **268ac808** (item 5), done before step 6. C4's runbook branch c4/card11-grading-runbook 4494ba17 is optional for main (C4's call): it also merges clean after step 6 with no version change, and every check below passes either way | n/a | n/a | v43 / v27 | Kirk fast-forwards audit-locks; after step 6, rerun G3 and the locked check_after_window.js with `--after-json` |
 | 8 | prepublic-qa (local; pre-public QA fixes) | 42a7e0c5 | none | **v44** / v27 (set v44 on the branch before merging; the replay bumped it) | Kirk go; push needed first (local only) |
 | 9 | dec5-golive (contains dec5-cards-entry, so no cards.yml conflict) | 5fadde27 | none | unchanged | UFC.com check, DRAFT renamed; Fri |
@@ -34,7 +34,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 - 159b5190 (two more post-hoc labels, see section 2) is local and unpushed. If Sean approves it, push it to public-claims **before** the rewrite and use its SHA in the force-with-lease line. Otherwise drop it and keep bbbd9af0.
 - The rewrite must happen before steps 4 and 5. After either one merges, main's history would need rewriting too.
 
-## 2. Replay results (final tree 4b0184d6, scratch, Nov 29 ~12:20Z; steps 0 to 10 incl. 1b, step 7 being audit-locks only)
+## 2. Replay results (final tree 35a1c4f5, scratch, Nov 29 ~12:20Z; steps 0 to 10 incl. 1b, step 7 being audit-locks only)
 
 | Check | Result |
 |---|---|
@@ -46,14 +46,14 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | Locked grade_after_window.py (sha256 3b8de647..., matches MANIFEST on 268ac808) | Synthetic card 11: output equals the locked out_test_site_card11.json. Real tree: 0 cards, 0 fights |
 | C4 grading_page_visual_check.py, 390 px + desktop | PASS, exit 0, on the final tree (V1 to V4) and on the synthetic card 11 copy (V1 to V7) |
 | C4 raw_csv/tape_check.py, 390 + 1280 px, with prepublic-qa's real rule | R4 PASS, exit 0: card 8 shows the CSV link and it loads; the other 9 show none |
-| Local GitHub Pages build (github-pages 233), with vs without step 1b | R1: only the planned internal files disappear, every other output byte-identical; R3: 480 excluded paths 404 on a local serve, public sample 200; all 12 data/cards files and data/manifest.json 200; _audit/locks_history.json and the tracked .pyc files 404. G3, the after-window check A to E, the visual check and the tape check also PASS on the built output |
-| scan_public.py vs origin/main | exit 0; 340 files, 0 hits (final tree incl. 1b and 10) |
+| Local GitHub Pages build (github-pages 233), with vs without step 1b | R1: only the planned internal files disappear, every other output byte-identical; R3: 491 excluded paths 404 on a local serve, public sample 200; all 12 data/cards files and data/manifest.json 200; _audit/locks_history.json and the tracked .pyc files 404. G3, the after-window check A to E, the visual check and the tape check also PASS on the built output |
+| scan_public.py vs origin/main | exit 0; 350 files, 0 hits (final tree incl. 1b and 10) |
 | Served files naming an offshore book (main_guard.served_scan, now exclude-aware and scanning code too; step 1b) | 0 of 3,732 on the final tree. The same scan finds 5 on main today (served scripts/*.py), which the old scan skipped |
 | Same order with the runbook branch 4494ba17 merged after step 6 (tree cf1a355d) | same versions; every check above passes; scan 330 files, 0 hits; 11 of 11 test files |
 | noindex-flip-prep (step 10) on top | merges clean; noindex 59/59, list empty |
 | noindex.py --check | exit 0; 59/59 |
 | Card guard --require-official | exit 0; PASS |
-| Repo tests | 12 of 12 test files pass on the final tree (incl. test_pages_exclude.py and test_noindex.py). audits/round29/test_guard.js still not run (needs the Apps Script loader file, which isn't in the repo) |
+| Repo tests | 14 of 14 test files pass on the final tree (incl. test_pages_exclude.py, test_noindex.py, and C4's new test_official_close_preflight.py and test_post_card_rebuild.py). audits/round29/test_guard.js still not run (needs the Apps Script loader file, which isn't in the repo) |
 
 **Wording re-scan of the merged app.js** (edge words plus hard-coded figures in static text):
 - **Fixed on public-claims locally (159b5190):**
@@ -105,7 +105,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 - noindex decision (G10): option A, B or C in noindex_flip_runbook.md (A recommended); repo private flip (G11).
 - Spread-tracker guard diff; T1/T2 addendum; Amosov D-code veto (letter vs spirit).
 - **Kirk:** go for step 1b (pages-exclude, push first; no Sean wording involved); fast-forward audit-locks to **268ac808** (not fa86146a; it is a fast-forward of audit-locks 4b483497) before step 6; push the local prepublic-qa branch when you want it in the order.
-- **C4:** done: `raw_csv: true` on card 8 and in both converters (12794280), and the card-notes rewording (43ecb0e7); tape check and card pages pass on the merged tree.
+- **C4:** done: `raw_csv: true` on card 8 and in both converters (12794280), the card-notes rewording (43ecb0e7) and the Dec 5 dry-run fixes (f96f8eff); every check passes on the merged tree 35a1c4f5.
 
 ## 4. Items still needed (detail)
 
@@ -114,15 +114,15 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 1 | Merge dec5-cards-entry (odds bot starts Dec 5 prices) | Kirk go | Ready | MERGE READY locally; feed = DRAFT 14 bouts, odds-feed guard PASS | Today, Nov 29 |
 | 2 | Merge launch-week (price-freshness fix) | Sean go | Ready | Tested on 3 cases; G6 is red until this lands | Mon Nov 30 |
 | 3 | Merge mobile-fixes | Sean go | Ready | 36 pages clean at 390 px; desktop unchanged | Mon Nov 30 |
-| 4 | Full build with the sheet ID + "Bruno Silva (MW)" label (G2) | Sean (ID, label); C1 runs the checks | Prep done | full_build_runbook.md; full_build_check.py tests 5/5; dry run passes G2 | Tue Dec 1, before Dec 5 goes upcoming |
+| 4 | Full build with the sheet ID + "Bruno Silva (MW)" label (G2) | Sean (ID, label); C1 runs the checks | Prep done | full_build_runbook.md; full_build_check.py tests 7/7 (new C7: no status regression after a card; gate-g2-prep 75b47798, local); dry run passes G2. Rule: after a card, no full build until the results dataset has it | Tue Dec 1, before Dec 5 goes upcoming |
 | 5 | audit-locks fast-forward to the combined lock (C4 grading + after-window grader + book accuracy) | Kirk | Staged | c4/audit-locks-after-window-2026-11-29 **268ac808** (contains fa86146a); window out.json b3b3e083 | Before G3, Wed Dec 2 |
-| 6 | Grading page merge (step 6, c4/grading-launch 43ecb0e7, incl. the card-notes rewording; runbook branch 4494ba17 optional, C4's call) | C4 builds; C1 merges on go | Ready on branch | G3, check_after_window A to E and the visual check PASS on the combined tree | Wed Dec 2 |
+| 6 | Grading page merge (step 6, c4/grading-launch f96f8eff or newer, incl. the card-notes rewording and the Dec 5 dry-run fixes; runbook branch 4494ba17 optional, C4's call) | C4 builds; C1 merges on go | Ready on branch | G3, check_after_window A to E and the visual check PASS on the combined tree | Wed Dec 2 |
 | 7 | Repository secret BOOK_REF_VENUE (for the post-card official close) | Sean | Not set | G6_official_close_secret doc: without it the first post-merge card fails loud | Before Dec 6 (day after the card) |
 | 8 | Methodology wording approval: #/how and the Markov page (G4) | Sean | Draft | methodology_review_2026-11-29.md (5 wording calls) | Wed Dec 2 |
 | 9 | Public-claims wording approval | Sean | Draft | public_claims_2026-11-29.md | Wed Dec 2 |
 | 10 | Public close wording ("US books plus one sharp reference book") and the US-only fight-page line (G8) | Sean | Queued | Needs Sean 7 and 8 | Wed Dec 2 |
 | 11 | Footer "prototype", sheet tables / ARCHIVE block on Duration card pages, internal card notes still in served JSON | Sean decides (footer, ARCHIVE block); C4 owns the card JSON | Card notes done: Kirk picked option 2, C4 reworded the 3 notes on c4/grading-launch 43ecb0e7 (Card_Notes_Reworded_2026-11-29.md; old wording 0 times in the served files on the final tree). Footer and ARCHIVE block still open | methodology_review open items 2 to 4 | Wed Dec 2 |
-| 12 | Go/no-go run | Kirk runs `gonogo.py --mobile` | Runner ready; G7 fixed (gate-g2-prep 55a038f6, local; push to use it) | gonogo_runbook.md; G6 known-gap line included; G7 now checks the real served set and live 404s (NO-GO on live until step 1b; PASS on the fixed build served locally) | Wed Dec 2 |
+| 12 | Go/no-go run | Kirk runs `gonogo.py --mobile` | Runner ready; G7 fixed (gate-g2-prep 75b47798, local; push to use it) | gonogo_runbook.md; G6 known-gap line included; G7 now checks the real served set and live 404s (NO-GO on live until step 1b; PASS on the fixed build served locally) | Wed Dec 2 |
 | 13 | noindex decision (G10), flip if yes | Sean decides; C1 flips | Prep done (noindex-flip-prep fa85fec2, local) | noindex_flip_runbook.md: options A/B/C, dry run on the launch tree passes, 14/14 tests | Decide Wed; flip Thu Dec 3 |
 | 14 | History rewrite for 35607e60 (stake figure on two branches) | Sean decides; Kirk runs | Prepped, not run | HISTORY_REWRITE_35607e60.md | Before noindex comes off |
 | 15 | Repo private flip (G11) | Sean | Open | LAUNCH_WEEK row 9 (Actions minutes) | Sean's call |
