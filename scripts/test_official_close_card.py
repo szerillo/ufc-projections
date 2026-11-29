@@ -124,7 +124,9 @@ with tempfile.TemporaryDirectory() as t:  # 5. US prices updated after the start
 
 with tempfile.TemporaryDirectory() as t:  # 6. secret not set
     repo, sharp, *_ = build(t, FULL)
-    check('no BOOK_REF_VENUE fails loud', run(repo, sharp, venue=None) == 2 and 'close_official' not in card(repo)['fights'][0])
+    check('no BOOK_REF_VENUE fails loud when a card needs it', run(repo, sharp, venue=None) == 2 and 'close_official' not in card(repo)['fights'][0])
+    run(repo, sharp)  # process the card with the secret set
+    check('no BOOK_REF_VENUE and nothing to do: green (exit 0)', run(repo, sharp, venue=None) == 0)
 
 print(f'{sum(results)}/{len(results)} passed')
 sys.exit(0 if all(results) else 1)

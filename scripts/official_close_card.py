@@ -134,8 +134,6 @@ def main(argv=None):
     ap.add_argument('--allow-missing', metavar='REASON'); ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args(argv)
     venue = os.environ.get('BOOK_REF_VENUE')
-    if not venue:
-        print('FAIL: BOOK_REF_VENUE is not set (repository secret). No official close was written.'); return 2
     repo = Path(a.repo); today = dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(dt.timezone.utc).date()
     man = json.loads((repo / 'data' / 'manifest.json').read_text())
     cards = [c for c in man['cards'] if (not a.slug or c['slug'] == a.slug) and dt.date.fromisoformat(c['date']) >= CUT and dt.date.fromisoformat(c['date']) < today]
@@ -148,6 +146,9 @@ def main(argv=None):
             todo.append((c, p, d))
     if not todo:
         print('official close: every fought card has been processed; nothing to do'); return 0
+    if not venue:  # checked only when a card needs it, so the daily run stays green until then
+        print('FAIL: BOOK_REF_VENUE is not set (repository secret) and these fought cards need an official close: '
+              + ', '.join(c['slug'] for c, _, _ in todo) + '. No official close was written.'); return 2
     ref, sched = load_ref(a.sharp, venue); bot = load_bot(str(repo), a.ref)
     missing, changed = [], []
     for c, p, d in todo:
