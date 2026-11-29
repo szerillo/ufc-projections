@@ -1,0 +1,9 @@
+# Dec 5 name-join audit (C4, Nov 29). Inputs and how each output was made.
+repo c4/grading-launch: before = 1b16156d (app.js 18286b1d6e6e), after = f9da862a (app.js 167dd4cb9460)
+reference schedule: sharp-tracker 54c581f4 data/mma/schedule.json; DRAFT list origin/dec5-golive 5fadde27; BFO origin/dec5-odds-draft 9f7df540; Markov keys origin/c4/dec5-card11-staging 6011f686
+$ python3 -I harness.py <repo@f9da862a> <sharp-tracker> feed_bettingpros_2026-11-29T1253Z.json event_names_baked.json > run_joins.tsv
+$ node overlay_sim.js <app.js before|after> feed_bettingpros_2026-11-29T1253Z.json [event_names_baked.json]  -> overlay_dec5.txt
+$ node overlay_regress.js <app.js@1b16156d> <app.js@f9da862a> overlay_regress_pairs.json > overlay_regress.txt   (run from the repo root)
+node scripts/test_overlay_live.js @f9da862a: 9/9 passed
+python3 -I audits/dec5/markov_engine/test_engine_keys.py @9372dd15: 13/13 passed
+engine_keys fill on BFO draft (origin/dec5-odds-draft) into a copy of the staged block: market_odds written: 14 bouts PASS: 0 fights_raw, 28 fighters, 14 market_odds; every key joins exactly 
