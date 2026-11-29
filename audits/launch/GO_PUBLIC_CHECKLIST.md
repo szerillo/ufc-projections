@@ -20,7 +20,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 7 | **C4's locked after-window grader mode: no main merge.** The locked grader (grade_after_window.py + its check script, sha256 3b8de647... / 7d0df411...) lives on audit-locks; this step is the fast-forward of audit-locks to **268ac808** (item 5), done before step 6. C4's runbook branch c4/card11-grading-runbook 4494ba17 is optional for main (C4's call): it also merges clean after step 6 with no version change, and every check below passes either way | n/a | n/a | v43 / v27 | Kirk fast-forwards audit-locks; after step 6, rerun G3 and the locked check_after_window.js with `--after-json` |
 | 8 | prepublic-qa (local; pre-public QA fixes) | 42a7e0c5 | none | **v44** / v27 (set v44 on the branch before merging; the replay bumped it) | Kirk go; push needed first (local only) |
 | 9 | dec5-golive (contains dec5-cards-entry, so no cards.yml conflict) | 5fadde27 | none | unchanged | UFC.com check, DRAFT renamed; Fri |
-| 10 | noindex-flip-prep (local): allow list for noindex.py, ships empty, so no served page changes | ad416475 | none (dry-merged onto the final tree) | unchanged | Kirk go; push first. Can go any time |
+| 10 | noindex-flip-prep (local): allow list for noindex.py, ships empty, so no served page changes | fa85fec2 | none (dry-merged onto the final tree) | unchanged | Kirk go; push first. Can go any time |
 | 11 | The flip itself (option A: index.html + form/corrections.html), its own commit | built Thu from noindex_flip_runbook.md | n/a | unchanged (no app.js change) | Sean's yes + option; after step 0 and steps 1 to 9; Thu Dec 3 |
 
 **Each real merge:**
@@ -123,7 +123,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | 10 | Public close wording ("US books plus one sharp reference book") and the US-only fight-page line (G8) | Sean | Queued | Needs Sean 7 and 8 | Wed Dec 2 |
 | 11 | Footer "prototype", sheet tables / ARCHIVE block on Duration card pages, internal card notes still in served JSON | Sean decides; C4 owns the card JSON | Open | methodology_review open items 2 to 4 | Wed Dec 2 |
 | 12 | Go/no-go run | Kirk runs `gonogo.py --mobile` | Runner ready | gonogo_runbook.md; G6 known-gap line included | Wed Dec 2 |
-| 13 | noindex decision (G10), flip if yes | Sean decides; C1 flips | Prep done (noindex-flip-prep ad416475, local) | noindex_flip_runbook.md: options A/B/C, dry run on the launch tree passes, 14/14 tests | Decide Wed; flip Thu Dec 3 |
+| 13 | noindex decision (G10), flip if yes | Sean decides; C1 flips | Prep done (noindex-flip-prep fa85fec2, local) | noindex_flip_runbook.md: options A/B/C, dry run on the launch tree passes, 14/14 tests | Decide Wed; flip Thu Dec 3 |
 | 14 | History rewrite for 35607e60 (stake figure on two branches) | Sean decides; Kirk runs | Prepped, not run | HISTORY_REWRITE_35607e60.md | Before noindex comes off |
 | 15 | Repo private flip (G11) | Sean | Open | LAUNCH_WEEK row 9 (Actions minutes) | Sean's call |
 | 16 | Dec 5 card: UFC.com check, rename the DRAFT list, confirm times, merge dec5-golive | C1 (UFC.com fetch needs approval or Sean's browser), Kirk go | Pre-check done | precheck_2026-11-29.md: main event, 5R co-main, main card order match | UFC.com Tue/Wed; merge Fri Dec 4 |
