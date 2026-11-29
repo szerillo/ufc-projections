@@ -98,3 +98,15 @@
 #   slug: "fn_..."
 #   first_fight_utc: "2026-MM-DDTHH:MM:00"
 #   main_event_utc:  "2026-MM-DDTHH:MM:00"
+
+# Dec 5 2026, Riyadh (added on branch dec5-precard 2026-11-27; times per UFC.com event page snippet "Main Card 1:00 PM EST"
+# and ESPN "Prelims 10:00 AM" ET. CONFIRM on the UFC.com event page before merge: the T0 walkout snapshot fires off the
+# site event file's first bout start, and an early-prelims start would be earlier than 15:00Z)
+# Nov 29 (C1): this entry only tells the odds bot to start polling (every 12 h until 48 h out). Branch dec5-cards-entry carries
+# it alone so the bot builds a price history from now on. BettingPros feed checked Nov 29 09:49Z: 14 bouts, the same 14 as the
+# DRAFT list (odds_feed_guard --allow-draft PASS), first bout 15:00Z. The feed spaces bouts 20 min apart with the main event at
+# 19:50Z (a placeholder); 21:00Z is kept as the later, safer polling stop. Times still get confirmed on UFC.com Tue/Wed.
+- name: "UFC Fight Night: Adesanya vs. Magomedov"
+  slug: "fn_adesanya_magomedov"
+  first_fight_utc: "2026-12-05T15:00:00+00:00"
+  main_event_utc: "2026-12-05T21:00:00+00:00"
