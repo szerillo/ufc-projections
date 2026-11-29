@@ -56,6 +56,7 @@ https://szerillo.github.io/ufc-projections/ (HTTP 200). Updated 03:05 ET with Se
 - **Nov 29 dry run:** G1 PASS. G7 read PASS but that was a false pass (it skipped .py and ignored what Pages publishes). **G7 fixed on gate-g2-prep 75b47798 (local):** it now scans the real served set, code included, and checks live that internal paths answer 404. Live today: NO-GO (5 served scripts name offshore books; SHEET_MAP and others answer 200), as expected until step 1b merges. A locally served build of the fixed launch tree passes.
 - **NO-GO, each already on the plan:** G2 (Tuesday build), G5 (favicon, fixed by mobile-fixes), G6 (price freshness, fixed by launch-week), G8 (wording merges).
 - **NOT RUN:** G3, until C4's check script and the lock land.
+- **G5 on the final launch build (Nov 29, Pages output of tree 35a1c4f5 served locally):** PASS, 36 of 36 pages at 390 px; the QA crawl (242 page loads) finds 0 failed requests and 0 missing link targets, so the exclude list breaks nothing. Report audits/launch/final_build_check_2026-11-29.md.
 
 | # | Gate | How it is checked | Pass | Blocks launch? |
 |---|---|---|---|---|

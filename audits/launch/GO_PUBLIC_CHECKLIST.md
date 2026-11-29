@@ -53,6 +53,7 @@ Replayed again Nov 29 ~11:45Z on a scratch copy of main 6e2d8a25, with the rewri
 | noindex-flip-prep (step 10) on top | merges clean; noindex 59/59, list empty |
 | noindex.py --check | exit 0; 59/59 |
 | Card guard --require-official | exit 0; PASS |
+| G5 phone check + QA crawl on the built final site (final_build_check_2026-11-29.md) | G5 PASS 36/36 at 390 px; crawl of 242 page loads: 0 sideways scroll, 0 failed requests, 0 broken images, 0 stake or stub text; 272 site-file links all resolve; only the known cosmetic items remain |
 | Repo tests | 14 of 14 test files pass on the final tree (incl. test_pages_exclude.py, test_noindex.py, and C4's new test_official_close_preflight.py and test_post_card_rebuild.py). audits/round29/test_guard.js still not run (needs the Apps Script loader file, which isn't in the repo) |
 
 **Wording re-scan of the merged app.js** (edge words plus hard-coded figures in static text):
