@@ -70,8 +70,11 @@ Main Card / Prelims AP and AQ) are Sean's step.
 ## 6. Trio, flags, sheet inputs (hand step, about 2 h)
 - `parse_out.py` (copied here; same file as the Nov 21 lock, sha aa6bfa0d) turns the output into JSON. Every fight
   must pass its sum checks.
-- `python3 audits/dec5/markov_engine/trio_skeleton.py parsed.json <work>/sim.py UFC_FN_Adesanya_vs_Magomedov "UFC Fight Night: Adesanya vs Magomedov" "Dec 5, 2026 | Riyadh"`
-  writes the three files with every number filled from the engine output and every prose section marked FILL IN.
+- `python3 audits/dec5/markov_engine/trio_skeleton.py parsed.json <work>/sim.py UFC_FN_Adesanya_vs_Magomedov "UFC Fight Night: Adesanya vs Magomedov" "Dec 5, 2026 | Riyadh" --dcode audits/dec5/markov_engine/MANUAL_INPUTS.md`
+  writes the trio plus `<stem>_sheet_inputs.csv` (Sean's paste: Calculator J dog win % shrunk, Main Card / Prelims AP
+  and AQ). Every number comes from the engine output and every prose section is marked FILL IN. The dog is picked
+  per bout from the market, whichever corner the key names first (the Nov 21 builder assumed A = dog; copying it
+  would swap KO/SUB on every B-corner dog). D-code dogs are noted from the MANUAL_INPUTS feeder table.
   Fill the FILL INs (about 2 h); the market GTD column comes from the BFO props.
 - The analysis MD, Raw_Stats CSV, flags JSON and sheet_inputs CSV follow the skill template (step 4). The Nov 21
   build_outputs.py and build_md.py were written for that card only, so the prose (mechanisms, vetoes, D-code, 5R

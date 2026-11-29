@@ -50,3 +50,11 @@ were kept off the repo, the card file was built in a throwaway checkout and rese
     - Rodrigues and Gnizditskiy have none (DWCS / debut), so momentum stays 0.0 unless set by hand.
 - **Budget for the step:** about 1.5 min for the pull plus about 10 min of L5 checks (replaces the 15 min guess).
   Props (GTD, O4.5) post later in the week, so re-pull them Thu/Fri.
+
+## Sheet inputs (added to trio_skeleton.py, Nov 29 12:20 ET)
+- **Regression:** with the Nov 21 engine output and engine file as input, the generated sheet_inputs matches the
+  hand-built Nov 21 file (UFC_FN_Prochazka_vs_Stirling_sheet_inputs.csv, sha 64b42cdc in the Nov 21 RUN_LOG) on
+  **204 of 204 numeric cells, exactly.** The notes differ only where Nov 21 had hand notes or its own D-code table.
+- **Dec 5 dry-run inputs** with `--dcode MANUAL_INPUTS.md`: the D-code dogs are Amosov, Chokheli, Gnizditskiy,
+  Osmanli, Rodrigues and Sosa. That equals C1's Nov 27 odds-draft veto list exactly (made independently).
+- **Tests:** test_trio_skeleton.py 10/10, on a synthetic fixture with one B-corner dog and one A-corner dog.

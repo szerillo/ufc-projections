@@ -5,7 +5,12 @@ Numbers come only from parse_out.py's JSON, the engine file's data blocks and it
 recomputed from the engine. Every prose section (mechanisms, vetoes, D-code, 5R rule, props, MANUAL INPUTS) is a
 FILL IN marker for the hand step. The flags JSON never carries grading_window_index.
 
-  python3 trio_skeleton.py <parsed.json> <sim.py> <stem> <title> <date line> [--label DRYRUN]
+  python3 trio_skeleton.py <parsed.json> <sim.py> <stem> <title> <date line> [--label DRYRUN] [--dcode MANUAL_INPUTS.md]
+
+Also writes <stem>_sheet_inputs.csv (Sean's paste: Calculator J dog win % shrunk, Main Card / Prelims AP and AQ
+decision shares), in the Nov 21 column layout. Dog = the side with the longer market price, chosen per bout, so it
+does not matter which corner the fight key names first (the Nov 21 builder assumed A = dog). With --dcode, a dog
+listed as a minor feeder in that file's D-code table gets the note "D-code dog (veto)".
 """
 import csv, json, re, sys
 from pathlib import Path
@@ -57,7 +62,7 @@ for i, r in enumerate(P, 1):
                  + ' | '.join(f'{x}' for x in rd) + f" | {r['exp_min']} |")
     arch.append(r['archive'])
     for side, nm in enumerate(names):
-        u = B['ufc_stats'][nm]; k = B['kd_stats'].get(nm, {})
+        u = B['ufc_stats'].get(nm, {}); k = B['kd_stats'].get(nm, {})  # no UFCStats row: cells left blank
         h, rch, st = ob_tape(fight, side)
         thin = (k.get('ufc_fights', 0) or 0) <= 3
         dq = '; '.join(x for x in ('SYN' if syn else '', 'THIN SAMPLE' if thin else '', '§1d' if 'pre_ufc' in k else '') if x) or 'OK'
@@ -66,8 +71,8 @@ for i, r in enumerate(P, 1):
         rows.append({'Fight#': i, 'Fighter': nm, 'Side': side_lbl, 'WeightClass': r['wc'], 'Rounds': r['rounds'],
                      'Age': k.get('age', ''), 'Height': h if h != '--' else '', 'Reach': rch.replace('in', '') if rch != '--' else '',
                      'Stance': st if st != '--' else '', 'CareerRecord': record(nm),
-                     'SLpM': u['slpm'], 'SApM': u['sapm'], 'StrAcc': u['str_acc'], 'StrDef': u['str_def'], 'TDAvg': u['td_avg'],
-                     'TDAcc': u['td_acc'], 'TDDef': u['td_def'], 'SubAvg': u['sub_avg'],
+                     'SLpM': u.get('slpm', ''), 'SApM': u.get('sapm', ''), 'StrAcc': u.get('str_acc', ''), 'StrDef': u.get('str_def', ''), 'TDAvg': u.get('td_avg', ''),
+                     'TDAcc': u.get('td_acc', ''), 'TDDef': u.get('td_def', ''), 'SubAvg': u.get('sub_avg', ''),
                      'ModelWin%Shrunk': win[side], 'ModelWin%Raw': raw[side], 'MarketOdds': mkt, 'Pdec%': r['p_dec'],
                      'ProjSS': r['a_ss'] if side == 0 else r['b_ss'], 'ProjTD': (r['a_td'] if side == 0 else r['b_td'])[0],
                      'DataQuality': (f'{label}; ' if label else '') + dq})
@@ -89,7 +94,32 @@ md = [f'# {title}, V4.1b MARKOV OUTPUT',
 Path(f'{stem}_V41b_Output.md').write_text('\n'.join(md))
 with open(f'{stem}_Raw_Stats.csv', 'w', newline='') as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+minor = set()
+if '--dcode' in sys.argv:
+    for l in open(sys.argv[sys.argv.index('--dcode') + 1]):
+        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        if len(c) == 4 and c[3].startswith('minor'): minor.add(c[0])
+with open(f'{stem}_sheet_inputs.csv', 'w', newline='') as fh:
+    w = csv.writer(fh)
+    w.writerow(['fight', 'bout', 'dog', 'fav', 'Calc J dog win % (shrunk)', 'dog win % raw (archive only)', 'fav win % (shrunk)', 'fav win % raw',
+                'tab AP dog DEC% of wins', 'tab AQ fav DEC% of wins', 'dog P(win by DEC)', 'dog P(win by KO)', 'dog P(win by SUB)',
+                'fav P(win by DEC)', 'fav P(win by KO)', 'fav P(win by SUB)', 'P(dec) fight', 'note'])
+    for i, r in enumerate(P, 1):
+        mo = B['market_odds'].get(r['fight'], {})
+        if not mo:
+            w.writerow([i, r['fight']] + [''] * 15 + ['FILL IN: no market line, so no dog']); continue
+        side = {'a': (r['a'], r['a_win'], r['a_win_raw'], r['a_fin'], r['a_ko'], r['a_sub']),
+                'b': (r['b'], r['b_win'], 100 - r['a_win_raw'], r['b_fin'], r['b_ko'], r['b_sub'])}
+        dk, fk = ('a', 'b') if mo['f1'] > mo['f2'] else ('b', 'a')
+        (dn, dw, dr, dfin, dko, dsub), (fn, fw, fr, ffin, fko, fsub) = side[dk], side[fk]
+        note = []
+        if dn in minor: note.append('D-code dog (veto)')
+        if re.search(r'"' + re.escape(r['fight']) + r'": \{  # SYN', text): note.append('SYN')
+        if mo['f1'] < 0 and mo['f2'] < 0: note.append(f"near pickem (dog {fmt(max(mo['f1'], mo['f2']))} / fav {fmt(min(mo['f1'], mo['f2']))})")
+        w.writerow([i, r['fight'], dn, fn, f'{dw:.1f}', f'{dr:.1f}', f'{fw:.1f}', f'{fr:.1f}',
+                    f'{round(100 * (dw - dfin) / dw):.1f}' if dw else '', f'{round(100 * (fw - ffin) / fw):.1f}' if fw else '',  # whole-number shares, Nov 21 layout
+                    f'{dw - dfin:.1f}', f'{dko:.1f}', f'{dsub:.1f}', f'{fw - ffin:.1f}', f'{fko:.1f}', f'{fsub:.1f}', f"{r['p_dec']:.1f}", '; '.join(note)])
 Path(f'{stem}_V41b_Output.flags.json').write_text(json.dumps(
     {'_doc': f'{label} skeleton: flags, vetoes and prop notes are hand work (FILL IN).', 'duration_flags': [], 'ml_flags': [],
      'vetoes': [], 'prop_notes': [], 'notes_extra': []}, indent=1) + '\n')
-print(f'skeleton trio written for {len(P)} bouts: {stem}_V41b_Output.md, _Raw_Stats.csv, _V41b_Output.flags.json')
+print(f'skeleton trio written for {len(P)} bouts: {stem}_V41b_Output.md, _Raw_Stats.csv, _V41b_Output.flags.json, _sheet_inputs.csv')
