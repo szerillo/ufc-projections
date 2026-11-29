@@ -812,6 +812,8 @@ async function vDMTape(slug) {
     $app.querySelectorAll("th[data-i]").forEach(th => th.addEventListener("click", () => { const i = +th.dataset.i; if (i === sort) dir = -dir; else { sort = i; dir = 1; } draw(); })); };
   draw();
 }
+// Winner check: exact full name first (same-surname bouts such as Yana vs Luana Santos), then the surname match.
+const dmIsWinner = (w, x, other) => { const W = nm(w || ""); if (!W) return false; if (W === nm(x)) return true; if (other && W === nm(other)) return false; return sameFighter(W, x); };
 async function vDMGrading() {
   const M = await dmJSON("manifest.json"); const rows = []; const flags = []; const vets = []; let graded = 0;
   for (const c of M.cards) { const C = await dmJSON(`cards/${c.slug}.json`), ev = await dmFormEvent(C); let any = false;
@@ -820,26 +822,29 @@ async function vDMGrading() {
       let pm = null, pmSrc = "";
       if (ff && ff.odds && ff.odds.close && ff.odds.close.p != null) { const pa = ff.odds.close.p; pm = sameFighter(ff.a.name, A.name) ? pa : 1 - pa; pmSrc = "pre-start close (Fight Form)"; }
       else if (ia != null && ib != null) { pm = ia / (ia + ib); pmSrc = "card odds at sim time"; }
-      const void_ = r.method === "NC" || r.method === "DRAW" || !r.winner, won = void_ ? null : (sameFighter(r.winner, A.name) ? 1 : 0), dist = void_ ? null : (r.method === "DEC" ? 1 : 0);
+      const void_ = r.method === "NC" || r.method === "DRAW" || !r.winner, won = void_ ? null : (dmIsWinner(r.winner, A.name, B.name) ? 1 : 0), dist = r.method === "NC" ? null : (r.method === "DEC" || r.method === "DRAW" ? 1 : 0);  // a draw went the distance (audit convention)
       rows.push({ c: C, f, r, A, B, pm, pmSrc, won, dist, void_ }); }
     if (any) graded++;
+    const dmOpp = (C, x) => { const f = C.fights.find(y => y.order === x.fight_order); if (!f) return null; const side = x.side || ""; const n = f.fighters.filter(y => !sameFighter(y.name, side)); if (n.length === 1) return n[0].name; const m = f.fighters.filter(y => nm(y.name) !== nm(side)); return n.length === 0 && m.length === 1 ? m[0].name : null; };
     const res = (order) => { const f = C.fights.find(x => x.order === order); return f ? dmResult(f, dmMatch(ev, f)) : null; };
     const settle = (odds, win) => win == null ? 0 : win ? (odds > 0 ? odds / 100 : 100 / -odds) : -1;
-    for (const x of C.ml_flags || []) { const r = res(x.fight_order); if (!r) continue; const v = r.method === "NC" || r.method === "DRAW"; flags.push({ c: C, kind: "ML", t: x.side, odds: x.market_odds, conf: x.confidence, pnl: settle(x.market_odds, v ? null : sameFighter(r.winner || "", x.side)), v }); }
+    for (const x of C.ml_flags || []) { const r = res(x.fight_order); if (!r) continue; const v = r.method === "NC" || r.method === "DRAW"; flags.push({ c: C, kind: "ML", t: x.side, odds: x.market_odds, conf: x.confidence, pnl: settle(x.market_odds, v ? null : dmIsWinner(r.winner, x.side, dmOpp(C, x))), v }); }
     for (const x of C.duration_flags || []) { const r = res(x.fight_order); const o = parseInt(String(x.market_price).replace("+", "").replace("−", "-"), 10); if (!r || !isFinite(o)) continue; const v = r.method === "NC" || r.method === "DRAW"; flags.push({ c: C, kind: "GTD", t: x.title, odds: o, conf: x.confidence, pnl: settle(o, v ? null : r.method === "DEC"), v }); }
-    for (const x of C.vetoes || []) { const r = res(x.fight_order); if (!r || x.market_odds == null) continue; const v = r.method === "NC" || r.method === "DRAW"; vets.push({ c: C, t: x.side, odds: x.market_odds, pnl: settle(x.market_odds, v ? null : sameFighter(r.winner || "", x.side)), won: !v && sameFighter(r.winner || "", x.side) }); }
+    for (const x of C.vetoes || []) { const r = res(x.fight_order); if (!r || x.market_odds == null) continue; const v = r.method === "NC" || r.method === "DRAW"; vets.push({ c: C, t: x.side, odds: x.market_odds, pnl: settle(x.market_odds, v ? null : dmIsWinner(r.winner, x.side, dmOpp(C, x))), won: !v && dmIsWinner(r.winner, x.side, dmOpp(C, x)) }); }
   }
   const crumbs = `<div class="crumbs"><a href="#/">Home</a> › <a href="#/duration">${DM_NAME}</a> › Grading</div><h2>Grading · model against the market</h2>`;
   if (!rows.length) { $app.innerHTML = crumbs + `<div class="banner">No graded cards yet — grading begins when results are entered.</div>`; return; }
   const ok = rows.filter(r => !r.void_), brier = (xs) => xs.length ? (xs.reduce((s, v) => s + v, 0) / xs.length).toFixed(4) : "—";
-  const mlAll = ok.filter(r => r.pm != null);
-  const bS = brier(mlAll.map(r => (r.A.model_win_shrunk / 100 - r.won) ** 2)), bR = brier(mlAll.filter(r => r.A.model_win_raw != null).map(r => (r.A.model_win_raw / 100 - r.won) ** 2)), bM = brier(mlAll.map(r => (r.pm - r.won) ** 2));
-  const du = ok.filter(r => r.f.duration && r.f.duration.p_dec != null && r.f.duration.market_gtd_devig != null);
+  // Every win % tile is scored on the same fights: graded, with a pre-start close. Raw has its own matched set (card 1 has no raw column).
+  const mlC = ok.filter(r => r.pmSrc.startsWith("pre-start")), mlR = mlC.filter(r => r.A.model_win_raw != null);
+  const bS = brier(mlC.map(r => (r.A.model_win_shrunk / 100 - r.won) ** 2)), bM = brier(mlC.map(r => (r.pm - r.won) ** 2));
+  const bR = brier(mlR.map(r => (r.A.model_win_raw / 100 - r.won) ** 2)), bMR = brier(mlR.map(r => (r.pm - r.won) ** 2));
+  const du = rows.filter(r => r.dist != null && r.f.duration && r.f.duration.p_dec != null && r.f.duration.market_gtd_devig != null);
   const bD = brier(du.map(r => (r.f.duration.p_dec / 100 - r.dist) ** 2)), bDM = brier(du.map(r => (r.f.duration.market_gtd_devig / 100 - r.dist) ** 2));
   const live = flags.filter(x => x.conf === "real" || x.conf === "lean"), fw = live.filter(x => x.pnl > 0).length, fl = live.filter(x => x.pnl < 0).length, fp = live.reduce((s, x) => s + x.pnl, 0);
   const vw = vets.filter(x => x.won).length, vp = vets.reduce((s, x) => s + x.pnl, 0);
   $app.innerHTML = crumbs + `<p class="sub">${ok.length} graded fights over ${graded} cards. Brier score: lower is better. This is a small sample. Results come from the card file when present, otherwise from UFCStats.</p>
-    <div class="stats"><div><b>${graded}</b><span>Cards graded on this page (window is 10)</span></div><div><b>${bS}</b><span>Win % Brier · shrunk</span></div><div><b>${bR}</b><span>Win % Brier · raw (${mlAll.filter(r => r.A.model_win_raw != null).length} fights; card 1 had no raw column)</span></div><div><b>${bM}</b><span>Win % Brier · pre-start close (${mlAll.filter(r => r.pmSrc.startsWith("pre-start")).length} of ${mlAll.length} fights)</span></div><div><b>${bD}</b><span>P(dec) Brier · model</span></div><div><b>${bDM}</b><span>GTD Brier · market at sim time (${du.length} fights)</span></div></div>
+    <div class="stats"><div><b>${graded}</b><span>Cards graded on this page (window is 10)</span></div><div><b>${bS}</b><span>Win % Brier · shrunk (${mlC.length} fights with a pre-start close)</span></div><div><b>${bM}</b><span>Win % Brier · pre-start close (same ${mlC.length} fights)</span></div><div><b>${bR}</b><span>Win % Brier · raw (${mlR.length} fights; close on the same fights ${bMR}; card 1 had no raw column)</span></div><div><b>${bD}</b><span>P(dec) Brier · model (same ${du.length} fights)</span></div><div><b>${bDM}</b><span>GTD Brier · market at sim time (${du.length} fights)</span></div></div>
     <div class="stats" style="margin-top:10px"><div><b>${fw}-${fl}</b><span>Flags, real + lean (${live.length})</span></div><div><b class="${cls(fp)}">${live.length ? signed(fp, 2) + "u" : "—"}</b><span>Flag result at listed odds, 1u each</span></div><div><b>${vw}-${vets.length - vw}</b><span>D-code vetoed dogs (${vets.length})</span></div><div><b class="${cls(vp)}">${vets.length ? signed(vp, 2) + "u" : "—"}</b><span>Shadow result: what the vetoes skipped</span></div></div>
     <p class="note">A negative shadow result means the vetoes saved money; a positive one means they cost it. Flags are settled only where the card file carries the flag list.</p>
     <h3>Every graded fight</h3><div class="tw"><table><thead><tr><th class="l">Card</th><th class="l">Fight</th><th>Shrunk</th><th>Raw</th><th>Market</th><th>P(dec)</th><th>Mkt GTD</th><th class="l">Result</th><th class="c" title="Did the shrunk number have the winner above 50%?">Win</th><th class="c" title="Was P(dec) on the right side of 50%?">Dist</th></tr></thead><tbody>` +
