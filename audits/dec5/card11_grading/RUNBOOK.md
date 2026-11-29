@@ -18,7 +18,7 @@ git clone -q https://github.com/szerillo/ufc-projections.git MAIN
 
 | # | Must be true | Owner | Check |
 |---|---|---|---|
-| 0.1 | c4/grading-launch merged (step 4 of the merge order, app.js v43) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
+| 0.1 | c4/grading-launch merged at its tip, 4895e847 or later (step 4 of the merge order, app.js v43) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
 | 0.2 | audit-locks fast-forwarded to the combined lock (out.json sha256 b3b3e083...) | Kirk | `git show origin/audit-locks:analysis/markov_grading_2026-11-29/out.json \| sha256sum` starts b3b3e083 |
 | 0.3 | Odds bot collecting Dec 5 (dec5-cards-entry / cards.yml on main) | Kirk go, C1 merges | `data/fn_adesanya_magomedov_odds.json` exists on main |
 | 0.4 | Repository secret BOOK_REF_VENUE set | Sean | the official-close step is not red for "BOOK_REF_VENUE is not set" |
@@ -31,6 +31,13 @@ BOOK_REF_VENUE=<secret> python3 -I TOOLS/scripts/official_close_preflight.py --l
   --date 2026-12-05 --sharp <sharp-tracker checkout> --repo MAIN --ref origin/main
 ```
 Pass: `READY`. A `FIX` line means a name to settle before the card (add a grader alias); do not wait for the morning after.
+
+**Name spellings (found Nov 29):** the odds bot's feed spells two fighters differently from the card: Sergey Spivak
+(card: Serghei Spivac) and Elves Brenner (card: Elves Brener). The official-close join missed both, which would have
+failed Spivac vs Pinto and Rebecki vs Brener on Dec 6. Fixed with two aliases on c4/grading-launch 4895e847 (cards 8-10
+unchanged). The preflight on a stand-in bot file with the live spellings flags exactly those two bouts without the fix
+and is READY with it. The other feed spellings (Ian Garry, Sharaputdin Magomedov, Mehemmedeli Osmanli, Matthieu Letho
+Duclos, Jun Yong Park) already join. **The fix ships only if c4/grading-launch is merged at 4895e847 or later.**
 
 ## 1. The card (Sat Dec 5)
 Prelims about 15:00Z; main card about 18:00Z; main event about 21:00Z (the reference schedule and cards.yml agree on 15:00Z).
