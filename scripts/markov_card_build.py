@@ -19,6 +19,12 @@ import argparse, csv, json, re, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
+def set_raw_csv(card, cards_dir):
+    """raw_csv: true exactly when data/cards/<slug>.csv exists (the tape page shows its download link only then)."""
+    if (cards_dir / f"{card['slug']}.csv").exists(): card["raw_csv"] = True
+    else: card.pop("raw_csv", None)
+    return card
+
 sys.path.insert(0, str(REPO / "scripts"))
 import markov_md_to_json as m2j  # noqa: E402
 from card_overrides import same  # noqa: E402
@@ -151,7 +157,7 @@ def main():
     stem = md.name.replace("_V41b_Output.md", "")
     csv_p = Path(a.csv) if a.csv else md.with_name(stem + "_Raw_Stats.csv")
     fl_p = Path(a.flags) if a.flags else md.with_name(md.stem + ".flags.json")
-    card = build(md, a.slug, a.title, csv_p, fl_p)
+    card = set_raw_csv(build(md, a.slug, a.title, csv_p, fl_p), REPO / "data" / "cards")
     json.dump(card, open(REPO / "data" / "cards" / f"{a.slug}.json", "w"), indent=1, ensure_ascii=False)
     print(a.slug, len(card["fights"]), "fights; partial" if card["partial"] else "full")
     for c in write_manifest():
