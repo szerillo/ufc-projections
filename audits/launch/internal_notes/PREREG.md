@@ -44,3 +44,13 @@ Written and committed before any edit. Kirk's ask: fix the internal-notes exposu
 - Changing what the public site shows.
 
 The repo itself stays public until G11, so these files remain readable on github.com.
+
+## Addendum A (Nov 29, written before the edit): G7's served scan follows the real served set
+**Problem.** `main_guard.served_scan` is used by merge_main.sh, the round-18 served-set check and gonogo G7. It treats every tracked file outside `_`/`.` folders as served, and it skips .py. So it reported 0 offshore names while five served scripts named offshore books.
+
+**Change.** served_scan reads the tree's own `_config.yml` exclude list (same matcher as post_merge_check). It scans every published text file, code included; binary images and archives are still skipped.
+
+**Pass rules:**
+- **G-R1:** on main 6e2d8a25 (no `_config.yml`) the new scan reports the five scripts. The old one reported 0, so the gap is real and now caught.
+- **G-R2:** on main + this branch, and on the final launch tree with this branch, it reports 0 hits. Its served set equals the tracked source files present in the local Pages build output, as a set.
+- **G-R3:** the round-18 served_set_check, scan_public (own exit code), noindex and every repo test still pass on both trees.
