@@ -91,7 +91,7 @@ Main Card / Prelims AP and AQ) are Sean's step.
 - Run `python3 -I scripts/markov_card_build.py markov/<Stem>_V41b_Output.md --slug ufc-fight-night-adesanya-vs-magomedov --title "UFC Fight Night: Adesanya vs Magomedov"`
   on a branch.
 - Then run `python3 -I audits/dec5/markov_engine/card_check.py <site checkout> ufc-fight-night-adesanya-vs-magomedov <work>/official.txt <work>/<engine output> <odds-feed json>`.
-  It must report 0 failed (T6 now also fails on any em dash or scan_public hit in the card text): 14 bouts in the official order with official names, no grading_window_index, raw_csv
+  It must report 0 failed (T6 fails on any em dash or scan_public hit in the card text; T7 does the same for every new or changed markov/ and data/cards/ file, so the MD, CSV and flags are covered too): 14 bouts in the official order with official names, no grading_window_index, raw_csv
   only if the CSV exists, 5 rounds on bouts 1-2 only, ARCHIVE = engine output, and both joins.
 - Hand off to C1 with the sha256 of every file, like the Nov 21 RUN_LOG. Sheet values go to Sean.
 

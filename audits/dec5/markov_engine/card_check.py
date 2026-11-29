@@ -5,6 +5,7 @@
 T4: 14 bouts in the official order with the official names, no grading_window_index, raw_csv exactly when
     data/cards/<slug>.csv exists, 5 rounds on bouts 1-2 only, ARCHIVE numbers equal to the engine output.
 T6: no em dash in the card text, and the card file passes the site's scan_public patterns.
+T7: the same two checks on every markov/ and data/cards/ file that is new or changed vs origin/main (the trio and the card).
 T5: every bout joins the official list (card guard matcher) and the odds feed (official-close matcher, both fighters).
 Exit 0 = all pass. Fails while any FILL IN marker from trio_skeleton.py is left; --skeleton allows them (dry runs)."""
 import json, sys
@@ -39,6 +40,15 @@ txt = json.dumps(card, ensure_ascii=False)
 need('\u2014' not in txt, f"T6 no em dash in the card text (found {txt.count(chr(0x2014))}); scan_public does not check em dashes")
 hits = SP.scan([f'data/cards/{slug}.json'])   # SP.REPO is the site checkout, so its allow list applies as on a commit
 need(not hits, f'T6 card file passes scan_public ({len(hits)} hits: ' + ', '.join(sorted({h[2] for h in hits})) + ')')
+import subprocess  # noqa: E402
+_g = lambda *a: subprocess.run(['git', '-C', site, *a], capture_output=True, text=True).stdout.split('\n')
+new = sorted({l[3:].strip() for l in _g('status', '--porcelain', '--untracked-files=all') if l[3:].strip()}
+             | {l.strip() for l in _g('diff', '--name-only', 'origin/main...HEAD') if l.strip()})
+trio = [f for f in new if (f.startswith('markov/') or f.startswith('data/cards/')) and Path(site, f).exists()]
+dash = [f for f in trio if '\u2014' in Path(site, f).read_text(encoding='utf-8', errors='ignore')]
+need(not dash, f'T7 no em dash in the {len(trio)} new or changed markov/ and data/cards/ files' + (f' (found in: {", ".join(dash)})' if dash else ''))
+th = SP.scan(trio)
+need(not th, f'T7 those files pass scan_public ({len(th)} hits' + (': ' + ', '.join(sorted({h[0] + " " + h[2] for h in th})) if th else '') + ')')
 left = txt.count('FILL IN')
 if '--skeleton' in sys.argv: print(f'note: {left} FILL IN markers left (allowed with --skeleton, dry runs only)')
 else: need(left == 0, f'T4 no FILL IN markers left from trio_skeleton.py (found {left})')
