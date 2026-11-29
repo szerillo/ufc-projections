@@ -5,7 +5,7 @@ Written Nov 29 2026, 05:40 ET, by C1 for Kirk and Sean. Main is 6e2d8a25 (live).
 ## 1. Branch merge order and the app.js version after each step
 Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The only conflict is the cache-version line in index.html.
 
-**Rule:** every merge that changes form/app.js gets the next version number, even when there is no conflict, so phones never keep an old app.js. That supersedes "the last merge keeps v42"; with public-claims in the order, the final number is v44.
+**Rule:** every merge that changes form/app.js gets the next version number, even when there is no conflict, so phones never keep an old app.js. That supersedes "the last merge keeps v42". With public-claims in the order and C4's combined grading branch, the final number is **v43**, the same final version C4's README gives.
 
 | Step | Branch (head) | What it ships | Conflict | app.js / css after | Needs |
 |---|---|---|---|---|---|
@@ -14,10 +14,8 @@ Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The onl
 | 3 | mobile-fixes (96ab9963) | Phone header/nav, stat wrap, scroll shadows, favicon | none | **v39 / v27** | Go |
 | 4 | methodology-page (a8681c6f) | #/how page, About slimmed, card notes off public pages | index.html, set to v40 | **v40** / v27 | Sean's wording OK (G4) |
 | 5 | public-claims (044c0269) | Post hoc / forward / in-sample labels; edge claims reworded | none | **v41** / v27 | Sean's wording OK |
-| 6 | c4/grading-page-patch (62efe16e) | 10-card grading page on the official close; post-card official close step | none (bump) | **v42** / v27 | audit-locks fast-forward (combined lock) before it goes public; BOOK_REF_VENUE secret before Dec 6 |
-| 7 | c4/grading-after-window (279b2954) | Locked window stays fixed; cards after it get their own section | none (bump) | **v43** / v27 | Same as 6 |
-| 8 | c4/grading-short-labels (e2db50cc) | Phone-friendly tile labels (option) | index.html, set to v44 | **v44** / v27 | C4/Sean label choice |
-| 9 | dec5-golive (5fadde27) | Dec 5 card files, DRAFT list, spread dry run | none (cards.yml pre-resolved Nov 29) | v44 / v27 | UFC.com check, DRAFT renamed, Fri |
+| 6 | c4/grading-launch (075268dc) = C4's merge unit: grading-page-patch + grading-after-window + grading-short-labels | 10-card grading page on the official close (window fixed, later cards in their own section), short-label option, post-card official close step | index.html, set to v43 | **v43** / v27 | audit-locks fast-forward (combined lock) before it goes public; BOOK_REF_VENUE secret before Dec 6. **Do not merge the three C4 branches separately** |
+| 7 | dec5-golive (5fadde27) | Dec 5 card files, DRAFT list, spread dry run | none (cards.yml pre-resolved Nov 29) | v43 / v27 | UFC.com check, DRAFT renamed, Fri |
 
 **Each step:**
 - merge origin/main into the branch first (the C4 branches are based on 7cf625ba);
@@ -26,10 +24,11 @@ Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The onl
 - push on Kirk's go;
 - `post_merge_check.py`.
 
-**Combined-tree checks after step 9 (rehearsal):**
+**Combined-tree checks after step 7 (rehearsal, Nov 29 ~11:00Z, from main 6e2d8a25):**
 - G3 grading page vs the staged lock passes (0 mismatches; reference book not named);
+- C4's after-window check passes A (locked 15 unchanged). B fails only because no card 11 exists yet; it needs C4's synthetic card 11 (after_window/README.md);
 - noindex 59/59;
-- 0 of 4,125 served files name an offshore book;
+- 0 of 4,129 served files name an offshore book;
 - every scripts/test_*.py passes;
 - the phone check passes on 37 pages.
 
@@ -42,7 +41,7 @@ Rehearsed Nov 29 in a scratch tree in this exact order (nothing pushed). The onl
 | 3 | Merge mobile-fixes | Sean go | Ready | 36 pages clean at 390 px; desktop unchanged | Mon Nov 30 |
 | 4 | Full build with the sheet ID + "Bruno Silva (MW)" label (G2) | Sean (ID, label); C1 runs the checks | Prep done | full_build_runbook.md; full_build_check.py tests 5/5; dry run passes G2 | Tue Dec 1, before Dec 5 goes upcoming |
 | 5 | audit-locks fast-forward to the combined lock (C4 grading + book accuracy) | Kirk | Staged | c4/audit-locks-lock-2026-11-29 fa86146a; out.json b3b3e083 | Before G3, Wed Dec 2 |
-| 6 | Grading page merges (steps 6 to 8) | C4 builds; C1 merges on go | Ready on branches | G3 PASS on the combined tree | Wed Dec 2 |
+| 6 | Grading page merge (step 6, c4/grading-launch) | C4 builds; C1 merges on go | Ready on branch | G3 PASS on the combined tree | Wed Dec 2 |
 | 7 | Repository secret BOOK_REF_VENUE (for the post-card official close) | Sean | Not set | G6_official_close_secret doc: without it the first post-merge card fails loud | Before Dec 6 (day after the card) |
 | 8 | Methodology wording approval: #/how and the Markov page (G4) | Sean | Draft | methodology_review_2026-11-29.md (5 wording calls) | Wed Dec 2 |
 | 9 | Public-claims wording approval | Sean | Draft | public_claims_2026-11-29.md | Wed Dec 2 |
