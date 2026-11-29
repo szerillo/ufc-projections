@@ -18,7 +18,7 @@ git clone -q https://github.com/szerillo/ufc-projections.git MAIN
 
 | # | Must be true | Owner | Check |
 |---|---|---|---|
-| 0.1 | c4/grading-launch merged at its tip, 4895e847 or later (step 4 of the merge order, app.js v43) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
+| 0.1 | c4/grading-launch merged at its tip, b9dc28f9 or later (step 4 of the merge order, app.js v43) | C1 on Sean's go | live index.html loads `form/app.js?v=43` |
 | 0.2 | audit-locks fast-forwarded to **268ac808** (c4/audit-locks-after-window-2026-11-29: the window lock fa86146a plus the after-window grader) | Kirk | `git show origin/audit-locks:analysis/markov_grading_2026-11-29/out.json \| sha256sum` starts b3b3e083, and `analysis/markov_after_window_2026-11-29/` exists |
 | 0.3 | Odds bot collecting Dec 5 (dec5-cards-entry / cards.yml on main) | Kirk go, C1 merges | `data/fn_adesanya_magomedov_odds.json` exists on main |
 | 0.4 | Repository secret BOOK_REF_VENUE set | Sean | the official-close step is not red for "BOOK_REF_VENUE is not set" |
@@ -37,7 +37,7 @@ Pass: `READY`. A `FIX` line means a name to settle before the card (add a grader
 failed Spivac vs Pinto and Rebecki vs Brener on Dec 6. Fixed with two aliases on c4/grading-launch 4895e847 (cards 8-10
 unchanged). The preflight on a stand-in bot file with the live spellings flags exactly those two bouts without the fix
 and is READY with it. The other feed spellings (Ian Garry, Sharaputdin Magomedov, Mehemmedeli Osmanli, Matthieu Letho
-Duclos, Jun Yong Park) already join. **The fix ships only if c4/grading-launch is merged at 4895e847 or later.**
+Duclos, Jun Yong Park) already join. **The fix ships only if c4/grading-launch is merged at 4895e847 or later (now b9dc28f9).**
 
 ## 1. The card (Sat Dec 5)
 Prelims about 15:00Z; main card about 18:00Z; main event about 21:00Z (the reference schedule and cards.yml agree on 15:00Z).
@@ -115,7 +115,7 @@ with the main commit they ran on. Do not merge it.
   - flags W-L and result (n flags, 1 card);
   - D-code vetoes W-L and shadow result (n dogs, 1 card).
 - No green or red anywhere in the section, and no wording that the model is better or worse than the close.
-- Note: "n fights over 1 card: too few to judge alone. No colour and no better-or-worse reading against the close until
+- Note: "n fights over 1 card: too few to judge alone. No colour, and no reading of the model against the close, until
   100 fights with an official close (set in advance: about the size of the 10-card window, which could not separate
   the model from the close either)."
 - A table of card 11's bouts under it. The window tiles and table above are unchanged.
