@@ -6,7 +6,7 @@ None of these is needed to take the site public before the Dec 5 card. Rows mark
 |---|---|---|---|---|
 | 1 | Small-sample sentence under the Model and Labs headers ("Groups under 100 fights are too small to judge alone") | Sean | Every group already shows its n; this is an extra caution, not a correction | no |
 | 2 | Footer "prototype" wording; SHEET INPUT TABLE / ARCHIVE block on public Duration card pages | Sean | The current text is accurate. The ARCHIVE block is already public on main, so launch exposes nothing new | no |
-| 3 | C4 runbook branch c4/card11-grading-runbook 4494ba17 on main | Kirk | Optional (C4's call). It merges clean after step 6 and changes nothing served | no |
+| 3 | C4 runbook branch c4/card11-grading-runbook 94bd48df on main (was 4494ba17) | Kirk | Optional (C4's call). It merges clean after step 6 and changes nothing served | no |
 | 4 | Repo private flip (G11) | Sean | Visibility of the repo, not of the site; it doesn't affect going public | no |
 | 5 | Favicon 404 on standalone iframe pages | C1 | Not visible inside WordPress, where those pages are shown | no |
 | 6 | Split judges.json per judge | C1 | 217 KB gzipped is fine for launch | no |
