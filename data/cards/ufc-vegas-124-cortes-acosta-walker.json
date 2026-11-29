@@ -7,10 +7,10 @@
  "grading_window_index": 8,
  "notes": [
   "11 real positional matchups + 3 synthetic (Raposo-Degli, Lorenco-Petersen, Calderon side).",
-  "Form corrections vs rumor: Waldo LOST to Blaydes by decision Sep 12 (L2, zero UFC finishes); Walker KO'd Parkin R1 at HW Oct 3; Turman's rumored Dulatov KO loss does not exist \u2014 his reality is an L3 and ~35-month layoff.",
+  "Form corrections vs rumor: Waldo LOST to Blaydes by decision Sep 12 (L2, zero UFC finishes); Walker KO'd Parkin R1 at HW Oct 3; Turman's rumored Dulatov KO loss does not exist — his reality is an L3 and ~35-month layoff.",
   "Off KO loss: Schmid, G.Fernandes, Petroski.",
   "Only GTD/ITD props posted at scrape time; O/U round totals pending.",
-  "Bashi TD projection is a flagged data artifact (stale positional string) \u2014 trust P(>=1) 85%, not the count."
+  "Bashi TD projection is a flagged data artifact (stale positional string) — trust P(>=1) 85%, not the count."
  ],
  "archive_tsv": "Waldo Cortes Acosta vs Johnny Walker\t79.8\t83.1\t39.4\t15.2\t20.9\t17.4\t11.1\t6.1\t5.0\nTatiana Suarez vs Virna Jandiroba\t58.6\t59.6\t82.0\t13.4\t7.9\t6.3\t3.8\t0.0\t0.0\nDavey Grant vs Elijah Smith\t49.8\t49.6\t53.7\t10.8\t22.6\t15.5\t8.2\t0.0\t0.0\nBilly Elekana vs Lucas Fernando\t45.4\t34.7\t32.2\t8.4\t37.3\t21.0\t9.5\t0.0\t0.0\nPriscila Cachoeira vs Nina Milosevic\t35.6\t15.5\t57.0\t11.1\t20.6\t14.5\t7.9\t0.0\t0.0\nMitch Raposo vs Marcos Degli\t42.4\t24.7\t65.9\t12.0\t15.6\t11.8\t6.7\t0.0\t0.0\nKeiichiro Nakamura vs Ollie Schmid\t61.7\t88.9\t39.0\t9.2\t32.0\t19.4\t9.6\t0.0\t0.0\nGabriel Lorenco vs Thomas Petersen\t57.3\t74.2\t25.1\t7.5\t43.4\t22.1\t9.4\t0.0\t0.0\nKarine Silva vs Gabriella Fernandes\t50.0\t50.1\t67.5\t12.1\t14.8\t11.2\t6.4\t0.0\t0.0\nJose Delano vs Murtazali Magomedov\t45.1\t33.5\t48.2\t10.2\t26.1\t17.1\t8.6\t0.0\t0.0\nAustin Bashi vs Carlos Calderon\t53.3\t61.1\t56.4\t11.0\t20.9\t14.6\t8.0\t0.0\t0.0\nMantas Kondratavicius vs Andre Petroski\t60.0\t70.1\t34.6\t8.7\t35.6\t20.4\t9.4\t0.0\t0.0\nSeokhyeon Ko vs Wellington Turman\t60.8\t72.8\t71.3\t12.5\t13.0\t10.0\t5.6\t0.0\t0.0\nJonny Parsons vs Jose Souza\t56.7\t72.3\t39.3\t9.3\t31.6\t19.7\t9.4\t0.0\t0.0",
  "fights": [
@@ -112,7 +112,13 @@
     "fav_minus95": 41.4,
     "convention": "per-card"
    },
-   "result": null
+   "result": null,
+   "close_official": {
+    "p_a": 0.6647,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 12.7
+   }
   },
   {
    "order": 2,
@@ -210,7 +216,13 @@
     "fav_minus95": 6.7,
     "convention": "per-card"
    },
-   "result": null
+   "result": null,
+   "close_official": {
+    "p_a": 0.6425,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 8.2
+   }
   },
   {
    "order": 3,
@@ -308,7 +320,13 @@
     "fav_minus95": 35.6,
     "convention": "per-card"
    },
-   "result": null
+   "result": null,
+   "close_official": {
+    "p_a": 0.2542,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 3.6
+   }
   },
   {
    "order": 4,
@@ -348,7 +366,13 @@
     "exp_minutes": 8.4
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.2538,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 13.7
+   }
   },
   {
    "order": 5,
@@ -388,7 +412,13 @@
     "exp_minutes": 11.1
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.1979,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 14.2
+   }
   },
   {
    "order": 6,
@@ -432,7 +462,13 @@
     "exp_minutes": 12.0
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.3194,
+    "n_books": 3,
+    "ref_book": false,
+    "mins_before": 51.2
+   }
   },
   {
    "order": 7,
@@ -474,7 +510,13 @@
     "exp_minutes": 9.2
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.7533,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 11.2
+   }
   },
   {
    "order": 8,
@@ -520,7 +562,7 @@
      "badges": [
       "D-CODE",
       "SYN",
-      "\u00a71d"
+      "§1d"
      ]
     },
     {
@@ -576,7 +618,13 @@
     "fav_minus95": 35.6,
     "convention": "per-card"
    },
-   "result": null
+   "result": null,
+   "close_official": {
+    "p_a": 0.4004,
+    "n_books": 3,
+    "ref_book": false,
+    "mins_before": 200.0
+   }
   },
   {
    "order": 9,
@@ -616,7 +664,13 @@
     "exp_minutes": 12.1
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.6682,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 16.8
+   }
   },
   {
    "order": 10,
@@ -658,7 +712,13 @@
     "exp_minutes": 10.2
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.5239,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 16.9
+   }
   },
   {
    "order": 11,
@@ -700,7 +760,13 @@
     "exp_minutes": 11.0
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.8316,
+    "n_books": 3,
+    "ref_book": true,
+    "mins_before": 16.7
+   }
   },
   {
    "order": 12,
@@ -740,7 +806,13 @@
     "exp_minutes": 8.7
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.722,
+    "n_books": 4,
+    "ref_book": true,
+    "mins_before": 10.0
+   }
   },
   {
    "order": 13,
@@ -882,7 +954,13 @@
     "exp_minutes": 9.3
    },
    "result": null,
-   "partial": true
+   "partial": true,
+   "close_official": {
+    "p_a": 0.3352,
+    "n_books": 2,
+    "ref_book": false,
+    "mins_before": 80.0
+   }
   }
  ],
  "duration_flags": [
@@ -910,7 +988,7 @@
    "market_price": "-315",
    "model_value": 82.0,
    "market_value": 70.8,
-   "mechanism": "Grappler-vs-grappler, 6% KD each \u2014 control cancels into scorecards. Heavy price; 'Suarez by decision' (89% of her win condition) is the correlated expression.",
+   "mechanism": "Grappler-vs-grappler, 6% KD each — control cancels into scorecards. Heavy price; 'Suarez by decision' (89% of her win condition) is the correlated expression.",
    "confidence": "lean"
   },
   {
@@ -919,7 +997,7 @@
    "market_price": "+150",
    "model_value": 25.1,
    "market_value": 37.3,
-   "mechanism": "Priced in HW-GTD-rule territory but the model says 25.1% \u2014 two live finishers, 43% of sims end in R1. Not a grinder; no play.",
+   "mechanism": "Priced in HW-GTD-rule territory but the model says 25.1% — two live finishers, 43% of sims end in R1. Not a grinder; no play.",
    "confidence": "vetoed"
   }
  ],
@@ -956,7 +1034,7 @@
   },
   {
    "fight_order": 2,
-   "text": "Jandiroba 3.02 / Suarez 2.84 projected TDs \u2014 mutual-grappling decision fight."
+   "text": "Jandiroba 3.02 / Suarez 2.84 projected TDs — mutual-grappling decision fight."
   },
   {
    "fight_order": 11,
@@ -969,7 +1047,7 @@
    "side": "Gabriel Lorenco",
    "market_odds": 140,
    "code": "D",
-   "reason": "D-code: dog + <=3 UFC fights + minor feeder (CFP). Both model columns far above market (57/74 vs 39.5) \u2014 veto holds regardless; shadow-tracked."
+   "reason": "D-code: dog + <=3 UFC fights + minor feeder (CFP). Both model columns far above market (57/74 vs 39.5) — veto holds regardless; shadow-tracked."
   },
   {
    "fight_order": 7,
