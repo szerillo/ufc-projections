@@ -1,0 +1,24 @@
+== checkout
+   exit=0
+== self-tests
+19/19 passed
+   exit=0
+== flip
+post-card rebuild (2026-11-22): 3 change(s)
+  event 2026-11-21-ufc-fight-night-prochazka-vs-stirling.json: 0/12 results written, status -> awaiting_results
+  index.json: 2026-11-21-ufc-fight-night-prochazka-vs-stirling moved from upcoming to events
+  manifest: ufc-fight-night-prochazka-vs-stirling -> graded
+   exit=0
+== guard
+   exit=0
+== commit-status
+   exit=0
+== fetch-history
+   commits 307
+   exit=0
+== sharp-checkout
+   exit=0
+== official-close
+FAIL: BOOK_REF_VENUE is not set (repository secret) and these fought cards need an official close: ufc-fight-night-prochazka-vs-stirling. No official close was written.
+   exit=2
+official close failed (2)
