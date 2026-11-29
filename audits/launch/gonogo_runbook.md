@@ -16,7 +16,7 @@ Exit 0 only when G1, G2, G3, G5, G6, G7 and G8 all PASS.
 | G2 | Runs check_gate_g2.py against live |
 | G3 | Runs C4's grading_page_check.js against live, using the locked out.json from origin/audit-locks. NOT RUN until both exist on this checkout and on audit-locks |
 | G5 | Runs mobile_check.py (36 pages at 390 px) against live: no sideways scroll, nothing sticking out, no console errors |
-| G6 | Last completed run of: price freshness, odds bot, card-night loop, post-card rebuild, card sync, Pages deploy. Each must be success or skipped |
+| G6 | Last completed run of: price freshness, odds bot, card-night loop, post-card rebuild, card sync, Pages deploy. Each must be success or skipped. **If a card has a bout with no official-close quote, the scheduled post-card run goes red (by design; C4).** Check the named bouts, then rerun the workflow by hand with a reason (`allow_missing`). This keeps G6 from reading red on go/no-go day for a known gap |
 | G7 | main_guard.served_scan on origin/main: 0 served files naming an offshore book |
 | G8 | Live app.js carries "US books plus one sharp reference book". Sean's answer to Needs Sean 7/8 still decides |
 
