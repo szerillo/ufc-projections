@@ -26,8 +26,7 @@
    "edge_pts": 16.1,
    "mechanism": "Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).",
    "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. The debut-rule veto question for Amosov is open.",
-   "confidence": "lean",
-   "pending": "The debut-rule (D) veto question for Amosov is open (2 UFC bouts, last pre-UFC bout CFFC 140). If the veto is applied, this flag becomes vetoed."
+   "confidence": "vetoed"
   },
   {
    "fight_order": 14,
@@ -88,6 +87,13 @@
   }
  ],
  "vetoes": [
+  {
+   "fight_order": 2,
+   "side": "Yaroslav Amosov",
+   "market_odds": 142,
+   "code": "D",
+   "reason": "D-code: underdog with 2 UFC bouts; last pre-UFC bout CFFC 140 (Mar 2025, minor; Bellator champion before that). Automatic no-bet."
+  },
   {
    "fight_order": 3,
    "side": "Levan Chokheli",
@@ -182,7 +188,7 @@
   "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet (two 5R bouts: main event and co-main). Re-scrape props later in the week.",
   "Sheet rule (v4.7): no favorite reaches 80% de-vigged (highest Pinto 73.3%, Abdullaev 71.3%).",
   "SYN (not on Oddsbreaker): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW division averages (no UFC data).",
-  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) and is NOT coded D: Sean's debut-rule decision is open.",
+  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) but is coded D under the debut rule as written (last pre-UFC bout CFFC 140), same as Chokheli.",
   "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Shara Magomedov = Sharabutdin (Sherdog 309711). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
   "BFO history phantom kept out: Dulatov vs Turman (Jul 2026, -1667) is not on UFCStats or Sherdog (same phantom flagged on the Nov 7 card); Dulatov's last bout is Fugitt, Jul 2025.",
   "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6). All rest on samples at or near the 30% confidence floor."

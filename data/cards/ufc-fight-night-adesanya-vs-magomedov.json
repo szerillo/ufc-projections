@@ -6,7 +6,7 @@
  "engine_version": "V4.1b",
  "partial": true,
  "notes": [
-  "14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 5 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
+  "14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 6 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
   "Card 11 (first card after the 10-card Markov grading window). Engine V4.1b template, data dicts only; PYTHONHASHSEED=0, two runs byte-identical (output sha256 8b33a84a...).",
   "Card discrepancy: the UFCStats event page (Nov 30) lists Anvarbek Daniyalbekov vs Robert Bryczek (MW) and not Spivac vs Pinto. Simmed per UFC.com and BFO: Spivac vs Pinto in, Daniyalbekov vs Bryczek out.",
   "Fight 2 Machado Garry vs Amosov is a five-round co-main (three published sources); rerun Nov 30 at 5R, the other 13 bouts unchanged (each fight seeds on its own name).",
@@ -14,7 +14,7 @@
   "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet (two 5R bouts: main event and co-main). Re-scrape props later in the week.",
   "After the vig is removed, no favorite reaches 80% (highest Pinto 73.3%, Abdullaev 71.3%).",
   "SYN (not on Oddsbreaker): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW division averages (no UFC data).",
-  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) and is not D-coded.",
+  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) but is coded D under the debut rule as written (last pre-UFC bout CFFC 140), same as Chokheli.",
   "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Shara Magomedov = Sharabutdin (Sherdog 309711). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
   "BFO history phantom kept out: Dulatov vs Turman (Jul 2026, -1667) is not on UFCStats or Sherdog (same phantom flagged on the Nov 7 card); Dulatov's last bout is Fugitt, Jul 2025.",
   "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6). All rest on samples at or near the 30% confidence floor.",
@@ -130,6 +130,7 @@
      "model_win_raw": 59.5,
      "dec_share_of_wins": 66.0,
      "badges": [
+      "D-CODE",
       "THIN SAMPLE",
       "§1d"
      ],
@@ -150,7 +151,7 @@
       "td_def": 0.0,
       "sub_avg": 3.2
      },
-     "data_quality": "THIN SAMPLE (9.4 UFC-side min); §1d",
+     "data_quality": "THIN SAMPLE (9.4 UFC-side min); §1d; D-CODE",
      "finish_pct": null,
      "finish_ko": null,
      "finish_sub": null,
@@ -1382,8 +1383,7 @@
    "edge_pts": 16.1,
    "mechanism": "Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).",
    "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential.",
-   "confidence": "lean",
-   "pending": "The debut-rule (D) veto question for Amosov is open (2 UFC bouts, last pre-UFC bout CFFC 140). If the veto is applied, this flag becomes vetoed."
+   "confidence": "vetoed"
   },
   {
    "fight_order": 14,
@@ -1494,6 +1494,13 @@
   }
  ],
  "vetoes": [
+  {
+   "fight_order": 2,
+   "side": "Yaroslav Amosov",
+   "market_odds": 142,
+   "code": "D",
+   "reason": "D-code: underdog with 2 UFC bouts; last pre-UFC bout CFFC 140 (Mar 2025, minor; Bellator champion before that). Automatic no-bet."
+  },
   {
    "fight_order": 3,
    "side": "Levan Chokheli",

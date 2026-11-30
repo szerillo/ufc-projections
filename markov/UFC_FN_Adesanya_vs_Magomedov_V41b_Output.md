@@ -1,6 +1,6 @@
 # UFC FIGHT NIGHT: ADESANYA vs MAGOMEDOV, V4.1b MARKOV OUTPUT
 **Dec 5, 2026 | Riyadh (UFC Saudi Arabia) | V4.1b + §1d | 100K sims | market-blind | dual shrunk/RAW archived | seed PYTHONHASHSEED=0**
-14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 5 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
+14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 6 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
 
 **Card and data checks (verified on UFCStats and Sherdog):**
 - UFCStats event page lists Anvarbek Daniyalbekov vs Robert Bryczek (MW) and not Spivac vs Pinto. Simmed per UFC.com and BFO: Spivac vs Pinto in (UFCStats fighter pages pulled directly), Daniyalbekov vs Bryczek out.
@@ -19,7 +19,7 @@
 | Fight | Underdog | Dog Win % (shrunk) | Dog Win % (raw sim) | Dog DEC% of wins | Fav DEC% of wins | K code | Flags |
 |---|---|---|---|---|---|---|---|
 | 1 | Magomedov (+132) | 71.0% | 73.3% | 77% | Adesanya 4% |  | ML lean (Magomedov) |
-| 2 | Amosov (+142) | 55.2% | 59.5% | 66% | Garry 53% |  | ML lean (Amosov); D-rule question open |
+| 2 | Amosov (+142) [D-FLAG] | 55.2% | 59.5% | 66% | Garry 53% | D | vetoed (D-code) |
 | 3 | Chokheli (+142) [D-FLAG] | 49.8% | 49.5% | 41% | Dulatov 30% | D | vetoed (D-code) + artifact; THIN both |
 | 4 | Spivac (+255) [SYN] | 33.8% | 22.5% | 35% | Pinto 62% |  | SYN both; Pinto TD capped |
 | 5 | M. Santos (+230) [SYN] | 40.4% | 18.1% | 21% | Abdullaev 60% |  | artifact (shrunk only; Abdullaev side raw +10.6); SYN both |
@@ -33,9 +33,9 @@
 | 13 | Sosa (+143) [D-FLAG] | 40.7% | 19.1% | 46% | Hussein 58% | D | vetoed (D-code); Hussein side raw only (+19.9) |
 | 14 | Brener (+109) | 30.9% | 19.0% | 24% | Rebecki 48% |  | ML lean (Rebecki, fav side) |
 
-**D-code vetoes:** Chokheli +142 (1 UFC bout; last pre-UFC bout Phoenix FC 4 (May 2025, minor; Bellator 2021-24 before that)), Gnizditskiy +107 (0 UFC bouts (true debut); last pre-UFC bout Chingi-Tura Martial Arts Festival (Mar 2026, minor)), Osmanli +114 (1 UFC bout (DQ loss); last pre-UFC bout UAE Warriors 65 (Nov 2025, minor)), Rodrigues +116 (0 UFC bouts (1 DWCS); last non-DWCS bout BCC 1 Brazilian Cage Championship (Jun 2025, minor)), Sosa +143 (1 UFC bout (+1 DWCS); last pre-UFC bout WOW 20 Madrid (Jun 2025, minor)). Veto only; never a reason to bet the other side.
+**D-code vetoes:** Amosov +142 (2 UFC bouts; last pre-UFC bout CFFC 140 (Mar 2025, minor; Bellator champion before that)), Chokheli +142 (1 UFC bout; last pre-UFC bout Phoenix FC 4 (May 2025, minor; Bellator 2021-24 before that)), Gnizditskiy +107 (0 UFC bouts (true debut); last pre-UFC bout Chingi-Tura Martial Arts Festival (Mar 2026, minor)), Osmanli +114 (1 UFC bout (DQ loss); last pre-UFC bout UAE Warriors 65 (Nov 2025, minor)), Rodrigues +116 (0 UFC bouts (1 DWCS); last non-DWCS bout BCC 1 Brazilian Cage Championship (Jun 2025, minor)), Sosa +143 (1 UFC bout (+1 DWCS); last pre-UFC bout WOW 20 Madrid (Jun 2025, minor)). Veto only; never a reason to bet the other side.
 
-**Amosov (open question for Sean, not coded):** dog (+142), 2 UFC bouts, last pre-UFC bout CFFC 140 (Mar 2025, minor by the letter; Bellator champion before that). The D rule as written would fire. Left uncoded per Kirk. Chokheli has the same shape (ex-Bellator, last pre-UFC bout Phoenix FC 4) and IS coded D per the rule as written; if Sean exempts Amosov on Bellator grounds, Chokheli should get the same ruling.
+**Amosov (ruling: debut-rule veto applied):** dog (+142), 2 UFC bouts, last pre-UFC bout CFFC 140 (Mar 2025, minor by the letter; Bellator champion before that). Coded D under the rule as written, the same ruling as Chokheli (ex-Bellator, last pre-UFC bout Phoenix FC 4). Label change only; no number changes.
 
 ## 1. P(DECISION) + ROUND DISTRIBUTION
 
@@ -86,10 +86,10 @@
 - **Shara Magomedov +132 (model 71.0 / 73.3 vs market 40.9, +30.1) [lean].**
   - Mechanism: Adesanya is on an L4 with three stoppage losses in his last four (Pyfer R2 KO Mar 2026, Imavov R2 KO, Du Plessis R4 sub) at 37.4, while Magomedov lands 5.55 sig/min at 62% (Oddsbreaker distance differential +2.2/min), so the sim gives Magomedov the distance rounds in a fight it sends to decision 55.6% of the time.
   - Counter: Magomedov has never gone past three rounds (all 7 UFC bouts 3R), defends only 45% of strikes and absorbs 3.6/min; Adesanya has 13 UFC knockdowns (0.60/15) and five-round experience.
-- **Yaroslav Amosov +142 (model 55.2 / 59.5 vs market 39.1, +16.1) [lean].**
+- **Yaroslav Amosov +142 (model 55.2 / 59.5 vs market 39.1, +16.1) [VETOED, D-code].**
   - Mechanism: Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).
   - Counter: Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. The debut-rule veto question for Amosov is open.
-  - Pending: The debut-rule (D) veto question for Amosov is open (2 UFC bouts, last pre-UFC bout CFFC 140). If the veto is applied, this flag becomes vetoed.
+  - Vetoed: debut-rule (D) veto applied (2 UFC bouts, last pre-UFC bout CFFC 140). Veto only; never a reason to bet the other side.
 - **Mateusz Rebecki -134 (model 69.1 / 81.0 vs market 54.5, +14.6) [lean].**
   - Mechanism: Rebecki has absorbed 0 knockdowns in 108 UFC minutes and lands 0.69 KD/15, while Brener absorbs 5.67 sig/min and has been dropped twice; Rebecki adds 3.05 TD/15 at 50% with 70% control.
   - Counter: Rebecki was 1-3 in the four bouts before Prepolec and is 34.2; Brener has 71% TD defense and is off an R1 KO win. Favorite-side flag (model 69.1 vs market 54.5).
