@@ -36,6 +36,10 @@ def pre(slug, event, now, ovr_path=CO.OVR_PATH):
                else "five_rounds flag" if any(CO.bout_is(a, b, x, y) for x, y in (fives or [])) else None)
         if why and f.get("sched") != 5:
             bad.append(f"{a} vs {b}: {why} built as {f.get('sched')} rounds")
+        # Nov 30 (C1): once the five-round list is checked, any other bout built as 5 rounds is wrong (a stale feed number once
+        # made a prelim the "main event")
+        if not why and fives is not None and f.get("sched") == 5:
+            bad.append(f"{a} vs {b}: built as 5 rounds but is not the main event, a title bout or on the five_rounds list")
     # Kirk round 16 A: two independent sources for the five-round list; any disagreement makes the flag UNVERIFIED (fails)
     srcs = {k: v for k, v in (ovr.get("five_rounds_sources") or {}).items() if not k.startswith("_")}
     if fives is not None and len(srcs) < 2:
