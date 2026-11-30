@@ -6,20 +6,21 @@
  "engine_version": "V4.1b",
  "partial": true,
  "notes": [
-  "14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 5 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
+  "14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 5 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
   "Card 11 (first card after the 10-card Markov grading window). Engine V4.1b template, data dicts only; PYTHONHASHSEED=0, two runs byte-identical (output sha256 8b33a84a...).",
   "Card discrepancy: the UFCStats event page (Nov 30) lists Anvarbek Daniyalbekov vs Robert Bryczek (MW) and not Spivac vs Pinto. Simmed per UFC.com and BFO: Spivac vs Pinto in, Daniyalbekov vs Bryczek out.",
-  "Fight 7 Gabriel Santos vs Luke Riley is on the UFC.com main card; Sean's sheet carries it as the first prelim row (6-bout main-card cap).",
-  "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet. Re-scrape props later in the week.",
-  "Sheet rule (v4.7): no favorite reaches 80% de-vigged (highest Pinto 73.3%, Abdullaev 71.3%).",
+  "Fight 2 Machado Garry vs Amosov is a five-round co-main (three published sources); rerun Nov 30 at 5R, the other 13 bouts unchanged (each fight seeds on its own name).",
+  "Fight 7 Gabriel Santos vs Luke Riley is on the UFC.com main card; the projection sheet carries it as the first prelim row (6-bout main-card cap).",
+  "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet (two 5R bouts: main event and co-main). Re-scrape props later in the week.",
+  "After the vig is removed, no favorite reaches 80% (highest Pinto 73.3%, Abdullaev 71.3%).",
   "SYN (not on Oddsbreaker): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW division averages (no UFC data).",
-  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) and is NOT coded D: Sean's debut-rule decision is open.",
-  "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Shara Magomedov = Sharabutdin (Sherdog 309711). JunYong/Jun Yong Park, Matthieu (Letho) Duclos, Mehemmedali/Mahammadali Osmanli matched by hand.",
+  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) and is not D-coded.",
+  "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Shara Magomedov = Sharabutdin (Sherdog 309711). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
   "BFO history phantom kept out: Dulatov vs Turman (Jul 2026, -1667) is not on UFCStats or Sherdog (same phantom flagged on the Nov 7 card); Dulatov's last bout is Fugitt, Jul 2025.",
   "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6). All rest on samples at or near the 30% confidence floor.",
   "Per-fighter finish, SS median, TD ladder and P(KD) are in the source doc only; SS mean and TD projection come from the raw-stats CSV."
  ],
- "archive_tsv": "Shara Magomedov vs Israel Adesanya\t71.0\t73.3\t55.6\t18.1\t13.9\t12.6\t8.6\t5.1\t4.2\nYaroslav Amosov vs Ian Machado Garry\t53.7\t56.7\t64.4\t11.8\t16.6\t12.3\t6.7\t0.0\t0.0\nLevan Chokheli vs Islam Dulatov\t49.8\t49.5\t35.5\t8.8\t34.8\t20.3\t9.4\t0.0\t0.0\nSerghei Spivac vs Mario Pinto\t33.8\t22.5\t53.0\t10.7\t23.0\t15.8\t8.2\t0.0\t0.0\nMairon Santos vs Akbar Abdullaev\t40.4\t18.1\t43.9\t9.8\t28.6\t18.4\t9.1\t0.0\t0.0\nIon Cutelaba vs Magomed Tuchalov\t39.6\t31.2\t44.8\t9.8\t28.2\t18.0\t9.0\t0.0\t0.0\nGabriel Santos vs Luke Riley\t50.9\t53.1\t45.7\t9.9\t27.7\t17.7\t8.9\t0.0\t0.0\nBruno Silva vs Jafel Filho\t50.8\t51.3\t29.7\t8.1\t39.4\t21.5\t9.4\t0.0\t0.0\nIvan Gnizditskiy vs Uran Satybaldiev\t53.3\t61.0\t32.5\t8.5\t36.9\t21.0\t9.6\t0.0\t0.0\nJun Yong Park vs Marco Tulio\t51.4\t52.2\t49.3\t10.3\t25.4\t16.7\t8.7\t0.0\t0.0\nMahammadali Osmanli vs Pavel Andrusca\t42.5\t25.1\t56.0\t11.0\t21.5\t14.8\t7.8\t0.0\t0.0\nModestino Rodrigues vs Matthieu Letho Duclos\t57.1\t73.8\t19.8\t6.8\t48.8\t22.6\t8.9\t0.0\t0.0\nHecher Sosa vs Abdul Hussein\t40.7\t19.1\t53.3\t10.7\t23.0\t15.5\t8.2\t0.0\t0.0\nElves Brener vs Mateusz Rebecki\t30.9\t19.0\t40.7\t9.4\t30.6\t19.3\t9.3\t0.0\t0.0",
+ "archive_tsv": "Shara Magomedov vs Israel Adesanya\t71.0\t73.3\t55.6\t18.1\t13.9\t12.6\t8.6\t5.1\t4.2\nYaroslav Amosov vs Ian Machado Garry\t55.2\t59.5\t60.3\t18.9\t12.1\t11.0\t8.0\t4.7\t4.0\nLevan Chokheli vs Islam Dulatov\t49.8\t49.5\t35.5\t8.8\t34.8\t20.3\t9.4\t0.0\t0.0\nSerghei Spivac vs Mario Pinto\t33.8\t22.5\t53.0\t10.7\t23.0\t15.8\t8.2\t0.0\t0.0\nMairon Santos vs Akbar Abdullaev\t40.4\t18.1\t43.9\t9.8\t28.6\t18.4\t9.1\t0.0\t0.0\nIon Cutelaba vs Magomed Tuchalov\t39.6\t31.2\t44.8\t9.8\t28.2\t18.0\t9.0\t0.0\t0.0\nGabriel Santos vs Luke Riley\t50.9\t53.1\t45.7\t9.9\t27.7\t17.7\t8.9\t0.0\t0.0\nBruno Silva vs Jafel Filho\t50.8\t51.3\t29.7\t8.1\t39.4\t21.5\t9.4\t0.0\t0.0\nIvan Gnizditskiy vs Uran Satybaldiev\t53.3\t61.0\t32.5\t8.5\t36.9\t21.0\t9.6\t0.0\t0.0\nJunYong Park vs Marco Tulio\t51.4\t52.2\t49.3\t10.3\t25.4\t16.7\t8.7\t0.0\t0.0\nMahammadali Osmanli vs Pavel Andrusca\t42.5\t25.1\t56.0\t11.0\t21.5\t14.8\t7.8\t0.0\t0.0\nModestino Rodrigues vs Matthieu Duclos\t57.1\t73.8\t19.8\t6.8\t48.8\t22.6\t8.9\t0.0\t0.0\nHecher Sosa vs Abdul Hussein\t40.7\t19.1\t53.3\t10.7\t23.0\t15.5\t8.2\t0.0\t0.0\nElves Brener vs Mateusz Rebecki\t30.9\t19.0\t40.7\t9.4\t30.6\t19.3\t9.3\t0.0\t0.0",
  "fights": [
   {
    "order": 1,
@@ -118,22 +119,22 @@
    "order": 2,
    "bout": "Yaroslav Amosov vs Ian Machado Garry",
    "weight_class": "Welterweight",
-   "rounds": 3,
+   "rounds": 5,
    "is_main_event": false,
    "fighters": [
     {
      "name": "Yaroslav Amosov",
      "side": "dog",
      "market_odds": 142,
-     "model_win_shrunk": 53.7,
-     "model_win_raw": 56.7,
-     "dec_share_of_wins": 69.0,
+     "model_win_shrunk": 55.2,
+     "model_win_raw": 59.5,
+     "dec_share_of_wins": 66.0,
      "badges": [
       "THIN SAMPLE",
       "§1d"
      ],
-     "ss_mean": 30.9,
-     "td_proj": 6.34,
+     "ss_mean": 49.5,
+     "td_proj": 10.15,
      "tape": {
       "age": 33.2,
       "height": "6' 0\"",
@@ -149,7 +150,7 @@
       "td_def": 0.0,
       "sub_avg": 3.2
      },
-     "data_quality": "THIN SAMPLE (9.4 UFC-side min); §1d; D-rule decision open (Sean), not coded",
+     "data_quality": "THIN SAMPLE (9.4 UFC-side min); §1d",
      "finish_pct": null,
      "finish_ko": null,
      "finish_sub": null,
@@ -163,12 +164,12 @@
      "name": "Ian Machado Garry",
      "side": "fav",
      "market_odds": -180,
-     "model_win_shrunk": 46.3,
-     "model_win_raw": 43.3,
-     "dec_share_of_wins": 59.0,
+     "model_win_shrunk": 44.8,
+     "model_win_raw": 40.5,
+     "dec_share_of_wins": 53.0,
      "badges": [],
-     "ss_mean": 33.5,
-     "td_proj": 1.57,
+     "ss_mean": 53.6,
+     "td_proj": 2.52,
      "tape": {
       "age": 29.0,
       "height": "6' 3\"",
@@ -196,15 +197,17 @@
     }
    ],
    "duration": {
-    "p_dec": 64.4,
+    "p_dec": 60.3,
     "market_gtd_devig": null,
     "gap": null,
     "round_dist": [
-     16.6,
-     12.3,
-     6.7
+     12.1,
+     11.0,
+     8.0,
+     4.7,
+     4.0
     ],
-    "exp_minutes": 11.8
+    "exp_minutes": 18.9
    },
    "result": null
   },
@@ -879,21 +882,19 @@
   },
   {
    "order": 10,
-   "bout": "Jun Yong Park vs Marco Tulio",
+   "bout": "JunYong Park vs Marco Tulio",
    "weight_class": "Middleweight",
    "rounds": 3,
    "is_main_event": false,
    "fighters": [
     {
-     "name": "Jun Yong Park",
+     "name": "JunYong Park",
      "side": "dog",
      "market_odds": 141,
      "model_win_shrunk": 51.4,
      "model_win_raw": 52.2,
      "dec_share_of_wins": 42.0,
-     "badges": [
-      "THIN SAMPLE"
-     ],
+     "badges": [],
      "ss_mean": 39.2,
      "td_proj": 2.9,
      "tape": {
@@ -1070,7 +1071,7 @@
   },
   {
    "order": 12,
-   "bout": "Modestino Rodrigues vs Matthieu Letho Duclos",
+   "bout": "Modestino Rodrigues vs Matthieu Duclos",
    "weight_class": "Middleweight",
    "rounds": 3,
    "is_main_event": false,
@@ -1116,7 +1117,7 @@
      "p_kd": null
     },
     {
-     "name": "Matthieu Letho Duclos",
+     "name": "Matthieu Duclos",
      "side": "fav",
      "market_odds": -143,
      "model_win_shrunk": 42.9,
@@ -1375,14 +1376,14 @@
    "fight_order": 2,
    "side": "Yaroslav Amosov",
    "market_odds": 142,
-   "model_shrunk": 53.7,
-   "model_raw": 56.7,
+   "model_shrunk": 55.2,
+   "model_raw": 59.5,
    "market_implied": 39.1,
-   "edge_pts": 14.6,
-   "mechanism": "Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 6.3 takedowns against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).",
-   "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. Sean's open D-rule decision on Amosov applies.",
+   "edge_pts": 16.1,
+   "mechanism": "Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).",
+   "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential.",
    "confidence": "lean",
-   "pending": "Sean open decision: debut-rule (D) veto for Amosov (2 UFC bouts, last pre-UFC bout CFFC 140). If Sean applies it, this flag becomes vetoed."
+   "pending": "The debut-rule (D) veto question for Amosov is open (2 UFC bouts, last pre-UFC bout CFFC 140). If the veto is applied, this flag becomes vetoed."
   },
   {
    "fight_order": 14,
@@ -1398,7 +1399,7 @@
   },
   {
    "fight_order": 10,
-   "side": "Jun Yong Park",
+   "side": "JunYong Park",
    "market_odds": 141,
    "model_shrunk": 51.4,
    "model_raw": 52.2,
@@ -1445,7 +1446,7 @@
  "prop_notes": [
   {
    "fight_order": 2,
-   "text": "Amosov 6.34 projected TDs (85/57/30, capped; 11.1 TD/15 over 9.4 UFC minutes). Read as high, not exact."
+   "text": "Amosov 10.15 projected TDs over 5 rounds (85/57/30, capped; 11.1 TD/15 over 9.4 UFC minutes); Garry 2.52 (85/57/30, capped). Read as high, not exact."
   },
   {
    "fight_order": 3,

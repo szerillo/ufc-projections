@@ -1,12 +1,12 @@
 # UFC FIGHT NIGHT: ADESANYA vs MAGOMEDOV, V4.1b MARKOV OUTPUT
 **Dec 5, 2026 | Riyadh (UFC Saudi Arabia) | V4.1b + §1d | 100K sims | market-blind | dual shrunk/RAW archived | seed PYTHONHASHSEED=0**
-14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 5 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
+14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 5 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
 
 **Card and data checks (verified on UFCStats and Sherdog):**
 - UFCStats event page lists Anvarbek Daniyalbekov vs Robert Bryczek (MW) and not Spivac vs Pinto. Simmed per UFC.com and BFO: Spivac vs Pinto in (UFCStats fighter pages pulled directly), Daniyalbekov vs Bryczek out.
 - Fight 7 Gabriel Santos vs Luke Riley is on the UFC.com main card; Sean's sheet carries it as the first prelim row (6-bout main-card cap). Kept; numbering here follows UFC.com.
 - Bruno Silva (fight 8) is the flyweight: UFCStats 294aa73dbf37d281 (5'4", DOB Mar 1990), Sherdog 118601. BFO's Bruno Silva page merges him with the MW Bruno Silva (a Barriault row); that row was dropped from the L5 history.
-- Shara Magomedov = Sharabutdin Magomedov (Sherdog 309711). Jun Yong Park = UFCStats "JunYong Park", BFO "Junyong Park" (one-row stub). Matthieu Letho Duclos = UFCStats/BFO "Matthieu Duclos". Mahammadali Osmanli = Sherdog "Mehemmedali Osmanli" (390629). Mairon Santos (Alves) and Mateusz Rebecki matched without issue.
+- Shara Magomedov = Sharabutdin Magomedov (Sherdog 309711). Official-list spellings used: JunYong Park (BFO "Junyong Park" one-row stub; Sherdog Jun Yong Park) and Matthieu Duclos (Sherdog Matthieu Letho Duclos). The sim file keeps its original fight keys for these two bouts (keys set the seeds), so engine stdout shows the Sherdog spellings. Mahammadali Osmanli = Sherdog "Mehemmedali Osmanli" (390629). Mairon Santos (Alves) and Mateusz Rebecki matched without issue.
 - Off a KO loss (off_ko_loss TRUE): Adesanya (Pyfer R2, Mar 2026; L4 overall) and Cutelaba (Stirling R2, Jun 2026). FALSE for Bruno Silva (last bout a sub loss to Chairez), Tulio (decision loss to Kopylov), Osmanli (DQ loss).
 - Dulatov vs Turman (Jul 2026, -1667) on BFO is a phantom (not on UFCStats or Sherdog; same phantom flagged on the Nov 7 card). Dulatov's last bout is Fugitt, Jul 2025 (about 16-month layoff; no layoff penalty applied, per convention).
 - Gabriel Santos last fought Feb 2025 (about 22-month layoff); no layoff penalty applied.
@@ -19,7 +19,7 @@
 | Fight | Underdog | Dog Win % (shrunk) | Dog Win % (raw sim) | Dog DEC% of wins | Fav DEC% of wins | K code | Flags |
 |---|---|---|---|---|---|---|---|
 | 1 | Magomedov (+132) | 71.0% | 73.3% | 77% | Adesanya 4% |  | ML lean (Magomedov) |
-| 2 | Amosov (+142) | 53.7% | 56.7% | 69% | Garry 59% |  | ML lean (Amosov); D-rule question open |
+| 2 | Amosov (+142) | 55.2% | 59.5% | 66% | Garry 53% |  | ML lean (Amosov); D-rule question open |
 | 3 | Chokheli (+142) [D-FLAG] | 49.8% | 49.5% | 41% | Dulatov 30% | D | vetoed (D-code) + artifact; THIN both |
 | 4 | Spivac (+255) [SYN] | 33.8% | 22.5% | 35% | Pinto 62% |  | SYN both; Pinto TD capped |
 | 5 | M. Santos (+230) [SYN] | 40.4% | 18.1% | 21% | Abdullaev 60% |  | artifact (shrunk only; Abdullaev side raw +10.6); SYN both |
@@ -42,7 +42,7 @@
 | Fight | P(dec) | Mkt GTD (devig) | Gap | R1 | R2 | R3 | R4 | R5 | ExpMin |
 |---|---|---|---|---|---|---|---|---|---|
 | Magomedov-Adesanya (MW 5R) | 55.6 | - | - | 13.9 | 12.6 | 8.6 | 5.1 | 4.2 | 18.1 |
-| Amosov-Garry | 64.4 | - | - | 16.6 | 12.3 | 6.7 |  |  | 11.8 |
+| Amosov-Garry (WW 5R) | 60.3 | - | - | 12.1 | 11.0 | 8.0 | 4.7 | 4.0 | 18.9 |
 | Chokheli-Dulatov | 35.5 | - | - | 34.8 | 20.3 | 9.4 |  |  | 8.8 |
 | Spivac-Pinto | 53.0 | - | - | 23.0 | 15.8 | 8.2 |  |  | 10.7 |
 | M. Santos-Abdullaev | 43.9 | - | - | 28.6 | 18.4 | 9.1 |  |  | 9.8 |
@@ -56,44 +56,44 @@
 | Sosa-Hussein | 53.3 | - | - | 23.0 | 15.5 | 8.2 |  |  | 10.7 |
 | Brener-Rebecki | 40.7 | - | - | 30.6 | 19.3 | 9.3 |  |  | 9.4 |
 
-**5R rule check:** not possible yet. No GTD or O4.5 market posted for Magomedov-Adesanya at US-regulated books (Mon Nov 30). Model P(dec) 55.6%, O4.5 equivalent = P(dec) + R5 finish = 59.8%. Re-check when props post: the standing 5R GTD bet fires only if listed GTD is 40%+.
+**5R rule check (two 5R bouts):** not possible yet. No GTD or O4.5 market posted for Magomedov-Adesanya or Amosov-Garry at US-regulated books (Mon Nov 30). Model P(dec) 55.6% and 60.3%; O4.5 equivalent (P(dec) + R5 finish) 59.8% and 64.3%. Re-check when props post: the standing 5R GTD bet fires only if listed GTD is 40%+.
 
-**Duration flags (8+ points, with mechanism):** none possible (no market). Model extremes for reference: Rodrigues-Duclos P(dec) 19.8% (artifact-heavy, 15-second DWCS sample), Bruno Silva-Filho 29.7% (both KO grids near 3.0), Amosov-Garry 64.4% (highest).
+**Duration flags (8+ points, with mechanism):** none possible (no market). Model extremes for reference: Rodrigues-Duclos P(dec) 19.8% (artifact-heavy, 15-second DWCS sample), Bruno Silva-Filho 29.7% (both KO grids near 3.0), Amosov-Garry 60.3% (highest, 5R).
 
 ## 2-7. KEY PROPS
 - **TD props** (85/57/30 marks a capped output; read as "high", not exact):
-  - Yaroslav Amosov 6.34 proj (85/57/30, capped)
-  - Ian Machado Garry 1.57 proj (79/47/21)
+  - Yaroslav Amosov 10.15 proj (85/57/30, capped)
+  - Ian Machado Garry 2.52 proj (85/57/30, capped)
   - Islam Dulatov 3.23 proj (85/57/30, capped)
   - Mario Pinto 3.77 proj (85/57/30, capped)
   - Magomed Tuchalov 3.15 proj (85/57/30, capped)
   - Gabriel Santos 3.96 proj (85/57/30, capped)
   - Bruno Silva 1.31 proj (73/38/15)
   - Ivan Gnizditskiy 1.25 proj (71/36/13)
-  - Jun Yong Park 2.90 proj (85/57/30, capped)
+  - JunYong Park 2.90 proj (85/57/30, capped)
   - Pavel Andrusca 3.66 proj (85/57/30, capped)
   - Hecher Sosa 1.21 proj (70/34/12)
   - Mateusz Rebecki 1.39 proj (75/40/16)
 - **Zero or near-zero TD projections that are artifacts:** Spivac 0.00 (Pinto 100% TDD, small sample), Chokheli 0.00 and Mairon Santos/Abdullaev 0.00 (no UFC TD data), Rodrigues/Duclos 0.00 (no TD data). Magomedov 0.00 and Adesanya 0.04 are real (near-zero career TD rates).
-- **P(KD) clamped at 40%:** Chokheli and Dulatov (fight 3), Abdullaev (5), Riley (7), Rodrigues (12). Treat as "high" and the spreads built on them as artifacts. Unclamped highs: Bruno Silva and Filho 31%, Rebecki 28%, Hussein 27%, Adesanya 25%.
+- **P(KD) clamped at 40%:** Chokheli and Dulatov (fight 3), Abdullaev (5), Riley (7), Rodrigues (12). Treat as "high" and the spreads built on them as artifacts. Unclamped highs: Garry 31% (5R), Bruno Silva and Filho 31%, Rebecki 28%, Hussein 27%, Adesanya 25%.
 - **Violence fights** (method props, not totals): Rodrigues-Duclos ends in R1 48.8% (artifact-heavy); Silva-Filho 39.4%; Gnizditskiy-Satybaldiev 36.9%; Chokheli-Dulatov 34.8%.
-- **SS (5R):** Magomedov 79.3 mean / 73.9 median and Adesanya 69.2 / 63.8 over 18.1 expected minutes. Mean-set lines: lean the under.
+- **SS (5R):** Magomedov 79.3 mean / 73.9 median and Adesanya 69.2 / 63.8 over 18.1 expected minutes; Garry 53.6 / 48.2 and Amosov 49.5 / 44.1 over 18.9. Mean-set lines: lean the under.
 - **SS artifacts (skip):** Chokheli 87.5, Rodrigues 129.2, Abdullaev 57.1 vs Mairon Santos 16.2, Duclos 13.3 (sub-minute UFC samples).
-- **Spread dog re-skins (dog +3.5 = 1 minus fav -3.5):** Osmanli +3.5 80.0% (D-code dog), Amosov +3.5 76.3%, Park +3.5 76.1%, Magomedov +3.5 71.9%, Spivac +3.5 70.1%.
+- **Spread dog re-skins (dog +3.5 = 1 minus fav -3.5):** Osmanli +3.5 80.0% (D-code dog), Park +3.5 76.1%, Amosov +3.5 72.9%, Magomedov +3.5 71.9%, Spivac +3.5 70.1%.
 
 ## 8. ML (weight 0.15; 8+ points + mechanism; sheet rules v4.7)
 **Mechanism-backed:**
 - **Shara Magomedov +132 (model 71.0 / 73.3 vs market 40.9, +30.1) [lean].**
   - Mechanism: Adesanya is on an L4 with three stoppage losses in his last four (Pyfer R2 KO Mar 2026, Imavov R2 KO, Du Plessis R4 sub) at 37.4, while Magomedov lands 5.55 sig/min at 62% (Oddsbreaker distance differential +2.2/min), so the sim gives Magomedov the distance rounds in a fight it sends to decision 55.6% of the time.
   - Counter: Magomedov has never gone past three rounds (all 7 UFC bouts 3R), defends only 45% of strikes and absorbs 3.6/min; Adesanya has 13 UFC knockdowns (0.60/15) and five-round experience.
-- **Yaroslav Amosov +142 (model 53.7 / 56.7 vs market 39.1, +14.6) [lean].**
-  - Mechanism: Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 6.3 takedowns against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).
-  - Counter: Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. Sean's open D-rule decision on Amosov applies.
-  - Pending: Sean open decision: debut-rule (D) veto for Amosov (2 UFC bouts, last pre-UFC bout CFFC 140). If Sean applies it, this flag becomes vetoed.
+- **Yaroslav Amosov +142 (model 55.2 / 59.5 vs market 39.1, +16.1) [lean].**
+  - Mechanism: Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).
+  - Counter: Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. The debut-rule veto question for Amosov is open.
+  - Pending: The debut-rule (D) veto question for Amosov is open (2 UFC bouts, last pre-UFC bout CFFC 140). If the veto is applied, this flag becomes vetoed.
 - **Mateusz Rebecki -134 (model 69.1 / 81.0 vs market 54.5, +14.6) [lean].**
   - Mechanism: Rebecki has absorbed 0 knockdowns in 108 UFC minutes and lands 0.69 KD/15, while Brener absorbs 5.67 sig/min and has been dropped twice; Rebecki adds 3.05 TD/15 at 50% with 70% control.
   - Counter: Rebecki was 1-3 in the four bouts before Prepolec and is 34.2; Brener has 71% TD defense and is off an R1 KO win. Favorite-side flag (model 69.1 vs market 54.5).
-- **Jun Yong Park +141 (model 51.4 / 52.2 vs market 39.4, +12.0) [lean].**
+- **JunYong Park +141 (model 51.4 / 52.2 vs market 39.4, +12.0) [lean].**
   - Mechanism: Tulio has absorbed 4 knockdowns in 57 UFC minutes (1.05/15) and is on an L2 (Duncan KO, Kopylov decision with 3 KDs absorbed); Park projects 2.9 takedowns (59% control) against a Tulio who has faced only 2 UFC takedown attempts.
   - Counter: Park is 35.8; Tulio's distance differential is +4.8/min; Park's TD projection is capped (85/57/30) and Tulio's 0% TDD is 0 of 2.
 
@@ -149,7 +149,7 @@
 - Spreads: fav (Hussein) -3.5 32.8%; fav -9.5 24.8%
 - ML: Sosa shrunk 40.7% / raw 19.1%; market de-vig 39.0% (edge +1.7); confidence 30%; THIN SAMPLE: Hecher Sosa, Abdul Hussein
 
-### Modestino Rodrigues vs Matthieu Letho Duclos (MW, 3R)
+### Modestino Rodrigues vs Matthieu Duclos (MW, 3R)
 - P(decision) 19.8%; rounds R1 48.8% / R2 22.6% / R3 8.9%; O1.5 38.2%, O2.5 23.7%
 - Finishes: Rodrigues 40.4% (KO 39.5 / Sub 0.9), Duclos 39.8% (KO 33.9 / Sub 5.9); ITD 80.2%
 - Decision share of own win: Rodrigues 29%, Duclos 7%
@@ -158,7 +158,7 @@
 - Takedowns: Rodrigues proj 0.00, P(>=1) 5% P(>=2) 0% P(>=3) 0%; Duclos proj 0.00, P(>=1) 5% P(>=2) 0% P(>=3) 0%
 - P(scores KD): Rodrigues 40%, Duclos 20%
 - Spreads: fav (Duclos) -3.5 40.4%; fav -9.5 39.8%
-- ML: Rodrigues shrunk 57.1% / raw 73.8%; market de-vig 44.0% (edge +13.1); confidence 30%; THIN SAMPLE: Modestino Rodrigues, Matthieu Letho Duclos
+- ML: Rodrigues shrunk 57.1% / raw 73.8%; market de-vig 44.0% (edge +13.1); confidence 30%; THIN SAMPLE: Modestino Rodrigues, Matthieu Duclos
 
 ### Mahammadali Osmanli vs Pavel Andrusca (BW, 3R)
 - P(decision) 56.0%; rounds R1 21.5% / R2 14.8% / R3 7.8%; O1.5 70.8%, O2.5 59.7%
@@ -171,7 +171,7 @@
 - Spreads: fav (Andrusca) -3.5 20.0%; fav -9.5 14.8%
 - ML: Osmanli shrunk 42.5% / raw 25.1%; market de-vig 44.4% (edge -1.9); confidence 30%; THIN SAMPLE: Mahammadali Osmanli, Pavel Andrusca
 
-### Jun Yong Park vs Marco Tulio (MW, 3R)
+### JunYong Park vs Marco Tulio (MW, 3R)
 - P(decision) 49.3%; rounds R1 25.4% / R2 16.7% / R3 8.7%; O1.5 65.7%, O2.5 53.4%
 - Finishes: Park 29.8% (KO 21.1 / Sub 8.7), Tulio 20.9% (KO 20.0 / Sub 0.9); ITD 50.7%
 - Decision share of own win: Park 42%, Tulio 57%
@@ -259,16 +259,16 @@
 - Spreads: fav (Dulatov) -3.5 40.0%; fav -9.5 35.3%
 - ML: Chokheli shrunk 49.8% / raw 49.5%; market de-vig 39.3% (edge +10.5); confidence 30%; THIN SAMPLE: Levan Chokheli, Islam Dulatov
 
-### Yaroslav Amosov vs Ian Machado Garry (WW, 3R)
-- P(decision) 64.4%; rounds R1 16.6% / R2 12.3% / R3 6.7%; O1.5 77.0%, O2.5 67.7%
-- Finishes: Amosov 16.8% (KO 5.7 / Sub 11.1), Garry 18.8% (KO 17.8 / Sub 1.1); ITD 35.6%
-- Decision share of own win: Amosov 69%, Garry 59%
-- Expected minutes: 11.8
-- Sig strikes: Amosov mean 30.9 / median 25.5; Garry mean 33.5 / median 28.1
-- Takedowns: Amosov proj 6.34, P(>=1) 85% P(>=2) 57% P(>=3) 30%; Garry proj 1.57, P(>=1) 79% P(>=2) 47% P(>=3) 21%
-- P(scores KD): Amosov 8%, Garry 20%
-- Spreads: fav (Garry) -3.5 23.7%; fav -9.5 18.8%
-- ML: Amosov shrunk 53.7% / raw 56.7%; market de-vig 39.1% (edge +14.6); confidence 55%; THIN SAMPLE: Yaroslav Amosov
+### Yaroslav Amosov vs Ian Machado Garry (WW, 5R)
+- P(decision) 60.3%; rounds R1 12.1% / R2 11.0% / R3 8.0% / R4 4.7% / R5 4.0%; O1.5 82.2%, O2.5 72.8%
+- Finishes: Amosov 18.8% (KO 6.0 / Sub 12.8), Garry 20.9% (KO 19.5 / Sub 1.3); ITD 39.7%
+- Decision share of own win: Amosov 66%, Garry 53%
+- Expected minutes: 18.9
+- Sig strikes: Amosov mean 49.5 / median 44.1; Garry mean 53.6 / median 48.2
+- Takedowns: Amosov proj 10.15, P(>=1) 85% P(>=2) 57% P(>=3) 30%; Garry proj 2.52, P(>=1) 85% P(>=2) 57% P(>=3) 30%
+- P(scores KD): Amosov 13%, Garry 31%
+- Spreads: fav (Garry) -3.5 27.1%
+- ML: Amosov shrunk 55.2% / raw 59.5%; market de-vig 39.1% (edge +16.1); confidence 55%; THIN SAMPLE: Yaroslav Amosov
 
 ### Shara Magomedov vs Israel Adesanya (MW, 5R)
 - P(decision) 55.6%; rounds R1 13.9% / R2 12.6% / R3 8.6% / R4 5.1% / R5 4.2%; O1.5 79.4%, O2.5 69.1%
@@ -284,7 +284,7 @@
 ## ARCHIVE (paste block: fight, P(A) shrunk, P(A) RAW, P(dec), exp_min, R1-R5)
 ```
 Shara Magomedov vs Israel Adesanya	71.0	73.3	55.6	18.1	13.9	12.6	8.6	5.1	4.2
-Yaroslav Amosov vs Ian Machado Garry	53.7	56.7	64.4	11.8	16.6	12.3	6.7	0.0	0.0
+Yaroslav Amosov vs Ian Machado Garry	55.2	59.5	60.3	18.9	12.1	11.0	8.0	4.7	4.0
 Levan Chokheli vs Islam Dulatov	49.8	49.5	35.5	8.8	34.8	20.3	9.4	0.0	0.0
 Serghei Spivac vs Mario Pinto	33.8	22.5	53.0	10.7	23.0	15.8	8.2	0.0	0.0
 Mairon Santos vs Akbar Abdullaev	40.4	18.1	43.9	9.8	28.6	18.4	9.1	0.0	0.0
@@ -292,9 +292,9 @@ Ion Cutelaba vs Magomed Tuchalov	39.6	31.2	44.8	9.8	28.2	18.0	9.0	0.0	0.0
 Gabriel Santos vs Luke Riley	50.9	53.1	45.7	9.9	27.7	17.7	8.9	0.0	0.0
 Bruno Silva vs Jafel Filho	50.8	51.3	29.7	8.1	39.4	21.5	9.4	0.0	0.0
 Ivan Gnizditskiy vs Uran Satybaldiev	53.3	61.0	32.5	8.5	36.9	21.0	9.6	0.0	0.0
-Jun Yong Park vs Marco Tulio	51.4	52.2	49.3	10.3	25.4	16.7	8.7	0.0	0.0
+JunYong Park vs Marco Tulio	51.4	52.2	49.3	10.3	25.4	16.7	8.7	0.0	0.0
 Mahammadali Osmanli vs Pavel Andrusca	42.5	25.1	56.0	11.0	21.5	14.8	7.8	0.0	0.0
-Modestino Rodrigues vs Matthieu Letho Duclos	57.1	73.8	19.8	6.8	48.8	22.6	8.9	0.0	0.0
+Modestino Rodrigues vs Matthieu Duclos	57.1	73.8	19.8	6.8	48.8	22.6	8.9	0.0	0.0
 Hecher Sosa vs Abdul Hussein	40.7	19.1	53.3	10.7	23.0	15.5	8.2	0.0	0.0
 Elves Brener vs Mateusz Rebecki	30.9	19.0	40.7	9.4	30.6	19.3	9.3	0.0	0.0
 ```
@@ -303,6 +303,7 @@ Elves Brener vs Mateusz Rebecki	30.9	19.0	40.7	9.4	30.6	19.3	9.3	0.0	0.0
 - Amosov D-rule: left uncoded per your note. Chokheli has the same ex-Bellator shape and IS coded D by the rule as written (last pre-UFC bout Phoenix FC 4). I took the conservative option (veto stands). If Sean exempts Amosov, decide Chokheli the same way.
 - Spivac vs Pinto vs Daniyalbekov vs Bryczek: simmed per UFC.com. If the UFCStats listing turns out to be right, Daniyalbekov-Bryczek needs a run (each fight seeds on its own name, so a new bout won't change the other 13).
 - Props: none posted at US books on Mon. The duration table, 5R GTD rule and O4.5 check need a props re-scrape later in the week. No engine re-run needed (the model is market-blind).
+- Bout 2 rerun at 5R per C1 (five-round co-main): only bout 2 changed; old 3R numbers are in the run log and the HANDOFF addendum.
 - Amosov regional_5r_2plus set TRUE on the strength of Bellator five-round title fights (Bellator isn't regional). This is the conservative read (slightly more durable, decides more). Flip to FALSE if you read the rule strictly.
 - grading_window_index set to 11 (first card after the 10-card window). Change it if C1 wants a different label.
 
