@@ -59,11 +59,16 @@ def samples_(o, path):
 
 
 def served_scan(tree):
+    """Files GitHub Pages publishes from `tree`, and the ones naming an offshore book. Nov 29 (C1, internal_notes PREREG
+    addendum A): the served set follows the tree's own _config.yml exclude list, and code is scanned too. Before, every
+    file outside _/. folders counted as served and .py was skipped, so five served scripts naming books read as 0."""
+    from post_merge_check import exclude_patterns, pages_excluded
+    pats = exclude_patterns(git("show", f"{tree}:_config.yml", check=False))
     files = [l.split("\t", 1)[1] for l in git("ls-tree", "-r", tree).splitlines()]
-    served = [f for f in files if not any(p.startswith(("_", ".")) for p in f.split("/"))]
+    served = [f for f in files if not any(p.startswith(("_", ".")) for p in f.split("/")) and not pages_excluded(f, pats)]
     hits = {}
     for f in served:
-        if f.endswith(".py") or f.endswith((".png", ".jpg", ".gz", ".ico", ".pyc")): continue
+        if f.endswith((".png", ".jpg", ".gz", ".ico", ".pyc")): continue
         n = len(OFF.findall(git("show", f"{tree}:{f}", check=False)))
         if n: hits[f] = n
     return len(served), hits
@@ -186,7 +191,7 @@ def main():
     if mt.returncode != 0:
         print("  the merge would CONFLICT:\n    " + mt.stdout.strip().replace("\n", "\n    ")[:2000]); sys.exit(1)
     tree = mt.stdout.split()[0]; n, hits = served_scan(tree)
-    print(f"  recomputed on the real merge result (tree {tree[:8]}): {n} served files; non-code files naming an offshore book: {len(hits)} {hits}")
+    print(f"  recomputed on the real merge result (tree {tree[:8]}): {n} served files; served files naming an offshore book: {len(hits)} {hits}")
     print("  Redo the round-18 checks on this tree, then record the new main SHA in audits/MAIN_AT_CHECK.txt on purpose.")
     sys.exit(1)
 
