@@ -1164,7 +1164,12 @@ def main():
             # ufc_fight_results.csv); upcoming fight-details pages have none, so a non-title five-round bout needs the card flag
             # "five_rounds": [["A", "B"], ...] in data/card_overrides.json, sourced from UFC.com. Empty for UFC 334.
             is_5r = any(card_overrides.bout_is(an, bn, x_, y_) for x_, y_ in (card_overrides.load(slug) or {}).get("five_rounds", []))
-            sched_u = 5 if (is_title or is_5r or bf["n"] == max(x["n"] for x in d["fights"])) else 3
+            # Nov 30 (C1): the main event is the first bout of the card_overrides "order" when there is one; the feed's highest n
+            # only when there is not. A feed whose numbering differs from the real order otherwise built a prelim as 5 rounds.
+            ord_ = (card_overrides.load(slug) or {}).get("order") or []
+            is_main = (card_overrides.bout_is(an, bn, *ord_[0].split("|")) if ord_
+                       else bf["n"] == max(x["n"] for x in d["fights"]))
+            sched_u = 5 if (is_title or is_5r or is_main) else 3
             fobj["sched"] = sched_u
             try:
                 pw, pg, SA, SB, base = FM.predict(fa["name"], fb["name"], edate, wcl, sched_u, fa["elo"], fb["elo"])
