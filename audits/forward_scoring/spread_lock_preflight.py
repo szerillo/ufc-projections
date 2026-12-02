@@ -3,7 +3,7 @@ Read-only. Checks every input spread_track.py lock needs, then prints the exact 
 
   python3 -I audits/forward_scoring/spread_lock_preflight.py --slug fn_adesanya_magomedov --date 2026-12-05 \
       --books books.json --cache .form_cache [--card-list data/official/2026-12-05.txt] [--allowlist PUBLIC_OK.txt]
-  python3 -I audits/forward_scoring/spread_lock_preflight.py --template --card-list data/official/2026-12-05.DRAFT.txt --out books.json
+  python3 -I audits/forward_scoring/spread_lock_preflight.py --template --card-list data/official/2026-12-05.txt --out books.json
 
 Exit 0 = ready to lock; exit 1 = a blocking check failed (each failure is printed with its fix)."""
 import argparse, csv, datetime as dt, glob, json, os, re, sys

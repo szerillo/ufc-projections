@@ -65,9 +65,9 @@
     "segments": {"main": 5, "prelims": 7, "early": 0}
   },
   "fn_adesanya_magomedov": {
-    "source": "Bout order and split: UFC.com event page ufc-fight-night-december-05-2026, read in Chrome by C4 on 2026-11-29 (audits/dec5/ufccom_check_2026-11-29.md on c4/dec5-card11-staging 21a23b32): 14 bouts, 6 main card (18:00 UTC) / 8 prelims (15:00 UTC), main event first; UFCStats spellings. Recheck on UFC.com Tue/Wed together with data/official/2026-12-05.DRAFT.txt and change both together.",
+    "source": "Bout order and split: UFC.com event page ufc-fight-night-december-05-2026, read in Chrome (DOM) by C1 on 2026-12-02 17:07 UTC: 14 bouts, 6 main card (18:00 UTC) / 8 prelims (15:00 UTC), main event first; UFCStats spellings. Same list as data/official/2026-12-05.txt; change both together. Supersedes C4's Nov 29 read (21a23b32): Spivac vs Pinto cancelled (UFC.com news 'Updates To UFC Saudi Arabia', Dec 1 2026), Daniyalbekov vs Bryczek added as the last prelim.",
     "add": [],
-    "cancel": [],
+    "cancel": [["Serghei Spivac", "Mario Pinto"]],
     "replace": [],
     "five_rounds": [["Ian Machado Garry", "Yaroslav Amosov"]],
     "five_rounds_sources": {
@@ -80,18 +80,18 @@
     "order": [
       "Israel Adesanya|Shara Magomedov",
       "Ian Machado Garry|Yaroslav Amosov",
+      "Luke Riley|Gabriel Santos",
       "Levan Chokheli|Islam Dulatov",
-      "Serghei Spivac|Mario Pinto",
       "Mairon Santos|Akbar Abdullaev",
       "Magomed Tuchalov|Ion Cutelaba",
-      "Luke Riley|Gabriel Santos",
-      "Bruno Silva|Jafel Filho",
       "Uran Satybaldiev|Ivan Gnizditskiy",
-      "Marco Tulio|JunYong Park",
-      "Pavel Andrusca|Mahammadali Osmanli",
-      "Modestino Rodrigues|Matthieu Duclos",
       "Abdul Hussein|Hecher Sosa",
-      "Mateusz Rebecki|Elves Brener"
+      "Mateusz Rebecki|Elves Brener",
+      "Modestino Rodrigues|Matthieu Duclos",
+      "Bruno Silva|Jafel Filho",
+      "Pavel Andrusca|Mahammadali Osmanli",
+      "Marco Tulio|JunYong Park",
+      "Anvarbek Daniyalbekov|Robert Bryczek"
     ],
     "segments": {"main": 6, "prelims": 8, "early": 0}
   }

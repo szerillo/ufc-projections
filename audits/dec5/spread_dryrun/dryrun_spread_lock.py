@@ -36,7 +36,7 @@ for l in open("audits/dec5/odds_draft/bfo_raw_2026-11-27.txt"):
     if l.startswith("#") or "|" not in l: continue
     n, v = l.rstrip("\n").split("|"); p = dict(zip(COL, [int(x) if x else None for x in v.split(",")]))
     prices[n.lower()] = med([p[b] for b in MED4 if p[b] is not None])
-bouts = [tuple(x.strip() for x in l.split(" vs ")) for l in open("data/official/2026-12-05.DRAFT.txt") if " vs " in l and not l.startswith("#")]
+bouts = [tuple(x.strip() for x in l.split(" vs ")) for l in open("data/official/2026-12-05.txt") if " vs " in l and not l.startswith("#")]
 sys.path.insert(0, "scripts"); import fighter_names as FN
 def price(name):
     hit = [v for k, v in prices.items() if FN.name_match(k, name)]
@@ -79,7 +79,7 @@ def run(label, cmd, env=None, expect=0, want=None):
     print((p.stdout + p.stderr).strip()[-2500:]); return p
 LOCK = f"{S}/test_lock.jsonl"; T = {"SPREAD_TRACK_TEST": "1"}
 pf = run("preflight on the DRAFT inputs (blocks only on draft-only items)", [sys.executable, "-I", "audits/forward_scoring/spread_lock_preflight.py", "--slug", SLUG, "--date", DATE,
-         "--books", "books.json", "--cache", a.cache, "--card-list", "data/official/2026-12-05.DRAFT.txt", "--allowlist", "PUBLIC_OK.txt"])
+         "--books", "books.json", "--cache", a.cache, "--card-list", "data/official/2026-12-05.txt", "--allowlist", "PUBLIC_OK.txt"])
 R[-1] = (R[-1][0], "READY" in pf.stdout)   # preflight must say READY: the DRAFT list is a warning, not a block
 print("preflight READY:", "READY" in pf.stdout and "NOT READY" not in pf.stdout)
 run("lock (test mode)", [sys.executable, "-I", "analysis/spreads_tracker/spread_track.py", "lock", "--slug", SLUG, "--event", EVF, "--books", "books.json", "--out", LOCK, "--cache", a.cache], T)
