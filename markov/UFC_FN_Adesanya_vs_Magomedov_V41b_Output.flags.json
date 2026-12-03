@@ -1,19 +1,19 @@
 {
- "_doc": "Flag, veto and prop-note lines transcribed from UFC_FN_Adesanya_vs_Magomedov_V41b_Output.md (card 11). fight_order follows the doc's fight numbers (1 = main event, 14 = Brener vs Rebecki, last prelim). A = BFO underdog in every bout name.",
+ "_doc": "Flag, veto and prop-note lines transcribed from UFC_FN_Adesanya_vs_Magomedov_V41b_Output.md (card 11). fight_order follows the doc's fight numbers (1 = main event, 14 = Bryczek vs Daniyalbekov, last prelim). A = BFO underdog in every bout name.",
  "grading_window_index": 11,
  "card_status": "official per UFC.com Nov 30 10:30 ET (14 bouts); UFCStats event page differs on one bout (see notes_extra)",
  "duration_flags": [],
  "ml_flags": [
   {
    "fight_order": 1,
-   "side": "Shara Magomedov",
-   "market_odds": 132,
-   "model_shrunk": 71.0,
-   "model_raw": 73.3,
-   "market_implied": 40.9,
-   "edge_pts": 30.1,
-   "mechanism": "Adesanya is on an L4 with three stoppage losses in his last four (Pyfer R2 KO Mar 2026, Imavov R2 KO, Du Plessis R4 sub) at 37.4, while Magomedov lands 5.55 sig/min at 62% (Oddsbreaker distance differential +2.2/min), so the sim gives Magomedov the distance rounds in a fight it sends to decision 55.6% of the time.",
-   "counter": "Magomedov has never gone past three rounds (all 7 UFC bouts 3R), defends only 45% of strikes and absorbs 3.6/min; Adesanya has 13 UFC knockdowns (0.60/15) and five-round experience.",
+   "side": "Roman Kopylov",
+   "market_odds": 135,
+   "model_shrunk": 69.3,
+   "model_raw": 71.4,
+   "market_implied": 40.5,
+   "edge_pts": 28.8,
+   "mechanism": "Adesanya is on an L4 with three stoppage losses in his last four (Pyfer R2 KO Mar 2026, Imavov R2 KO, Du Plessis R4 sub), off a KO loss and 37.4, while Kopylov has 10 UFC knockdowns in 150 minutes (1.00 KD/15, 6 of 8 UFC wins by KO/TKO) and is off an R1 KO of Gautier, so the KO grid points at Adesanya (1.37) and the sim gives Kopylov 35.5% by stoppage.",
+   "counter": "Short-notice replacement for the main event; Kopylov has never gone past three rounds in the UFC, absorbs 5.02 sig/min and lost decisions to Rodrigues and Costa in 2025; Adesanya has five-round experience and a +1.1/min distance differential. The price is thin (BetRivers and Unibet only, one feed).",
    "confidence": "lean"
   },
   {
@@ -29,7 +29,7 @@
    "confidence": "vetoed"
   },
   {
-   "fight_order": 14,
+   "fight_order": 9,
    "side": "Mateusz Rebecki",
    "market_odds": -134,
    "model_shrunk": 69.1,
@@ -41,7 +41,7 @@
    "confidence": "lean"
   },
   {
-   "fight_order": 10,
+   "fight_order": 13,
    "side": "JunYong Park",
    "market_odds": 141,
    "model_shrunk": 51.4,
@@ -64,7 +64,18 @@
    "confidence": "artifact"
   },
   {
-   "fight_order": 12,
+   "fight_order": 14,
+   "side": "Robert Bryczek",
+   "market_odds": 187,
+   "model_shrunk": 44.2,
+   "model_raw": 30.6,
+   "market_implied": 33.0,
+   "edge_pts": 11.2,
+   "mechanism": "Shrunk column only (raw 30.6 says the other way); Daniyalbekov is a true UFC debut with no UFCStats data (MW division averages plus Sherdog priors), so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking.",
+   "confidence": "artifact"
+  },
+  {
+   "fight_order": 10,
    "side": "Modestino Rodrigues",
    "market_odds": 116,
    "model_shrunk": 57.1,
@@ -75,7 +86,7 @@
    "confidence": "vetoed"
   },
   {
-   "fight_order": 3,
+   "fight_order": 4,
    "side": "Levan Chokheli",
    "market_odds": 142,
    "model_shrunk": 49.8,
@@ -95,48 +106,56 @@
    "reason": "D-code: underdog with 2 UFC bouts; last pre-UFC bout CFFC 140 (Mar 2025, minor; Bellator champion before that). Automatic no-bet."
   },
   {
-   "fight_order": 3,
+   "fight_order": 4,
    "side": "Levan Chokheli",
    "market_odds": 142,
    "code": "D",
    "reason": "D-code: underdog with 1 UFC bout; last pre-UFC bout Phoenix FC 4 (May 2025, minor; Bellator 2021-24 before that). Automatic no-bet."
   },
   {
-   "fight_order": 9,
+   "fight_order": 7,
    "side": "Ivan Gnizditskiy",
    "market_odds": 107,
    "code": "D",
    "reason": "D-code: underdog with 0 UFC bouts (true debut); last pre-UFC bout Chingi-Tura Martial Arts Festival (Mar 2026, minor). Automatic no-bet."
   },
   {
-   "fight_order": 11,
-   "side": "Mahammadali Osmanli",
-   "market_odds": 114,
+   "fight_order": 8,
+   "side": "Hecher Sosa",
+   "market_odds": 143,
    "code": "D",
-   "reason": "D-code: underdog with 1 UFC bout (DQ loss); last pre-UFC bout UAE Warriors 65 (Nov 2025, minor). Automatic no-bet."
+   "reason": "D-code: underdog with 1 UFC bout (+1 DWCS); last pre-UFC bout WOW 20 Madrid (Jun 2025, minor). Automatic no-bet."
   },
   {
-   "fight_order": 12,
+   "fight_order": 10,
    "side": "Modestino Rodrigues",
    "market_odds": 116,
    "code": "D",
    "reason": "D-code: underdog with 0 UFC bouts (1 DWCS); last non-DWCS bout BCC 1 Brazilian Cage Championship (Jun 2025, minor). Automatic no-bet."
   },
   {
-   "fight_order": 13,
-   "side": "Hecher Sosa",
-   "market_odds": 143,
+   "fight_order": 12,
+   "side": "Mahammadali Osmanli",
+   "market_odds": 114,
    "code": "D",
-   "reason": "D-code: underdog with 1 UFC bout (+1 DWCS); last pre-UFC bout WOW 20 Madrid (Jun 2025, minor). Automatic no-bet."
+   "reason": "D-code: underdog with 1 UFC bout (DQ loss); last pre-UFC bout UAE Warriors 65 (Nov 2025, minor). Automatic no-bet."
   }
  ],
  "prop_notes": [
+  {
+   "fight_order": 1,
+   "text": "SS 5R: Adesanya 67.5 mean / 62.1 median and Kopylov 58.1 / 52.7 over 14.9 expected minutes. Mean-set lines: lean the under."
+  },
   {
    "fight_order": 2,
    "text": "Amosov 10.15 projected TDs over 5 rounds (85/57/30, capped; 11.1 TD/15 over 9.4 UFC minutes); Garry 2.52 (85/57/30, capped). Read as high, not exact."
   },
   {
    "fight_order": 3,
+   "text": "Riley P(KD) 40% clamped (2 KDs in 23.6 minutes); Gabriel Santos 3.96 TDs capped (85/57/30) against Riley's 37% TDD."
+  },
+  {
+   "fight_order": 4,
    "text": "Chokheli SS 87.5 mean and P(KD) 40% clamped are artifacts of a 23-second UFC sample; Dulatov 3.23 TDs (capped) rests on 3 of 3 TDs in 6.8 minutes against a Chokheli with no TD defense data."
   },
   {
@@ -144,53 +163,46 @@
    "text": "Abdullaev SS 57.1 and P(KD) 40% clamped, Mairon Santos SS 16.2: artifacts of Abdullaev's 19-second DWCS sample (SYN both sides)."
   },
   {
-   "fight_order": 12,
-   "text": "Rodrigues SS 129.2 and P(KD) 40% clamped, Duclos SS 13.3: artifacts of a 15-second DWCS sample (SYN both sides). Skip props."
-  },
-  {
-   "fight_order": 7,
-   "text": "Riley P(KD) 40% clamped (2 KDs in 23.6 minutes); Gabriel Santos 3.96 TDs capped (85/57/30) against Riley's 37% TDD."
-  },
-  {
-   "fight_order": 4,
-   "text": "Pinto 3.77 TDs capped (85/57/30); Spivac 0.00 TDs is an artifact of Pinto's 100% TDD on a small sample. Both sides SYN (not on Oddsbreaker)."
-  },
-  {
-   "fight_order": 11,
-   "text": "Andrusca 3.66 TDs capped (Oddsbreaker 10.9 attempts per 5 distance minutes over 15 minutes); Osmanli has 2.3 UFC minutes (DQ)."
-  },
-  {
    "fight_order": 6,
    "text": "Tuchalov 3.15 TDs capped (8 of 14 vs Ribeiro, 97% control); Cutelaba off an R2 KO loss to Stirling."
   },
   {
+   "fight_order": 7,
+   "text": "Gnizditskiy is a true debut with no UFCStats data: SYN at LHW division averages; his SS and TD outputs are division defaults."
+  },
+  {
    "fight_order": 10,
-   "text": "Park 2.90 TDs capped (85/57/30)."
+   "text": "Rodrigues SS 129.2 and P(KD) 40% clamped, Duclos SS 13.3: artifacts of a 15-second DWCS sample (SYN both sides). Skip props."
   },
   {
-   "fight_order": 1,
-   "text": "SS 5R: Magomedov 79.3 mean / 73.9 median and Adesanya 69.2 / 63.8 over 18.1 expected minutes. Mean-set lines: lean the under."
-  },
-  {
-   "fight_order": 12,
+   "fight_order": 10,
    "text": "Rodrigues-Duclos ends in R1 48.8% (method props, not totals); Silva-Filho 39.4%; Gnizditskiy-Satybaldiev 36.9%; Chokheli-Dulatov 34.8%."
   },
   {
-   "fight_order": 9,
-   "text": "Gnizditskiy is a true debut with no UFCStats data: SYN at LHW division averages; his SS and TD outputs are division defaults."
+   "fight_order": 12,
+   "text": "Andrusca 3.66 TDs capped (Oddsbreaker 10.9 attempts per 5 distance minutes over 15 minutes); Osmanli has 2.3 UFC minutes (DQ)."
+  },
+  {
+   "fight_order": 13,
+   "text": "Park 2.90 TDs capped (85/57/30)."
+  },
+  {
+   "fight_order": 14,
+   "text": "Daniyalbekov is a true debut with no UFCStats data: SYN at MW division averages; his SS (36.9) and TD (0.64) outputs are division defaults. Bryczek 0.16 TDs is real (0.26 TD/15). Both sides SYN (not on Oddsbreaker)."
   }
  ],
  "notes_extra": [
   "Card 11 (first card after the 10-card Markov grading window). Engine V4.1b template, data dicts only; PYTHONHASHSEED=0, two runs byte-identical (output sha256 8b33a84a...).",
-  "Card discrepancy: the UFCStats event page (Nov 30) lists Anvarbek Daniyalbekov vs Robert Bryczek (MW) and not Spivac vs Pinto. Simmed per UFC.com and BFO: Spivac vs Pinto in, Daniyalbekov vs Bryczek out.",
+  "Main-event swap (Dec 2; agentmma.com, SI, MMA Sucka; UFC.com not yet updated at 19:30 ET): Roman Kopylov replaces the original opponent (withdrew, health) vs Israel Adesanya, MW, 5 rounds. Only that bout was simmed; the other 13 are byte-identical to the Dec 2 card-swap run. Kopylov is the underdog (+135 / Adesanya -167); only BetRivers and Unibet (same Kambi feed) had posted, FanDuel and Caesars not yet. Short-notice replacement: no K code exists for it, so it is a note only.",
+  "Card swap (Dec 2, UFC.com and UFCStats): Anvarbek Daniyalbekov vs Robert Bryczek (MW, 3R) is on as the last prelim. Card in UFC.com order: 6 main, 8 prelims. Only the new bout was simmed; the other 13 bouts are byte-identical to the Nov 30 run (each fight seeds on its own name). Its price is the Dec 2 US median (Bryczek +187 / Daniyalbekov -240); the other 13 keep their Nov 30 run prices.",
   "Fight 2 Machado Garry vs Amosov is a five-round co-main (C1 card overrides, three sources); rerun Nov 30 at 5R, the other 13 bouts unchanged (each fight seeds on its own name).",
-  "Fight 7 Gabriel Santos vs Luke Riley is on the UFC.com main card; Sean's sheet carries it as the first prelim row (6-bout main-card cap).",
+  "Gabriel Santos vs Luke Riley is fight 3 (UFC.com order, read Dec 2 17:07Z and Dec 3 01:15Z by C1).",
   "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet (two 5R bouts: main event and co-main). Re-scrape props later in the week.",
-  "Sheet rule (v4.7): no favorite reaches 80% de-vigged (highest Pinto 73.3%, Abdullaev 71.3%).",
-  "SYN (not on Oddsbreaker): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW division averages (no UFC data).",
-  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) but is coded D under the debut rule as written (last pre-UFC bout CFFC 140), same as Chokheli.",
-  "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Shara Magomedov = Sharabutdin (Sherdog 309711). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
+  "Sheet rule (v4.7): no favorite reaches 80% de-vigged (highest Abdullaev 71.3%, Daniyalbekov 67.0%).",
+  "SYN (not on Oddsbreaker): Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos, Bryczek-Daniyalbekov (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW and Daniyalbekov at MW division averages (no UFC data).",
+  "UFC debutants: Ivan Gnizditskiy and Anvarbek Daniyalbekov (true debuts), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Daniyalbekov is the favorite, so no D-code question. Amosov is not a debutant (2 UFC bouts) but is coded D under the debut rule as written (last pre-UFC bout CFFC 140), same as Chokheli.",
+  "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Roman Kopylov = UFCStats 9d83f6da776ff7d6, Sherdog 232601 (not Andrei Kopylov, b. 1965). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
   "BFO history phantom kept out: Dulatov vs Turman (Jul 2026, -1667) is not on UFCStats or Sherdog (same phantom flagged on the Nov 7 card); Dulatov's last bout is Fugitt, Jul 2025.",
-  "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6). All rest on samples at or near the 30% confidence floor."
+  "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6), Daniyalbekov raw 69.4 vs 67.0 (+2.4, Bryczek +11.1 shrunk only). All rest on samples at or near the 30% confidence floor."
  ]
 }
