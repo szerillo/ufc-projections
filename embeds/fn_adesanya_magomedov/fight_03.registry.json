@@ -1,0 +1,1337 @@
+{
+ "markov_card": null,
+ "fight": 3,
+ "of": 14,
+ "site_pair": [
+  "Pavel Andrusca",
+  "Mahammadali Osmanli"
+ ],
+ "pair": [
+  "Pavel Andrusca",
+  "Mahammadali Osmanli"
+ ],
+ "file": "fight_03.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "1-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Pavel Andrusca UFC record",
+   "raw": "1-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "0-1-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Mahammadali Osmanli UFC record",
+   "raw": "0-1-0"
+  },
+  {
+   "id": "v3",
+   "text": "24.6",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 24.577686516084874
+  },
+  {
+   "id": "v4",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v5",
+   "text": "-136",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Pavel Andrusca",
+    "field": "cost"
+   },
+   "desc": "Market ML Pavel Andrusca",
+   "raw": -136
+  },
+  {
+   "id": "v6",
+   "text": "57.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Pavel Andrusca"
+   },
+   "desc": "Market implied Pavel Andrusca",
+   "raw": 0.576271186440678
+  },
+  {
+   "id": "v7",
+   "text": "-135",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Pavel Andrusca",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Pavel Andrusca",
+   "raw": -135
+  },
+  {
+   "id": "v8",
+   "text": "+112",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Mehemmedeli Osmanli",
+    "field": "cost"
+   },
+   "desc": "Market ML Mahammadali Osmanli",
+   "raw": 112
+  },
+  {
+   "id": "v9",
+   "text": "47.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Mehemmedeli Osmanli"
+   },
+   "desc": "Market implied Mahammadali Osmanli",
+   "raw": 0.4716981132075472
+  },
+  {
+   "id": "v10",
+   "text": "+114",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Mehemmedeli Osmanli",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Mahammadali Osmanli",
+   "raw": 114
+  },
+  {
+   "id": "v11",
+   "text": "-125",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": -125
+  },
+  {
+   "id": "v12",
+   "text": "55.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.5555555555555556
+  },
+  {
+   "id": "v13",
+   "text": "-106",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -106
+  },
+  {
+   "id": "v14",
+   "text": "51.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.5145631067961165
+  },
+  {
+   "id": "v15",
+   "text": "+200",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Pavel Andrusca Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Pavel Andrusca",
+   "raw": 200
+  },
+  {
+   "id": "v16",
+   "text": "33.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Pavel Andrusca Points"
+   },
+   "desc": "Market dec implied Pavel Andrusca",
+   "raw": 0.3333333333333333
+  },
+  {
+   "id": "v17",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Pavel Andrusca KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Pavel Andrusca",
+   "raw": 275
+  },
+  {
+   "id": "v18",
+   "text": "26.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Pavel Andrusca KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Pavel Andrusca",
+   "raw": 0.26666666666666666
+  },
+  {
+   "id": "v19",
+   "text": "+1800",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Pavel Andrusca Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Pavel Andrusca",
+   "raw": 1800
+  },
+  {
+   "id": "v20",
+   "text": "5.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Pavel Andrusca Submission"
+   },
+   "desc": "Market sub implied Pavel Andrusca",
+   "raw": 0.05263157894736842
+  },
+  {
+   "id": "v21",
+   "text": "+213",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Pavel Andrusca KO/TKO/DQ",
+     "Pavel Andrusca Submission"
+    ]
+   },
+   "desc": "Market ITD price Pavel Andrusca",
+   "raw": 0.3192982456140351
+  },
+  {
+   "id": "v22",
+   "text": "31.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Pavel Andrusca KO/TKO/DQ",
+     "Pavel Andrusca Submission"
+    ]
+   },
+   "desc": "Market ITD implied Pavel Andrusca",
+   "raw": 0.3192982456140351
+  },
+  {
+   "id": "v23",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mehemmedeli Osmanli Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Mahammadali Osmanli",
+   "raw": 275
+  },
+  {
+   "id": "v24",
+   "text": "26.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mehemmedeli Osmanli Points"
+   },
+   "desc": "Market dec implied Mahammadali Osmanli",
+   "raw": 0.26666666666666666
+  },
+  {
+   "id": "v25",
+   "text": "+750",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mehemmedeli Osmanli KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Mahammadali Osmanli",
+   "raw": 750
+  },
+  {
+   "id": "v26",
+   "text": "11.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mehemmedeli Osmanli KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Mahammadali Osmanli",
+   "raw": 0.11764705882352941
+  },
+  {
+   "id": "v27",
+   "text": "+465",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mehemmedeli Osmanli Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Mahammadali Osmanli",
+   "raw": 465
+  },
+  {
+   "id": "v28",
+   "text": "17.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mehemmedeli Osmanli Submission"
+   },
+   "desc": "Market sub implied Mahammadali Osmanli",
+   "raw": 0.17699115044247787
+  },
+  {
+   "id": "v29",
+   "text": "+239",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Mehemmedeli Osmanli KO/TKO/DQ",
+     "Mehemmedeli Osmanli Submission"
+    ]
+   },
+   "desc": "Market ITD price Mahammadali Osmanli",
+   "raw": 0.29463820926600726
+  },
+  {
+   "id": "v30",
+   "text": "29.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Mehemmedeli Osmanli KO/TKO/DQ",
+     "Mehemmedeli Osmanli Submission"
+    ]
+   },
+   "desc": "Market ITD implied Mahammadali Osmanli",
+   "raw": 0.29463820926600726
+  },
+  {
+   "id": "v31",
+   "text": "+117",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Mahammadali Osmanli",
+   "raw": 117
+  },
+  {
+   "id": "v32",
+   "text": "+112",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Mahammadali Osmanli",
+   "raw": 112
+  },
+  {
+   "id": "v33",
+   "text": "0.8",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.008000000000000007
+  },
+  {
+   "id": "v34",
+   "text": "88%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "target.head"
+   },
+   "desc": "Target head Pavel Andrusca",
+   "raw": 0.88
+  },
+  {
+   "id": "v35",
+   "text": "8%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "target.body"
+   },
+   "desc": "Target body Pavel Andrusca",
+   "raw": 0.08
+  },
+  {
+   "id": "v36",
+   "text": "4%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Pavel Andrusca",
+   "raw": 0.04
+  },
+  {
+   "id": "v37",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "target.head"
+   },
+   "desc": "Target head Mahammadali Osmanli",
+   "raw": 0.5
+  },
+  {
+   "id": "v38",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "target.body"
+   },
+   "desc": "Target body Mahammadali Osmanli",
+   "raw": 0.3333
+  },
+  {
+   "id": "v39",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Mahammadali Osmanli",
+   "raw": 0.1667
+  },
+  {
+   "id": "v40",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 1
+  },
+  {
+   "id": "v41",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 1
+  },
+  {
+   "id": "v42",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.0
+  },
+  {
+   "id": "v43",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v44",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 0
+  },
+  {
+   "id": "v45",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.0
+  },
+  {
+   "id": "v46",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v47",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 0
+  },
+  {
+   "id": "v48",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Bantamweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.1973
+  },
+  {
+   "id": "v49",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 1.0
+  },
+  {
+   "id": "v50",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v51",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 1
+  },
+  {
+   "id": "v52",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.0
+  },
+  {
+   "id": "v53",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v54",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 0
+  },
+  {
+   "id": "v55",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Bantamweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2159
+  },
+  {
+   "id": "v56",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v57",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Pavel Andrusca",
+   "raw": 1.0
+  },
+  {
+   "id": "v58",
+   "text": "+1.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Pavel Andrusca",
+   "raw": 1.2
+  },
+  {
+   "id": "v59",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v60",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Pavel Andrusca",
+   "raw": 1.0
+  },
+  {
+   "id": "v61",
+   "text": "+0.4",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Pavel Andrusca",
+   "raw": 0.4
+  },
+  {
+   "id": "v62",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v63",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Pavel Andrusca",
+   "raw": 1.0
+  },
+  {
+   "id": "v64",
+   "text": "+2.8",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Pavel Andrusca",
+   "raw": 2.8
+  },
+  {
+   "id": "v65",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v66",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Mahammadali Osmanli",
+   "raw": 0.0
+  },
+  {
+   "id": "v67",
+   "text": "+0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Mahammadali Osmanli",
+   "raw": 0.0
+  },
+  {
+   "id": "v68",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Mahammadali Osmanli",
+   "raw": 1
+  },
+  {
+   "id": "v69",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Pavel Andrusca 0",
+   "raw": 6
+  },
+  {
+   "id": "v70",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Pavel Andrusca 0",
+   "raw": 2
+  },
+  {
+   "id": "v71",
+   "text": "+14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Pavel Andrusca 0",
+   "raw": 14
+  },
+  {
+   "id": "v72",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Mahammadali Osmanli 0",
+   "raw": 0
+  },
+  {
+   "id": "v73",
+   "text": "4.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 4.0
+  },
+  {
+   "id": "v74",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v75",
+   "text": "21%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.2105
+  },
+  {
+   "id": "v76",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.5
+  },
+  {
+   "id": "v77",
+   "text": "41%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.4067
+  },
+  {
+   "id": "v78",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0
+  },
+  {
+   "id": "v79",
+   "text": "+43.2%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": 0.4321
+  },
+  {
+   "id": "v80",
+   "text": "-40.9%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.4092
+  },
+  {
+   "id": "v81",
+   "text": "1%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.01
+  },
+  {
+   "id": "v82",
+   "text": "40%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.3957
+  },
+  {
+   "id": "v83",
+   "text": "1.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 1.0
+  },
+  {
+   "id": "v84",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v85",
+   "text": "+1.47",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Pavel Andrusca",
+   "raw": 1.467
+  },
+  {
+   "id": "v86",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Mahammadali Osmanli",
+   "raw": 0.0
+  },
+  {
+   "id": "v87",
+   "text": "+1.76",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 1.757
+  },
+  {
+   "id": "v88",
+   "text": "+1.80",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 1.8
+  },
+  {
+   "id": "v89",
+   "text": "+0.43",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 0.432
+  },
+  {
+   "id": "v90",
+   "text": "-0.20",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": -0.2
+  },
+  {
+   "id": "v91",
+   "text": "-0.43",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": -0.432
+  },
+  {
+   "id": "v92",
+   "text": "-0.13",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": -0.133
+  },
+  {
+   "id": "v93",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": 0.0
+  },
+  {
+   "id": "v94",
+   "text": "73%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.7302
+  },
+  {
+   "id": "v95",
+   "text": "75%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.75
+  },
+  {
+   "id": "v96",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v97",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Mahammadali Osmanli",
+   "raw": 1
+  },
+  {
+   "id": "v98",
+   "text": "15.0",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 15.0
+  },
+  {
+   "id": "v99",
+   "text": "2.3",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 2.317
+  },
+  {
+   "id": "v100",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v101",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Mahammadali Osmanli",
+   "raw": 1
+  },
+  {
+   "id": "v102",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v103",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 1.0
+  },
+  {
+   "id": "v104",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Pavel Andrusca",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Pavel Andrusca",
+   "raw": 1
+  },
+  {
+   "id": "v105",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mahammadali Osmanli",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Mahammadali Osmanli",
+   "raw": 1
+  },
+  {
+   "id": "v106",
+   "text": "-312",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Mahammadali Osmanli Ilimbek Akylbek",
+   "raw": -312
+  }
+ ],
+ "gaps": [
+  "Fight 3: no row in the Publish to site export; no model numbers shown."
+ ]
+}

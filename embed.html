@@ -485,6 +485,7 @@ body {
       <div class="eb-field">
         <label for="card">Card</label>
         <select id="card">
+          <option value="fn_adesanya_magomedov">UFC Saudi Arabia · Adesanya vs Kopylov (Dec 5, 2026)</option>
           <option value="fn_prochazka_stirling">UFC Qatar · Prochazka vs Stirling (Nov 21, 2026)</option>
           <option value="ufc_334">UFC 334 · Gane vs Hokit (Nov 14, 2026)</option>
           <option value="fn_cortes_acosta_walker">UFC Vegas · Cortes-Acosta vs Walker (Nov 7, 2026)</option>
@@ -620,12 +621,14 @@ const CARD_FILES = {
   fn_cortes_acosta_walker: BASE_URL + "ufc_fn_cortes_acosta_walker_fight_form.html",
   ufc_334:            BASE_URL + "index.html",   // no card widget: full/moneylines/props modes open the site's card page
   fn_prochazka_stirling: BASE_URL + "index.html",
+  fn_adesanya_magomedov: BASE_URL + "index.html",
 };
 // Cards with v4 single-fight embeds (scripts/build_fight_embeds.py): one HTML file per bout,
 // embeds/<card>/fight_NN.html, numbered by bout order (1 = first early prelim, highest = main event).
 const V4_EMBEDS = {
   ufc_334: { dir: BASE_URL + "embeds/ufc_334/", card: "#/card/2026-11-14-ufc-334-gane-vs-hokit" },
   fn_prochazka_stirling: { dir: BASE_URL + "embeds/fn_prochazka_stirling/", card: "#/card/2026-11-21-ufc-fight-night-prochazka-vs-stirling" },
+  fn_adesanya_magomedov: { dir: BASE_URL + "embeds/fn_adesanya_magomedov/", card: "#/card/2026-12-05-ufc-fight-night-adesanya-vs-magomedov" },
 };
 function v4Src(card, n) { return V4_EMBEDS[card].dir + "fight_" + String(n).padStart(2, "0") + ".html"; }
 const CARD_LABELS = {
@@ -647,6 +650,7 @@ const CARD_LABELS = {
   fn_cortes_acosta_walker: "UFC Vegas · Cortes-Acosta vs Walker",
   ufc_334:            "UFC 334 · Gane vs Hokit",
   fn_prochazka_stirling: "UFC Qatar · Prochazka vs Stirling",
+  fn_adesanya_magomedov: "UFC Saudi Arabia · Adesanya vs Kopylov",
 };
 // Per-card fight rosters used by both the Single Embed Builder and the
 // Per-Fight Embeds tab. Listed top-to-bottom (main event first, opener last).
@@ -660,6 +664,24 @@ const FIGHTS_BY_CARD = {
     { n: 2, matchup: "Nickal vs Daukaus",   meta: "Middleweight · 3R" },
     { n: 1, matchup: "Lopes vs Garcia",     meta: "Featherweight · 3R" },
   ],
+  // <v4-roster fn_adesanya_magomedov> written by scripts/build_fight_embeds.py from embeds/fn_adesanya_magomedov/card.json; do not edit by hand
+  fn_adesanya_magomedov: [
+    { n: 14, matchup: "Adesanya vs Kopylov", meta: "Main Event · Middleweight · 5R" },
+    { n: 13, matchup: "Garry vs Amosov", meta: "Main Card · Welterweight · 5R" },
+    { n: 12, matchup: "Riley vs Santos", meta: "Main Card · Featherweight · 3R" },
+    { n: 11, matchup: "Chokheli vs Dulatov", meta: "Main Card · Welterweight · 3R" },
+    { n: 10, matchup: "Santos vs Abdullaev", meta: "Main Card · Lightweight · 3R" },
+    { n: 9, matchup: "Tuchalov vs Cutelaba", meta: "Main Card · Light_Heavyweight · 3R" },
+    { n: 8, matchup: "Satybaldiev vs Gnizditskiy", meta: "Prelims · Light_Heavyweight · 3R" },
+    { n: 7, matchup: "Hussein vs Sosa", meta: "Prelims · Bantamweight · 3R" },
+    { n: 6, matchup: "Rebecki vs Brener", meta: "Prelims · Lightweight · 3R" },
+    { n: 5, matchup: "Rodrigues vs Duclos", meta: "Prelims · Middleweight · 3R" },
+    { n: 4, matchup: "Silva vs Filho", meta: "Prelims · Flyweight · 3R" },
+    { n: 3, matchup: "Andrusca vs Osmanli", meta: "Prelims · Bantamweight · 3R" },
+    { n: 2, matchup: "Tulio vs Park", meta: "Prelims · Middleweight · 3R" },
+    { n: 1, matchup: "Daniyalbekov vs Bryczek", meta: "Prelims · Middleweight · 3R" },
+  ],
+  // </v4-roster>
   // <v4-roster fn_prochazka_stirling> written by scripts/build_fight_embeds.py from embeds/fn_prochazka_stirling/card.json; do not edit by hand
   fn_prochazka_stirling: [
     { n: 12, matchup: "Prochazka vs Stirling", meta: "Main Event · Light Heavyweight · 5R" },

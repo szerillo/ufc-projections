@@ -1,0 +1,1044 @@
+{
+ "markov_card": null,
+ "fight": 8,
+ "of": 14,
+ "site_pair": [
+  "Uran Satybaldiev",
+  "Ivan Gnizditskiy"
+ ],
+ "pair": [
+  "Uran Satybaldiev",
+  "Ivan Gnizditskiy"
+ ],
+ "file": "fight_08.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "1-1-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Uran Satybaldiev UFC record",
+   "raw": "1-1-0"
+  },
+  {
+   "id": "v2",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Ivan Gnizditskiy UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "32.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 32.32032854209446
+  },
+  {
+   "id": "v4",
+   "text": "30.6",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 30.570841889117045
+  },
+  {
+   "id": "v5",
+   "text": "6'4\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "6'4\""
+  },
+  {
+   "id": "v6",
+   "text": "79\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 79
+  },
+  {
+   "id": "v7",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v8",
+   "text": "-143",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Uran Satybaldiev",
+    "field": "cost"
+   },
+   "desc": "Market ML Uran Satybaldiev",
+   "raw": -143
+  },
+  {
+   "id": "v9",
+   "text": "58.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Uran Satybaldiev"
+   },
+   "desc": "Market implied Uran Satybaldiev",
+   "raw": 0.588477366255144
+  },
+  {
+   "id": "v10",
+   "text": "-142",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Uran Satybaldiev",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Uran Satybaldiev",
+   "raw": -142
+  },
+  {
+   "id": "v11",
+   "text": "+119",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Ivan Gnizditskiy",
+    "field": "cost"
+   },
+   "desc": "Market ML Ivan Gnizditskiy",
+   "raw": 119
+  },
+  {
+   "id": "v12",
+   "text": "45.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Ivan Gnizditskiy"
+   },
+   "desc": "Market implied Ivan Gnizditskiy",
+   "raw": 0.45662100456621
+  },
+  {
+   "id": "v13",
+   "text": "+120",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Ivan Gnizditskiy",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Ivan Gnizditskiy",
+   "raw": 120
+  },
+  {
+   "id": "v14",
+   "text": "+245",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 245
+  },
+  {
+   "id": "v15",
+   "text": "29.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.2898550724637681
+  },
+  {
+   "id": "v16",
+   "text": "-354",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -354
+  },
+  {
+   "id": "v17",
+   "text": "78.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.7797356828193832
+  },
+  {
+   "id": "v18",
+   "text": "+500",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Uran Satybaldiev Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Uran Satybaldiev",
+   "raw": 500
+  },
+  {
+   "id": "v19",
+   "text": "16.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Uran Satybaldiev Points"
+   },
+   "desc": "Market dec implied Uran Satybaldiev",
+   "raw": 0.16666666666666666
+  },
+  {
+   "id": "v20",
+   "text": "+242",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Uran Satybaldiev KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Uran Satybaldiev",
+   "raw": 242
+  },
+  {
+   "id": "v21",
+   "text": "29.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Uran Satybaldiev KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Uran Satybaldiev",
+   "raw": 0.29239766081871343
+  },
+  {
+   "id": "v22",
+   "text": "+360",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Uran Satybaldiev Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Uran Satybaldiev",
+   "raw": 360
+  },
+  {
+   "id": "v23",
+   "text": "21.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Uran Satybaldiev Submission"
+   },
+   "desc": "Market sub implied Uran Satybaldiev",
+   "raw": 0.21739130434782608
+  },
+  {
+   "id": "v24",
+   "text": "-104",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Uran Satybaldiev KO/TKO/DQ",
+     "Uran Satybaldiev Submission"
+    ]
+   },
+   "desc": "Market ITD price Uran Satybaldiev",
+   "raw": 0.5097889651665395
+  },
+  {
+   "id": "v25",
+   "text": "51.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Uran Satybaldiev KO/TKO/DQ",
+     "Uran Satybaldiev Submission"
+    ]
+   },
+   "desc": "Market ITD implied Uran Satybaldiev",
+   "raw": 0.5097889651665395
+  },
+  {
+   "id": "v26",
+   "text": "+637",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Ivan Gnizditskiy Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Ivan Gnizditskiy",
+   "raw": 637
+  },
+  {
+   "id": "v27",
+   "text": "13.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Ivan Gnizditskiy Points"
+   },
+   "desc": "Market dec implied Ivan Gnizditskiy",
+   "raw": 0.13568521031207598
+  },
+  {
+   "id": "v28",
+   "text": "+239",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Ivan Gnizditskiy KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Ivan Gnizditskiy",
+   "raw": 239
+  },
+  {
+   "id": "v29",
+   "text": "29.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Ivan Gnizditskiy KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Ivan Gnizditskiy",
+   "raw": 0.2949852507374631
+  },
+  {
+   "id": "v30",
+   "text": "+991",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Ivan Gnizditskiy Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Ivan Gnizditskiy",
+   "raw": 991
+  },
+  {
+   "id": "v31",
+   "text": "9.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Ivan Gnizditskiy Submission"
+   },
+   "desc": "Market sub implied Ivan Gnizditskiy",
+   "raw": 0.09165902841429881
+  },
+  {
+   "id": "v32",
+   "text": "+159",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Ivan Gnizditskiy KO/TKO/DQ",
+     "Ivan Gnizditskiy Submission"
+    ]
+   },
+   "desc": "Market ITD price Ivan Gnizditskiy",
+   "raw": 0.3866442791517619
+  },
+  {
+   "id": "v33",
+   "text": "38.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Ivan Gnizditskiy KO/TKO/DQ",
+     "Ivan Gnizditskiy Submission"
+    ]
+   },
+   "desc": "Market ITD implied Ivan Gnizditskiy",
+   "raw": 0.3866442791517619
+  },
+  {
+   "id": "v34",
+   "text": "-108",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "side": "a"
+   },
+   "desc": "LH open ML Uran Satybaldiev",
+   "raw": -108
+  },
+  {
+   "id": "v35",
+   "text": "-143",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "side": "a",
+    "at": "current"
+   },
+   "desc": "LH current ML Uran Satybaldiev",
+   "raw": -143
+  },
+  {
+   "id": "v36",
+   "text": "6.5",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.06499999999999995
+  },
+  {
+   "id": "v37",
+   "text": "53%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "target.head"
+   },
+   "desc": "Target head Uran Satybaldiev",
+   "raw": 0.5263
+  },
+  {
+   "id": "v38",
+   "text": "16%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "target.body"
+   },
+   "desc": "Target body Uran Satybaldiev",
+   "raw": 0.1579
+  },
+  {
+   "id": "v39",
+   "text": "32%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Uran Satybaldiev",
+   "raw": 0.3158
+  },
+  {
+   "id": "v40",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 2
+  },
+  {
+   "id": "v41",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Ivan Gnizditskiy",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 0
+  },
+  {
+   "id": "v42",
+   "text": "56%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.5575
+  },
+  {
+   "id": "v43",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v44",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 1
+  },
+  {
+   "id": "v45",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0
+  },
+  {
+   "id": "v46",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v47",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 0
+  },
+  {
+   "id": "v48",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "outcomes.w.sub"
+   },
+   "desc": "Outcome wsub Uran Satybaldiev",
+   "raw": 1
+  },
+  {
+   "id": "v49",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Uran Satybaldiev",
+   "raw": 1
+  },
+  {
+   "id": "v50",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Uran Satybaldiev",
+   "raw": 0.5
+  },
+  {
+   "id": "v51",
+   "text": "-1.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Uran Satybaldiev",
+   "raw": -1.032
+  },
+  {
+   "id": "v52",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Uran Satybaldiev",
+   "raw": 2
+  },
+  {
+   "id": "v53",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Uran Satybaldiev",
+   "raw": 0.0
+  },
+  {
+   "id": "v54",
+   "text": "-3.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Uran Satybaldiev",
+   "raw": -3.2
+  },
+  {
+   "id": "v55",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Uran Satybaldiev",
+   "raw": 1
+  },
+  {
+   "id": "v56",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Uran Satybaldiev",
+   "raw": 0.0
+  },
+  {
+   "id": "v57",
+   "text": "-0.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Uran Satybaldiev",
+   "raw": -0.6
+  },
+  {
+   "id": "v58",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Uran Satybaldiev",
+   "raw": 1
+  },
+  {
+   "id": "v59",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Uran Satybaldiev 0",
+   "raw": -5
+  },
+  {
+   "id": "v60",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Uran Satybaldiev 1",
+   "raw": -3
+  },
+  {
+   "id": "v61",
+   "text": "-16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Uran Satybaldiev 1",
+   "raw": -16
+  },
+  {
+   "id": "v62",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Uran Satybaldiev 1",
+   "raw": -3
+  },
+  {
+   "id": "v63",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v64",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.0
+  },
+  {
+   "id": "v65",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.5
+  },
+  {
+   "id": "v66",
+   "text": "8%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.0845
+  },
+  {
+   "id": "v67",
+   "text": "-20.7%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.2074
+  },
+  {
+   "id": "v68",
+   "text": "30%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.3042
+  },
+  {
+   "id": "v69",
+   "text": "1.69",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 1.69
+  },
+  {
+   "id": "v70",
+   "text": "-1.52",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Uran Satybaldiev",
+   "raw": -1.521
+  },
+  {
+   "id": "v71",
+   "text": "-1.37",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": -1.366
+  },
+  {
+   "id": "v72",
+   "text": "-0.56",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": -0.563
+  },
+  {
+   "id": "v73",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 0.0
+  },
+  {
+   "id": "v74",
+   "text": "-0.96",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": -0.958
+  },
+  {
+   "id": "v75",
+   "text": "60%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.6
+  },
+  {
+   "id": "v76",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Uran Satybaldiev",
+   "raw": 2
+  },
+  {
+   "id": "v77",
+   "text": "8.9",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 8.875
+  },
+  {
+   "id": "v78",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Uran Satybaldiev",
+   "raw": 2
+  },
+  {
+   "id": "v79",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.5
+  },
+  {
+   "id": "v80",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Uran Satybaldiev",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Uran Satybaldiev",
+   "raw": 2
+  },
+  {
+   "id": "v81",
+   "text": "-111",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Uran Satybaldiev Diyar Nurgozhay",
+   "raw": -111
+  },
+  {
+   "id": "v82",
+   "text": "+145",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Uran Satybaldiev Martin Buday",
+   "raw": 145
+  }
+ ],
+ "gaps": [
+  "Fight 8: no row in the Publish to site export; no model numbers shown."
+ ]
+}

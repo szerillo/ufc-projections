@@ -1,0 +1,2688 @@
+{
+ "markov_card": null,
+ "fight": 4,
+ "of": 14,
+ "site_pair": [
+  "Bruno Silva",
+  "Jafel Filho"
+ ],
+ "pair": [
+  "Bruno Silva",
+  "Jafel Filho"
+ ],
+ "file": "fight_04.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "9-13-0 (1 NC)",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Bruno Silva UFC record",
+   "raw": "9-13-0 (1 NC)"
+  },
+  {
+   "id": "v2",
+   "text": "3-3-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Jafel Filho UFC record",
+   "raw": "3-3-0"
+  },
+  {
+   "id": "v3",
+   "text": "36.7",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 36.72279260780287
+  },
+  {
+   "id": "v4",
+   "text": "33.6",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 33.58521560574949
+  },
+  {
+   "id": "v5",
+   "text": "5'4\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "5'4\""
+  },
+  {
+   "id": "v6",
+   "text": "5'7\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "5'7\""
+  },
+  {
+   "id": "v7",
+   "text": "65\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 65
+  },
+  {
+   "id": "v8",
+   "text": "68\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 68
+  },
+  {
+   "id": "v9",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v10",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v11",
+   "text": "+111",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Bruno Silva",
+    "field": "cost"
+   },
+   "desc": "Market ML Bruno Silva",
+   "raw": 111
+  },
+  {
+   "id": "v12",
+   "text": "47.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Bruno Silva"
+   },
+   "desc": "Market implied Bruno Silva",
+   "raw": 0.47393364928909953
+  },
+  {
+   "id": "v13",
+   "text": "+114",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Bruno Silva",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Bruno Silva",
+   "raw": 114
+  },
+  {
+   "id": "v14",
+   "text": "-135",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Jafel Filho",
+    "field": "cost"
+   },
+   "desc": "Market ML Jafel Filho",
+   "raw": -135
+  },
+  {
+   "id": "v15",
+   "text": "57.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Jafel Filho"
+   },
+   "desc": "Market implied Jafel Filho",
+   "raw": 0.574468085106383
+  },
+  {
+   "id": "v16",
+   "text": "-135",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Jafel Filho",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Jafel Filho",
+   "raw": -135
+  },
+  {
+   "id": "v17",
+   "text": "+100",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 100
+  },
+  {
+   "id": "v18",
+   "text": "50.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.5
+  },
+  {
+   "id": "v19",
+   "text": "-130",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -130
+  },
+  {
+   "id": "v20",
+   "text": "56.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.5652173913043478
+  },
+  {
+   "id": "v21",
+   "text": "+300",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bruno Silva Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Bruno Silva",
+   "raw": 300
+  },
+  {
+   "id": "v22",
+   "text": "25.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bruno Silva Points"
+   },
+   "desc": "Market dec implied Bruno Silva",
+   "raw": 0.25
+  },
+  {
+   "id": "v23",
+   "text": "+450",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bruno Silva KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Bruno Silva",
+   "raw": 450
+  },
+  {
+   "id": "v24",
+   "text": "18.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bruno Silva KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Bruno Silva",
+   "raw": 0.18181818181818182
+  },
+  {
+   "id": "v25",
+   "text": "+700",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bruno Silva Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Bruno Silva",
+   "raw": 700
+  },
+  {
+   "id": "v26",
+   "text": "12.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bruno Silva Submission"
+   },
+   "desc": "Market sub implied Bruno Silva",
+   "raw": 0.125
+  },
+  {
+   "id": "v27",
+   "text": "+226",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Bruno Silva KO/TKO/DQ",
+     "Bruno Silva Submission"
+    ]
+   },
+   "desc": "Market ITD price Bruno Silva",
+   "raw": 0.3068181818181818
+  },
+  {
+   "id": "v28",
+   "text": "30.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Bruno Silva KO/TKO/DQ",
+     "Bruno Silva Submission"
+    ]
+   },
+   "desc": "Market ITD implied Bruno Silva",
+   "raw": 0.3068181818181818
+  },
+  {
+   "id": "v29",
+   "text": "+240",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jafel Filho Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Jafel Filho",
+   "raw": 240
+  },
+  {
+   "id": "v30",
+   "text": "29.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jafel Filho Points"
+   },
+   "desc": "Market dec implied Jafel Filho",
+   "raw": 0.29411764705882354
+  },
+  {
+   "id": "v31",
+   "text": "+900",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jafel Filho KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Jafel Filho",
+   "raw": 900
+  },
+  {
+   "id": "v32",
+   "text": "10.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jafel Filho KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Jafel Filho",
+   "raw": 0.1
+  },
+  {
+   "id": "v33",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jafel Filho Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Jafel Filho",
+   "raw": 275
+  },
+  {
+   "id": "v34",
+   "text": "26.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jafel Filho Submission"
+   },
+   "desc": "Market sub implied Jafel Filho",
+   "raw": 0.26666666666666666
+  },
+  {
+   "id": "v35",
+   "text": "+173",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Jafel Filho KO/TKO/DQ",
+     "Jafel Filho Submission"
+    ]
+   },
+   "desc": "Market ITD price Jafel Filho",
+   "raw": 0.3666666666666667
+  },
+  {
+   "id": "v36",
+   "text": "36.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Jafel Filho KO/TKO/DQ",
+     "Jafel Filho Submission"
+    ]
+   },
+   "desc": "Market ITD implied Jafel Filho",
+   "raw": 0.3666666666666667
+  },
+  {
+   "id": "v37",
+   "text": "+120",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "side": "a"
+   },
+   "desc": "LH open ML Bruno Silva",
+   "raw": 120
+  },
+  {
+   "id": "v38",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "side": "a",
+    "at": "current"
+   },
+   "desc": "LH current ML Bruno Silva",
+   "raw": 110
+  },
+  {
+   "id": "v39",
+   "text": "2.5",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.025000000000000022
+  },
+  {
+   "id": "v40",
+   "text": "66%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "target.head"
+   },
+   "desc": "Target head Bruno Silva",
+   "raw": 0.6624
+  },
+  {
+   "id": "v41",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "target.body"
+   },
+   "desc": "Target body Bruno Silva",
+   "raw": 0.1954
+  },
+  {
+   "id": "v42",
+   "text": "14%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Bruno Silva",
+   "raw": 0.1422
+  },
+  {
+   "id": "v43",
+   "text": "52%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "target.head"
+   },
+   "desc": "Target head Jafel Filho",
+   "raw": 0.5161
+  },
+  {
+   "id": "v44",
+   "text": "28%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "target.body"
+   },
+   "desc": "Target body Jafel Filho",
+   "raw": 0.2796
+  },
+  {
+   "id": "v45",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Jafel Filho",
+   "raw": 0.2043
+  },
+  {
+   "id": "v46",
+   "text": "23",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 23
+  },
+  {
+   "id": "v47",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 6
+  },
+  {
+   "id": "v48",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.2185
+  },
+  {
+   "id": "v49",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v50",
+   "text": "8",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 8
+  },
+  {
+   "id": "v51",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.0
+  },
+  {
+   "id": "v52",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v53",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 0
+  },
+  {
+   "id": "v54",
+   "text": "19%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Flyweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.192
+  },
+  {
+   "id": "v55",
+   "text": "52%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.5233
+  },
+  {
+   "id": "v56",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 3
+  },
+  {
+   "id": "v57",
+   "text": "8",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 8
+  },
+  {
+   "id": "v58",
+   "text": "11%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.1092
+  },
+  {
+   "id": "v59",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v60",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 1
+  },
+  {
+   "id": "v61",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Flyweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2025
+  },
+  {
+   "id": "v62",
+   "text": "7",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Bruno Silva",
+   "raw": 7
+  },
+  {
+   "id": "v63",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "outcomes.w.sub"
+   },
+   "desc": "Outcome wsub Bruno Silva",
+   "raw": 2
+  },
+  {
+   "id": "v64",
+   "text": "7",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Bruno Silva",
+   "raw": 7
+  },
+  {
+   "id": "v65",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "outcomes.l.sub"
+   },
+   "desc": "Outcome lsub Bruno Silva",
+   "raw": 3
+  },
+  {
+   "id": "v66",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko Bruno Silva",
+   "raw": 3
+  },
+  {
+   "id": "v67",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "outcomes.w.sub"
+   },
+   "desc": "Outcome wsub Jafel Filho",
+   "raw": 3
+  },
+  {
+   "id": "v68",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Jafel Filho",
+   "raw": 2
+  },
+  {
+   "id": "v69",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "outcomes.l.sub"
+   },
+   "desc": "Outcome lsub Jafel Filho",
+   "raw": 1
+  },
+  {
+   "id": "v70",
+   "text": "39%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Bruno Silva",
+   "raw": 0.3913
+  },
+  {
+   "id": "v71",
+   "text": "-0.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Bruno Silva",
+   "raw": -0.297
+  },
+  {
+   "id": "v72",
+   "text": "23",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Bruno Silva",
+   "raw": 23
+  },
+  {
+   "id": "v73",
+   "text": "38%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Bruno Silva",
+   "raw": 0.375
+  },
+  {
+   "id": "v74",
+   "text": "-1.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Bruno Silva",
+   "raw": -1.107
+  },
+  {
+   "id": "v75",
+   "text": "16",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Bruno Silva",
+   "raw": 16
+  },
+  {
+   "id": "v76",
+   "text": "38%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Bruno Silva",
+   "raw": 0.3846
+  },
+  {
+   "id": "v77",
+   "text": "-2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Bruno Silva",
+   "raw": -2.723
+  },
+  {
+   "id": "v78",
+   "text": "13",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Bruno Silva",
+   "raw": 13
+  },
+  {
+   "id": "v79",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Jafel Filho",
+   "raw": 0.6667
+  },
+  {
+   "id": "v80",
+   "text": "+0.5",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Jafel Filho",
+   "raw": 0.508
+  },
+  {
+   "id": "v81",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Jafel Filho",
+   "raw": 6
+  },
+  {
+   "id": "v82",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Jafel Filho",
+   "raw": 0.0
+  },
+  {
+   "id": "v83",
+   "text": "-0.8",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Jafel Filho",
+   "raw": -0.8
+  },
+  {
+   "id": "v84",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Jafel Filho",
+   "raw": 3
+  },
+  {
+   "id": "v85",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Jafel Filho",
+   "raw": 0.0
+  },
+  {
+   "id": "v86",
+   "text": "+0.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Jafel Filho",
+   "raw": 0.275
+  },
+  {
+   "id": "v87",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Jafel Filho",
+   "raw": 3
+  },
+  {
+   "id": "v88",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 0",
+   "raw": -7
+  },
+  {
+   "id": "v89",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 1",
+   "raw": -6
+  },
+  {
+   "id": "v90",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 2",
+   "raw": 10
+  },
+  {
+   "id": "v91",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 3",
+   "raw": -6
+  },
+  {
+   "id": "v92",
+   "text": "-8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 4",
+   "raw": -8
+  },
+  {
+   "id": "v93",
+   "text": "-13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 5",
+   "raw": -13
+  },
+  {
+   "id": "v94",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 6",
+   "raw": -1
+  },
+  {
+   "id": "v95",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 7",
+   "raw": -2
+  },
+  {
+   "id": "v96",
+   "text": "-16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 8",
+   "raw": -16
+  },
+  {
+   "id": "v97",
+   "text": "-18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.9.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 9",
+   "raw": -18
+  },
+  {
+   "id": "v98",
+   "text": "-10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.10.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 10",
+   "raw": -10
+  },
+  {
+   "id": "v99",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.11.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 11",
+   "raw": 8
+  },
+  {
+   "id": "v100",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.12.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 12",
+   "raw": 7
+  },
+  {
+   "id": "v101",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.13.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 13",
+   "raw": -2
+  },
+  {
+   "id": "v102",
+   "text": "-11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.14.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 14",
+   "raw": -11
+  },
+  {
+   "id": "v103",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.15.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 15",
+   "raw": -1
+  },
+  {
+   "id": "v104",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.16.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 16",
+   "raw": 4
+  },
+  {
+   "id": "v105",
+   "text": "+18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.17.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 17",
+   "raw": 18
+  },
+  {
+   "id": "v106",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.18.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 18",
+   "raw": 6
+  },
+  {
+   "id": "v107",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.19.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 19",
+   "raw": 9
+  },
+  {
+   "id": "v108",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.20.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 20",
+   "raw": 7
+  },
+  {
+   "id": "v109",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.21.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 21",
+   "raw": 5
+  },
+  {
+   "id": "v110",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.22.rw.0.2"
+   },
+   "desc": "R1 fight diff Bruno Silva 22",
+   "raw": -3
+  },
+  {
+   "id": "v111",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 1",
+   "raw": -6
+  },
+  {
+   "id": "v112",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 2",
+   "raw": 5
+  },
+  {
+   "id": "v113",
+   "text": "-30",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 3",
+   "raw": -30
+  },
+  {
+   "id": "v114",
+   "text": "-12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.5.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 5",
+   "raw": -12
+  },
+  {
+   "id": "v115",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.6.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 6",
+   "raw": -6
+  },
+  {
+   "id": "v116",
+   "text": "+16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.7.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 7",
+   "raw": 16
+  },
+  {
+   "id": "v117",
+   "text": "-26",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.8.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 8",
+   "raw": -26
+  },
+  {
+   "id": "v118",
+   "text": "-17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.9.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 9",
+   "raw": -17
+  },
+  {
+   "id": "v119",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.12.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 12",
+   "raw": 4
+  },
+  {
+   "id": "v120",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.13.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 13",
+   "raw": -7
+  },
+  {
+   "id": "v121",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.14.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 14",
+   "raw": -2
+  },
+  {
+   "id": "v122",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.16.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 16",
+   "raw": 0
+  },
+  {
+   "id": "v123",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.19.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 19",
+   "raw": 11
+  },
+  {
+   "id": "v124",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.20.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 20",
+   "raw": -4
+  },
+  {
+   "id": "v125",
+   "text": "-9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.21.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 21",
+   "raw": -9
+  },
+  {
+   "id": "v126",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.22.rw.1.2"
+   },
+   "desc": "R2 fight diff Bruno Silva 22",
+   "raw": 3
+  },
+  {
+   "id": "v127",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 1",
+   "raw": 0
+  },
+  {
+   "id": "v128",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 2",
+   "raw": 0
+  },
+  {
+   "id": "v129",
+   "text": "-13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 3",
+   "raw": -13
+  },
+  {
+   "id": "v130",
+   "text": "-29",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.5.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 5",
+   "raw": -29
+  },
+  {
+   "id": "v131",
+   "text": "-23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.6.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 6",
+   "raw": -23
+  },
+  {
+   "id": "v132",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.8.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 8",
+   "raw": -3
+  },
+  {
+   "id": "v133",
+   "text": "-13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.9.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 9",
+   "raw": -13
+  },
+  {
+   "id": "v134",
+   "text": "-8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.13.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 13",
+   "raw": -8
+  },
+  {
+   "id": "v135",
+   "text": "-36",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.14.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 14",
+   "raw": -36
+  },
+  {
+   "id": "v136",
+   "text": "+33",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.16.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 16",
+   "raw": 33
+  },
+  {
+   "id": "v137",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.20.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 20",
+   "raw": -2
+  },
+  {
+   "id": "v138",
+   "text": "-18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.21.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 21",
+   "raw": -18
+  },
+  {
+   "id": "v139",
+   "text": "-18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "fights.22.rw.2.2"
+   },
+   "desc": "R3 fight diff Bruno Silva 22",
+   "raw": -18
+  },
+  {
+   "id": "v140",
+   "text": "-8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Jafel Filho 0",
+   "raw": -8
+  },
+  {
+   "id": "v141",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Jafel Filho 1",
+   "raw": -2
+  },
+  {
+   "id": "v142",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Jafel Filho 2",
+   "raw": 7
+  },
+  {
+   "id": "v143",
+   "text": "+21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Jafel Filho 3",
+   "raw": 21
+  },
+  {
+   "id": "v144",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Jafel Filho 4",
+   "raw": 3
+  },
+  {
+   "id": "v145",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Jafel Filho 5",
+   "raw": -7
+  },
+  {
+   "id": "v146",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Jafel Filho 0",
+   "raw": -7
+  },
+  {
+   "id": "v147",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Jafel Filho 2",
+   "raw": -5
+  },
+  {
+   "id": "v148",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.5.rw.1.2"
+   },
+   "desc": "R2 fight diff Jafel Filho 5",
+   "raw": 0
+  },
+  {
+   "id": "v149",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Jafel Filho 0",
+   "raw": 4
+  },
+  {
+   "id": "v150",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Jafel Filho 2",
+   "raw": 0
+  },
+  {
+   "id": "v151",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "fights.5.rw.2.2"
+   },
+   "desc": "R3 fight diff Jafel Filho 5",
+   "raw": 0
+  },
+  {
+   "id": "v152",
+   "text": "-0.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "Trend R1 Bruno Silva",
+   "raw": -0.297
+  },
+  {
+   "id": "v153",
+   "text": "-1.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "Trend R2 Bruno Silva",
+   "raw": -1.107
+  },
+  {
+   "id": "v154",
+   "text": "-2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Trend R3 Bruno Silva",
+   "raw": -2.723
+  },
+  {
+   "id": "v155",
+   "text": "+0.5",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "Trend R1 Jafel Filho",
+   "raw": 0.508
+  },
+  {
+   "id": "v156",
+   "text": "-0.8",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "Trend R2 Jafel Filho",
+   "raw": -0.8
+  },
+  {
+   "id": "v157",
+   "text": "+0.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Trend R3 Jafel Filho",
+   "raw": 0.275
+  },
+  {
+   "id": "v158",
+   "text": "15",
+   "fmt": "r0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.2.mins"
+   },
+   "desc": "Trend R3 mins Jafel Filho",
+   "raw": 14.53
+  },
+  {
+   "id": "v159",
+   "text": "1.42",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 1.424
+  },
+  {
+   "id": "v160",
+   "text": "2.36",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 2.364
+  },
+  {
+   "id": "v161",
+   "text": "24%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.2386
+  },
+  {
+   "id": "v162",
+   "text": "56%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 0.5625
+  },
+  {
+   "id": "v163",
+   "text": "74%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.7361
+  },
+  {
+   "id": "v164",
+   "text": "47%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.4737
+  },
+  {
+   "id": "v165",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.1666
+  },
+  {
+   "id": "v166",
+   "text": "30%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.2968
+  },
+  {
+   "id": "v167",
+   "text": "-0.8%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.0083
+  },
+  {
+   "id": "v168",
+   "text": "-9.3%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.0927
+  },
+  {
+   "id": "v169",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.1718
+  },
+  {
+   "id": "v170",
+   "text": "38%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.3828
+  },
+  {
+   "id": "v171",
+   "text": "0.14",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.136
+  },
+  {
+   "id": "v172",
+   "text": "1.84",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 1.838
+  },
+  {
+   "id": "v173",
+   "text": "-1.09",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Bruno Silva",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Bruno Silva",
+   "raw": -1.0859999999999999
+  },
+  {
+   "id": "v174",
+   "text": "+0.10",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Jafel Filho",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Jafel Filho",
+   "raw": 0.10499999999999998
+  },
+  {
+   "id": "v175",
+   "text": "-1.11",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": -1.109
+  },
+  {
+   "id": "v176",
+   "text": "+0.05",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 0.05
+  },
+  {
+   "id": "v177",
+   "text": "-0.61",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": -0.606
+  },
+  {
+   "id": "v178",
+   "text": "+0.17",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 0.175
+  },
+  {
+   "id": "v179",
+   "text": "-0.34",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": -0.344
+  },
+  {
+   "id": "v180",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.0
+  },
+  {
+   "id": "v181",
+   "text": "-0.14",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": -0.136
+  },
+  {
+   "id": "v182",
+   "text": "-0.07",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.07
+  },
+  {
+   "id": "v183",
+   "text": "55%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.5545
+  },
+  {
+   "id": "v184",
+   "text": "66%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6577
+  },
+  {
+   "id": "v185",
+   "text": "9.5",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 9.461
+  },
+  {
+   "id": "v186",
+   "text": "9.5",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 9.519
+  },
+  {
+   "id": "v187",
+   "text": "32%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.3182
+  },
+  {
+   "id": "v188",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.5
+  },
+  {
+   "id": "v189",
+   "text": "+0.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jafel Filho",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Spot R3 Jafel Filho",
+   "raw": 0.275
+  },
+  {
+   "id": "v190",
+   "text": "-2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Bruno Silva",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Spot R3 Bruno Silva",
+   "raw": -2.723
+  },
+  {
+   "id": "v191",
+   "text": "68.2%",
+   "fmt": "pct1",
+   "rule": "bt",
+   "args": {
+    "test": "T17",
+    "key": "win"
+   },
+   "desc": "Backtest T17 win",
+   "raw": 0.6816
+  },
+  {
+   "id": "v192",
+   "text": "59.7%",
+   "fmt": "pct1",
+   "rule": "bt",
+   "args": {
+    "test": "T17",
+    "key": "imp"
+   },
+   "desc": "Backtest T17 imp",
+   "raw": 0.5974
+  },
+  {
+   "id": "v193",
+   "text": "+13.1%",
+   "fmt": "spp",
+   "rule": "bt",
+   "args": {
+    "test": "T17",
+    "key": "roi"
+   },
+   "desc": "Backtest T17 roi",
+   "raw": 0.131
+  },
+  {
+   "id": "v194",
+   "text": "179",
+   "fmt": "int",
+   "rule": "bt",
+   "args": {
+    "test": "T17",
+    "key": "n"
+   },
+   "desc": "Backtest T17 n",
+   "raw": 179
+  },
+  {
+   "id": "v195",
+   "text": "-0.6%",
+   "fmt": "spp",
+   "rule": "bt",
+   "args": {
+    "test": "T17",
+    "key": "ci",
+    "i": 0
+   },
+   "desc": "Backtest T17 ci lo",
+   "raw": -0.0056
+  },
+  {
+   "id": "v196",
+   "text": "+26.7%",
+   "fmt": "spp",
+   "rule": "bt",
+   "args": {
+    "test": "T17",
+    "key": "ci",
+    "i": 1
+   },
+   "desc": "Backtest T17 ci hi",
+   "raw": 0.2669
+  },
+  {
+   "id": "v197",
+   "text": "-118",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Edgar Chairez",
+   "raw": -118
+  },
+  {
+   "id": "v198",
+   "text": "+145",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Charles Johnson",
+   "raw": 145
+  },
+  {
+   "id": "v199",
+   "text": "+195",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva HyunSung Park",
+   "raw": 195
+  },
+  {
+   "id": "v200",
+   "text": "+520",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Joshua Van",
+   "raw": 520
+  },
+  {
+   "id": "v201",
+   "text": "+142",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Marc-Andre Barriault",
+   "raw": 142
+  },
+  {
+   "id": "v202",
+   "text": "+310",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Manel Kape",
+   "raw": 310
+  },
+  {
+   "id": "v203",
+   "text": "+145",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Ismail Naurdiev",
+   "raw": 145
+  },
+  {
+   "id": "v204",
+   "text": "-135",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Cody Durden",
+   "raw": -135
+  },
+  {
+   "id": "v205",
+   "text": "-196",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 8,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Chris Weidman",
+   "raw": -196
+  },
+  {
+   "id": "v206",
+   "text": "+270",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 9,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Shara Magomedov",
+   "raw": 270
+  },
+  {
+   "id": "v207",
+   "text": "+164",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 10,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Brendan Allen",
+   "raw": 164
+  },
+  {
+   "id": "v208",
+   "text": "+137",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 11,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Brad Tavares",
+   "raw": 137
+  },
+  {
+   "id": "v209",
+   "text": "-189",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 12,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Tyson Nam",
+   "raw": -189
+  },
+  {
+   "id": "v210",
+   "text": "-303",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 13,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Gerald Meerschaert",
+   "raw": -303
+  },
+  {
+   "id": "v211",
+   "text": "+170",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 14,
+    "key": "od.mc"
+   },
+   "desc": "Close Bruno Silva Alex Pereira",
+   "raw": 170
+  },
+  {
+   "id": "v212",
+   "text": "-588",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Jafel Filho Cody Durden",
+   "raw": -588
+  },
+  {
+   "id": "v213",
+   "text": "-120",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Jafel Filho Clayton Carpenter",
+   "raw": -120
+  },
+  {
+   "id": "v214",
+   "text": "+102",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Jafel Filho Allan Nascimento",
+   "raw": 102
+  },
+  {
+   "id": "v215",
+   "text": "-161",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Jafel Filho Ode Osbourne",
+   "raw": -161
+  },
+  {
+   "id": "v216",
+   "text": "-114",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Jafel Filho Daniel Barez",
+   "raw": -114
+  },
+  {
+   "id": "v217",
+   "text": "+600",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Jafel Filho Muhammad Mokaev",
+   "raw": 600
+  }
+ ],
+ "gaps": [
+  "Fight 4: no row in the Publish to site export; no model numbers shown."
+ ]
+}

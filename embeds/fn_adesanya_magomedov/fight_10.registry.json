@@ -1,0 +1,1285 @@
+{
+ "markov_card": null,
+ "fight": 10,
+ "of": 14,
+ "site_pair": [
+  "Mairon Santos",
+  "Akbar Abdullaev"
+ ],
+ "pair": [
+  "Mairon Santos",
+  "Akbar Abdullaev"
+ ],
+ "file": "fight_10.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "4-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Mairon Santos UFC record",
+   "raw": "4-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Akbar Abdullaev UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "26.5",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 26.48596851471595
+  },
+  {
+   "id": "v4",
+   "text": "29.2",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 29.207392197125255
+  },
+  {
+   "id": "v5",
+   "text": "5'7\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "5'7\""
+  },
+  {
+   "id": "v6",
+   "text": "72\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 72
+  },
+  {
+   "id": "v7",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v8",
+   "text": "+260",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Mairon Santos",
+    "field": "cost"
+   },
+   "desc": "Market ML Mairon Santos",
+   "raw": 260
+  },
+  {
+   "id": "v9",
+   "text": "27.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Mairon Santos"
+   },
+   "desc": "Market implied Mairon Santos",
+   "raw": 0.2777777777777778
+  },
+  {
+   "id": "v10",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Mairon Santos",
+    "book": "betmgm"
+   },
+   "desc": "Best US ML Mairon Santos",
+   "raw": 275
+  },
+  {
+   "id": "v11",
+   "text": "-337",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Akbar Abdullaev",
+    "field": "cost"
+   },
+   "desc": "Market ML Akbar Abdullaev",
+   "raw": -337
+  },
+  {
+   "id": "v12",
+   "text": "77.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Akbar Abdullaev"
+   },
+   "desc": "Market implied Akbar Abdullaev",
+   "raw": 0.7711670480549199
+  },
+  {
+   "id": "v13",
+   "text": "-325",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Akbar Abdullaev",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Akbar Abdullaev",
+   "raw": -325
+  },
+  {
+   "id": "v14",
+   "text": "+175",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 175
+  },
+  {
+   "id": "v15",
+   "text": "36.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.36363636363636365
+  },
+  {
+   "id": "v16",
+   "text": "-240",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -240
+  },
+  {
+   "id": "v17",
+   "text": "70.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.7058823529411765
+  },
+  {
+   "id": "v18",
+   "text": "+700",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mairon Santos Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Mairon Santos",
+   "raw": 700
+  },
+  {
+   "id": "v19",
+   "text": "12.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mairon Santos Points"
+   },
+   "desc": "Market dec implied Mairon Santos",
+   "raw": 0.125
+  },
+  {
+   "id": "v20",
+   "text": "+550",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mairon Santos KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Mairon Santos",
+   "raw": 550
+  },
+  {
+   "id": "v21",
+   "text": "15.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mairon Santos KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Mairon Santos",
+   "raw": 0.15384615384615385
+  },
+  {
+   "id": "v22",
+   "text": "+2842",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mairon Santos Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Mairon Santos",
+   "raw": 2842
+  },
+  {
+   "id": "v23",
+   "text": "3.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Mairon Santos Submission"
+   },
+   "desc": "Market sub implied Mairon Santos",
+   "raw": 0.03399048266485384
+  },
+  {
+   "id": "v24",
+   "text": "+432",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Mairon Santos KO/TKO/DQ",
+     "Mairon Santos Submission"
+    ]
+   },
+   "desc": "Market ITD price Mairon Santos",
+   "raw": 0.18783663651100768
+  },
+  {
+   "id": "v25",
+   "text": "18.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Mairon Santos KO/TKO/DQ",
+     "Mairon Santos Submission"
+    ]
+   },
+   "desc": "Market ITD implied Mairon Santos",
+   "raw": 0.18783663651100768
+  },
+  {
+   "id": "v26",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Akbar Abdullaev Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Akbar Abdullaev",
+   "raw": 275
+  },
+  {
+   "id": "v27",
+   "text": "26.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Akbar Abdullaev Points"
+   },
+   "desc": "Market dec implied Akbar Abdullaev",
+   "raw": 0.26666666666666666
+  },
+  {
+   "id": "v28",
+   "text": "-113",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Akbar Abdullaev KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Akbar Abdullaev",
+   "raw": -113
+  },
+  {
+   "id": "v29",
+   "text": "53.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Akbar Abdullaev KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Akbar Abdullaev",
+   "raw": 0.5305164319248826
+  },
+  {
+   "id": "v30",
+   "text": "+1348",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Akbar Abdullaev Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Akbar Abdullaev",
+   "raw": 1348
+  },
+  {
+   "id": "v31",
+   "text": "6.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Akbar Abdullaev Submission"
+   },
+   "desc": "Market sub implied Akbar Abdullaev",
+   "raw": 0.06906077348066299
+  },
+  {
+   "id": "v32",
+   "text": "-150",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Akbar Abdullaev KO/TKO/DQ",
+     "Akbar Abdullaev Submission"
+    ]
+   },
+   "desc": "Market ITD price Akbar Abdullaev",
+   "raw": 0.5995772054055456
+  },
+  {
+   "id": "v33",
+   "text": "60.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Akbar Abdullaev KO/TKO/DQ",
+     "Akbar Abdullaev Submission"
+    ]
+   },
+   "desc": "Market ITD implied Akbar Abdullaev",
+   "raw": 0.5995772054055456
+  },
+  {
+   "id": "v34",
+   "text": "-250",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Akbar Abdullaev",
+   "raw": -250
+  },
+  {
+   "id": "v35",
+   "text": "-323",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Akbar Abdullaev",
+   "raw": -323
+  },
+  {
+   "id": "v36",
+   "text": "5.8",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.057999999999999996
+  },
+  {
+   "id": "v37",
+   "text": "49%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "target.head"
+   },
+   "desc": "Target head Mairon Santos",
+   "raw": 0.4936
+  },
+  {
+   "id": "v38",
+   "text": "26%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "target.body"
+   },
+   "desc": "Target body Mairon Santos",
+   "raw": 0.2628
+  },
+  {
+   "id": "v39",
+   "text": "24%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Mairon Santos",
+   "raw": 0.2436
+  },
+  {
+   "id": "v40",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 4
+  },
+  {
+   "id": "v41",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Akbar Abdullaev",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 0
+  },
+  {
+   "id": "v42",
+   "text": "51%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.5131
+  },
+  {
+   "id": "v43",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 2
+  },
+  {
+   "id": "v44",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 2
+  },
+  {
+   "id": "v45",
+   "text": "23%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Lightweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.2328
+  },
+  {
+   "id": "v46",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0
+  },
+  {
+   "id": "v47",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v48",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 0
+  },
+  {
+   "id": "v49",
+   "text": "26%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Lightweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2597
+  },
+  {
+   "id": "v50",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Mairon Santos",
+   "raw": 2
+  },
+  {
+   "id": "v51",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Mairon Santos",
+   "raw": 2
+  },
+  {
+   "id": "v52",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Mairon Santos",
+   "raw": 0.25
+  },
+  {
+   "id": "v53",
+   "text": "+0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Mairon Santos",
+   "raw": 0.0
+  },
+  {
+   "id": "v54",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Mairon Santos",
+   "raw": 4
+  },
+  {
+   "id": "v55",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Mairon Santos",
+   "raw": 1.0
+  },
+  {
+   "id": "v56",
+   "text": "+2.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Mairon Santos",
+   "raw": 2.061
+  },
+  {
+   "id": "v57",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Mairon Santos",
+   "raw": 4
+  },
+  {
+   "id": "v58",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Mairon Santos",
+   "raw": 1.0
+  },
+  {
+   "id": "v59",
+   "text": "+1.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Mairon Santos",
+   "raw": 1.643
+  },
+  {
+   "id": "v60",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Mairon Santos",
+   "raw": 3
+  },
+  {
+   "id": "v61",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Mairon Santos 0",
+   "raw": -4
+  },
+  {
+   "id": "v62",
+   "text": "-10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Mairon Santos 1",
+   "raw": -10
+  },
+  {
+   "id": "v63",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Mairon Santos 2",
+   "raw": 2
+  },
+  {
+   "id": "v64",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Mairon Santos 3",
+   "raw": 12
+  },
+  {
+   "id": "v65",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Mairon Santos 0",
+   "raw": 10
+  },
+  {
+   "id": "v66",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Mairon Santos 1",
+   "raw": 6
+  },
+  {
+   "id": "v67",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Mairon Santos 2",
+   "raw": 11
+  },
+  {
+   "id": "v68",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Mairon Santos 3",
+   "raw": 7
+  },
+  {
+   "id": "v69",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Mairon Santos 0",
+   "raw": 3
+  },
+  {
+   "id": "v70",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Mairon Santos 1",
+   "raw": 8
+  },
+  {
+   "id": "v71",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Mairon Santos 2",
+   "raw": 6
+  },
+  {
+   "id": "v72",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v73",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.0
+  },
+  {
+   "id": "v74",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.6923
+  },
+  {
+   "id": "v75",
+   "text": "6%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.0598
+  },
+  {
+   "id": "v76",
+   "text": "-11.5%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.1151
+  },
+  {
+   "id": "v77",
+   "text": "18%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.1772
+  },
+  {
+   "id": "v78",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v79",
+   "text": "+1.09",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Mairon Santos",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Mairon Santos",
+   "raw": 1.089
+  },
+  {
+   "id": "v80",
+   "text": "+1.11",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 1.107
+  },
+  {
+   "id": "v81",
+   "text": "+0.41",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 0.406
+  },
+  {
+   "id": "v82",
+   "text": "+0.51",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 0.512
+  },
+  {
+   "id": "v83",
+   "text": "+0.17",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 0.171
+  },
+  {
+   "id": "v84",
+   "text": "75%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.7489
+  },
+  {
+   "id": "v85",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Mairon Santos",
+   "raw": 4
+  },
+  {
+   "id": "v86",
+   "text": "11.7",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 11.713
+  },
+  {
+   "id": "v87",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Mairon Santos",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v88",
+   "text": "4",
+   "fmt": "int",
+   "rule": "ufc_n",
+   "args": {
+    "fighter": "Mairon Santos",
+    "date": "2026-12-05"
+   },
+   "desc": "Debut vet UFC fights",
+   "raw": 4
+  },
+  {
+   "id": "v89",
+   "text": "49.8%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "act"
+   },
+   "desc": "Debut angle won",
+   "raw": 0.4979
+  },
+  {
+   "id": "v90",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n",
+   "raw": 233
+  },
+  {
+   "id": "v91",
+   "text": "50.4%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "exp"
+   },
+   "desc": "Debut angle expected",
+   "raw": 0.5044
+  },
+  {
+   "id": "v92",
+   "text": "43.4%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 0
+   },
+   "desc": "Debut angle win CI lo",
+   "raw": 0.4337
+  },
+  {
+   "id": "v93",
+   "text": "56.2%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 1
+   },
+   "desc": "Debut angle win CI hi",
+   "raw": 0.5621
+  },
+  {
+   "id": "v94",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n 2",
+   "raw": 233
+  },
+  {
+   "id": "v95",
+   "text": "-11.9%",
+   "fmt": "spp",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "roi_c"
+   },
+   "desc": "Debut angle ROI close",
+   "raw": -0.119
+  },
+  {
+   "id": "v96",
+   "text": "-23.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 0
+   },
+   "desc": "Debut angle ROI CI lo",
+   "raw": -0.2374
+  },
+  {
+   "id": "v97",
+   "text": "+0.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 1
+   },
+   "desc": "Debut angle ROI CI hi",
+   "raw": 0.0069
+  },
+  {
+   "id": "v98",
+   "text": "-4.1%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "margin_roi"
+   },
+   "desc": "Debut angle margin",
+   "raw": -0.0407
+  },
+  {
+   "id": "v99",
+   "text": "-244",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Mairon Santos Muhammad Naimov",
+   "raw": -244
+  },
+  {
+   "id": "v100",
+   "text": "-149",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Mairon Santos Sodiq Yusuff",
+   "raw": -149
+  },
+  {
+   "id": "v101",
+   "text": "-256",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Mairon Santos Francis Marshall",
+   "raw": -256
+  },
+  {
+   "id": "v102",
+   "text": "-227",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Mairon Santos Kaan Ofli",
+   "raw": -227
+  }
+ ],
+ "gaps": [
+  "Fight 10: no row in the Publish to site export; no model numbers shown."
+ ]
+}
