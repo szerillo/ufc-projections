@@ -1,0 +1,1542 @@
+{
+ "slug": "ufc-fight-night-adesanya-vs-magomedov",
+ "title": "UFC Fight Night: Adesanya vs Magomedov",
+ "date": "2026-12-05",
+ "venue": "Riyadh (UFC Saudi Arabia)",
+ "engine_version": "V4.1b",
+ "partial": true,
+ "notes": [
+  "14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos. §1d active on 14 fighters. D-code active on 6 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
+  "Card 11 (first card after the 10-card Markov grading window). Engine V4.1b template, data dicts only; PYTHONHASHSEED=0, two runs byte-identical (output sha256 8b33a84a...).",
+  "Card discrepancy: the UFCStats event page (Nov 30) lists Anvarbek Daniyalbekov vs Robert Bryczek (MW) and not Spivac vs Pinto. Simmed per UFC.com and BFO: Spivac vs Pinto in, Daniyalbekov vs Bryczek out.",
+  "Fight 2 Machado Garry vs Amosov is a five-round co-main (three published sources); rerun Nov 30 at 5R, the other 13 bouts unchanged (each fight seeds on its own name).",
+  "Fight 7 Gabriel Santos vs Luke Riley is on the UFC.com main card; the projection sheet carries it as the first prelim row (6-bout main-card cap).",
+  "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet (two 5R bouts: main event and co-main). Re-scrape props later in the week.",
+  "After the vig is removed, no favorite reaches 80% (highest Pinto 73.3%, Abdullaev 71.3%).",
+  "SYN (not on Oddsbreaker): Spivac-Pinto, Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW division averages (no UFC data).",
+  "UFC debutants: Ivan Gnizditskiy (true debut), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Amosov is not a debutant (2 UFC bouts) but is coded D under the debut rule as written (last pre-UFC bout CFFC 140), same as Chokheli.",
+  "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Shara Magomedov = Sharabutdin (Sherdog 309711). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
+  "BFO history phantom kept out: Dulatov vs Turman (Jul 2026, -1667) is not on UFCStats or Sherdog (same phantom flagged on the Nov 7 card); Dulatov's last bout is Fugitt, Jul 2025.",
+  "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6). All rest on samples at or near the 30% confidence floor.",
+  "Per-fighter finish, SS median, TD ladder and P(KD) are in the source doc only; SS mean and TD projection come from the raw-stats CSV."
+ ],
+ "archive_tsv": "Shara Magomedov vs Israel Adesanya\t71.0\t73.3\t55.6\t18.1\t13.9\t12.6\t8.6\t5.1\t4.2\nYaroslav Amosov vs Ian Machado Garry\t55.2\t59.5\t60.3\t18.9\t12.1\t11.0\t8.0\t4.7\t4.0\nLevan Chokheli vs Islam Dulatov\t49.8\t49.5\t35.5\t8.8\t34.8\t20.3\t9.4\t0.0\t0.0\nSerghei Spivac vs Mario Pinto\t33.8\t22.5\t53.0\t10.7\t23.0\t15.8\t8.2\t0.0\t0.0\nMairon Santos vs Akbar Abdullaev\t40.4\t18.1\t43.9\t9.8\t28.6\t18.4\t9.1\t0.0\t0.0\nIon Cutelaba vs Magomed Tuchalov\t39.6\t31.2\t44.8\t9.8\t28.2\t18.0\t9.0\t0.0\t0.0\nGabriel Santos vs Luke Riley\t50.9\t53.1\t45.7\t9.9\t27.7\t17.7\t8.9\t0.0\t0.0\nBruno Silva vs Jafel Filho\t50.8\t51.3\t29.7\t8.1\t39.4\t21.5\t9.4\t0.0\t0.0\nIvan Gnizditskiy vs Uran Satybaldiev\t53.3\t61.0\t32.5\t8.5\t36.9\t21.0\t9.6\t0.0\t0.0\nJunYong Park vs Marco Tulio\t51.4\t52.2\t49.3\t10.3\t25.4\t16.7\t8.7\t0.0\t0.0\nMahammadali Osmanli vs Pavel Andrusca\t42.5\t25.1\t56.0\t11.0\t21.5\t14.8\t7.8\t0.0\t0.0\nModestino Rodrigues vs Matthieu Duclos\t57.1\t73.8\t19.8\t6.8\t48.8\t22.6\t8.9\t0.0\t0.0\nHecher Sosa vs Abdul Hussein\t40.7\t19.1\t53.3\t10.7\t23.0\t15.5\t8.2\t0.0\t0.0\nElves Brener vs Mateusz Rebecki\t30.9\t19.0\t40.7\t9.4\t30.6\t19.3\t9.3\t0.0\t0.0",
+ "fights": [
+  {
+   "order": 1,
+   "bout": "Shara Magomedov vs Israel Adesanya",
+   "weight_class": "Middleweight",
+   "rounds": 5,
+   "is_main_event": true,
+   "fighters": [
+    {
+     "name": "Shara Magomedov",
+     "side": "dog",
+     "market_odds": 132,
+     "model_win_shrunk": 71.0,
+     "model_win_raw": 73.3,
+     "dec_share_of_wins": 77.0,
+     "badges": [],
+     "ss_mean": 79.3,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 32.6,
+      "height": "6' 2\"",
+      "reach": 73.0,
+      "stance": "Orthodox",
+      "record": "17-1-0",
+      "slpm": 5.55,
+      "sapm": 3.62,
+      "str_acc": 0.62,
+      "str_def": 0.45,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.73,
+      "sub_avg": 0.0
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Israel Adesanya",
+     "side": "fav",
+     "market_odds": -166,
+     "model_win_shrunk": 29.0,
+     "model_win_raw": 26.7,
+     "dec_share_of_wins": 4.0,
+     "badges": [],
+     "ss_mean": 69.2,
+     "td_proj": 0.04,
+     "tape": {
+      "age": 37.4,
+      "height": "6' 4\"",
+      "reach": 80.0,
+      "stance": "Switch",
+      "record": "24-6-0",
+      "slpm": 4.03,
+      "sapm": 3.22,
+      "str_acc": 0.48,
+      "str_def": 0.55,
+      "td_avg": 0.05,
+      "td_acc": 0.09,
+      "td_def": 0.76,
+      "sub_avg": 0.1
+     },
+     "data_quality": "OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 55.6,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     13.9,
+     12.6,
+     8.6,
+     5.1,
+     4.2
+    ],
+    "exp_minutes": 18.1
+   },
+   "result": null
+  },
+  {
+   "order": 2,
+   "bout": "Yaroslav Amosov vs Ian Machado Garry",
+   "weight_class": "Welterweight",
+   "rounds": 5,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Yaroslav Amosov",
+     "side": "dog",
+     "market_odds": 142,
+     "model_win_shrunk": 55.2,
+     "model_win_raw": 59.5,
+     "dec_share_of_wins": 66.0,
+     "badges": [
+      "D-CODE",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 49.5,
+     "td_proj": 10.15,
+     "tape": {
+      "age": 33.2,
+      "height": "6' 0\"",
+      "reach": 75.0,
+      "stance": "Orthodox",
+      "record": "30-1-0",
+      "slpm": 2.65,
+      "sapm": 1.38,
+      "str_acc": 0.53,
+      "str_def": 0.6,
+      "td_avg": 11.11,
+      "td_acc": 0.53,
+      "td_def": 0.0,
+      "sub_avg": 3.2
+     },
+     "data_quality": "THIN SAMPLE (9.4 UFC-side min); §1d; D-CODE",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Ian Machado Garry",
+     "side": "fav",
+     "market_odds": -180,
+     "model_win_shrunk": 44.8,
+     "model_win_raw": 40.5,
+     "dec_share_of_wins": 53.0,
+     "badges": [],
+     "ss_mean": 53.6,
+     "td_proj": 2.52,
+     "tape": {
+      "age": 29.0,
+      "height": "6' 3\"",
+      "reach": 74.0,
+      "stance": "Orthodox",
+      "record": "17-2-0",
+      "slpm": 4.29,
+      "sapm": 2.59,
+      "str_acc": 0.53,
+      "str_def": 0.52,
+      "td_avg": 0.8,
+      "td_acc": 0.31,
+      "td_def": 0.71,
+      "sub_avg": 0.3
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 60.3,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     12.1,
+     11.0,
+     8.0,
+     4.7,
+     4.0
+    ],
+    "exp_minutes": 18.9
+   },
+   "result": null
+  },
+  {
+   "order": 3,
+   "bout": "Levan Chokheli vs Islam Dulatov",
+   "weight_class": "Welterweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Levan Chokheli",
+     "side": "dog",
+     "market_odds": 142,
+     "model_win_shrunk": 49.8,
+     "model_win_raw": 49.5,
+     "dec_share_of_wins": 41.0,
+     "badges": [
+      "D-CODE",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 87.5,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 30.2,
+      "height": "5' 11\"",
+      "reach": 72.0,
+      "stance": "Orthodox",
+      "record": "15-3-0 (1 NC)",
+      "slpm": 15.65,
+      "sapm": 0.0,
+      "str_acc": 0.54,
+      "str_def": 1.0,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (0.4 UFC-side min); §1d; D-CODE",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Islam Dulatov",
+     "side": "fav",
+     "market_odds": -177,
+     "model_win_shrunk": 50.2,
+     "model_win_raw": 50.5,
+     "dec_share_of_wins": 30.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 38.6,
+     "td_proj": 3.23,
+     "tape": {
+      "age": 28.3,
+      "height": "6' 3\"",
+      "reach": 75.0,
+      "stance": "Orthodox",
+      "record": "12-1-0",
+      "slpm": 8.78,
+      "sapm": 4.24,
+      "str_acc": 0.54,
+      "str_def": 0.5,
+      "td_avg": 2.2,
+      "td_acc": 1.0,
+      "td_def": 1.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (6.8 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 35.5,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     34.8,
+     20.3,
+     9.4
+    ],
+    "exp_minutes": 8.8
+   },
+   "result": null
+  },
+  {
+   "order": 4,
+   "bout": "Serghei Spivac vs Mario Pinto",
+   "weight_class": "Heavyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Serghei Spivac",
+     "side": "dog",
+     "market_odds": 255,
+     "model_win_shrunk": 33.8,
+     "model_win_raw": 22.5,
+     "dec_share_of_wins": 35.0,
+     "badges": [
+      "SYN"
+     ],
+     "ss_mean": 28.5,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 31.9,
+      "height": "6' 3\"",
+      "reach": 78.0,
+      "stance": "Orthodox",
+      "record": "18-7-0",
+      "slpm": 3.35,
+      "sapm": 4.23,
+      "str_acc": 0.46,
+      "str_def": 0.5,
+      "td_avg": 3.42,
+      "td_acc": 0.57,
+      "td_def": 0.52,
+      "sub_avg": 0.4
+     },
+     "data_quality": "SYN (not on Oddsbreaker)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Mario Pinto",
+     "side": "fav",
+     "market_odds": -345,
+     "model_win_shrunk": 66.2,
+     "model_win_raw": 77.5,
+     "dec_share_of_wins": 62.0,
+     "badges": [
+      "SYN"
+     ],
+     "ss_mean": 42.3,
+     "td_proj": 3.77,
+     "tape": {
+      "age": 28.7,
+      "height": "6' 5\"",
+      "reach": 79.0,
+      "stance": "Orthodox",
+      "record": "13-0-0",
+      "slpm": 3.68,
+      "sapm": 1.98,
+      "str_acc": 0.7,
+      "str_def": 0.58,
+      "td_avg": 4.41,
+      "td_acc": 0.42,
+      "td_def": 1.0,
+      "sub_avg": 0.8
+     },
+     "data_quality": "SYN (not on Oddsbreaker)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 53.0,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     23.0,
+     15.8,
+     8.2
+    ],
+    "exp_minutes": 10.7
+   },
+   "result": null
+  },
+  {
+   "order": 5,
+   "bout": "Mairon Santos vs Akbar Abdullaev",
+   "weight_class": "Lightweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Mairon Santos",
+     "side": "dog",
+     "market_odds": 230,
+     "model_win_shrunk": 40.4,
+     "model_win_raw": 18.1,
+     "dec_share_of_wins": 21.0,
+     "badges": [
+      "SYN"
+     ],
+     "ss_mean": 16.2,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 26.5,
+      "height": "5' 7\"",
+      "reach": 72.0,
+      "stance": "Orthodox",
+      "record": "18-1-0",
+      "slpm": 3.33,
+      "sapm": 2.24,
+      "str_acc": 0.48,
+      "str_def": 0.65,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.69,
+      "sub_avg": 0.0
+     },
+     "data_quality": "SYN (not on Oddsbreaker)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Akbar Abdullaev",
+     "side": "fav",
+     "market_odds": -305,
+     "model_win_shrunk": 59.6,
+     "model_win_raw": 81.9,
+     "dec_share_of_wins": 60.0,
+     "badges": [
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 57.1,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 29.2,
+      "height": "5' 9\"",
+      "reach": 70.0,
+      "stance": "Orthodox",
+      "record": "14-0-0",
+      "slpm": 9.47,
+      "sapm": 0.0,
+      "str_acc": 1.0,
+      "str_def": 1.0,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (0.3 UFC-side min); SYN (not on Oddsbreaker); §1d; UFC debut proper (1 DWCS win, Sep 2026)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 43.9,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     28.6,
+     18.4,
+     9.1
+    ],
+    "exp_minutes": 9.8
+   },
+   "result": null
+  },
+  {
+   "order": 6,
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Ion Cutelaba",
+     "side": "dog",
+     "market_odds": 138,
+     "model_win_shrunk": 39.6,
+     "model_win_raw": 31.2,
+     "dec_share_of_wins": 43.0,
+     "badges": [],
+     "ss_mean": 33.1,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 33.0,
+      "height": "6' 1\"",
+      "reach": 75.0,
+      "stance": "Southpaw",
+      "record": "20-12-1 (1 NC)",
+      "slpm": 4.13,
+      "sapm": 3.42,
+      "str_acc": 0.43,
+      "str_def": 0.46,
+      "td_avg": 4.02,
+      "td_acc": 0.51,
+      "td_def": 0.76,
+      "sub_avg": 0.3
+     },
+     "data_quality": "OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Magomed Tuchalov",
+     "side": "fav",
+     "market_odds": -175,
+     "model_win_shrunk": 60.4,
+     "model_win_raw": 68.8,
+     "dec_share_of_wins": 46.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 28.3,
+     "td_proj": 3.15,
+     "tape": {
+      "age": 26.9,
+      "height": "6' 3\"",
+      "reach": 78.0,
+      "stance": "Orthodox",
+      "record": "7-0-0",
+      "slpm": 2.33,
+      "sapm": 2.6,
+      "str_acc": 0.43,
+      "str_def": 0.66,
+      "td_avg": 8.0,
+      "td_acc": 0.57,
+      "td_def": 1.0,
+      "sub_avg": 1.0
+     },
+     "data_quality": "THIN SAMPLE (15.0 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 44.8,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     28.2,
+     18.0,
+     9.0
+    ],
+    "exp_minutes": 9.8
+   },
+   "result": null
+  },
+  {
+   "order": 7,
+   "bout": "Gabriel Santos vs Luke Riley",
+   "weight_class": "Featherweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Gabriel Santos",
+     "side": "dog",
+     "market_odds": 116,
+     "model_win_shrunk": 50.9,
+     "model_win_raw": 53.1,
+     "dec_share_of_wins": 52.0,
+     "badges": [],
+     "ss_mean": 40.8,
+     "td_proj": 3.96,
+     "tape": {
+      "age": 30.0,
+      "height": "5' 9\"",
+      "reach": 70.0,
+      "stance": "Orthodox",
+      "record": "12-2-0",
+      "slpm": 4.35,
+      "sapm": 4.31,
+      "str_acc": 0.6,
+      "str_def": 0.45,
+      "td_avg": 3.8,
+      "td_acc": 0.54,
+      "td_def": 0.87,
+      "sub_avg": 1.2
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Luke Riley",
+     "side": "fav",
+     "market_odds": -141,
+     "model_win_shrunk": 49.1,
+     "model_win_raw": 46.9,
+     "dec_share_of_wins": 39.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 54.5,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 27.4,
+      "height": "5' 9\"",
+      "reach": 69.0,
+      "stance": "Orthodox",
+      "record": "14-0-0",
+      "slpm": 6.67,
+      "sapm": 3.86,
+      "str_acc": 0.58,
+      "str_def": 0.61,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.37,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (23.6 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 45.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     27.7,
+     17.7,
+     8.9
+    ],
+    "exp_minutes": 9.9
+   },
+   "result": null
+  },
+  {
+   "order": 8,
+   "bout": "Bruno Silva vs Jafel Filho",
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Bruno Silva",
+     "side": "dog",
+     "market_odds": 118,
+     "model_win_shrunk": 50.8,
+     "model_win_raw": 51.3,
+     "dec_share_of_wins": 45.0,
+     "badges": [],
+     "ss_mean": 23.1,
+     "td_proj": 1.31,
+     "tape": {
+      "age": 36.7,
+      "height": "5' 4\"",
+      "reach": 65.0,
+      "stance": "Orthodox",
+      "record": "15-9-2 (1 NC)",
+      "slpm": 3.95,
+      "sapm": 4.72,
+      "str_acc": 0.51,
+      "str_def": 0.51,
+      "td_avg": 1.94,
+      "td_acc": 0.24,
+      "td_def": 0.72,
+      "sub_avg": 0.2
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Jafel Filho",
+     "side": "fav",
+     "market_odds": -148,
+     "model_win_shrunk": 49.2,
+     "model_win_raw": 48.7,
+     "dec_share_of_wins": 14.0,
+     "badges": [],
+     "ss_mean": 26.3,
+     "td_proj": 0.91,
+     "tape": {
+      "age": 33.6,
+      "height": "5' 7\"",
+      "reach": 68.0,
+      "stance": "Orthodox",
+      "record": "17-5-0",
+      "slpm": 1.78,
+      "sapm": 1.76,
+      "str_acc": 0.4,
+      "str_def": 0.5,
+      "td_avg": 2.4,
+      "td_acc": 0.47,
+      "td_def": 0.5,
+      "sub_avg": 1.8
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 29.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     39.4,
+     21.5,
+     9.4
+    ],
+    "exp_minutes": 8.1
+   },
+   "result": null
+  },
+  {
+   "order": 9,
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Ivan Gnizditskiy",
+     "side": "dog",
+     "market_odds": 107,
+     "model_win_shrunk": 53.3,
+     "model_win_raw": 61.0,
+     "dec_share_of_wins": 53.0,
+     "badges": [
+      "D-CODE",
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 32.4,
+     "td_proj": 1.25,
+     "tape": {
+      "age": 30.6,
+      "height": "",
+      "reach": null,
+      "stance": "",
+      "record": "5-0-0",
+      "slpm": null,
+      "sapm": null,
+      "str_acc": null,
+      "str_def": null,
+      "td_avg": null,
+      "td_acc": null,
+      "td_def": null,
+      "sub_avg": null
+     },
+     "data_quality": "THIN SAMPLE (0.0 UFC-side min); SYN (not on Oddsbreaker); §1d; D-CODE; true UFC debut (no UFC or DWCS bouts); no UFCStats data: division averages",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Uran Satybaldiev",
+     "side": "fav",
+     "market_odds": -132,
+     "model_win_shrunk": 46.7,
+     "model_win_raw": 39.0,
+     "dec_share_of_wins": 9.0,
+     "badges": [
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 25.1,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 32.3,
+      "height": "6' 4\"",
+      "reach": 79.0,
+      "stance": "Orthodox",
+      "record": "9-1-0",
+      "slpm": 2.14,
+      "sapm": 3.66,
+      "str_acc": 0.25,
+      "str_def": 0.44,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.5,
+      "sub_avg": 1.7
+     },
+     "data_quality": "THIN SAMPLE (17.8 UFC-side min); SYN (not on Oddsbreaker); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 32.5,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     36.9,
+     21.0,
+     9.6
+    ],
+    "exp_minutes": 8.5
+   },
+   "result": null
+  },
+  {
+   "order": 10,
+   "bout": "JunYong Park vs Marco Tulio",
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "JunYong Park",
+     "side": "dog",
+     "market_odds": 141,
+     "model_win_shrunk": 51.4,
+     "model_win_raw": 52.2,
+     "dec_share_of_wins": 42.0,
+     "badges": [],
+     "ss_mean": 39.2,
+     "td_proj": 2.9,
+     "tape": {
+      "age": 35.8,
+      "height": "5' 10\"",
+      "reach": 73.0,
+      "stance": "Orthodox",
+      "record": "19-7-0",
+      "slpm": 4.64,
+      "sapm": 3.82,
+      "str_acc": 0.51,
+      "str_def": 0.51,
+      "td_avg": 1.69,
+      "td_acc": 0.42,
+      "td_def": 0.54,
+      "sub_avg": 0.8
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Marco Tulio",
+     "side": "fav",
+     "market_odds": -177,
+     "model_win_shrunk": 48.6,
+     "model_win_raw": 47.8,
+     "dec_share_of_wins": 57.0,
+     "badges": [],
+     "ss_mean": 50.7,
+     "td_proj": 0.83,
+     "tape": {
+      "age": 32.5,
+      "height": "6' 0\"",
+      "reach": 74.0,
+      "stance": "Orthodox",
+      "record": "14-3-0",
+      "slpm": 6.02,
+      "sapm": 2.97,
+      "str_acc": 0.53,
+      "str_def": 0.56,
+      "td_avg": 1.05,
+      "td_acc": 0.26,
+      "td_def": 0.0,
+      "sub_avg": 0.3
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 49.3,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     25.4,
+     16.7,
+     8.7
+    ],
+    "exp_minutes": 10.3
+   },
+   "result": null
+  },
+  {
+   "order": 11,
+   "bout": "Mahammadali Osmanli vs Pavel Andrusca",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Mahammadali Osmanli",
+     "side": "dog",
+     "market_odds": 114,
+     "model_win_shrunk": 42.5,
+     "model_win_raw": 25.1,
+     "dec_share_of_wins": 31.0,
+     "badges": [
+      "D-CODE",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 24.5,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 22.3,
+      "height": "",
+      "reach": null,
+      "stance": "Southpaw",
+      "record": "13-2-0",
+      "slpm": 2.59,
+      "sapm": 2.59,
+      "str_acc": 0.46,
+      "str_def": 0.5,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.5,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (2.3 UFC-side min); §1d; D-CODE",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Pavel Andrusca",
+     "side": "fav",
+     "market_odds": -141,
+     "model_win_shrunk": 57.5,
+     "model_win_raw": 74.9,
+     "dec_share_of_wins": 74.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 32.5,
+     "td_proj": 3.66,
+     "tape": {
+      "age": 24.6,
+      "height": "5' 7\"",
+      "reach": 66.0,
+      "stance": "Orthodox",
+      "record": "9-0-0",
+      "slpm": 3.33,
+      "sapm": 1.87,
+      "str_acc": 0.47,
+      "str_def": 0.67,
+      "td_avg": 4.0,
+      "td_acc": 0.21,
+      "td_def": 0.0,
+      "sub_avg": 1.0
+     },
+     "data_quality": "THIN SAMPLE (15.0 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 56.0,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     21.5,
+     14.8,
+     7.8
+    ],
+    "exp_minutes": 11.0
+   },
+   "result": null
+  },
+  {
+   "order": 12,
+   "bout": "Modestino Rodrigues vs Matthieu Duclos",
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Modestino Rodrigues",
+     "side": "dog",
+     "market_odds": 116,
+     "model_win_shrunk": 57.1,
+     "model_win_raw": 73.8,
+     "dec_share_of_wins": 29.0,
+     "badges": [
+      "D-CODE",
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 129.2,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 23.2,
+      "height": "6' 3\"",
+      "reach": 77.0,
+      "stance": "Orthodox",
+      "record": "8-1-0",
+      "slpm": 32.0,
+      "sapm": 0.0,
+      "str_acc": 0.42,
+      "str_def": 1.0,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (0.2 UFC-side min); SYN (not on Oddsbreaker); §1d; D-CODE; UFC debut proper (1 DWCS win, Sep 2026)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Matthieu Duclos",
+     "side": "fav",
+     "market_odds": -143,
+     "model_win_shrunk": 42.9,
+     "model_win_raw": 26.2,
+     "dec_share_of_wins": 7.0,
+     "badges": [
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 13.3,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 31.7,
+      "height": "6' 3\"",
+      "reach": 76.0,
+      "stance": "Orthodox",
+      "record": "11-3-0",
+      "slpm": 3.93,
+      "sapm": 6.06,
+      "str_acc": 0.38,
+      "str_def": 0.49,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 1.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (12.2 UFC-side min); SYN (not on Oddsbreaker); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 19.8,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     48.8,
+     22.6,
+     8.9
+    ],
+    "exp_minutes": 6.8
+   },
+   "result": null
+  },
+  {
+   "order": 13,
+   "bout": "Hecher Sosa vs Abdul Hussein",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Hecher Sosa",
+     "side": "dog",
+     "market_odds": 143,
+     "model_win_shrunk": 40.7,
+     "model_win_raw": 19.1,
+     "dec_share_of_wins": 46.0,
+     "badges": [
+      "D-CODE",
+      "§1d"
+     ],
+     "ss_mean": 42.2,
+     "td_proj": 1.21,
+     "tape": {
+      "age": 31.3,
+      "height": "5' 9\"",
+      "reach": 70.0,
+      "stance": "Orthodox",
+      "record": "15-1-0",
+      "slpm": 4.53,
+      "sapm": 2.5,
+      "str_acc": 0.47,
+      "str_def": 0.61,
+      "td_avg": 2.0,
+      "td_acc": 0.36,
+      "td_def": 0.69,
+      "sub_avg": 1.0
+     },
+     "data_quality": "§1d; D-CODE",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Abdul Hussein",
+     "side": "fav",
+     "market_odds": -180,
+     "model_win_shrunk": 59.3,
+     "model_win_raw": 80.9,
+     "dec_share_of_wins": 58.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 40.0,
+     "td_proj": 0.63,
+     "tape": {
+      "age": 29.3,
+      "height": "5' 7\"",
+      "reach": 67.0,
+      "stance": "Orthodox",
+      "record": "16-2-0",
+      "slpm": 4.96,
+      "sapm": 3.35,
+      "str_acc": 0.65,
+      "str_def": 0.45,
+      "td_avg": 1.14,
+      "td_acc": 0.5,
+      "td_def": 0.66,
+      "sub_avg": 3.4
+     },
+     "data_quality": "THIN SAMPLE (13.1 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 53.3,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     23.0,
+     15.5,
+     8.2
+    ],
+    "exp_minutes": 10.7
+   },
+   "result": null
+  },
+  {
+   "order": 14,
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "weight_class": "Lightweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Elves Brener",
+     "side": "dog",
+     "market_odds": 109,
+     "model_win_shrunk": 30.9,
+     "model_win_raw": 19.0,
+     "dec_share_of_wins": 24.0,
+     "badges": [],
+     "ss_mean": 42.4,
+     "td_proj": 0.69,
+     "tape": {
+      "age": 29.2,
+      "height": "5' 10\"",
+      "reach": 72.0,
+      "stance": "Orthodox",
+      "record": "17-6-0",
+      "slpm": 4.82,
+      "sapm": 5.67,
+      "str_acc": 0.48,
+      "str_def": 0.5,
+      "td_avg": 0.94,
+      "td_acc": 0.16,
+      "td_def": 0.71,
+      "sub_avg": 0.0
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Mateusz Rebecki",
+     "side": "fav",
+     "market_odds": -134,
+     "model_win_shrunk": 69.1,
+     "model_win_raw": 81.0,
+     "dec_share_of_wins": 48.0,
+     "badges": [],
+     "ss_mean": 51.5,
+     "td_proj": 1.39,
+     "tape": {
+      "age": 34.2,
+      "height": "5' 7\"",
+      "reach": 66.0,
+      "stance": "Southpaw",
+      "record": "21-5-0",
+      "slpm": 5.28,
+      "sapm": 4.19,
+      "str_acc": 0.49,
+      "str_def": 0.54,
+      "td_avg": 3.05,
+      "td_acc": 0.5,
+      "td_def": 0.53,
+      "sub_avg": 0.4
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 40.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     30.6,
+     19.3,
+     9.3
+    ],
+    "exp_minutes": 9.4
+   },
+   "result": null
+  }
+ ],
+ "duration_flags": [],
+ "ml_flags": [
+  {
+   "fight_order": 1,
+   "side": "Shara Magomedov",
+   "market_odds": 132,
+   "model_shrunk": 71.0,
+   "model_raw": 73.3,
+   "market_implied": 40.9,
+   "edge_pts": 30.1,
+   "mechanism": "Adesanya is on an L4 with three stoppage losses in his last four (Pyfer R2 KO Mar 2026, Imavov R2 KO, Du Plessis R4 sub) at 37.4, while Magomedov lands 5.55 sig/min at 62% (Oddsbreaker distance differential +2.2/min), so the sim gives Magomedov the distance rounds in a fight it sends to decision 55.6% of the time.",
+   "counter": "Magomedov has never gone past three rounds (all 7 UFC bouts 3R), defends only 45% of strikes and absorbs 3.6/min; Adesanya has 13 UFC knockdowns (0.60/15) and five-round experience.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 2,
+   "side": "Yaroslav Amosov",
+   "market_odds": 142,
+   "model_shrunk": 55.2,
+   "model_raw": 59.5,
+   "market_implied": 39.1,
+   "edge_pts": 16.1,
+   "mechanism": "Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).",
+   "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential.",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 14,
+   "side": "Mateusz Rebecki",
+   "market_odds": -134,
+   "model_shrunk": 69.1,
+   "model_raw": 81.0,
+   "market_implied": 54.5,
+   "edge_pts": 14.6,
+   "mechanism": "Rebecki has absorbed 0 knockdowns in 108 UFC minutes and lands 0.69 KD/15, while Brener absorbs 5.67 sig/min and has been dropped twice; Rebecki adds 3.05 TD/15 at 50% with 70% control.",
+   "counter": "Rebecki was 1-3 in the four bouts before Prepolec and is 34.2; Brener has 71% TD defense and is off an R1 KO win. Favorite-side flag (model 69.1 vs market 54.5).",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 10,
+   "side": "JunYong Park",
+   "market_odds": 141,
+   "model_shrunk": 51.4,
+   "model_raw": 52.2,
+   "market_implied": 39.4,
+   "edge_pts": 12.0,
+   "mechanism": "Tulio has absorbed 4 knockdowns in 57 UFC minutes (1.05/15) and is on an L2 (Duncan KO, Kopylov decision with 3 KDs absorbed); Park projects 2.9 takedowns (59% control) against a Tulio who has faced only 2 UFC takedown attempts.",
+   "counter": "Park is 35.8; Tulio's distance differential is +4.8/min; Park's TD projection is capped (85/57/30) and Tulio's 0% TDD is 0 of 2.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 5,
+   "side": "Mairon Santos",
+   "market_odds": 230,
+   "model_shrunk": 40.4,
+   "model_raw": 18.1,
+   "market_implied": 28.7,
+   "edge_pts": 11.7,
+   "mechanism": "Shrunk column only (raw 18.1 says the other way); Abdullaev has 19 seconds of DWCS tape, KO grid at the 2.50 clamp, confidence at the 30% floor, so the shrunk number is the 0.50 anchor talking.",
+   "confidence": "artifact"
+  },
+  {
+   "fight_order": 12,
+   "side": "Modestino Rodrigues",
+   "market_odds": 116,
+   "model_shrunk": 57.1,
+   "model_raw": 73.8,
+   "market_implied": 44.0,
+   "edge_pts": 13.1,
+   "mechanism": "15-second DWCS KO is Rodrigues's whole UFC-side sample (SLpM 32.0, 60 KD/15); Duclos absorbed 2 KDs in 12 minutes; confidence at the 30% floor.",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 3,
+   "side": "Levan Chokheli",
+   "market_odds": 142,
+   "model_shrunk": 49.8,
+   "model_raw": 49.5,
+   "market_implied": 39.3,
+   "edge_pts": 10.5,
+   "mechanism": "Chokheli's only UFC data is a 23-second KO (15.65 SLpM, 39 KD/15); both KO grids at the 2.50 clamp; confidence at the 30% floor.",
+   "confidence": "vetoed"
+  }
+ ],
+ "prop_notes": [
+  {
+   "fight_order": 2,
+   "text": "Amosov 10.15 projected TDs over 5 rounds (85/57/30, capped; 11.1 TD/15 over 9.4 UFC minutes); Garry 2.52 (85/57/30, capped). Read as high, not exact."
+  },
+  {
+   "fight_order": 3,
+   "text": "Chokheli SS 87.5 mean and P(KD) 40% clamped are artifacts of a 23-second UFC sample; Dulatov 3.23 TDs (capped) rests on 3 of 3 TDs in 6.8 minutes against a Chokheli with no TD defense data."
+  },
+  {
+   "fight_order": 5,
+   "text": "Abdullaev SS 57.1 and P(KD) 40% clamped, Mairon Santos SS 16.2: artifacts of Abdullaev's 19-second DWCS sample (SYN both sides)."
+  },
+  {
+   "fight_order": 12,
+   "text": "Rodrigues SS 129.2 and P(KD) 40% clamped, Duclos SS 13.3: artifacts of a 15-second DWCS sample (SYN both sides). Skip props."
+  },
+  {
+   "fight_order": 7,
+   "text": "Riley P(KD) 40% clamped (2 KDs in 23.6 minutes); Gabriel Santos 3.96 TDs capped (85/57/30) against Riley's 37% TDD."
+  },
+  {
+   "fight_order": 4,
+   "text": "Pinto 3.77 TDs capped (85/57/30); Spivac 0.00 TDs is an artifact of Pinto's 100% TDD on a small sample. Both sides SYN (not on Oddsbreaker)."
+  },
+  {
+   "fight_order": 11,
+   "text": "Andrusca 3.66 TDs capped (Oddsbreaker 10.9 attempts per 5 distance minutes over 15 minutes); Osmanli has 2.3 UFC minutes (DQ)."
+  },
+  {
+   "fight_order": 6,
+   "text": "Tuchalov 3.15 TDs capped (8 of 14 vs Ribeiro, 97% control); Cutelaba off an R2 KO loss to Stirling."
+  },
+  {
+   "fight_order": 10,
+   "text": "Park 2.90 TDs capped (85/57/30)."
+  },
+  {
+   "fight_order": 1,
+   "text": "SS 5R: Magomedov 79.3 mean / 73.9 median and Adesanya 69.2 / 63.8 over 18.1 expected minutes. Mean-set lines: lean the under."
+  },
+  {
+   "fight_order": 12,
+   "text": "Rodrigues-Duclos ends in R1 48.8% (method props, not totals); Silva-Filho 39.4%; Gnizditskiy-Satybaldiev 36.9%; Chokheli-Dulatov 34.8%."
+  },
+  {
+   "fight_order": 9,
+   "text": "Gnizditskiy is a true debut with no UFCStats data: SYN at LHW division averages; his SS and TD outputs are division defaults."
+  }
+ ],
+ "vetoes": [
+  {
+   "fight_order": 2,
+   "side": "Yaroslav Amosov",
+   "market_odds": 142,
+   "code": "D",
+   "reason": "D-code: underdog with 2 UFC bouts; last pre-UFC bout CFFC 140 (Mar 2025, minor; Bellator champion before that). Automatic no-bet."
+  },
+  {
+   "fight_order": 3,
+   "side": "Levan Chokheli",
+   "market_odds": 142,
+   "code": "D",
+   "reason": "D-code: underdog with 1 UFC bout; last pre-UFC bout Phoenix FC 4 (May 2025, minor; Bellator 2021-24 before that). Automatic no-bet."
+  },
+  {
+   "fight_order": 9,
+   "side": "Ivan Gnizditskiy",
+   "market_odds": 107,
+   "code": "D",
+   "reason": "D-code: underdog with 0 UFC bouts (true debut); last pre-UFC bout Chingi-Tura Martial Arts Festival (Mar 2026, minor). Automatic no-bet."
+  },
+  {
+   "fight_order": 11,
+   "side": "Mahammadali Osmanli",
+   "market_odds": 114,
+   "code": "D",
+   "reason": "D-code: underdog with 1 UFC bout (DQ loss); last pre-UFC bout UAE Warriors 65 (Nov 2025, minor). Automatic no-bet."
+  },
+  {
+   "fight_order": 12,
+   "side": "Modestino Rodrigues",
+   "market_odds": 116,
+   "code": "D",
+   "reason": "D-code: underdog with 0 UFC bouts (1 DWCS); last non-DWCS bout BCC 1 Brazilian Cage Championship (Jun 2025, minor). Automatic no-bet."
+  },
+  {
+   "fight_order": 13,
+   "side": "Hecher Sosa",
+   "market_odds": 143,
+   "code": "D",
+   "reason": "D-code: underdog with 1 UFC bout (+1 DWCS); last pre-UFC bout WOW 20 Madrid (Jun 2025, minor). Automatic no-bet."
+  }
+ ],
+ "source_doc": "markov/UFC_FN_Adesanya_vs_Magomedov_V41b_Output.md",
+ "source_csv": "markov/UFC_FN_Adesanya_vs_Magomedov_Raw_Stats.csv"
+}
