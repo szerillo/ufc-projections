@@ -28,6 +28,9 @@ MATCH = [
     # made-up next misspellings: one letter off in a 5+ letter surname, short first names
     ("Kevin Holland", "Kevin Holand"), ("Stephen Thompson", "Steve Thomson"), ("Melquizael Costa", "Melquizael Costta"),
     ("Samuel Sanches", "Sam Sanchez"), ("Cesar Almeida", "Cesar Almedia"),
+    # SAME_PERSON: Dec 5 odds-feed spellings (OPP-2 in check_price_source, C1 b49)
+    ("Ian Machado Garry", "Ian Garry"), ("Mahammadali Osmanli", "Mehemmedeli Osmanli"),
+    ("Matthieu Duclos", "Matthieu Letho Duclos"), ("Mehemmedeli Osmanli", "Mahammadali  Osmanli"),
 ]
 NO_MATCH = [
     ("Josh Hokit", "Jake Hokit"), ("Yana Santos", "Luana Santos"), ("Daniel Santos", "Yana Santos"),
@@ -45,7 +48,10 @@ NO_MATCH = [
 # strict tier: (a, b, strict?) -- a loose-only match must never stand alone
 STRICT = [("Alatengheili", "Alateng Heili", True), ("Wang Cong", "Cong Wang", True), ("Uros Medic", "Uroš Medić", True),
           ("Terrance McKinney", "Terrance Mckinney", True), ("Lance Gibson", "Lance Gibson Jr.", False),
-          ("Charles Radtke", "Charlie Radke", False), ("Chris Duncan", "Christopher Duncan", False)]
+          ("Charles Radtke", "Charlie Radke", False), ("Chris Duncan", "Christopher Duncan", False),
+          ("Ian Machado Garry", "Ian Garry", True), ("Ian Garry", "Ian Machado Garry", True),
+          ("Matthieu Letho Duclos", "Matthieu Duclos", True), ("Ian Garry", "Neil Garry", False),
+          ("Ian Machado", "Ian Garry", False)]
 # bouts: (page a, page b, other a, other b, expected slots)
 BOUTS = [("Charles Radtke", "Stephen Thompson", "Charlie Radke", "Stephen Thompson", "same"),
          ("Chris Duncan", "Drew Dober", "Drew Dober", "Christopher Duncan", "swap"),
@@ -54,7 +60,10 @@ BOUTS = [("Charles Radtke", "Stephen Thompson", "Charlie Radke", "Stephen Thomps
          ("Charles Radtke", "Stephen Thompson", "Charlie Radke", "Steve Thomson", None),  # both names off: no bout
          ("Chris Duncan", "Drew Dober", "Christian Leroy Duncan", "Drew Dober", None),
          ("Daniel Roberts", "Jake Matthews", "Danny Roberts", "Jake Matthews", None),       # Danny replaces Daniel: no match
-         ("Daniel Roberts", "Jake Matthews", "Daniel Robers", "Jake Matthews", "same")]       # a feed typo still matches
+         ("Daniel Roberts", "Jake Matthews", "Daniel Robers", "Jake Matthews", "same"),
+         ("Ian Machado Garry", "Yaroslav Amosov", "Yaroslav Amosov", "Ian Garry", "swap"),          # Dec 5 feed spellings
+         ("Mahammadali Osmanli", "Pavel Andrusca", "Mehemmedeli Osmanli", "Pavel Andrusca", "same"),
+         ("Matthieu Duclos", "Modestino Rodrigues", "Matthieu Letho Duclos", "Modestino Rodrigues", "same")]       # a feed typo still matches
 
 
 def old_py(a: str, b: str) -> bool:  # build_card_page.same() before Nov 11 (surname + first initial, no aliases)
