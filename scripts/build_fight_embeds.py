@@ -325,7 +325,9 @@ def build(names, outname):
     fm = f.get("form")
     # Block 59n (Kirk round 6): line history from data/embeds/line_history_<slug>.json (scripts/build_line_history.py):
     # opener from 3+ books of any kind, current line from US-regulated books only; no book is ever named on the page
-    lh = LH["fights"].get(f"{an}|{bn}") or {}
+    # Dec 3 (Kirk): the line history matches the odds archive on one fighter, so a replaced bout the feed does not carry
+    # yet (Kopylov in for Magomedov) would show the old pairing's opener and current line. No feed bout, no line history.
+    lh = (LH["fights"].get(f"{an}|{bn}") or {}) if bp_fight(an, bn) else {}
     o_open, o_cur = lh.get("open"), lh.get("current")
     o = {"open": o_open, "close": o_cur, "series": [[x_["t"], x_["p"]] for x_ in lh.get("series", [])]} if (o_open and o_cur) else None
     def listed_ok(sd):
