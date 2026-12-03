@@ -19,14 +19,18 @@
  */
 
 var PUB = {
-  build: 'b47-out',               // shown in the preview, so the step 0 paste can be confirmed in the sheet itself
+  build: 'b49-names',               // shown in the preview, so the step 0 paste can be confirmed in the sheet itself
   owner: 'szerillo',
   repo: 'ufc-projections',
   branch: 'main',                 // dry runs used branch 'publish-to-site'
   publishCol: 'AR',               // checkbox column on Main Card and Prelims (first free column after AQ)
-  tabs: [                         // fight rows that carry bet-rec / GTD / method formulas, and their Calculator row
-    { name: 'Main Card', first: 2, last: 6, calcOffset: 0 },
-    { name: 'Prelims',   first: 2, last: 9, calcOffset: 6 }
+  // Fallback only. Since b48 the fight rows come from the loader's live layout (pubTabs_: MAIN_ROWS / PRE_ROWS, the same
+  // ranges the loader writes), so a 6th main-card bout or a 9th/10th prelim is exported once its row has the formulas.
+  // b49: fallback matches the loader defaults (Code.gs MAIN_ROWS [2, 7], PRE_ROWS [2, 11]); rows without the Bet Rec
+  // formula are still skipped and named, so a wider range never exports an unformulated row.
+  tabs: [
+    { name: 'Main Card', first: 2, last: 7, calcOffset: 0 },
+    { name: 'Prelims',   first: 2, last: 11, calcOffset: 6 }
   ],
   // [Sean decides] which sheet fields are public. Set any to false to leave it out of the file.
   // The inputs block always goes out: the GitHub check needs it to recompute every number.
@@ -55,8 +59,11 @@ function publish_(upload) {
   props.setProperty('CARD_SLUG', slug);
 
   var doc = buildDoc_(slug);
-  var outside = OUTSIDE_.length ? '\n\nNOT exported, below the formula rows (the site shows "Projections coming" for these):\n' + OUTSIDE_.join('\n') +
-      '\nMove the bout into a formula row, or copy the row formulas down, then publish again.' : '';
+  var dups = pubDupes_(doc.fights);
+  if (dups.length) { ui.alert('REFUSED, nothing exported: the same bout is ticked on two rows.\n' + dups.join('\n') +
+      '\n\nUntick the stale row (the one not in its UFC.com section), or run UFC > Refresh prices with the bout-integrity fix, then publish again.'); return; }
+  var outside = OUTSIDE_.length ? '\n\nNOT exported (the site shows "Projections coming" for these):\n' + OUTSIDE_.join('\n') +
+      '\nRun UFC > Refresh prices (the bout-integrity fix re-stamps missing row formulas), then publish again.' : '';
   if (outside && !doc.fights.length) { ui.alert('Nothing was exported.' + outside); return; }
   if (!doc.fights.length) { ui.alert('No fights have the Publish box (column ' + PUB.publishCol + ') ticked. Nothing was exported.'); return; }
   var bad = doc.fights.filter(function (f) { return !isFinite(f.inputs.dog_odds) || !isFinite(f.inputs.fav_odds); });
@@ -69,9 +76,10 @@ function publish_(upload) {
   var nps = doc.fights.filter(function (f) { return f.price_source && f.price_source.dog === f.dog && f.price_source.fav === f.fav; }).length;
   var nmi = doc.fights.filter(function (f) { return f.method_inputs; }).length;
   var ntrap = doc.fights.filter(function (f) { return f.outliers.some(function (o) { return !o.excluded; }); }).length;
+  var psMiss = PS_MISS_.length ? '\n\nNo single Feed row for these bouts (the check will hold them as Line pending):\n' + PS_MISS_.join('\n') : '';
   var stamp = 'Script build ' + PUB.build + ' · price row matches ' + nps + '/' + doc.fights.length + ' · method inputs ' + nmi + '/' +
       doc.fights.length + ' · TRAP prices in D/I ' + ntrap + ' · prices loaded ' + (doc.prices_loaded || 'MISSING') + '\n\n';
-  var msg = stamp + doc.fights.length + ' fight(s) to data/pending/' + slug + '_projections.json on ' + PUB.branch + ':\n\n' + lines.join('\n') + outside;
+  var msg = stamp + doc.fights.length + ' fight(s) to data/pending/' + slug + '_projections.json on ' + PUB.branch + ':\n\n' + lines.join('\n') + psMiss + outside;
   if (!upload) { ui.alert('Preview (nothing uploaded)', msg, ui.ButtonSet.OK); return; }
   if (ui.alert('Publish to site?', msg + '\n\nThe site updates only after the check passes (about 2 minutes).', ui.ButtonSet.OK_CANCEL) !== ui.Button.OK) return;
 
@@ -84,31 +92,31 @@ function publish_(upload) {
 }
 
 var OUTSIDE_ = [];   // filled by buildDoc_: bouts sitting below the formula rows (never exported)
+var PS_MISS_ = [];   // b49: exported fights with no single Feed row for their bout (price_source null, the check holds them back)
 
 function buildDoc_(slug) {
-  OUTSIDE_ = [];
+  OUTSIDE_ = []; PS_MISS_ = [];
   var ss = SpreadsheetApp.getActive();
   var calc = ss.getSheetByName('Calculator');
   var C = calc.getRange('A1:AH20').getValues();             // C[row-1][col-1]; AH (index 33) = ML outliers vs exchange
   var shift = num_(calc.getRange('B42').getValue());
   // Feed rows by bout order, so each fight can say which Feed row (bout and price) the loader filled it from (Block 46, OPP-1)
-  var FD = ss.getSheetByName('Feed').getRange('A1:M40').getValues(), FEED = {}, nMain = 0;
-  FD.forEach(function (x) {
-    if (typeof x[0] !== 'number' || !String(x[3] || '').trim()) return;
-    FEED[x[0]] = x;
-    if (x[1] === 'ME' || x[1] === 'MC') nMain++;
-  });
+  // b49: matched by fighter names, not by row position. Sheet rows keep the order they were loaded in (Refresh matches
+  // by name, placeFights_), while the Feed is in UFC.com order, so position pointed at a neighbour's bout.
+  var FEED = ss.getSheetByName('Feed').getRange('A1:M40').getValues().filter(function (x) {
+    return x[0] !== '' && !isNaN(Number(x[0])) && String(x[3] || '').trim() && String(x[4] || '').trim(); });
   var fights = [];
-  PUB.tabs.forEach(function (t) {
-    var sh = ss.getSheetByName(t.name);
-    var M = sh.getRange('A1:AQ12').getValues();
+  pubTabs_().forEach(function (t) {
+    var sh = ss.getSheetByName(t.name), lastRow = Math.max(12, t.last);
+    var M = sh.getRange('A1:AQ' + lastRow).getValues(), NF = sh.getRange('N1:N' + lastRow).getFormulas();
     var LT = sh.getRange('P14:Q35').getValues();             // market KO / SUB prices: dog row 14+2k, fav row 15+2k (W / AA formulas)
-    var P = sh.getRange(PUB.publishCol + '1:' + PUB.publishCol + '12').getValues();
+    var P = sh.getRange(PUB.publishCol + '1:' + PUB.publishCol + lastRow).getValues();
     for (var r = t.first; r <= t.last; r++) {
       if (P[r - 1][0] !== true) continue;                     // only ticked fights
       var m = M[r - 1], cr = r + t.calcOffset, c = C[cr - 1];
       var dog = String(m[1] || '').trim(), fav = String(m[2] || '').trim();
       if (!dog || !fav) continue;
+      if (!NF[r - 1][0]) { OUTSIDE_.push(t.name + ' row ' + r + ': ' + dog + ' vs ' + fav + ' (ticked) has no Bet Rec formula in N'); continue; }
       if (String(c[0]).trim() !== dog) throw new Error(t.name + ' row ' + r + ' (' + dog + ') does not line up with Calculator row ' + cr + ' (' + c[0] + ')');
       var f = {
         publish: true, tab: t.name, row: r, calc_row: cr, tag: String(m[0] || ''), dog: dog, fav: fav,
@@ -132,9 +140,8 @@ function buildDoc_(slug) {
                             al: num_(m[37]), am: num_(m[38]), an: num_(m[39]), s: num_(m[18]), cx: num_(c[23]), cy: num_(c[24]),
                             ko_dog: num_(LT[k][0]), sub_dog: num_(LT[k][1]), ko_fav: num_(LT[k + 1][0]), sub_fav: num_(LT[k + 1][1]) };
       }
-      var ord = (t.name === 'Prelims' ? nMain : 0) + (r - 1), fx = FEED[ord];
-      f.price_source = fx ? { order: ord, dog: String(fx[3]).trim(), fav: String(fx[4]).trim(), cons_dog: String(fx[9]), cons_fav: String(fx[10]),
-                              best_dog: String(fx[11] || ''), best_fav: String(fx[12] || '') } : null;
+      f.price_source = pubFeedRow_(FEED, dog, fav);
+      if (!f.price_source) PS_MISS_.push(t.name + ' row ' + r + ': ' + dog + ' vs ' + fav);
       // ML outliers the loader flagged as TRAP in Calculator AH ("DOG +420 Caesars (+4.4 TRAP, excluded from D/I)").
       // excluded = the TRAP price is not the price in D / I (loader v2.8 skips it; v2.7 still used it) (Block 47, OUT-3)
       f.outliers = [];
@@ -147,9 +154,9 @@ function buildDoc_(slug) {
       if (!PUB.include.flag) delete f.sheet.flag;
       fights.push(f);
     }
-    // Rows below t.last have no bet-rec / GTD formulas (Main Card row 7, Prelims rows 10-11 as of 2026-11-11),
-    // so they are never exported. Note any bout or ticked box there so the menu can say so (audit block 35).
-    for (var r2 = t.last + 1; r2 <= 12; r2++) {
+    // Rows below t.last are outside the loader's layout, so they are never exported (rows inside it without the
+    // Bet Rec formula are skipped above). Note any bout or ticked box there so the menu can say so (audit block 35).
+    for (var r2 = t.last + 1; r2 <= lastRow; r2++) {
       var d2 = String(M[r2 - 1][1] || '').trim(), f2 = String(M[r2 - 1][2] || '').trim();
       if (d2 || f2 || P[r2 - 1][0] === true) OUTSIDE_.push(t.name + ' row ' + r2 + ': ' + (d2 || '?') + ' vs ' + (f2 || '?') + (P[r2 - 1][0] === true ? ' (ticked)' : ''));
     }
@@ -190,3 +197,45 @@ function num_(x) {
 }
 
 function pct_(x) { return x === null ? '-' : (100 * x).toFixed(1) + '%'; }
+
+// b48: fight rows = the loader's live layout (Code.gs MAIN_ROWS / PRE_ROWS after syncLayout_), so the export follows a resized
+// main card. Calculator row = tab row for the main card, tab row + main-card row count for prelims (same mapping as the loader).
+function pubTabs_() {
+  try {
+    if (typeof syncLayout_ === 'function') syncLayout_(SpreadsheetApp.getActive());
+    if (typeof MAIN_ROWS === 'undefined' || typeof PRE_ROWS === 'undefined') return PUB.tabs;
+    var nMainRows = MAIN_ROWS[1] - MAIN_ROWS[0] + 1;
+    return [{ name: 'Main Card', first: MAIN_ROWS[0], last: MAIN_ROWS[1], calcOffset: 0 },
+            { name: 'Prelims', first: PRE_ROWS[0], last: PRE_ROWS[1], calcOffset: nMainRows }];
+  } catch (e) { return PUB.tabs; }
+}
+
+// b48: the same bout (either orientation) on two exported rows -> list them; publish_ refuses to export.
+function pubDupes_(fights) {
+  var seen = {}, out = [], key = function (a, b) { var n = function (s) { return String(s || '').toLowerCase().replace(/[^a-z]/g, ''); }; return [n(a), n(b)].sort().join('|'); };
+  fights.forEach(function (f) { var k = key(f.dog, f.fav);
+    if (seen[k]) out.push(f.dog + ' vs ' + f.fav + ': ' + seen[k] + ' and ' + f.tab + ' row ' + f.row); else seen[k] = f.tab + ' row ' + f.row; });
+  return out;
+}
+
+// b49: the Feed row for this bout, by fighter names in either orientation (exact normalized names first, then the loader's
+// nameScore_). Exactly one row must match, else null. A Feed row in the other orientation is turned to the sheet's dog / fav.
+function pubFeedRow_(FEED, dog, fav) {
+  var key = function (s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, ''); };
+  var fuzzy = function (a, b) { return typeof nameScore_ === 'function' ? nameScore_(a, b) >= 1 : key(a) === key(b); };
+  var pick = function (eq) {
+    var hits = [];
+    FEED.forEach(function (x) {
+      if (eq(dog, x[3]) && eq(fav, x[4])) hits.push({ x: x, flip: false });
+      else if (eq(dog, x[4]) && eq(fav, x[3])) hits.push({ x: x, flip: true });
+    });
+    return hits;
+  };
+  var hits = pick(function (a, b) { return key(a) === key(b); });
+  if (!hits.length) hits = pick(fuzzy);
+  if (hits.length !== 1) return null;
+  var x = hits[0].x, fl = hits[0].flip, s = function (v) { return String(v == null ? '' : v).trim(); };
+  return { order: Number(x[0]), dog: s(fl ? x[4] : x[3]), fav: s(fl ? x[3] : x[4]),
+           cons_dog: s(fl ? x[10] : x[9]), cons_fav: s(fl ? x[9] : x[10]),
+           best_dog: s(fl ? x[12] : x[11]), best_fav: s(fl ? x[11] : x[12]) };
+}

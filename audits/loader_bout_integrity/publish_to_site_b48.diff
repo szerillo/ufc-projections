@@ -1,0 +1,88 @@
+--- /tmp/scr/pub_before.gs	2026-12-02 20:58:24.238880390 -0500
++++ scripts/apps_script/publish_to_site.gs	2026-12-02 20:58:40.433501118 -0500
+@@ -19,12 +19,14 @@
+  */
+ 
+ var PUB = {
+-  build: 'b47-out',               // shown in the preview, so the step 0 paste can be confirmed in the sheet itself
++  build: 'b48-rows',               // shown in the preview, so the step 0 paste can be confirmed in the sheet itself
+   owner: 'szerillo',
+   repo: 'ufc-projections',
+   branch: 'main',                 // dry runs used branch 'publish-to-site'
+   publishCol: 'AR',               // checkbox column on Main Card and Prelims (first free column after AQ)
+-  tabs: [                         // fight rows that carry bet-rec / GTD / method formulas, and their Calculator row
++  // Fallback only. Since b48 the fight rows come from the loader's live layout (pubTabs_: MAIN_ROWS / PRE_ROWS, the same
++  // ranges the loader writes), so a 6th main-card bout or a 9th/10th prelim is exported once its row has the formulas.
++  tabs: [
+     { name: 'Main Card', first: 2, last: 6, calcOffset: 0 },
+     { name: 'Prelims',   first: 2, last: 9, calcOffset: 6 }
+   ],
+@@ -55,8 +57,11 @@
+   props.setProperty('CARD_SLUG', slug);
+ 
+   var doc = buildDoc_(slug);
+-  var outside = OUTSIDE_.length ? '\n\nNOT exported, below the formula rows (the site shows "Projections coming" for these):\n' + OUTSIDE_.join('\n') +
+-      '\nMove the bout into a formula row, or copy the row formulas down, then publish again.' : '';
++  var dups = pubDupes_(doc.fights);
++  if (dups.length) { ui.alert('REFUSED, nothing exported: the same bout is ticked on two rows.\n' + dups.join('\n') +
++      '\n\nUntick the stale row (the one not in its UFC.com section), or run UFC > Refresh prices with the bout-integrity fix, then publish again.'); return; }
++  var outside = OUTSIDE_.length ? '\n\nNOT exported (the site shows "Projections coming" for these):\n' + OUTSIDE_.join('\n') +
++      '\nRun UFC > Refresh prices (the bout-integrity fix re-stamps missing row formulas), then publish again.' : '';
+   if (outside && !doc.fights.length) { ui.alert('Nothing was exported.' + outside); return; }
+   if (!doc.fights.length) { ui.alert('No fights have the Publish box (column ' + PUB.publishCol + ') ticked. Nothing was exported.'); return; }
+   var bad = doc.fights.filter(function (f) { return !isFinite(f.inputs.dog_odds) || !isFinite(f.inputs.fav_odds); });
+@@ -99,16 +104,17 @@
+     if (x[1] === 'ME' || x[1] === 'MC') nMain++;
+   });
+   var fights = [];
+-  PUB.tabs.forEach(function (t) {
+-    var sh = ss.getSheetByName(t.name);
+-    var M = sh.getRange('A1:AQ12').getValues();
++  pubTabs_().forEach(function (t) {
++    var sh = ss.getSheetByName(t.name), lastRow = Math.max(12, t.last);
++    var M = sh.getRange('A1:AQ' + lastRow).getValues(), NF = sh.getRange('N1:N' + lastRow).getFormulas();
+     var LT = sh.getRange('P14:Q35').getValues();             // market KO / SUB prices: dog row 14+2k, fav row 15+2k (W / AA formulas)
+-    var P = sh.getRange(PUB.publishCol + '1:' + PUB.publishCol + '12').getValues();
++    var P = sh.getRange(PUB.publishCol + '1:' + PUB.publishCol + lastRow).getValues();
+     for (var r = t.first; r <= t.last; r++) {
+       if (P[r - 1][0] !== true) continue;                     // only ticked fights
+       var m = M[r - 1], cr = r + t.calcOffset, c = C[cr - 1];
+       var dog = String(m[1] || '').trim(), fav = String(m[2] || '').trim();
+       if (!dog || !fav) continue;
++      if (!NF[r - 1][0]) { OUTSIDE_.push(t.name + ' row ' + r + ': ' + dog + ' vs ' + fav + ' (ticked) has no Bet Rec formula in N'); continue; }
+       if (String(c[0]).trim() !== dog) throw new Error(t.name + ' row ' + r + ' (' + dog + ') does not line up with Calculator row ' + cr + ' (' + c[0] + ')');
+       var f = {
+         publish: true, tab: t.name, row: r, calc_row: cr, tag: String(m[0] || ''), dog: dog, fav: fav,
+@@ -149,7 +155,7 @@
+     }
+     // Rows below t.last have no bet-rec / GTD formulas (Main Card row 7, Prelims rows 10-11 as of 2026-11-11),
+     // so they are never exported. Note any bout or ticked box there so the menu can say so (audit block 35).
+-    for (var r2 = t.last + 1; r2 <= 12; r2++) {
++    for (var r2 = t.last + 1; r2 <= lastRow; r2++) {
+       var d2 = String(M[r2 - 1][1] || '').trim(), f2 = String(M[r2 - 1][2] || '').trim();
+       if (d2 || f2 || P[r2 - 1][0] === true) OUTSIDE_.push(t.name + ' row ' + r2 + ': ' + (d2 || '?') + ' vs ' + (f2 || '?') + (P[r2 - 1][0] === true ? ' (ticked)' : ''));
+     }
+@@ -190,3 +196,23 @@
+ }
+ 
+ function pct_(x) { return x === null ? '-' : (100 * x).toFixed(1) + '%'; }
++
++// b48: fight rows = the loader's live layout (Code.gs MAIN_ROWS / PRE_ROWS after syncLayout_), so the export follows a resized
++// main card. Calculator row = tab row for the main card, tab row + main-card row count for prelims (same mapping as the loader).
++function pubTabs_() {
++  try {
++    if (typeof syncLayout_ === 'function') syncLayout_(SpreadsheetApp.getActive());
++    if (typeof MAIN_ROWS === 'undefined' || typeof PRE_ROWS === 'undefined') return PUB.tabs;
++    var nMainRows = MAIN_ROWS[1] - MAIN_ROWS[0] + 1;
++    return [{ name: 'Main Card', first: MAIN_ROWS[0], last: MAIN_ROWS[1], calcOffset: 0 },
++            { name: 'Prelims', first: PRE_ROWS[0], last: PRE_ROWS[1], calcOffset: nMainRows }];
++  } catch (e) { return PUB.tabs; }
++}
++
++// b48: the same bout (either orientation) on two exported rows -> list them; publish_ refuses to export.
++function pubDupes_(fights) {
++  var seen = {}, out = [], key = function (a, b) { var n = function (s) { return String(s || '').toLowerCase().replace(/[^a-z]/g, ''); }; return [n(a), n(b)].sort().join('|'); };
++  fights.forEach(function (f) { var k = key(f.dog, f.fav);
++    if (seen[k]) out.push(f.dog + ' vs ' + f.fav + ': ' + seen[k] + ' and ' + f.tab + ' row ' + f.row); else seen[k] = f.tab + ' row ' + f.row; });
++  return out;
++}

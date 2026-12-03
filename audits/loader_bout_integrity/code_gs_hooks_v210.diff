@@ -1,0 +1,34 @@
+--- /tmp/code_bi.gs	2026-12-02 19:30:25.305449919 -0500
++++ /tmp/code_v210.gs	2026-12-02 23:53:16.170463042 -0500
+@@ -674,10 +674,11 @@
+       if (!bb || payout_(o) > payout_(bb.odds)) bb = { odds: o, book: x.book }; }); return bb; };
+     // props: pair consecutive rows (yes/no)
+     var pr = f ? f.props : [];
+-    function propStat(pred) {
++    function propStat(pred, feedRows) {   // v2.10: feedRows (PropFeed) used only when BFO has no priced row
+       var idxs = []; for (var i = 0; i < pr.length; i++) if (pred(pr[i].name)) idxs.push(i);
+-      if (!idxs.length) return null; var yes = pr[idxs[0]], no = pr[idxs[0] + 1] || { odds: {} };
++      if (!idxs.length && !(feedRows && feedRows.length)) return null; var yes = idxs.length ? pr[idxs[0]] : { odds: {} }, no = (idxs.length && pr[idxs[0] + 1]) || { odds: {} };
+       var rows = []; Object.keys(yes.odds).forEach(function (bk) { if (validOdds_(yes.odds[bk])) rows.push({ book: bk, o1: yes.odds[bk], o2: validOdds_(no.odds[bk]) ? no.odds[bk] : null, w: bk === 'Novig' ? yes.w : undefined }); });
++      if (!rows.length && feedRows && feedRows.length) rows = feedRows;
+       if (!rows.length) return null;
+       var incl = rows.filter(function (r) { return included_(r.book); }); if (!incl.length) incl = rows;
+       var two = incl.filter(function (r) { return r.o2 != null; });
+@@ -694,7 +695,7 @@
+     var lastTok = function (n) { var t = String(n).trim().split(/\s+/); return t[t.length - 1]; };
+     var who = function (n) { var ln = lastTok(n); return function (txt) { return nameScore_(txt.split(' wins')[0], n) > 0 || txt.indexOf(ln + ' wins') === 0; }; };
+     var props = {
+-      gtd: propStat(function (t) { return /^Fight goes to decision/i.test(t); }),
++      gtd: propStat(function (t) { return /^Fight goes to decision/i.test(t); }) || propFeedTag_(propStat(function (t) { return /^Fight goes to decision/i.test(t); }, propFeedRows_(dogName, favName, 'GTD')), dogName, favName, 'GTD'),
+       o15: propStat(function (t) { return /^Over 1½ rounds/i.test(t); }), o25: propStat(function (t) { return /^Over 2½ rounds/i.test(t); }), o45: propStat(function (t) { return /^Over 4½ rounds/i.test(t); })
+     };
+     var meth = function (n) { var w = who(n); return { dec: propStat(function (t) { return w(t) && /wins by decision/i.test(t); }), ko: propStat(function (t) { return w(t) && /wins by (TKO|KO)/i.test(t); }), sub: propStat(function (t) { return w(t) && /wins by submission/i.test(t); }), itd: propStat(function (t) { return w(t) && /wins inside distance/i.test(t); }) }; };
+@@ -1121,7 +1122,7 @@
+       mo(f.props.dog.dec), mo(f.props.dog.ko), mo(f.props.dog.sub), mo(f.props.dog.itd), mo(f.props.fav.dec), mo(f.props.fav.ko), mo(f.props.fav.sub), mo(f.props.fav.itd),
+       f.dogRec.w + '/' + f.dogRec.fw + '/' + f.dogRec.l + '/' + f.dogRec.fl, f.favRec.w + '/' + f.favRec.fw + '/' + f.favRec.l + '/' + f.favRec.fl,
+       f.books.map(function (b) { var d = f.dogIs1 ? [b.op1, b.op2, b.o1, b.o2] : [b.op2, b.op1, b.o2, b.o1]; return b.book + ':' + fmtOdds_(d[0]) + '/' + fmtOdds_(d[1]) + '→' + fmtOdds_(d[2]) + '/' + fmtOdds_(d[3]); }).join('  '),
+-      f.dogStats || '', f.favStats || '', f.weighNote || '', f.exchDog == null ? '' : f.exchDog, propOutl_(f)]);
++      f.dogStats || '', f.favStats || '', f.weighNote || '', f.exchDog == null ? '' : f.exchDog, (f.props.gtd && f.props.gtd.feedSrc ? 'GTD src: ' + f.props.gtd.feedSrc + '; ' : '') + propOutl_(f)]);
+   });
+   sh.getRange(5, 1, rows.length, rows[0].length).setValues(rows);
+   sh.getRange(6, 6, rows.length - 1, 3).setNumberFormat('0.0%');
