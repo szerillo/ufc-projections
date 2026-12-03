@@ -68,7 +68,7 @@
     "source": "Bout order and split: UFC.com event page ufc-fight-night-december-05-2026, read in Chrome (DOM) by C1 on 2026-12-02 17:07 UTC: 14 bouts, 6 main card (18:00 UTC) / 8 prelims (15:00 UTC), main event first; UFCStats spellings. Same list as data/official/2026-12-05.txt; change both together. Supersedes C4's Nov 29 read (21a23b32): Spivac vs Pinto cancelled (UFC.com news 'Updates To UFC Saudi Arabia', Dec 1 2026), Daniyalbekov vs Bryczek added as the last prelim.",
     "add": [],
     "cancel": [["Serghei Spivac", "Mario Pinto"]],
-    "replace": [],
+    "replace": [{"out": "Shara Magomedov", "in": "Roman Kopylov", "opp": "Israel Adesanya", "source": "Main event change Dec 2: Magomedov out, Kopylov in. si.com (via VestnikMMA / Dvoechka MMA), mmacrossfire.com (VestnikMMA), RBC citing TASS; read 2026-12-03 01:15 UTC. UFC.com event page not updated at that time."}],
     "five_rounds": [["Ian Machado Garry", "Yaroslav Amosov"]],
     "five_rounds_sources": {
       "_doc": "Five-round bouts each source shows, any reason (title or not). check_rounds.py: all sources must agree, else UNVERIFIED (fails); the non-title, non-main ones must equal five_rounds.",
@@ -78,7 +78,7 @@
     },
     "title": [],
     "order": [
-      "Israel Adesanya|Shara Magomedov",
+      "Israel Adesanya|Roman Kopylov",
       "Ian Machado Garry|Yaroslav Amosov",
       "Luke Riley|Gabriel Santos",
       "Levan Chokheli|Islam Dulatov",
