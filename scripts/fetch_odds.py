@@ -43,7 +43,25 @@ import urllib.error
 API_BASE = "https://api.bettingpros.com/v3"
 # NOTE: GitHub Actions sets the env var to "" when the secret is unset, so
 # fall back on empty as well as missing (this was causing silent 403s).
-API_KEY = os.environ.get("BETTINGPROS_API_KEY") or "CHi8Hy5CEE4khd46XNYL23dCFX96oUdw6qOt1Dnh"
+def _load_bp_key():
+    """BettingPros x-api-key: env BETTINGPROS_API_KEY (or legacy BETTINGPROS_KEY),
+    else ~/.openclaw/credentials/bettingpros-api-key. Fails loudly if neither."""
+    import os as _os, sys as _sys
+    from pathlib import Path as _P
+    k = (_os.environ.get("BETTINGPROS_API_KEY") or _os.environ.get("BETTINGPROS_KEY") or "").strip()
+    if not k:
+        f = _P(_os.environ.get("BETTINGPROS_API_KEY_FILE") or _P.home() / ".openclaw/credentials/bettingpros-api-key")
+        try:
+            k = f.read_text().strip()
+        except OSError:
+            k = ""
+    if not k:
+        _sys.exit("FATAL: BettingPros key missing: set BETTINGPROS_API_KEY or create "
+                  "~/.openclaw/credentials/bettingpros-api-key")
+    return k
+
+
+API_KEY = _load_bp_key()
 
 MARKETS = {
     237: "moneyline",
