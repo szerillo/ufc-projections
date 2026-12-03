@@ -16,6 +16,9 @@ Sangwook / SangWon Kim, Shane / Shanna Young, ...):
   bout    two bouts are the same when one fighter matches strictly and the other at least loosely, in either order.
           A loose match never stands on its own: a misspelling is trusted only when the opponent confirms the bout.
   distinct  pairs of different UFCStats fighters that would still match loosely (KNOWN_DISTINCT) never match loosely.
+  same person  confirmed spellings of one fighter that no rule above joins (SAME_PERSON: a dropped middle name,
+          a different transliteration). Each pair counts as a strict match. Add a pair only after checking it is the
+          same UFCStats fighter, never to make a bout join.
 
 Looking one name up in a list (best_match): the strict match, else the only loose match; two loose candidates mean
 no match. Tests: scripts/test_fighter_names.py (the Python and the JS copy on the same fixture).
@@ -35,6 +38,10 @@ NICKNAMES = {  # nickname -> formal first name; both directions are checked
     "talisson": "tallison",   # spelling: the odds feed's "Talisson Teixeira" is UFCStats' / the sheet's "Tallison Teixeira" (Nov 21 card)
 }
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
+# Confirmed spellings of the same fighter that the rule cannot join (sheet/UFC.com name, odds-feed name). Strict tier.
+SAME_PERSON = [("Ian Machado Garry", "Ian Garry"),                      # feed drops the middle name (Dec 5 card)
+               ("Mahammadali Osmanli", "Mehemmedeli Osmanli"),         # transliteration (Dec 5 card)
+               ("Matthieu Duclos", "Matthieu Letho Duclos")]           # feed adds the middle name (Dec 5 card)
 # Different UFCStats fighters whose names still match loosely (pairwise run over all 4,628 fighters, Block 41/42).
 # Loose matching never joins these, so one of them replacing the other against the same opponent, or a stats file that
 # only has the other one, gives no match instead of the wrong fighter. Strict matches are unaffected.
@@ -79,8 +86,16 @@ def _first_ok(a: str, b: str) -> bool:
     return NICKNAMES.get(a, a) == NICKNAMES.get(b, b)
 
 
+_SAME = {" ".join(raw_tokens(b)): " ".join(raw_tokens(a)) for a, b in SAME_PERSON}
+
+
+def _canon(name: str) -> list[str]:
+    t = raw_tokens(name)
+    return _SAME.get(" ".join(t), " ".join(t)).split()
+
+
 def strict_match(x: str, y: str) -> bool:
-    return _same_letters(raw_tokens(x), raw_tokens(y))
+    return _same_letters(_canon(x), _canon(y))
 
 
 _DISTINCT = {tuple(sorted((" ".join(raw_tokens(a)), " ".join(raw_tokens(b))))) for a, b in KNOWN_DISTINCT}
@@ -126,6 +141,7 @@ NAME_MATCH_JS = r"""
 const NAME_NICKS = %NICKS%;
 const NAME_SUFFIX_SET = new Set(["jr", "sr", "ii", "iii", "iv"]);
 const NAME_DISTINCT = new Set(%DISTINCT%);
+const NAME_SAME = %SAME%;
 function nameRawTokens(s) {
   return String(s == null ? "" : s).normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z]/g, " ").split(/\s+/).filter(Boolean);
 }
@@ -149,7 +165,8 @@ function nameFirstOk(a, b) {
   if (Math.min(a.length, b.length) >= 3 && (a.startsWith(b) || b.startsWith(a))) return true;
   return (NAME_NICKS[a] || a) === (NAME_NICKS[b] || b);
 }
-function fighterStrictMatch(x, y) { return nameSameLetters(nameRawTokens(x), nameRawTokens(y)); }
+function nameCanon(s) { const k = nameRawTokens(s).join(" "); return (NAME_SAME[k] || k).split(" ").filter(Boolean); }
+function fighterStrictMatch(x, y) { return nameSameLetters(nameCanon(x), nameCanon(y)); }
 function fighterNameMatch(x, y) {  // loose: trust it only inside a bout the other fighter confirms
   if (fighterStrictMatch(x, y)) return true;
   if (NAME_DISTINCT.has([nameRawTokens(x).join(" "), nameRawTokens(y).join(" ")].sort().join("|"))) return false;
@@ -166,4 +183,4 @@ function fighterBoutSlots(a1, b1, a2, b2) {
   if ((S(a1, b2) && L(b1, a2)) || (L(a1, b2) && S(b1, a2))) return "swap";
   return null;
 }
-""".replace("%DISTINCT%", "[" + ", ".join(f'"{a}|{b}"' for a, b in sorted(_DISTINCT)) + "]").replace("%NICKS%", "{" + ", ".join(f'"{k}": "{v}"' for k, v in sorted(NICKNAMES.items())) + "}")
+""".replace("%DISTINCT%", "[" + ", ".join(f'"{a}|{b}"' for a, b in sorted(_DISTINCT)) + "]").replace("%SAME%", "{" + ", ".join(f'"{k}": "{v}"' for k, v in sorted(_SAME.items())) + "}").replace("%NICKS%", "{" + ", ".join(f'"{k}": "{v}"' for k, v in sorted(NICKNAMES.items())) + "}")
