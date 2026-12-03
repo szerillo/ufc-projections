@@ -1,0 +1,2733 @@
+{
+ "markov_card": null,
+ "fight": 14,
+ "of": 14,
+ "site_pair": [
+  "Israel Adesanya",
+  "Roman Kopylov"
+ ],
+ "pair": [
+  "Israel Adesanya",
+  "Roman Kopylov"
+ ],
+ "file": "fight_14.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "13-6-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Israel Adesanya UFC record",
+   "raw": "13-6-0"
+  },
+  {
+   "id": "v2",
+   "text": "8-5-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Roman Kopylov UFC record",
+   "raw": "8-5-0"
+  },
+  {
+   "id": "v3",
+   "text": "37.4",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 37.37166324435318
+  },
+  {
+   "id": "v4",
+   "text": "35.6",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 35.58932238193019
+  },
+  {
+   "id": "v5",
+   "text": "6'4\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "6'4\""
+  },
+  {
+   "id": "v6",
+   "text": "6'0\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "6'0\""
+  },
+  {
+   "id": "v7",
+   "text": "80\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 80
+  },
+  {
+   "id": "v8",
+   "text": "75\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 75
+  },
+  {
+   "id": "v9",
+   "text": "Switch",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Switch"
+  },
+  {
+   "id": "v10",
+   "text": "Southpaw",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Southpaw"
+  },
+  {
+   "id": "v11",
+   "text": "49%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "target.head"
+   },
+   "desc": "Target head Israel Adesanya",
+   "raw": 0.4912
+  },
+  {
+   "id": "v12",
+   "text": "21%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "target.body"
+   },
+   "desc": "Target body Israel Adesanya",
+   "raw": 0.2087
+  },
+  {
+   "id": "v13",
+   "text": "30%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Israel Adesanya",
+   "raw": 0.3001
+  },
+  {
+   "id": "v14",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "target.head"
+   },
+   "desc": "Target head Roman Kopylov",
+   "raw": 0.6652
+  },
+  {
+   "id": "v15",
+   "text": "19%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "target.body"
+   },
+   "desc": "Target body Roman Kopylov",
+   "raw": 0.1878
+  },
+  {
+   "id": "v16",
+   "text": "15%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Roman Kopylov",
+   "raw": 0.147
+  },
+  {
+   "id": "v17",
+   "text": "19",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 19
+  },
+  {
+   "id": "v18",
+   "text": "13",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 13
+  },
+  {
+   "id": "v19",
+   "text": "18%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.1783
+  },
+  {
+   "id": "v20",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v21",
+   "text": "7",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 7
+  },
+  {
+   "id": "v22",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.6869
+  },
+  {
+   "id": "v23",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 3
+  },
+  {
+   "id": "v24",
+   "text": "9",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 9
+  },
+  {
+   "id": "v25",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Middleweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.2178
+  },
+  {
+   "id": "v26",
+   "text": "54%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.5449
+  },
+  {
+   "id": "v27",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 3
+  },
+  {
+   "id": "v28",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 4
+  },
+  {
+   "id": "v29",
+   "text": "11%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.1085
+  },
+  {
+   "id": "v30",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v31",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 1
+  },
+  {
+   "id": "v32",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Middleweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2529
+  },
+  {
+   "id": "v33",
+   "text": "5",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Israel Adesanya",
+   "raw": 5
+  },
+  {
+   "id": "v34",
+   "text": "8",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Israel Adesanya",
+   "raw": 8
+  },
+  {
+   "id": "v35",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Israel Adesanya",
+   "raw": 2
+  },
+  {
+   "id": "v36",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko Israel Adesanya",
+   "raw": 3
+  },
+  {
+   "id": "v37",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Roman Kopylov",
+   "raw": 6
+  },
+  {
+   "id": "v38",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Roman Kopylov",
+   "raw": 2
+  },
+  {
+   "id": "v39",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Roman Kopylov",
+   "raw": 3
+  },
+  {
+   "id": "v40",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "outcomes.l.sub"
+   },
+   "desc": "Outcome lsub Roman Kopylov",
+   "raw": 2
+  },
+  {
+   "id": "v41",
+   "text": "58%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Israel Adesanya",
+   "raw": 0.5789
+  },
+  {
+   "id": "v42",
+   "text": "+0.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Israel Adesanya",
+   "raw": 0.611
+  },
+  {
+   "id": "v43",
+   "text": "19",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Israel Adesanya",
+   "raw": 19
+  },
+  {
+   "id": "v44",
+   "text": "61%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Israel Adesanya",
+   "raw": 0.6111
+  },
+  {
+   "id": "v45",
+   "text": "+1.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Israel Adesanya",
+   "raw": 1.606
+  },
+  {
+   "id": "v46",
+   "text": "18",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Israel Adesanya",
+   "raw": 18
+  },
+  {
+   "id": "v47",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Israel Adesanya",
+   "raw": 0.6667
+  },
+  {
+   "id": "v48",
+   "text": "+1.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Israel Adesanya",
+   "raw": 1.217
+  },
+  {
+   "id": "v49",
+   "text": "12",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Israel Adesanya",
+   "raw": 12
+  },
+  {
+   "id": "v50",
+   "text": "40%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.3.won"
+   },
+   "desc": "R4 won Israel Adesanya",
+   "raw": 0.4
+  },
+  {
+   "id": "v51",
+   "text": "+0.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.3.diff_pm"
+   },
+   "desc": "R4 diff Israel Adesanya",
+   "raw": 0.103
+  },
+  {
+   "id": "v52",
+   "text": "10",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.3.fights"
+   },
+   "desc": "R4 fights Israel Adesanya",
+   "raw": 10
+  },
+  {
+   "id": "v53",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.4.won"
+   },
+   "desc": "R5 won Israel Adesanya",
+   "raw": 0.3333
+  },
+  {
+   "id": "v54",
+   "text": "-0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.4.diff_pm"
+   },
+   "desc": "R5 diff Israel Adesanya",
+   "raw": -0.024
+  },
+  {
+   "id": "v55",
+   "text": "9",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.4.fights"
+   },
+   "desc": "R5 fights Israel Adesanya",
+   "raw": 9
+  },
+  {
+   "id": "v56",
+   "text": "54%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Roman Kopylov",
+   "raw": 0.5385
+  },
+  {
+   "id": "v57",
+   "text": "-0.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Roman Kopylov",
+   "raw": -0.222
+  },
+  {
+   "id": "v58",
+   "text": "13",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Roman Kopylov",
+   "raw": 13
+  },
+  {
+   "id": "v59",
+   "text": "42%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Roman Kopylov",
+   "raw": 0.4167
+  },
+  {
+   "id": "v60",
+   "text": "-1.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Roman Kopylov",
+   "raw": -1.116
+  },
+  {
+   "id": "v61",
+   "text": "12",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Roman Kopylov",
+   "raw": 12
+  },
+  {
+   "id": "v62",
+   "text": "62%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Roman Kopylov",
+   "raw": 0.625
+  },
+  {
+   "id": "v63",
+   "text": "+0.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Roman Kopylov",
+   "raw": 0.142
+  },
+  {
+   "id": "v64",
+   "text": "8",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Roman Kopylov",
+   "raw": 8
+  },
+  {
+   "id": "v65",
+   "text": "+15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 0",
+   "raw": 15
+  },
+  {
+   "id": "v66",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 1",
+   "raw": 12
+  },
+  {
+   "id": "v67",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 2",
+   "raw": -6
+  },
+  {
+   "id": "v68",
+   "text": "-15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 3",
+   "raw": -15
+  },
+  {
+   "id": "v69",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 4",
+   "raw": -5
+  },
+  {
+   "id": "v70",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 5",
+   "raw": 0
+  },
+  {
+   "id": "v71",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 6",
+   "raw": 4
+  },
+  {
+   "id": "v72",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 7",
+   "raw": 9
+  },
+  {
+   "id": "v73",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 8",
+   "raw": 7
+  },
+  {
+   "id": "v74",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.9.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 9",
+   "raw": -5
+  },
+  {
+   "id": "v75",
+   "text": "+15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.10.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 10",
+   "raw": 15
+  },
+  {
+   "id": "v76",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.11.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 11",
+   "raw": -2
+  },
+  {
+   "id": "v77",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.12.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 12",
+   "raw": 3
+  },
+  {
+   "id": "v78",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.13.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 13",
+   "raw": -2
+  },
+  {
+   "id": "v79",
+   "text": "+14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.14.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 14",
+   "raw": 14
+  },
+  {
+   "id": "v80",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.15.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 15",
+   "raw": 10
+  },
+  {
+   "id": "v81",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.16.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 16",
+   "raw": 5
+  },
+  {
+   "id": "v82",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.17.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 17",
+   "raw": 6
+  },
+  {
+   "id": "v83",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.18.rw.0.2"
+   },
+   "desc": "R1 fight diff Israel Adesanya 18",
+   "raw": -7
+  },
+  {
+   "id": "v84",
+   "text": "-9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 0",
+   "raw": -9
+  },
+  {
+   "id": "v85",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 1",
+   "raw": -1
+  },
+  {
+   "id": "v86",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 2",
+   "raw": 4
+  },
+  {
+   "id": "v87",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 3",
+   "raw": 4
+  },
+  {
+   "id": "v88",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 4",
+   "raw": -3
+  },
+  {
+   "id": "v89",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.5.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 5",
+   "raw": 3
+  },
+  {
+   "id": "v90",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.6.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 6",
+   "raw": 9
+  },
+  {
+   "id": "v91",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.7.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 7",
+   "raw": 4
+  },
+  {
+   "id": "v92",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.8.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 8",
+   "raw": 12
+  },
+  {
+   "id": "v93",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.9.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 9",
+   "raw": -2
+  },
+  {
+   "id": "v94",
+   "text": "+28",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.10.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 10",
+   "raw": 28
+  },
+  {
+   "id": "v95",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.11.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 11",
+   "raw": 4
+  },
+  {
+   "id": "v96",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.12.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 12",
+   "raw": 5
+  },
+  {
+   "id": "v97",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.13.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 13",
+   "raw": 9
+  },
+  {
+   "id": "v98",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.14.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 14",
+   "raw": 0
+  },
+  {
+   "id": "v99",
+   "text": "+17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.16.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 16",
+   "raw": 17
+  },
+  {
+   "id": "v100",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.17.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 17",
+   "raw": 8
+  },
+  {
+   "id": "v101",
+   "text": "+37",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.18.rw.1.2"
+   },
+   "desc": "R2 fight diff Israel Adesanya 18",
+   "raw": 37
+  },
+  {
+   "id": "v102",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 2",
+   "raw": 9
+  },
+  {
+   "id": "v103",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 3",
+   "raw": 1
+  },
+  {
+   "id": "v104",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.5.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 5",
+   "raw": 6
+  },
+  {
+   "id": "v105",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.6.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 6",
+   "raw": 0
+  },
+  {
+   "id": "v106",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.7.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 7",
+   "raw": 5
+  },
+  {
+   "id": "v107",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.8.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 8",
+   "raw": 13
+  },
+  {
+   "id": "v108",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.9.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 9",
+   "raw": -3
+  },
+  {
+   "id": "v109",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.11.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 11",
+   "raw": 3
+  },
+  {
+   "id": "v110",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.13.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 13",
+   "raw": 4
+  },
+  {
+   "id": "v111",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.14.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 14",
+   "raw": 20
+  },
+  {
+   "id": "v112",
+   "text": "+18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.16.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 16",
+   "raw": 18
+  },
+  {
+   "id": "v113",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.17.rw.2.2"
+   },
+   "desc": "R3 fight diff Israel Adesanya 17",
+   "raw": -3
+  },
+  {
+   "id": "v114",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.2.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 2",
+   "raw": 0
+  },
+  {
+   "id": "v115",
+   "text": "-18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.3.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 3",
+   "raw": -18
+  },
+  {
+   "id": "v116",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.5.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 5",
+   "raw": 5
+  },
+  {
+   "id": "v117",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.6.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 6",
+   "raw": 8
+  },
+  {
+   "id": "v118",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.7.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 7",
+   "raw": -1
+  },
+  {
+   "id": "v119",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.8.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 8",
+   "raw": 4
+  },
+  {
+   "id": "v120",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.9.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 9",
+   "raw": -3
+  },
+  {
+   "id": "v121",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.11.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 11",
+   "raw": 5
+  },
+  {
+   "id": "v122",
+   "text": "-15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.13.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 13",
+   "raw": -15
+  },
+  {
+   "id": "v123",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.16.rw.3.2"
+   },
+   "desc": "R4 fight diff Israel Adesanya 16",
+   "raw": 20
+  },
+  {
+   "id": "v124",
+   "text": "-15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.3.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 3",
+   "raw": -15
+  },
+  {
+   "id": "v125",
+   "text": "-19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.5.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 5",
+   "raw": -19
+  },
+  {
+   "id": "v126",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.6.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 6",
+   "raw": 5
+  },
+  {
+   "id": "v127",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.7.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 7",
+   "raw": 3
+  },
+  {
+   "id": "v128",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.8.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 8",
+   "raw": 2
+  },
+  {
+   "id": "v129",
+   "text": "-16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.9.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 9",
+   "raw": -16
+  },
+  {
+   "id": "v130",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.11.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 11",
+   "raw": -2
+  },
+  {
+   "id": "v131",
+   "text": "+22",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.13.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 13",
+   "raw": 22
+  },
+  {
+   "id": "v132",
+   "text": "+19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "fights.16.rw.4.2"
+   },
+   "desc": "R5 fight diff Israel Adesanya 16",
+   "raw": 19
+  },
+  {
+   "id": "v133",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 0",
+   "raw": 12
+  },
+  {
+   "id": "v134",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 1",
+   "raw": -7
+  },
+  {
+   "id": "v135",
+   "text": "-11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 2",
+   "raw": -11
+  },
+  {
+   "id": "v136",
+   "text": "-23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 3",
+   "raw": -23
+  },
+  {
+   "id": "v137",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 4",
+   "raw": 6
+  },
+  {
+   "id": "v138",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 5",
+   "raw": -5
+  },
+  {
+   "id": "v139",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 6",
+   "raw": -4
+  },
+  {
+   "id": "v140",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 7",
+   "raw": 5
+  },
+  {
+   "id": "v141",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 8",
+   "raw": -1
+  },
+  {
+   "id": "v142",
+   "text": "+17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.9.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 9",
+   "raw": 17
+  },
+  {
+   "id": "v143",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.10.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 10",
+   "raw": 7
+  },
+  {
+   "id": "v144",
+   "text": "-13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.11.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 11",
+   "raw": -13
+  },
+  {
+   "id": "v145",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.12.rw.0.2"
+   },
+   "desc": "R1 fight diff Roman Kopylov 12",
+   "raw": 3
+  },
+  {
+   "id": "v146",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 1",
+   "raw": -4
+  },
+  {
+   "id": "v147",
+   "text": "-14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 2",
+   "raw": -14
+  },
+  {
+   "id": "v148",
+   "text": "-16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 3",
+   "raw": -16
+  },
+  {
+   "id": "v149",
+   "text": "-20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 4",
+   "raw": -20
+  },
+  {
+   "id": "v150",
+   "text": "-11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.5.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 5",
+   "raw": -11
+  },
+  {
+   "id": "v151",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.6.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 6",
+   "raw": 5
+  },
+  {
+   "id": "v152",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.7.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 7",
+   "raw": 6
+  },
+  {
+   "id": "v153",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.8.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 8",
+   "raw": 1
+  },
+  {
+   "id": "v154",
+   "text": "+26",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.9.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 9",
+   "raw": 26
+  },
+  {
+   "id": "v155",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.10.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 10",
+   "raw": 0
+  },
+  {
+   "id": "v156",
+   "text": "-24",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.11.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 11",
+   "raw": -24
+  },
+  {
+   "id": "v157",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.12.rw.1.2"
+   },
+   "desc": "R2 fight diff Roman Kopylov 12",
+   "raw": -7
+  },
+  {
+   "id": "v158",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 1",
+   "raw": 10
+  },
+  {
+   "id": "v159",
+   "text": "-13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 2",
+   "raw": -13
+  },
+  {
+   "id": "v160",
+   "text": "-12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 3",
+   "raw": -12
+  },
+  {
+   "id": "v161",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.4.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 4",
+   "raw": 2
+  },
+  {
+   "id": "v162",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.5.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 5",
+   "raw": -1
+  },
+  {
+   "id": "v163",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.10.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 10",
+   "raw": 13
+  },
+  {
+   "id": "v164",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.11.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 11",
+   "raw": 8
+  },
+  {
+   "id": "v165",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "fights.12.rw.2.2"
+   },
+   "desc": "R3 fight diff Roman Kopylov 12",
+   "raw": -2
+  },
+  {
+   "id": "v166",
+   "text": "+0.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "Trend R1 Israel Adesanya",
+   "raw": 0.611
+  },
+  {
+   "id": "v167",
+   "text": "+1.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "Trend R2 Israel Adesanya",
+   "raw": 1.606
+  },
+  {
+   "id": "v168",
+   "text": "+1.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Trend R3 Israel Adesanya",
+   "raw": 1.217
+  },
+  {
+   "id": "v169",
+   "text": "-0.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "Trend R1 Roman Kopylov",
+   "raw": -0.222
+  },
+  {
+   "id": "v170",
+   "text": "-1.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "Trend R2 Roman Kopylov",
+   "raw": -1.116
+  },
+  {
+   "id": "v171",
+   "text": "+0.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Trend R3 Roman Kopylov",
+   "raw": 0.142
+  },
+  {
+   "id": "v172",
+   "text": "10",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "r45.fights"
+   },
+   "desc": "Fights to R4+ a",
+   "raw": 10
+  },
+  {
+   "id": "v173",
+   "text": "4.1",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "r45.landed_pm_13"
+   },
+   "desc": "Output R1-3 /min a",
+   "raw": 4.074
+  },
+  {
+   "id": "v174",
+   "text": "3.9",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "r45.landed_pm_45"
+   },
+   "desc": "Output R4-5 /min a",
+   "raw": 3.916
+  },
+  {
+   "id": "v175",
+   "text": "+0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "r45.diff_pm_45"
+   },
+   "desc": "Diff R4-5 /min a",
+   "raw": 0.044
+  },
+  {
+   "id": "v176",
+   "text": "0.05",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.046
+  },
+  {
+   "id": "v177",
+   "text": "1.10",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 1.098
+  },
+  {
+   "id": "v178",
+   "text": "9%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.0909
+  },
+  {
+   "id": "v179",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 0.5
+  },
+  {
+   "id": "v180",
+   "text": "76%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.7642
+  },
+  {
+   "id": "v181",
+   "text": "89%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.8889
+  },
+  {
+   "id": "v182",
+   "text": "3%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.0315
+  },
+  {
+   "id": "v183",
+   "text": "9%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0894
+  },
+  {
+   "id": "v184",
+   "text": "-6.5%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.0648
+  },
+  {
+   "id": "v185",
+   "text": "-0.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.0001
+  },
+  {
+   "id": "v186",
+   "text": "13%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.1296
+  },
+  {
+   "id": "v187",
+   "text": "9%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.0891
+  },
+  {
+   "id": "v188",
+   "text": "0.14",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.138
+  },
+  {
+   "id": "v189",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v190",
+   "text": "+0.81",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Israel Adesanya",
+   "raw": 0.809
+  },
+  {
+   "id": "v191",
+   "text": "-0.44",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Roman Kopylov",
+   "raw": -0.44499999999999995
+  },
+  {
+   "id": "v192",
+   "text": "+1.08",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 1.084
+  },
+  {
+   "id": "v193",
+   "text": "-0.45",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": -0.449
+  },
+  {
+   "id": "v194",
+   "text": "+0.11",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 0.11
+  },
+  {
+   "id": "v195",
+   "text": "+0.08",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 0.08
+  },
+  {
+   "id": "v196",
+   "text": "+0.15",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 0.153
+  },
+  {
+   "id": "v197",
+   "text": "-0.36",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": -0.359
+  },
+  {
+   "id": "v198",
+   "text": "+0.55",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 0.546
+  },
+  {
+   "id": "v199",
+   "text": "-0.17",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.166
+  },
+  {
+   "id": "v200",
+   "text": "66%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.6553
+  },
+  {
+   "id": "v201",
+   "text": "63%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6301
+  },
+  {
+   "id": "v202",
+   "text": "17.1",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 17.147
+  },
+  {
+   "id": "v203",
+   "text": "11.6",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 11.564
+  },
+  {
+   "id": "v204",
+   "text": "5%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Israel Adesanya",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.0526
+  },
+  {
+   "id": "v205",
+   "text": "8%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Roman Kopylov",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.0769
+  },
+  {
+   "id": "v206",
+   "text": "-141",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Joe Pyfer",
+   "raw": -141
+  },
+  {
+   "id": "v207",
+   "text": "-156",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Nassourdine Imavov",
+   "raw": -156
+  },
+  {
+   "id": "v208",
+   "text": "-115",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Dricus Du Plessis",
+   "raw": -115
+  },
+  {
+   "id": "v209",
+   "text": "-667",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Sean Strickland",
+   "raw": -667
+  },
+  {
+   "id": "v210",
+   "text": "-135",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Alex Pereira",
+   "raw": -135
+  },
+  {
+   "id": "v211",
+   "text": "-227",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Alex Pereira",
+   "raw": -227
+  },
+  {
+   "id": "v212",
+   "text": "-556",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Jared Cannonier",
+   "raw": -556
+  },
+  {
+   "id": "v213",
+   "text": "-294",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close Israel Adesanya Robert Whittaker",
+   "raw": -294
+  },
+  {
+   "id": "v214",
+   "text": "+196",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Ateba Gautier",
+   "raw": 196
+  },
+  {
+   "id": "v215",
+   "text": "+151",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Marco Tulio",
+   "raw": 151
+  },
+  {
+   "id": "v216",
+   "text": "+161",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Gregory Rodrigues",
+   "raw": 161
+  },
+  {
+   "id": "v217",
+   "text": "-222",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Paulo Costa",
+   "raw": -222
+  },
+  {
+   "id": "v218",
+   "text": "-225",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Chris Curtis",
+   "raw": -225
+  },
+  {
+   "id": "v219",
+   "text": "+105",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Cesar Almeida",
+   "raw": 105
+  },
+  {
+   "id": "v220",
+   "text": "+175",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Anthony Hernandez",
+   "raw": 175
+  },
+  {
+   "id": "v221",
+   "text": "-323",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Josh Fremd",
+   "raw": -323
+  },
+  {
+   "id": "v222",
+   "text": "-213",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 8,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Claudio Ribeiro",
+   "raw": -213
+  },
+  {
+   "id": "v223",
+   "text": "+120",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 9,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Punahele Soriano",
+   "raw": 120
+  },
+  {
+   "id": "v224",
+   "text": "-110",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 10,
+    "key": "od.mc"
+   },
+   "desc": "Close Roman Kopylov Alessio Di Chirico",
+   "raw": -110
+  }
+ ],
+ "gaps": [
+  "Fight 14: no row in the Publish to site export; no model numbers shown. Not in the odds feed yet.",
+  "Fight 14: no line history."
+ ]
+}

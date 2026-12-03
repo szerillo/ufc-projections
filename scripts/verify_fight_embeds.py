@@ -485,10 +485,17 @@ def check(D, htmlfile, G):
     # listed in "add"); every feed bout after it in bout order ranks one lower in the feed than its fight number.
     feed_has = lambda x_, y_: any(bout(f_["fighter_a"]["name"], f_["fighter_b"]["name"], x_, y_) for f_ in by_t)
     adds_ = [(ad_["a"], ad_["b"]) for ad_ in OV.get("add", []) if not feed_has(ad_["a"], ad_["b"])]
-    add_ns_ = [len(order) - next(i for i, (x, y) in enumerate(order) if bout(x, y, xa, ya)) for xa, ya in adds_]
-    if any(bout(xa, ya, A, B) for xa, ya in adds_):
+    # Dec 3 (Kirk): an overrides "replace" bout whose feed row still carries the old opponent (Kopylov in for Magomedov while
+    # BettingPros still lists Adesanya vs Magomedov) is handled like an added bout: no feed rank, the no-feed note, and no
+    # price of any kind from the old pairing (no market row, no line move, no old opponent's name on the page).
+    reps_ = replaced_unfed(OV, by_t)
+    unfed_ = adds_ + [(xi, xo) for xi, xo, _ in reps_]
+    add_ns_ = [len(order) - next(i for i, (x, y) in enumerate(order) if bout(x, y, xa, ya)) for xa, ya in unfed_ if any(bout(x, y, xa, ya) for x, y in order)]
+    rep_ = next((r_ for r_ in reps_ if bout(r_[0], r_[1], A, B)), None)
+    if any(bout(xa, ya, A, B) for xa, ya in unfed_):
         bp_rank = want
-        if "No odds feed price for this bout yet." not in page: bad.append(("page", "added bout", "no-feed note missing"))
+        if not rep_ and "No odds feed price for this bout yet." not in page: bad.append(("page", "added bout", "no-feed note missing"))
+        if rep_: bad += [("page", "replaced bout", m_) for m_ in replaced_page_problems(page, text, reg, rep_[2])]
     else:
         bp_rank = 1 + next(i for i, x in enumerate(by_t) if bout(x["fighter_a"]["name"], x["fighter_b"]["name"], A, B)) + sum(1 for k in add_ns_ if k < want)
     shown_n = int(re.search(r'fp-fight-num">FIGHT (\d+)<', page).group(1))
@@ -961,6 +968,11 @@ def negative(D, G, slug):
             ("market-only: a 'price unavailable' label dropped", plant_any(lambda s_: s_.replace(">price unavailable<", "><", 1))),
             ("market-only: KO+Sub ITD price off by one", bump_any("bp_imp_sum")),
         ]
+        rep_pages_ = replaced_unfed_pages(D, slug)   # Dec 3: a replaced bout the feed does not carry yet (Kopylov for Magomedov)
+        for rp_page_, rp_out_ in rep_pages_:
+            plants += [(f"replaced bout: the no-odds-feed note dropped ({rp_page_[:8]})", plant_text(rp_page_, lambda s_: s_.replace("No odds feed price for this bout yet.", "", 1))),
+                       (f"replaced bout: the old pairing's line move put back ({rp_page_[:8]})", plant_text(rp_page_, lambda s_: s_.replace("No odds feed price for this bout yet.</div>", 'No odds feed price for this bout yet.</div><div class="mvrow" data-part="move"><div class="mvt"><span class="mvl">Line move</span> opener <b class="mvo">-167</b></div></div>', 1))),
+                       (f"replaced bout: the old opponent named on the page ({rp_page_[:8]})", plant_text(rp_page_, lambda s_, o_=rp_out_: s_.replace("No odds feed price for this bout yet.", f"No odds feed price for this bout yet. {o_} -143.", 1)))]
         if json.load(open(REPO / "data/card_overrides.json")).get(slug, {}).get("markov"):   # Nov 19: Markov read block
             plants += [
                 ("markov: a flag number off by one", bump_any("mk")),
@@ -1018,10 +1030,14 @@ def negative(D, G, slug):
             plants += [("markov: a flag number off by one", bump_rule("mk")),
                        ("added bout: the no-odds-feed note dropped (fight 1)", plant_text("fight_01.html", lambda s_: s_.replace("No odds feed price for this bout yet.", "", 1))),
                        ("markov: provisional label left in the Markov card file", mk_card_edit)]
-    caught = 0
+    caught = 0; na_ = 0
     for label, fn in plants:
         with tempfile.TemporaryDirectory() as td:
-            T = Path(td) / "e"; shutil.copytree(D, T); G_ = copy.deepcopy(G); fn(T, G_)
+            T = Path(td) / "e"; shutil.copytree(D, T); G_ = copy.deepcopy(G)
+            try: fn(T, G_)
+            except AssertionError as e_:   # Dec 3: e.g. no page on this card carries a "price unavailable" label to drop
+                if "plant applied to no fight page" not in str(e_): raise
+                print(f"  NEGATIVE N/A     nothing on this card to plant it on · {label}"); na_ += 1; continue
             buf = io.StringIO()
             try:
                 with contextlib.redirect_stdout(buf):
@@ -1033,11 +1049,14 @@ def negative(D, G, slug):
         if label.startswith("hold:"): print("        " + " | ".join(l_.strip()[5:] for l_ in buf.getvalue().splitlines() if l_.startswith("    hold "))[:500])
     # Block 59i (Kirk check 4): a bug UPSTREAM of the metrics file. The page check trusts that file, so the plant goes into
     # a copy of build_embed_metrics.py (control seconds dropped); the independent CSV recompute must flag the result.
-    up = upstream_plant()
-    print(f"  NEGATIVE {'CAUGHT ' if up else 'MISSED '} upstream · metrics builder drops control seconds (page check alone cannot see this)")
-    caught += bool(up)
-    print(f"negative test: {caught}/{len(plants) + 1} planted errors caught")
-    return caught == len(plants) + 1
+    if not (REPO / ".form_cache" / "ufc_fight_stats.csv").exists():   # Dec 3: the upstream plant needs the UFCStats CSV cache
+        print("  NEGATIVE N/A     no .form_cache CSVs on this machine · upstream · metrics builder drops control seconds"); na_ += 1
+    else:
+        up = upstream_plant()
+        print(f"  NEGATIVE {'CAUGHT ' if up else 'MISSED '} upstream · metrics builder drops control seconds (page check alone cannot see this)")
+        caught += bool(up)
+    print(f"negative test: {caught}/{len(plants) + 1 - na_} planted errors caught" + (f" ({na_} not applicable on this card)" if na_ else ""))
+    return caught == len(plants) + 1 - na_
 
 
 def metrics_check(slug, metrics=None):
@@ -1064,6 +1083,37 @@ def upstream_plant():
             sp.unlink(missing_ok=True)
         r = metrics_check(G_SLUG[0], str(out))
         return r is not None and r[0] != 0
+
+
+def replaced_unfed(OV, feed_fights):
+    """[(in, opp, out)] for each card_overrides "replace" bout the odds feed does not carry with both new fighters (the feed
+    row still has the old opponent). Dec 3: such a bout is checked like an added bout (no feed rank, no feed prices)."""
+    has_ = lambda x_, y_: any(bout(f_["fighter_a"]["name"], f_["fighter_b"]["name"], x_, y_) for f_ in feed_fights)
+    return [(r_["in"], r_["opp"], r_["out"]) for r_ in OV.get("replace", []) if not has_(r_["in"], r_["opp"])]
+
+
+def replaced_page_problems(page, text, reg, out_name):
+    """What a replaced, not-yet-fed bout's page must not show: any feed or line-history number (they would be the old
+    pairing's prices), a line move block, or the old opponent's name. Plus the no-feed note it must show."""
+    bad_ = []
+    if "No odds feed price for this bout yet." not in page: bad_.append("no-feed note missing")
+    rows_ = sorted({r_["rule"] for r_ in reg.get("rows", []) if r_["rule"].startswith(("bp", "lh_", "drift"))})
+    if rows_: bad_.append(f"feed / line-history numbers on a bout the feed does not carry: {rows_}")
+    if 'data-part="move"' in page: bad_.append("line move shown (it would be the old pairing's price)")
+    if re.search(r"\b" + re.escape(out_name.split()[-1]) + r"\b", text): bad_.append(f"old opponent {out_name} named on the page")
+    return bad_
+
+
+def replaced_unfed_pages(D, slug):
+    """(page file, old opponent) for each overrides "replace" bout the odds feed does not carry with the new pairing yet."""
+    OV_ = json.load(open(REPO / "data/card_overrides.json")).get(slug, {})
+    feed_ = json.load(open(REPO / "data" / f"{slug}_odds.json"))["fights"]
+    out_ = []
+    for xi_, xo_, old_ in replaced_unfed(OV_, feed_):
+        for p_ in sorted(Path(D).glob("fight_*.registry.json")):
+            pa_ = json.load(open(p_)).get("pair") or []
+            if len(pa_) == 2 and bout(pa_[0], pa_[1], xi_, xo_): out_.append((p_.name.replace(".registry.json", ".html"), old_))
+    return out_
 
 
 G_SLUG = ["ufc_334"]

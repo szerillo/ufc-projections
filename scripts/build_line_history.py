@@ -103,6 +103,16 @@ def kalshi_fallback(K, an, bn):
     return {"t": K["read_at"], "p": round(p, 3), "ma": am(1 / p), "mb": am(1 / (1 - p)), "nb": 1, "books": ["kalshi"]}
 
 
+def replaced_unfed(slug, an, bn, ov=None, feed=None):
+    """True when an-bn is a card_overrides "replace" bout and data/<slug>_odds.json has no bout with both of its fighters
+    (the feed still lists the old opponent). The archive match is one-fighter, so its prices would be the old pairing's."""
+    import card_overrides as CO
+    ov = (CO.load(slug) or {}) if ov is None else ov
+    if not any(CO.bout_is(an, bn, r["in"], r["opp"]) for r in ov.get("replace", [])): return False
+    feed = json.loads((REPO / "data" / f"{slug}_odds.json").read_text())["fights"] if feed is None else feed
+    return not any(CO.bout_is(x["fighter_a"]["name"], x["fighter_b"]["name"], an, bn) for x in feed)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--slug", required=True); ap.add_argument("--event", required=True)
     ap.add_argument("--cache", default=str(REPO / ".form_cache")); ap.add_argument("--export", default=None); ap.add_argument("--out", default=None)
@@ -119,6 +129,8 @@ def main():
         an, bn = f["a"]["name"], f["b"]["name"]; key = f"{an}|{bn}"
         eid, fl = BF.find_odds(idx, by_id, an, bn, d)
         rec = {"n": f["n"], "event_id": eid}
+        if eid and replaced_unfed(a.slug, an, bn):   # Dec 3 (Kirk): find_odds matches on one fighter; never the old pairing's prices
+            rec = {"n": f["n"], "event_id": None, "replaced": "odds feed still has the old opponent"}; eid = None
         if eid: rec.update(history(by_id[eid], fl, an) or {})
         if not rec.get("current") and a.kalshi: rec["current"] = kalshi_fallback(json.loads(Path(a.kalshi).read_text()), an, bn); rec["current_source"] = "kalshi_fallback" if rec["current"] else None
         pf = next((x for x in exp["fights"] if {BF.norm(x["fav"]), BF.norm(x["dog"])} == {BF.norm(an), BF.norm(bn)}

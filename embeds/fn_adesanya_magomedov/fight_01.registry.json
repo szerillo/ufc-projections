@@ -1,0 +1,1297 @@
+{
+ "markov_card": null,
+ "fight": 1,
+ "of": 14,
+ "site_pair": [
+  "Anvarbek Daniyalbekov",
+  "Robert Bryczek"
+ ],
+ "pair": [
+  "Anvarbek Daniyalbekov",
+  "Robert Bryczek"
+ ],
+ "file": "fight_01.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Anvarbek Daniyalbekov UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "1-3-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Robert Bryczek UFC record",
+   "raw": "1-3-0"
+  },
+  {
+   "id": "v3",
+   "text": "31.5",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 31.526351813826146
+  },
+  {
+   "id": "v4",
+   "text": "36.4",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 36.421629021218344
+  },
+  {
+   "id": "v5",
+   "text": "6'0\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "6'0\""
+  },
+  {
+   "id": "v6",
+   "text": "75\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 75
+  },
+  {
+   "id": "v7",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v8",
+   "text": "-285",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Anvarbek Daniyalbekov",
+    "field": "cost"
+   },
+   "desc": "Market ML Anvarbek Daniyalbekov",
+   "raw": -285
+  },
+  {
+   "id": "v9",
+   "text": "74.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Anvarbek Daniyalbekov"
+   },
+   "desc": "Market implied Anvarbek Daniyalbekov",
+   "raw": 0.7402597402597403
+  },
+  {
+   "id": "v10",
+   "text": "-265",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Anvarbek Daniyalbekov",
+    "book": "fanduel"
+   },
+   "desc": "Best US ML Anvarbek Daniyalbekov",
+   "raw": -265
+  },
+  {
+   "id": "v11",
+   "text": "+227",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Robert Bryczek",
+    "field": "cost"
+   },
+   "desc": "Market ML Robert Bryczek",
+   "raw": 227
+  },
+  {
+   "id": "v12",
+   "text": "30.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Robert Bryczek"
+   },
+   "desc": "Market implied Robert Bryczek",
+   "raw": 0.3058103975535168
+  },
+  {
+   "id": "v13",
+   "text": "+230",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Robert Bryczek",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Robert Bryczek",
+   "raw": 230
+  },
+  {
+   "id": "v14",
+   "text": "+165",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 165
+  },
+  {
+   "id": "v15",
+   "text": "37.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.37735849056603776
+  },
+  {
+   "id": "v16",
+   "text": "-222",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -222
+  },
+  {
+   "id": "v17",
+   "text": "68.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.6894409937888198
+  },
+  {
+   "id": "v18",
+   "text": "+232",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Anvarbek Daniyalbekov Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Anvarbek Daniyalbekov",
+   "raw": 232
+  },
+  {
+   "id": "v19",
+   "text": "30.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Anvarbek Daniyalbekov Points"
+   },
+   "desc": "Market dec implied Anvarbek Daniyalbekov",
+   "raw": 0.30120481927710846
+  },
+  {
+   "id": "v20",
+   "text": "+105",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Anvarbek Daniyalbekov KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Anvarbek Daniyalbekov",
+   "raw": 105
+  },
+  {
+   "id": "v21",
+   "text": "48.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Anvarbek Daniyalbekov KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Anvarbek Daniyalbekov",
+   "raw": 0.4878048780487805
+  },
+  {
+   "id": "v22",
+   "text": "+1400",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Anvarbek Daniyalbekov Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Anvarbek Daniyalbekov",
+   "raw": 1400
+  },
+  {
+   "id": "v23",
+   "text": "6.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Anvarbek Daniyalbekov Submission"
+   },
+   "desc": "Market sub implied Anvarbek Daniyalbekov",
+   "raw": 0.06666666666666667
+  },
+  {
+   "id": "v24",
+   "text": "-124",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Anvarbek Daniyalbekov KO/TKO/DQ",
+     "Anvarbek Daniyalbekov Submission"
+    ]
+   },
+   "desc": "Market ITD price Anvarbek Daniyalbekov",
+   "raw": 0.5544715447154471
+  },
+  {
+   "id": "v25",
+   "text": "55.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Anvarbek Daniyalbekov KO/TKO/DQ",
+     "Anvarbek Daniyalbekov Submission"
+    ]
+   },
+   "desc": "Market ITD implied Anvarbek Daniyalbekov",
+   "raw": 0.5544715447154471
+  },
+  {
+   "id": "v26",
+   "text": "+800",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Robert Bryczek Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Robert Bryczek",
+   "raw": 800
+  },
+  {
+   "id": "v27",
+   "text": "11.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Robert Bryczek Points"
+   },
+   "desc": "Market dec implied Robert Bryczek",
+   "raw": 0.1111111111111111
+  },
+  {
+   "id": "v28",
+   "text": "+351",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Robert Bryczek KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Robert Bryczek",
+   "raw": 351
+  },
+  {
+   "id": "v29",
+   "text": "22.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Robert Bryczek KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Robert Bryczek",
+   "raw": 0.22172949002217296
+  },
+  {
+   "id": "v30",
+   "text": "+3500",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Robert Bryczek Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Robert Bryczek",
+   "raw": 3500
+  },
+  {
+   "id": "v31",
+   "text": "2.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Robert Bryczek Submission"
+   },
+   "desc": "Market sub implied Robert Bryczek",
+   "raw": 0.027777777777777776
+  },
+  {
+   "id": "v32",
+   "text": "+301",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Robert Bryczek KO/TKO/DQ",
+     "Robert Bryczek Submission"
+    ]
+   },
+   "desc": "Market ITD price Robert Bryczek",
+   "raw": 0.24950726779995075
+  },
+  {
+   "id": "v33",
+   "text": "25.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Robert Bryczek KO/TKO/DQ",
+     "Robert Bryczek Submission"
+    ]
+   },
+   "desc": "Market ITD implied Robert Bryczek",
+   "raw": 0.24950726779995075
+  },
+  {
+   "id": "v34",
+   "text": "-233",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "side": "a"
+   },
+   "desc": "LH open ML Anvarbek Daniyalbekov",
+   "raw": -233
+  },
+  {
+   "id": "v35",
+   "text": "-286",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "side": "a",
+    "at": "current"
+   },
+   "desc": "LH current ML Anvarbek Daniyalbekov",
+   "raw": -286
+  },
+  {
+   "id": "v36",
+   "text": "3.8",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.03799999999999992
+  },
+  {
+   "id": "v37",
+   "text": "66%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "target.head"
+   },
+   "desc": "Target head Robert Bryczek",
+   "raw": 0.6623
+  },
+  {
+   "id": "v38",
+   "text": "26%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "target.body"
+   },
+   "desc": "Target body Robert Bryczek",
+   "raw": 0.2597
+  },
+  {
+   "id": "v39",
+   "text": "8%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Robert Bryczek",
+   "raw": 0.0779
+  },
+  {
+   "id": "v40",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Anvarbek Daniyalbekov",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 0
+  },
+  {
+   "id": "v41",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 4
+  },
+  {
+   "id": "v42",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.2155
+  },
+  {
+   "id": "v43",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v44",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 1
+  },
+  {
+   "id": "v45",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Middleweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.2178
+  },
+  {
+   "id": "v46",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.171
+  },
+  {
+   "id": "v47",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v48",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 1
+  },
+  {
+   "id": "v49",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Middleweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2529
+  },
+  {
+   "id": "v50",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Robert Bryczek",
+   "raw": 1
+  },
+  {
+   "id": "v51",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Robert Bryczek",
+   "raw": 3
+  },
+  {
+   "id": "v52",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Robert Bryczek",
+   "raw": 0.25
+  },
+  {
+   "id": "v53",
+   "text": "+0.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Robert Bryczek",
+   "raw": 0.15
+  },
+  {
+   "id": "v54",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Robert Bryczek",
+   "raw": 4
+  },
+  {
+   "id": "v55",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Robert Bryczek",
+   "raw": 0.0
+  },
+  {
+   "id": "v56",
+   "text": "-2.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Robert Bryczek",
+   "raw": -2.2
+  },
+  {
+   "id": "v57",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Robert Bryczek",
+   "raw": 4
+  },
+  {
+   "id": "v58",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Robert Bryczek",
+   "raw": 0.5
+  },
+  {
+   "id": "v59",
+   "text": "-1.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Robert Bryczek",
+   "raw": -1.017
+  },
+  {
+   "id": "v60",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Robert Bryczek",
+   "raw": 4
+  },
+  {
+   "id": "v61",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Robert Bryczek 0",
+   "raw": -1
+  },
+  {
+   "id": "v62",
+   "text": "-16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Robert Bryczek 1",
+   "raw": -16
+  },
+  {
+   "id": "v63",
+   "text": "+22",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Robert Bryczek 2",
+   "raw": 22
+  },
+  {
+   "id": "v64",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Robert Bryczek 3",
+   "raw": -2
+  },
+  {
+   "id": "v65",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Robert Bryczek 0",
+   "raw": 3
+  },
+  {
+   "id": "v66",
+   "text": "-25",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Robert Bryczek 1",
+   "raw": -25
+  },
+  {
+   "id": "v67",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Robert Bryczek 2",
+   "raw": -6
+  },
+  {
+   "id": "v68",
+   "text": "-16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Robert Bryczek 3",
+   "raw": -16
+  },
+  {
+   "id": "v69",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Robert Bryczek 0",
+   "raw": 11
+  },
+  {
+   "id": "v70",
+   "text": "-21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Robert Bryczek 1",
+   "raw": -21
+  },
+  {
+   "id": "v71",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Robert Bryczek 2",
+   "raw": 10
+  },
+  {
+   "id": "v72",
+   "text": "-17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Robert Bryczek 3",
+   "raw": -17
+  },
+  {
+   "id": "v73",
+   "text": "0.26",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 0.264
+  },
+  {
+   "id": "v74",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 1.0
+  },
+  {
+   "id": "v75",
+   "text": "79%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.7931
+  },
+  {
+   "id": "v76",
+   "text": "3%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0344
+  },
+  {
+   "id": "v77",
+   "text": "-41.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.4102
+  },
+  {
+   "id": "v78",
+   "text": "44%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.4411
+  },
+  {
+   "id": "v79",
+   "text": "0.26",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.264
+  },
+  {
+   "id": "v80",
+   "text": "-1.02",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Robert Bryczek",
+   "raw": -1.022
+  },
+  {
+   "id": "v81",
+   "text": "-1.05",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": -1.051
+  },
+  {
+   "id": "v82",
+   "text": "-0.76",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": -0.758
+  },
+  {
+   "id": "v83",
+   "text": "+0.35",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.353
+  },
+  {
+   "id": "v84",
+   "text": "-0.62",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.617
+  },
+  {
+   "id": "v85",
+   "text": "61%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6133
+  },
+  {
+   "id": "v86",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Robert Bryczek",
+   "raw": 4
+  },
+  {
+   "id": "v87",
+   "text": "14.2",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 14.179
+  },
+  {
+   "id": "v88",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v89",
+   "text": "4",
+   "fmt": "int",
+   "rule": "ufc_n",
+   "args": {
+    "fighter": "Robert Bryczek",
+    "date": "2026-12-05"
+   },
+   "desc": "Debut vet UFC fights",
+   "raw": 4
+  },
+  {
+   "id": "v90",
+   "text": "49.8%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "act"
+   },
+   "desc": "Debut angle won",
+   "raw": 0.4979
+  },
+  {
+   "id": "v91",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n",
+   "raw": 233
+  },
+  {
+   "id": "v92",
+   "text": "50.4%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "exp"
+   },
+   "desc": "Debut angle expected",
+   "raw": 0.5044
+  },
+  {
+   "id": "v93",
+   "text": "43.4%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 0
+   },
+   "desc": "Debut angle win CI lo",
+   "raw": 0.4337
+  },
+  {
+   "id": "v94",
+   "text": "56.2%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 1
+   },
+   "desc": "Debut angle win CI hi",
+   "raw": 0.5621
+  },
+  {
+   "id": "v95",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n 2",
+   "raw": 233
+  },
+  {
+   "id": "v96",
+   "text": "-11.9%",
+   "fmt": "spp",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "roi_c"
+   },
+   "desc": "Debut angle ROI close",
+   "raw": -0.119
+  },
+  {
+   "id": "v97",
+   "text": "-23.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 0
+   },
+   "desc": "Debut angle ROI CI lo",
+   "raw": -0.2374
+  },
+  {
+   "id": "v98",
+   "text": "+0.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 1
+   },
+   "desc": "Debut angle ROI CI hi",
+   "raw": 0.0069
+  },
+  {
+   "id": "v99",
+   "text": "-4.1%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "margin_roi"
+   },
+   "desc": "Debut angle margin",
+   "raw": -0.0407
+  },
+  {
+   "id": "v100",
+   "text": "+145",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Robert Bryczek Rodolfo Vieira",
+   "raw": 145
+  },
+  {
+   "id": "v101",
+   "text": "+210",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Robert Bryczek Cam Rowston",
+   "raw": 210
+  },
+  {
+   "id": "v102",
+   "text": "+180",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Robert Bryczek Brad Tavares",
+   "raw": 180
+  },
+  {
+   "id": "v103",
+   "text": "-175",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Robert Bryczek Ihor Potieria",
+   "raw": -175
+  }
+ ],
+ "gaps": [
+  "Fight 1: no row in the Publish to site export; no model numbers shown."
+ ]
+}

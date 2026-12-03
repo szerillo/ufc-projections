@@ -1,0 +1,1700 @@
+{
+ "markov_card": null,
+ "fight": 12,
+ "of": 14,
+ "site_pair": [
+  "Luke Riley",
+  "Gabriel Santos"
+ ],
+ "pair": [
+  "Luke Riley",
+  "Gabriel Santos"
+ ],
+ "file": "fight_12.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "3-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Luke Riley UFC record",
+   "raw": "3-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "2-2-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Gabriel Santos UFC record",
+   "raw": "2-2-0"
+  },
+  {
+   "id": "v3",
+   "text": "27.4",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 27.433264887063654
+  },
+  {
+   "id": "v4",
+   "text": "30.0",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 30.017796030116358
+  },
+  {
+   "id": "v5",
+   "text": "5'9\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "5'9\""
+  },
+  {
+   "id": "v6",
+   "text": "70\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 70
+  },
+  {
+   "id": "v7",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v8",
+   "text": "-127",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Luke Riley",
+    "field": "cost"
+   },
+   "desc": "Market ML Luke Riley",
+   "raw": -127
+  },
+  {
+   "id": "v9",
+   "text": "55.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Luke Riley"
+   },
+   "desc": "Market implied Luke Riley",
+   "raw": 0.5594713656387665
+  },
+  {
+   "id": "v10",
+   "text": "-125",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Luke Riley",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Luke Riley",
+   "raw": -125
+  },
+  {
+   "id": "v11",
+   "text": "+104",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Gabriel Santos",
+    "field": "cost"
+   },
+   "desc": "Market ML Gabriel Santos",
+   "raw": 104
+  },
+  {
+   "id": "v12",
+   "text": "49.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Gabriel Santos"
+   },
+   "desc": "Market implied Gabriel Santos",
+   "raw": 0.49019607843137253
+  },
+  {
+   "id": "v13",
+   "text": "+105",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Gabriel Santos",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Gabriel Santos",
+   "raw": 105
+  },
+  {
+   "id": "v14",
+   "text": "+134",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 134
+  },
+  {
+   "id": "v15",
+   "text": "42.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.42735042735042733
+  },
+  {
+   "id": "v16",
+   "text": "-172",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -172
+  },
+  {
+   "id": "v17",
+   "text": "63.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.6323529411764706
+  },
+  {
+   "id": "v18",
+   "text": "+330",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Luke Riley Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Luke Riley",
+   "raw": 330
+  },
+  {
+   "id": "v19",
+   "text": "23.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Luke Riley Points"
+   },
+   "desc": "Market dec implied Luke Riley",
+   "raw": 0.23255813953488372
+  },
+  {
+   "id": "v20",
+   "text": "+188",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Luke Riley KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Luke Riley",
+   "raw": 188
+  },
+  {
+   "id": "v21",
+   "text": "34.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Luke Riley KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Luke Riley",
+   "raw": 0.3472222222222222
+  },
+  {
+   "id": "v22",
+   "text": "+2000",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Luke Riley Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Luke Riley",
+   "raw": 2000
+  },
+  {
+   "id": "v23",
+   "text": "4.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Luke Riley Submission"
+   },
+   "desc": "Market sub implied Luke Riley",
+   "raw": 0.047619047619047616
+  },
+  {
+   "id": "v24",
+   "text": "+153",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Luke Riley KO/TKO/DQ",
+     "Luke Riley Submission"
+    ]
+   },
+   "desc": "Market ITD price Luke Riley",
+   "raw": 0.3948412698412698
+  },
+  {
+   "id": "v25",
+   "text": "39.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Luke Riley KO/TKO/DQ",
+     "Luke Riley Submission"
+    ]
+   },
+   "desc": "Market ITD implied Luke Riley",
+   "raw": 0.3948412698412698
+  },
+  {
+   "id": "v26",
+   "text": "+360",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Gabriel Santos Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Gabriel Santos",
+   "raw": 360
+  },
+  {
+   "id": "v27",
+   "text": "21.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Gabriel Santos Points"
+   },
+   "desc": "Market dec implied Gabriel Santos",
+   "raw": 0.21739130434782608
+  },
+  {
+   "id": "v28",
+   "text": "+500",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Gabriel Santos KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Gabriel Santos",
+   "raw": 500
+  },
+  {
+   "id": "v29",
+   "text": "16.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Gabriel Santos KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Gabriel Santos",
+   "raw": 0.16666666666666666
+  },
+  {
+   "id": "v30",
+   "text": "+475",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Gabriel Santos Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Gabriel Santos",
+   "raw": 475
+  },
+  {
+   "id": "v31",
+   "text": "17.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Gabriel Santos Submission"
+   },
+   "desc": "Market sub implied Gabriel Santos",
+   "raw": 0.17391304347826086
+  },
+  {
+   "id": "v32",
+   "text": "+194",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Gabriel Santos KO/TKO/DQ",
+     "Gabriel Santos Submission"
+    ]
+   },
+   "desc": "Market ITD price Gabriel Santos",
+   "raw": 0.3405797101449275
+  },
+  {
+   "id": "v33",
+   "text": "34.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Gabriel Santos KO/TKO/DQ",
+     "Gabriel Santos Submission"
+    ]
+   },
+   "desc": "Market ITD implied Gabriel Santos",
+   "raw": 0.3405797101449275
+  },
+  {
+   "id": "v34",
+   "text": "+105",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Gabriel Santos",
+   "raw": 105
+  },
+  {
+   "id": "v35",
+   "text": "+105",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Gabriel Santos",
+   "raw": 105
+  },
+  {
+   "id": "v36",
+   "text": "0.5",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.0050000000000000044
+  },
+  {
+   "id": "v37",
+   "text": "68%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "target.head"
+   },
+   "desc": "Target head Luke Riley",
+   "raw": 0.6752
+  },
+  {
+   "id": "v38",
+   "text": "26%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "target.body"
+   },
+   "desc": "Target body Luke Riley",
+   "raw": 0.2611
+  },
+  {
+   "id": "v39",
+   "text": "6%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Luke Riley",
+   "raw": 0.0637
+  },
+  {
+   "id": "v40",
+   "text": "56%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "target.head"
+   },
+   "desc": "Target head Gabriel Santos",
+   "raw": 0.5605
+  },
+  {
+   "id": "v41",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "target.body"
+   },
+   "desc": "Target body Gabriel Santos",
+   "raw": 0.2511
+  },
+  {
+   "id": "v42",
+   "text": "19%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Gabriel Santos",
+   "raw": 0.1883
+  },
+  {
+   "id": "v43",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 3
+  },
+  {
+   "id": "v44",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 4
+  },
+  {
+   "id": "v45",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.6725
+  },
+  {
+   "id": "v46",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 2
+  },
+  {
+   "id": "v47",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 2
+  },
+  {
+   "id": "v48",
+   "text": "27%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.2715
+  },
+  {
+   "id": "v49",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v50",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 1
+  },
+  {
+   "id": "v51",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Featherweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.2245
+  },
+  {
+   "id": "v52",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0
+  },
+  {
+   "id": "v53",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v54",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 0
+  },
+  {
+   "id": "v55",
+   "text": "56%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.5575
+  },
+  {
+   "id": "v56",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 2
+  },
+  {
+   "id": "v57",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 2
+  },
+  {
+   "id": "v58",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Featherweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2494
+  },
+  {
+   "id": "v59",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Luke Riley",
+   "raw": 2
+  },
+  {
+   "id": "v60",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Luke Riley",
+   "raw": 1
+  },
+  {
+   "id": "v61",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "outcomes.w.sub"
+   },
+   "desc": "Outcome wsub Gabriel Santos",
+   "raw": 1
+  },
+  {
+   "id": "v62",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Gabriel Santos",
+   "raw": 1
+  },
+  {
+   "id": "v63",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Gabriel Santos",
+   "raw": 1
+  },
+  {
+   "id": "v64",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko Gabriel Santos",
+   "raw": 1
+  },
+  {
+   "id": "v65",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Luke Riley",
+   "raw": 0.6667
+  },
+  {
+   "id": "v66",
+   "text": "+2.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Luke Riley",
+   "raw": 2.299
+  },
+  {
+   "id": "v67",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Luke Riley",
+   "raw": 3
+  },
+  {
+   "id": "v68",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Luke Riley",
+   "raw": 1.0
+  },
+  {
+   "id": "v69",
+   "text": "+2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Luke Riley",
+   "raw": 2.727
+  },
+  {
+   "id": "v70",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Luke Riley",
+   "raw": 2
+  },
+  {
+   "id": "v71",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Luke Riley",
+   "raw": 1.0
+  },
+  {
+   "id": "v72",
+   "text": "+4.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Luke Riley",
+   "raw": 4.2
+  },
+  {
+   "id": "v73",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Luke Riley",
+   "raw": 1
+  },
+  {
+   "id": "v74",
+   "text": "75%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Gabriel Santos",
+   "raw": 0.75
+  },
+  {
+   "id": "v75",
+   "text": "+0.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Gabriel Santos",
+   "raw": 0.25
+  },
+  {
+   "id": "v76",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Gabriel Santos",
+   "raw": 4
+  },
+  {
+   "id": "v77",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Gabriel Santos",
+   "raw": 0.5
+  },
+  {
+   "id": "v78",
+   "text": "-0.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Gabriel Santos",
+   "raw": -0.052
+  },
+  {
+   "id": "v79",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Gabriel Santos",
+   "raw": 4
+  },
+  {
+   "id": "v80",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Gabriel Santos",
+   "raw": 0.6667
+  },
+  {
+   "id": "v81",
+   "text": "-0.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Gabriel Santos",
+   "raw": -0.165
+  },
+  {
+   "id": "v82",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Gabriel Santos",
+   "raw": 3
+  },
+  {
+   "id": "v83",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Luke Riley 0",
+   "raw": 20
+  },
+  {
+   "id": "v84",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Luke Riley 1",
+   "raw": 13
+  },
+  {
+   "id": "v85",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Luke Riley 2",
+   "raw": -3
+  },
+  {
+   "id": "v86",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Luke Riley 1",
+   "raw": 5
+  },
+  {
+   "id": "v87",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Luke Riley 2",
+   "raw": 10
+  },
+  {
+   "id": "v88",
+   "text": "+21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Luke Riley 1",
+   "raw": 21
+  },
+  {
+   "id": "v89",
+   "text": "-19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Gabriel Santos 0",
+   "raw": -19
+  },
+  {
+   "id": "v90",
+   "text": "+23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Gabriel Santos 1",
+   "raw": 23
+  },
+  {
+   "id": "v91",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Gabriel Santos 2",
+   "raw": -2
+  },
+  {
+   "id": "v92",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Gabriel Santos 3",
+   "raw": 3
+  },
+  {
+   "id": "v93",
+   "text": "+19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Gabriel Santos 0",
+   "raw": 19
+  },
+  {
+   "id": "v94",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Gabriel Santos 1",
+   "raw": 4
+  },
+  {
+   "id": "v95",
+   "text": "-12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Gabriel Santos 2",
+   "raw": -12
+  },
+  {
+   "id": "v96",
+   "text": "-12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Gabriel Santos 3",
+   "raw": -12
+  },
+  {
+   "id": "v97",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Gabriel Santos 0",
+   "raw": 5
+  },
+  {
+   "id": "v98",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Gabriel Santos 1",
+   "raw": 8
+  },
+  {
+   "id": "v99",
+   "text": "-15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Gabriel Santos 3",
+   "raw": -15
+  },
+  {
+   "id": "v100",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v101",
+   "text": "3.80",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 3.8
+  },
+  {
+   "id": "v102",
+   "text": "54%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 0.5417
+  },
+  {
+   "id": "v103",
+   "text": "38%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.375
+  },
+  {
+   "id": "v104",
+   "text": "88%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.875
+  },
+  {
+   "id": "v105",
+   "text": "1%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.012
+  },
+  {
+   "id": "v106",
+   "text": "36%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.3589
+  },
+  {
+   "id": "v107",
+   "text": "-28.6%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.2858
+  },
+  {
+   "id": "v108",
+   "text": "+20.8%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": 0.208
+  },
+  {
+   "id": "v109",
+   "text": "29%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.2859
+  },
+  {
+   "id": "v110",
+   "text": "15%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.1478
+  },
+  {
+   "id": "v111",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v112",
+   "text": "1.17",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 1.169
+  },
+  {
+   "id": "v113",
+   "text": "+2.80",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Luke Riley",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Luke Riley",
+   "raw": 2.803
+  },
+  {
+   "id": "v114",
+   "text": "+0.04",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Gabriel Santos",
+   "raw": 0.039000000000000035
+  },
+  {
+   "id": "v115",
+   "text": "+2.70",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 2.704
+  },
+  {
+   "id": "v116",
+   "text": "+0.01",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 0.013
+  },
+  {
+   "id": "v117",
+   "text": "+1.83",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 1.826
+  },
+  {
+   "id": "v118",
+   "text": "-0.56",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": -0.565
+  },
+  {
+   "id": "v119",
+   "text": "+0.98",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 0.977
+  },
+  {
+   "id": "v120",
+   "text": "+0.25",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.253
+  },
+  {
+   "id": "v121",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 0.0
+  },
+  {
+   "id": "v122",
+   "text": "+0.35",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": 0.351
+  },
+  {
+   "id": "v123",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.6736
+  },
+  {
+   "id": "v124",
+   "text": "52%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.5157
+  },
+  {
+   "id": "v125",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Luke Riley",
+   "raw": 3
+  },
+  {
+   "id": "v126",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Gabriel Santos",
+   "raw": 4
+  },
+  {
+   "id": "v127",
+   "text": "7.8",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 7.85
+  },
+  {
+   "id": "v128",
+   "text": "12.8",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 12.829
+  },
+  {
+   "id": "v129",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Luke Riley",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.3333
+  },
+  {
+   "id": "v130",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Gabriel Santos",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v131",
+   "text": "-247",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Luke Riley Kai Kamaka III",
+   "raw": -247
+  },
+  {
+   "id": "v132",
+   "text": "-208",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Luke Riley Michael Aswell Jr.",
+   "raw": -208
+  },
+  {
+   "id": "v133",
+   "text": "-260",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Luke Riley Bogdan Grad",
+   "raw": -260
+  },
+  {
+   "id": "v134",
+   "text": "-230",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Gabriel Santos Jack Jenkins",
+   "raw": -230
+  },
+  {
+   "id": "v135",
+   "text": "-227",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Gabriel Santos David Onama",
+   "raw": -227
+  },
+  {
+   "id": "v136",
+   "text": "+151",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Gabriel Santos Lerone Murphy",
+   "raw": 151
+  }
+ ],
+ "gaps": [
+  "Fight 12: no row in the Publish to site export; no model numbers shown."
+ ]
+}

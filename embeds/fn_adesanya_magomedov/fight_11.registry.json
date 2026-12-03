@@ -1,0 +1,1299 @@
+{
+ "markov_card": null,
+ "fight": 11,
+ "of": 14,
+ "site_pair": [
+  "Levan Chokheli",
+  "Islam Dulatov"
+ ],
+ "pair": [
+  "Levan Chokheli",
+  "Islam Dulatov"
+ ],
+ "file": "fight_11.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "1-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Levan Chokheli UFC record",
+   "raw": "1-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "1-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Islam Dulatov UFC record",
+   "raw": "1-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "30.2",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 30.17385352498289
+  },
+  {
+   "id": "v4",
+   "text": "28.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 28.34223134839151
+  },
+  {
+   "id": "v5",
+   "text": "5'11\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "5'11\""
+  },
+  {
+   "id": "v6",
+   "text": "6'3\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "6'3\""
+  },
+  {
+   "id": "v7",
+   "text": "72\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 72
+  },
+  {
+   "id": "v8",
+   "text": "75\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 75
+  },
+  {
+   "id": "v9",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v10",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v11",
+   "text": "+135",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Levan Chokheli",
+    "field": "cost"
+   },
+   "desc": "Market ML Levan Chokheli",
+   "raw": 135
+  },
+  {
+   "id": "v12",
+   "text": "42.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Levan Chokheli"
+   },
+   "desc": "Market implied Levan Chokheli",
+   "raw": 0.425531914893617
+  },
+  {
+   "id": "v13",
+   "text": "+138",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Levan Chokheli",
+    "book": "fanduel"
+   },
+   "desc": "Best US ML Levan Chokheli",
+   "raw": 138
+  },
+  {
+   "id": "v14",
+   "text": "-166",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Islam Dulatov",
+    "field": "cost"
+   },
+   "desc": "Market ML Islam Dulatov",
+   "raw": -166
+  },
+  {
+   "id": "v15",
+   "text": "62.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Islam Dulatov"
+   },
+   "desc": "Market implied Islam Dulatov",
+   "raw": 0.6240601503759399
+  },
+  {
+   "id": "v16",
+   "text": "-162",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Islam Dulatov",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Islam Dulatov",
+   "raw": -162
+  },
+  {
+   "id": "v17",
+   "text": "+365",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 365
+  },
+  {
+   "id": "v18",
+   "text": "21.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.21505376344086022
+  },
+  {
+   "id": "v19",
+   "text": "-540",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -540
+  },
+  {
+   "id": "v20",
+   "text": "84.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.84375
+  },
+  {
+   "id": "v21",
+   "text": "+874",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Levan Chokheli Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Levan Chokheli",
+   "raw": 874
+  },
+  {
+   "id": "v22",
+   "text": "10.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Levan Chokheli Points"
+   },
+   "desc": "Market dec implied Levan Chokheli",
+   "raw": 0.1026694045174538
+  },
+  {
+   "id": "v23",
+   "text": "+210",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Levan Chokheli KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Levan Chokheli",
+   "raw": 210
+  },
+  {
+   "id": "v24",
+   "text": "32.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Levan Chokheli KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Levan Chokheli",
+   "raw": 0.3225806451612903
+  },
+  {
+   "id": "v25",
+   "text": "+1949",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Levan Chokheli Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Levan Chokheli",
+   "raw": 1949
+  },
+  {
+   "id": "v26",
+   "text": "4.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Levan Chokheli Submission"
+   },
+   "desc": "Market sub implied Levan Chokheli",
+   "raw": 0.04880429477794046
+  },
+  {
+   "id": "v27",
+   "text": "+169",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Levan Chokheli KO/TKO/DQ",
+     "Levan Chokheli Submission"
+    ]
+   },
+   "desc": "Market ITD price Levan Chokheli",
+   "raw": 0.3713849399392308
+  },
+  {
+   "id": "v28",
+   "text": "37.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Levan Chokheli KO/TKO/DQ",
+     "Levan Chokheli Submission"
+    ]
+   },
+   "desc": "Market ITD implied Levan Chokheli",
+   "raw": 0.3713849399392308
+  },
+  {
+   "id": "v29",
+   "text": "+724",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Islam Dulatov Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Islam Dulatov",
+   "raw": 724
+  },
+  {
+   "id": "v30",
+   "text": "12.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Islam Dulatov Points"
+   },
+   "desc": "Market dec implied Islam Dulatov",
+   "raw": 0.12135922330097088
+  },
+  {
+   "id": "v31",
+   "text": "+109",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Islam Dulatov KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Islam Dulatov",
+   "raw": 109
+  },
+  {
+   "id": "v32",
+   "text": "47.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Islam Dulatov KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Islam Dulatov",
+   "raw": 0.4784688995215311
+  },
+  {
+   "id": "v33",
+   "text": "+789",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Islam Dulatov Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Islam Dulatov",
+   "raw": 789
+  },
+  {
+   "id": "v34",
+   "text": "11.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Islam Dulatov Submission"
+   },
+   "desc": "Market sub implied Islam Dulatov",
+   "raw": 0.1124859392575928
+  },
+  {
+   "id": "v35",
+   "text": "-144",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Islam Dulatov KO/TKO/DQ",
+     "Islam Dulatov Submission"
+    ]
+   },
+   "desc": "Market ITD price Islam Dulatov",
+   "raw": 0.5909548387791239
+  },
+  {
+   "id": "v36",
+   "text": "59.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Islam Dulatov KO/TKO/DQ",
+     "Islam Dulatov Submission"
+    ]
+   },
+   "desc": "Market ITD implied Islam Dulatov",
+   "raw": 0.5909548387791239
+  },
+  {
+   "id": "v37",
+   "text": "+200",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "side": "a"
+   },
+   "desc": "LH open ML Levan Chokheli",
+   "raw": 200
+  },
+  {
+   "id": "v38",
+   "text": "+135",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "side": "a",
+    "at": "current"
+   },
+   "desc": "LH current ML Levan Chokheli",
+   "raw": 135
+  },
+  {
+   "id": "v39",
+   "text": "9.5",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.09499999999999997
+  },
+  {
+   "id": "v40",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "target.head"
+   },
+   "desc": "Target head Levan Chokheli",
+   "raw": 0.5
+  },
+  {
+   "id": "v41",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "target.body"
+   },
+   "desc": "Target body Levan Chokheli",
+   "raw": 0.1667
+  },
+  {
+   "id": "v42",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Levan Chokheli",
+   "raw": 0.3333
+  },
+  {
+   "id": "v43",
+   "text": "81%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "target.head"
+   },
+   "desc": "Target head Islam Dulatov",
+   "raw": 0.8095
+  },
+  {
+   "id": "v44",
+   "text": "14%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "target.body"
+   },
+   "desc": "Target body Islam Dulatov",
+   "raw": 0.1429
+  },
+  {
+   "id": "v45",
+   "text": "5%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Islam Dulatov",
+   "raw": 0.0476
+  },
+  {
+   "id": "v46",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 1
+  },
+  {
+   "id": "v47",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 1
+  },
+  {
+   "id": "v48",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 1.0
+  },
+  {
+   "id": "v49",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v50",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 1
+  },
+  {
+   "id": "v51",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 1.0
+  },
+  {
+   "id": "v52",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v53",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 1
+  },
+  {
+   "id": "v54",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Welterweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.2155
+  },
+  {
+   "id": "v55",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0
+  },
+  {
+   "id": "v56",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v57",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 0
+  },
+  {
+   "id": "v58",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.0
+  },
+  {
+   "id": "v59",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v60",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 0
+  },
+  {
+   "id": "v61",
+   "text": "23%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Welterweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2337
+  },
+  {
+   "id": "v62",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Levan Chokheli",
+   "raw": 1
+  },
+  {
+   "id": "v63",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Islam Dulatov",
+   "raw": 1
+  },
+  {
+   "id": "v64",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Levan Chokheli",
+   "raw": 1.0
+  },
+  {
+   "id": "v65",
+   "text": "+15.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Levan Chokheli",
+   "raw": 15.652
+  },
+  {
+   "id": "v66",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Levan Chokheli",
+   "raw": 1
+  },
+  {
+   "id": "v67",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Islam Dulatov",
+   "raw": 1.0
+  },
+  {
+   "id": "v68",
+   "text": "+1.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Islam Dulatov",
+   "raw": 1.707
+  },
+  {
+   "id": "v69",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Islam Dulatov",
+   "raw": 1
+  },
+  {
+   "id": "v70",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Levan Chokheli 0",
+   "raw": 6
+  },
+  {
+   "id": "v71",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Islam Dulatov 0",
+   "raw": 7
+  },
+  {
+   "id": "v72",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v73",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v74",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 1.0
+  },
+  {
+   "id": "v75",
+   "text": "4%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.0435
+  },
+  {
+   "id": "v76",
+   "text": "1%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0081
+  },
+  {
+   "id": "v77",
+   "text": "+3.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": 0.0299
+  },
+  {
+   "id": "v78",
+   "text": "-24.3%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.2428
+  },
+  {
+   "id": "v79",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.0
+  },
+  {
+   "id": "v80",
+   "text": "24%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.2398
+  },
+  {
+   "id": "v81",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v82",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v83",
+   "text": "+15.65",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Levan Chokheli",
+   "raw": 15.651999999999997
+  },
+  {
+   "id": "v84",
+   "text": "+1.71",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Islam Dulatov",
+   "raw": 1.7080000000000002
+  },
+  {
+   "id": "v85",
+   "text": "+1.62",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 1.616
+  },
+  {
+   "id": "v86",
+   "text": "+7.83",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 7.826
+  },
+  {
+   "id": "v87",
+   "text": "+2.93",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 2.927
+  },
+  {
+   "id": "v88",
+   "text": "+2.61",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 2.609
+  },
+  {
+   "id": "v89",
+   "text": "+0.24",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.244
+  },
+  {
+   "id": "v90",
+   "text": "+5.22",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 5.217
+  },
+  {
+   "id": "v91",
+   "text": "-1.46",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -1.463
+  },
+  {
+   "id": "v92",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6875
+  },
+  {
+   "id": "v93",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Islam Dulatov",
+   "raw": 1
+  },
+  {
+   "id": "v94",
+   "text": "0.4",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 0.383
+  },
+  {
+   "id": "v95",
+   "text": "4.1",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 4.1
+  },
+  {
+   "id": "v96",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Levan Chokheli",
+   "raw": 1
+  },
+  {
+   "id": "v97",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Islam Dulatov",
+   "raw": 1
+  },
+  {
+   "id": "v98",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 1.0
+  },
+  {
+   "id": "v99",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 1.0
+  },
+  {
+   "id": "v100",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Levan Chokheli",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Levan Chokheli",
+   "raw": 1
+  },
+  {
+   "id": "v101",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Islam Dulatov",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Islam Dulatov",
+   "raw": 1
+  },
+  {
+   "id": "v102",
+   "text": "-408",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Levan Chokheli Leon Shahbazyan",
+   "raw": -408
+  },
+  {
+   "id": "v103",
+   "text": "-588",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Islam Dulatov Adam Fugitt",
+   "raw": -588
+  }
+ ],
+ "gaps": [
+  "Fight 11: no row in the Publish to site export; no model numbers shown."
+ ]
+}

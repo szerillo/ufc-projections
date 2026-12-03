@@ -1,0 +1,911 @@
+{
+ "markov_card": null,
+ "fight": 5,
+ "of": 14,
+ "site_pair": [
+  "Modestino Rodrigues",
+  "Matthieu Duclos"
+ ],
+ "pair": [
+  "Modestino Rodrigues",
+  "Matthieu Duclos"
+ ],
+ "file": "fight_05.html",
+ "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
+ "proj_src": null,
+ "proj_file": null,
+ "published_at": null,
+ "rows": [
+  {
+   "id": "v1",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Modestino Rodrigues UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "1-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Matthieu Duclos UFC record",
+   "raw": "1-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "23.2",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 23.156741957563312
+  },
+  {
+   "id": "v4",
+   "text": "31.7",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 31.67145790554415
+  },
+  {
+   "id": "v5",
+   "text": "6'3\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "6'3\""
+  },
+  {
+   "id": "v6",
+   "text": "77\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 77
+  },
+  {
+   "id": "v7",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v8",
+   "text": "+105",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Modestino Rodrigues",
+    "field": "cost"
+   },
+   "desc": "Market ML Modestino Rodrigues",
+   "raw": 105
+  },
+  {
+   "id": "v9",
+   "text": "48.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Modestino Rodrigues"
+   },
+   "desc": "Market implied Modestino Rodrigues",
+   "raw": 0.4878048780487805
+  },
+  {
+   "id": "v10",
+   "text": "+125",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Modestino Rodrigues",
+    "book": "betmgm"
+   },
+   "desc": "Best US ML Modestino Rodrigues",
+   "raw": 125
+  },
+  {
+   "id": "v11",
+   "text": "-127",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "moneyline",
+    "label": "Matthieu Letho Duclos",
+    "field": "cost"
+   },
+   "desc": "Market ML Matthieu Duclos",
+   "raw": -127
+  },
+  {
+   "id": "v12",
+   "text": "55.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "moneyline",
+    "label": "Matthieu Letho Duclos"
+   },
+   "desc": "Market implied Matthieu Duclos",
+   "raw": 0.5594713656387665
+  },
+  {
+   "id": "v13",
+   "text": "-125",
+   "fmt": "ml",
+   "rule": "bp_best",
+   "args": {
+    "market": "moneyline",
+    "label": "Matthieu Letho Duclos",
+    "book": "draftkings"
+   },
+   "desc": "Best US ML Matthieu Duclos",
+   "raw": -125
+  },
+  {
+   "id": "v14",
+   "text": "+329",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 329
+  },
+  {
+   "id": "v15",
+   "text": "23.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD yes implied",
+   "raw": 0.2331002331002331
+  },
+  {
+   "id": "v16",
+   "text": "-524",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market GTD no",
+   "raw": -524
+  },
+  {
+   "id": "v17",
+   "text": "84.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market GTD no implied",
+   "raw": 0.8397435897435898
+  },
+  {
+   "id": "v18",
+   "text": "+819",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Modestino Rodrigues Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Modestino Rodrigues",
+   "raw": 819
+  },
+  {
+   "id": "v19",
+   "text": "10.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Modestino Rodrigues Points"
+   },
+   "desc": "Market dec implied Modestino Rodrigues",
+   "raw": 0.1088139281828074
+  },
+  {
+   "id": "v20",
+   "text": "+157",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Modestino Rodrigues KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Modestino Rodrigues",
+   "raw": 157
+  },
+  {
+   "id": "v21",
+   "text": "38.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Modestino Rodrigues KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Modestino Rodrigues",
+   "raw": 0.38910505836575876
+  },
+  {
+   "id": "v22",
+   "text": "+1694",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Modestino Rodrigues Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Modestino Rodrigues",
+   "raw": 1694
+  },
+  {
+   "id": "v23",
+   "text": "5.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Modestino Rodrigues Submission"
+   },
+   "desc": "Market sub implied Modestino Rodrigues",
+   "raw": 0.055741360089186176
+  },
+  {
+   "id": "v24",
+   "text": "+125",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Modestino Rodrigues KO/TKO/DQ",
+     "Modestino Rodrigues Submission"
+    ]
+   },
+   "desc": "Market ITD price Modestino Rodrigues",
+   "raw": 0.44484641845494494
+  },
+  {
+   "id": "v25",
+   "text": "44.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Modestino Rodrigues KO/TKO/DQ",
+     "Modestino Rodrigues Submission"
+    ]
+   },
+   "desc": "Market ITD implied Modestino Rodrigues",
+   "raw": 0.44484641845494494
+  },
+  {
+   "id": "v26",
+   "text": "+624",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Matthieu Letho Duclos Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Matthieu Duclos",
+   "raw": 624
+  },
+  {
+   "id": "v27",
+   "text": "13.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Matthieu Letho Duclos Points"
+   },
+   "desc": "Market dec implied Matthieu Duclos",
+   "raw": 0.13812154696132597
+  },
+  {
+   "id": "v28",
+   "text": "+125",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Matthieu Letho Duclos KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Matthieu Duclos",
+   "raw": 125
+  },
+  {
+   "id": "v29",
+   "text": "44.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Matthieu Letho Duclos KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Matthieu Duclos",
+   "raw": 0.4444444444444444
+  },
+  {
+   "id": "v30",
+   "text": "+1749",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Matthieu Letho Duclos Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Matthieu Duclos",
+   "raw": 1749
+  },
+  {
+   "id": "v31",
+   "text": "5.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Matthieu Letho Duclos Submission"
+   },
+   "desc": "Market sub implied Matthieu Duclos",
+   "raw": 0.05408328826392644
+  },
+  {
+   "id": "v32",
+   "text": "+101",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Matthieu Letho Duclos KO/TKO/DQ",
+     "Matthieu Letho Duclos Submission"
+    ]
+   },
+   "desc": "Market ITD price Matthieu Duclos",
+   "raw": 0.49852773270837086
+  },
+  {
+   "id": "v33",
+   "text": "49.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Matthieu Letho Duclos KO/TKO/DQ",
+     "Matthieu Letho Duclos Submission"
+    ]
+   },
+   "desc": "Market ITD implied Matthieu Duclos",
+   "raw": 0.49852773270837086
+  },
+  {
+   "id": "v34",
+   "text": "+125",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "side": "a"
+   },
+   "desc": "LH open ML Modestino Rodrigues",
+   "raw": 125
+  },
+  {
+   "id": "v35",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "side": "a",
+    "at": "current"
+   },
+   "desc": "LH current ML Modestino Rodrigues",
+   "raw": 110
+  },
+  {
+   "id": "v36",
+   "text": "2.8",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_fn_adesanya_magomedov.json",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.028000000000000025
+  },
+  {
+   "id": "v37",
+   "text": "72%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "target.head"
+   },
+   "desc": "Target head Matthieu Duclos",
+   "raw": 0.7222
+  },
+  {
+   "id": "v38",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "target.body"
+   },
+   "desc": "Target body Matthieu Duclos",
+   "raw": 0.2222
+  },
+  {
+   "id": "v39",
+   "text": "6%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Matthieu Duclos",
+   "raw": 0.0556
+  },
+  {
+   "id": "v40",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Modestino Rodrigues",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 0
+  },
+  {
+   "id": "v41",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 1
+  },
+  {
+   "id": "v42",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 1.0
+  },
+  {
+   "id": "v43",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v44",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 1
+  },
+  {
+   "id": "v45",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Middleweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.2178
+  },
+  {
+   "id": "v46",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.0
+  },
+  {
+   "id": "v47",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v48",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 0
+  },
+  {
+   "id": "v49",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Middleweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2529
+  },
+  {
+   "id": "v50",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Matthieu Duclos",
+   "raw": 1
+  },
+  {
+   "id": "v51",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Matthieu Duclos",
+   "raw": 1.0
+  },
+  {
+   "id": "v52",
+   "text": "-0.9",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Matthieu Duclos",
+   "raw": -0.873
+  },
+  {
+   "id": "v53",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Matthieu Duclos",
+   "raw": 1
+  },
+  {
+   "id": "v54",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Matthieu Duclos 0",
+   "raw": -4
+  },
+  {
+   "id": "v55",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v56",
+   "text": "2%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0182
+  },
+  {
+   "id": "v57",
+   "text": "-10.5%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.1055
+  },
+  {
+   "id": "v58",
+   "text": "12%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.12
+  },
+  {
+   "id": "v59",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v60",
+   "text": "-0.87",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Matthieu Duclos",
+   "raw": -0.872
+  },
+  {
+   "id": "v61",
+   "text": "-0.90",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": -0.903
+  },
+  {
+   "id": "v62",
+   "text": "-0.44",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": -0.436
+  },
+  {
+   "id": "v63",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.0
+  },
+  {
+   "id": "v64",
+   "text": "-0.44",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.436
+  },
+  {
+   "id": "v65",
+   "text": "61%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6053
+  },
+  {
+   "id": "v66",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Matthieu Duclos",
+   "raw": 1
+  },
+  {
+   "id": "v67",
+   "text": "4.6",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 4.583
+  },
+  {
+   "id": "v68",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Matthieu Duclos",
+   "raw": 1
+  },
+  {
+   "id": "v69",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 1.0
+  },
+  {
+   "id": "v70",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Matthieu Duclos",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Matthieu Duclos",
+   "raw": 1
+  },
+  {
+   "id": "v71",
+   "text": "-127",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Matthieu Duclos Luis Felipe Dias",
+   "raw": -127
+  }
+ ],
+ "gaps": [
+  "Fight 5: no row in the Publish to site export; no model numbers shown."
+ ]
+}
