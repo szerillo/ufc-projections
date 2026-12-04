@@ -141,44 +141,6 @@
   },
   {
    "id": "v12",
-   "text": "-182",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Magomed Tuchalov",
-    "field": "cost"
-   },
-   "desc": "Market ML Magomed Tuchalov",
-   "raw": -182
-  },
-  {
-   "id": "v13",
-   "text": "64.5%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Magomed Tuchalov"
-   },
-   "desc": "Market implied Magomed Tuchalov",
-   "raw": 0.6453900709219859
-  },
-  {
-   "id": "v14",
-   "text": "-180",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Magomed Tuchalov",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Magomed Tuchalov",
-   "raw": -180
-  },
-  {
-   "id": "v15",
    "text": "+1.0%",
    "fmt": "spp",
    "rule": "edge",
@@ -192,7 +154,7 @@
    "raw": 0.009686213307240732
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "+188",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -203,7 +165,7 @@
    "raw": 0.34745664383561636
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "34.7%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -214,7 +176,7 @@
    "raw": 0.34745664383561636
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "+150",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -225,7 +187,7 @@
    "raw": 150
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "40.0%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -236,59 +198,21 @@
    "raw": 0.4
   },
   {
-   "id": "v20",
-   "text": "+150",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Ion Cutelaba",
-    "field": "cost"
-   },
-   "desc": "Market ML Ion Cutelaba",
-   "raw": 150
-  },
-  {
-   "id": "v21",
-   "text": "40.0%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Ion Cutelaba"
-   },
-   "desc": "Market implied Ion Cutelaba",
-   "raw": 0.4
-  },
-  {
-   "id": "v22",
-   "text": "+154",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Ion Cutelaba",
-    "book": "fanduel"
-   },
-   "desc": "Best US ML Ion Cutelaba",
-   "raw": 154
-  },
-  {
-   "id": "v23",
+   "id": "v17",
    "text": "-5.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v17",
-     "v19"
+     "v14",
+     "v16"
     ]
    },
    "desc": "Edge ML Ion Cutelaba",
    "raw": -0.05254335616438366
   },
   {
-   "id": "v24",
+   "id": "v18",
    "text": "+184",
    "fmt": "mlp",
    "rule": "pub",
@@ -299,7 +223,7 @@
    "raw": 0.35228935422603097
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "35.2%",
    "fmt": "pct1",
    "rule": "pub",
@@ -310,46 +234,45 @@
    "raw": 0.35228935422603097
   },
   {
-   "id": "v26",
-   "text": "+165",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v20",
+   "text": "+181",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 165
+   "desc": "Listed GTD price",
+   "raw": 0.3558758705482774
   },
   {
-   "id": "v27",
-   "text": "37.7%",
+   "id": "v21",
+   "text": "35.6%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.37735849056603776
+   "desc": "Listed GTD %",
+   "raw": 0.3558758705482774
   },
   {
-   "id": "v28",
-   "text": "-2.5%",
+   "id": "v22",
+   "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v25",
-     "v27"
+     "v19",
+     "v21"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": -0.025069136340006792
+   "desc": "Edge GTD vs listed",
+   "raw": -0.003586516322246436
   },
   {
-   "id": "v29",
+   "id": "v23",
    "text": "-184",
    "fmt": "mlp",
    "rule": "pub",
@@ -361,7 +284,7 @@
    "raw": 0.647710645773969
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "64.8%",
    "fmt": "pct1",
    "rule": "pub",
@@ -373,46 +296,59 @@
    "raw": 0.647710645773969
   },
   {
-   "id": "v31",
-   "text": "-222",
+   "id": "v25",
+   "text": "-215",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -222
+   "desc": "Listed ITD book",
+   "raw": -215
   },
   {
-   "id": "v32",
-   "text": "68.9%",
+   "id": "v26",
+   "text": "68.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.6894409937888198
+   "desc": "Listed ITD book implied",
+   "raw": 0.6825396825396826
   },
   {
-   "id": "v33",
-   "text": "-4.2%",
+   "id": "v27",
+   "text": "-3.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v30",
-     "v32"
+     "v24",
+     "v26"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.04173034801485087
+   "desc": "Edge ITD vs listed",
+   "raw": -0.034829036765713584
   },
   {
-   "id": "v34",
+   "id": "v28",
    "text": "+331",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -424,7 +360,7 @@
    "raw": 0.23219974799338924
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "23.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -436,46 +372,59 @@
    "raw": 0.23219974799338924
   },
   {
-   "id": "v36",
-   "text": "+450",
+   "id": "v30",
+   "text": "+500",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Magomed Tuchalov Points",
-    "field": "cost"
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "dec",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Magomed Tuchalov",
-   "raw": 450
+   "desc": "Listed dec book Magomed Tuchalov",
+   "raw": 500
   },
   {
-   "id": "v37",
-   "text": "18.2%",
+   "id": "v31",
+   "text": "16.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Magomed Tuchalov Points"
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "dec",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Magomed Tuchalov",
-   "raw": 0.18181818181818182
+   "desc": "Listed dec book Magomed Tuchalov implied",
+   "raw": 0.16666666666666666
   },
   {
-   "id": "v38",
-   "text": "+5.0%",
+   "id": "v32",
+   "text": "+6.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v35",
-     "v37"
+     "v29",
+     "v31"
     ]
    },
    "desc": "Edge dec Magomed Tuchalov",
-   "raw": 0.05038156617520742
+   "raw": 0.06553308132672259
   },
   {
-   "id": "v39",
+   "id": "v33",
    "text": "+236",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -487,7 +436,7 @@
    "raw": 0.2974889317811316
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "29.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -499,46 +448,47 @@
    "raw": 0.2974889317811316
   },
   {
-   "id": "v41",
-   "text": "+237",
+   "id": "v35",
+   "text": "+252",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Magomed Tuchalov KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Magomed Tuchalov",
-   "raw": 237
+   "desc": "Listed ko Magomed Tuchalov",
+   "raw": 252
   },
   {
-   "id": "v42",
-   "text": "29.7%",
+   "id": "v36",
+   "text": "28.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Magomed Tuchalov KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Magomed Tuchalov",
-   "raw": 0.29673590504451036
+   "desc": "Listed ko implied Magomed Tuchalov",
+   "raw": 0.2840909090909091
   },
   {
-   "id": "v43",
-   "text": "+0.1%",
+   "id": "v37",
+   "text": "+1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v40",
-     "v42"
+     "v34",
+     "v36"
     ]
    },
    "desc": "Edge ko Magomed Tuchalov",
-   "raw": 0.000753026736621254
+   "raw": 0.0133980226902225
   },
   {
-   "id": "v44",
+   "id": "v38",
    "text": "+714",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -550,7 +500,7 @@
    "raw": 0.12285467638986278
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "12.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -562,46 +512,47 @@
    "raw": 0.12285467638986278
   },
   {
-   "id": "v46",
-   "text": "+287",
+   "id": "v40",
+   "text": "+310",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Magomed Tuchalov Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Magomed Tuchalov",
-   "raw": 287
+   "desc": "Listed sub Magomed Tuchalov",
+   "raw": 310
   },
   {
-   "id": "v47",
-   "text": "25.8%",
+   "id": "v41",
+   "text": "24.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Magomed Tuchalov Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Magomed Tuchalov",
-   "raw": 0.25839793281653745
+   "desc": "Listed sub implied Magomed Tuchalov",
+   "raw": 0.24390243902439024
   },
   {
-   "id": "v48",
-   "text": "-13.6%",
+   "id": "v42",
+   "text": "-12.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v45",
-     "v47"
+     "v39",
+     "v41"
     ]
    },
    "desc": "Edge sub Magomed Tuchalov",
-   "raw": -0.13554325642667467
+   "raw": -0.12104776263452746
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+138",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -613,7 +564,7 @@
    "raw": 0.42034360817099437
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "42.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -625,51 +576,59 @@
    "raw": 0.42034360817099437
   },
   {
-   "id": "v51",
-   "text": "-125",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v45",
+   "text": "+120",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Magomed Tuchalov KO/TKO/DQ",
-     "Magomed Tuchalov Submission"
-    ]
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "itd",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Magomed Tuchalov",
-   "raw": 0.5551338378610478
+   "desc": "Listed itd book Magomed Tuchalov",
+   "raw": 120
   },
   {
-   "id": "v52",
-   "text": "55.5%",
+   "id": "v46",
+   "text": "45.5%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Magomed Tuchalov KO/TKO/DQ",
-     "Magomed Tuchalov Submission"
-    ]
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "itd",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Magomed Tuchalov",
-   "raw": 0.5551338378610478
+   "desc": "Listed itd book Magomed Tuchalov implied",
+   "raw": 0.45454545454545453
   },
   {
-   "id": "v53",
-   "text": "-13.5%",
+   "id": "v47",
+   "text": "-3.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v50",
-     "v52"
+     "v44",
+     "v46"
     ]
    },
    "desc": "Edge itd Magomed Tuchalov",
-   "raw": -0.1347902296900534
+   "raw": -0.034201846374460165
   },
   {
-   "id": "v54",
+   "id": "v48",
    "text": "+733",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -681,7 +640,7 @@
    "raw": 0.12008960623264174
   },
   {
-   "id": "v55",
+   "id": "v49",
    "text": "12.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -693,46 +652,59 @@
    "raw": 0.12008960623264174
   },
   {
-   "id": "v56",
-   "text": "+350",
+   "id": "v50",
+   "text": "+370",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ion Cutelaba Points",
-    "field": "cost"
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "dec",
+    "fighter": "Ion Cutelaba",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Ion Cutelaba",
-   "raw": 350
+   "desc": "Listed dec book Ion Cutelaba",
+   "raw": 370
   },
   {
-   "id": "v57",
-   "text": "22.2%",
+   "id": "v51",
+   "text": "21.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ion Cutelaba Points"
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "dec",
+    "fighter": "Ion Cutelaba",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Ion Cutelaba",
-   "raw": 0.2222222222222222
+   "desc": "Listed dec book Ion Cutelaba implied",
+   "raw": 0.2127659574468085
   },
   {
-   "id": "v58",
-   "text": "-10.2%",
+   "id": "v52",
+   "text": "-9.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v55",
-     "v57"
+     "v49",
+     "v51"
     ]
    },
    "desc": "Edge dec Ion Cutelaba",
-   "raw": -0.10213261598958047
+   "raw": -0.09267635121416677
   },
   {
-   "id": "v59",
+   "id": "v53",
    "text": "+606",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -744,7 +716,7 @@
    "raw": 0.14166728200555034
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "14.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -756,46 +728,47 @@
    "raw": 0.14166728200555034
   },
   {
-   "id": "v61",
+   "id": "v55",
    "text": "+490",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ion Cutelaba KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Ion Cutelaba",
+   "desc": "Listed ko Ion Cutelaba",
    "raw": 490
   },
   {
-   "id": "v62",
+   "id": "v56",
    "text": "16.9%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ion Cutelaba KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Ion Cutelaba",
+   "desc": "Listed ko implied Ion Cutelaba",
    "raw": 0.1694915254237288
   },
   {
-   "id": "v63",
+   "id": "v57",
    "text": "-2.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v60",
-     "v62"
+     "v54",
+     "v56"
     ]
    },
    "desc": "Edge ko Ion Cutelaba",
    "raw": -0.027824243418178463
   },
   {
-   "id": "v64",
+   "id": "v58",
    "text": "+1067",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -807,7 +780,7 @@
    "raw": 0.08569975559742428
   },
   {
-   "id": "v65",
+   "id": "v59",
    "text": "8.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -819,46 +792,47 @@
    "raw": 0.08569975559742428
   },
   {
-   "id": "v66",
-   "text": "+1293",
+   "id": "v60",
+   "text": "+1536",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ion Cutelaba Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Ion Cutelaba",
-   "raw": 1293
+   "desc": "Listed sub Ion Cutelaba",
+   "raw": 1536
   },
   {
-   "id": "v67",
-   "text": "7.2%",
+   "id": "v61",
+   "text": "6.1%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ion Cutelaba Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Ion Cutelaba",
-   "raw": 0.07178750897343862
+   "desc": "Listed sub implied Ion Cutelaba",
+   "raw": 0.061124694376528114
   },
   {
-   "id": "v68",
-   "text": "+1.4%",
+   "id": "v62",
+   "text": "+2.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v65",
-     "v67"
+     "v59",
+     "v61"
     ]
    },
    "desc": "Edge sub Ion Cutelaba",
-   "raw": 0.013912246623985658
+   "raw": 0.024575061220896165
   },
   {
-   "id": "v69",
+   "id": "v63",
    "text": "+340",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -870,7 +844,7 @@
    "raw": 0.2273670376029746
   },
   {
-   "id": "v70",
+   "id": "v64",
    "text": "22.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -882,51 +856,59 @@
    "raw": 0.2273670376029746
   },
   {
-   "id": "v71",
-   "text": "+314",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v65",
+   "text": "+390",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Ion Cutelaba KO/TKO/DQ",
-     "Ion Cutelaba Submission"
-    ]
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "itd",
+    "fighter": "Ion Cutelaba",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Ion Cutelaba",
-   "raw": 0.2412790343971674
+   "desc": "Listed itd book Ion Cutelaba",
+   "raw": 390
   },
   {
-   "id": "v72",
-   "text": "24.1%",
+   "id": "v66",
+   "text": "20.4%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Ion Cutelaba KO/TKO/DQ",
-     "Ion Cutelaba Submission"
-    ]
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "itd",
+    "fighter": "Ion Cutelaba",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Ion Cutelaba",
-   "raw": 0.2412790343971674
+   "desc": "Listed itd book Ion Cutelaba implied",
+   "raw": 0.20408163265306123
   },
   {
-   "id": "v73",
-   "text": "-1.4%",
+   "id": "v67",
+   "text": "+2.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v70",
-     "v72"
+     "v64",
+     "v66"
     ]
    },
    "desc": "Edge itd Ion Cutelaba",
-   "raw": -0.013911996794192805
+   "raw": 0.02328540494991338
   },
   {
-   "id": "v74",
+   "id": "v68",
    "text": "+160",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -942,7 +924,7 @@
    "raw": 160
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "+150",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -959,7 +941,7 @@
    "raw": 150
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "1.2",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -974,7 +956,7 @@
    "raw": 0.01200000000000001
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "34%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +968,7 @@
    "raw": 0.3429
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "14%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +980,7 @@
    "raw": 0.1429
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "51%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +992,7 @@
    "raw": 0.5143
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "69%",
    "fmt": "pct0",
    "rule": "em",
@@ -1022,7 +1004,7 @@
    "raw": 0.6916
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "18%",
    "fmt": "pct0",
    "rule": "em",
@@ -1034,7 +1016,7 @@
    "raw": 0.1787
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "13%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +1028,7 @@
    "raw": 0.1297
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1058,7 +1040,7 @@
    "raw": 1
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "21",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +1052,7 @@
    "raw": 21
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1082,7 +1064,7 @@
    "raw": 0.0
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1094,7 +1076,7 @@
    "raw": 0
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1088,7 @@
    "raw": 0
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "3%",
    "fmt": "pct0",
    "rule": "em",
@@ -1118,7 +1100,7 @@
    "raw": 0.0299
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1130,7 +1112,7 @@
    "raw": 0
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1142,7 +1124,7 @@
    "raw": 3
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1154,7 +1136,7 @@
    "raw": 0.0
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1166,7 +1148,7 @@
    "raw": 0
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1178,7 +1160,7 @@
    "raw": 0
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "27%",
    "fmt": "pct0",
    "rule": "em",
@@ -1190,7 +1172,7 @@
    "raw": 0.2725
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1202,7 +1184,7 @@
    "raw": 1
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1214,7 +1196,7 @@
    "raw": 4
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1226,7 +1208,7 @@
    "raw": 1
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1238,7 +1220,7 @@
    "raw": 4
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1250,7 +1232,7 @@
    "raw": 2
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1262,7 +1244,7 @@
    "raw": 3
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1274,7 +1256,7 @@
    "raw": 3
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1286,7 +1268,7 @@
    "raw": 4
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1298,7 +1280,7 @@
    "raw": 4
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1310,7 +1292,7 @@
    "raw": 0.0
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "-1.8",
    "fmt": "s1",
    "rule": "em",
@@ -1322,7 +1304,7 @@
    "raw": -1.8
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1334,7 +1316,7 @@
    "raw": 1
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1346,7 +1328,7 @@
    "raw": 1.0
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "+1.8",
    "fmt": "s1",
    "rule": "em",
@@ -1358,7 +1340,7 @@
    "raw": 1.8
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1370,7 +1352,7 @@
    "raw": 1
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1382,7 +1364,7 @@
    "raw": 1.0
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "-0.8",
    "fmt": "s1",
    "rule": "em",
@@ -1394,7 +1376,7 @@
    "raw": -0.8
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1406,7 +1388,7 @@
    "raw": 1
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "62%",
    "fmt": "pct0",
    "rule": "em",
@@ -1418,7 +1400,7 @@
    "raw": 0.619
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "+1.9",
    "fmt": "s1",
    "rule": "em",
@@ -1430,7 +1412,7 @@
    "raw": 1.877
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "21",
    "fmt": "int",
    "rule": "em",
@@ -1442,7 +1424,7 @@
    "raw": 21
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "36%",
    "fmt": "pct0",
    "rule": "em",
@@ -1454,7 +1436,7 @@
    "raw": 0.3636
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "-0.6",
    "fmt": "s1",
    "rule": "em",
@@ -1466,7 +1448,7 @@
    "raw": -0.562
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "11",
    "fmt": "int",
    "rule": "em",
@@ -1478,7 +1460,7 @@
    "raw": 11
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -1490,7 +1472,7 @@
    "raw": 0.25
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "-0.3",
    "fmt": "s1",
    "rule": "em",
@@ -1502,7 +1484,7 @@
    "raw": -0.302
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "8",
    "fmt": "int",
    "rule": "em",
@@ -1514,7 +1496,7 @@
    "raw": 8
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "-9",
    "fmt": "sint",
    "rule": "em",
@@ -1526,7 +1508,7 @@
    "raw": -9
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1538,7 +1520,7 @@
    "raw": 9
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1550,7 +1532,7 @@
    "raw": -4
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1562,7 +1544,7 @@
    "raw": -10
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1574,7 +1556,7 @@
    "raw": 9
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1586,7 +1568,7 @@
    "raw": 5
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1598,7 +1580,7 @@
    "raw": -1
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1610,7 +1592,7 @@
    "raw": -6
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1622,7 +1604,7 @@
    "raw": -10
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "+25",
    "fmt": "sint",
    "rule": "em",
@@ -1634,7 +1616,7 @@
    "raw": 25
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1646,7 +1628,7 @@
    "raw": 3
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1658,7 +1640,7 @@
    "raw": 0
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1670,7 +1652,7 @@
    "raw": -2
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "+36",
    "fmt": "sint",
    "rule": "em",
@@ -1682,7 +1664,7 @@
    "raw": 36
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "+15",
    "fmt": "sint",
    "rule": "em",
@@ -1694,7 +1676,7 @@
    "raw": 15
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1706,7 +1688,7 @@
    "raw": -10
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1718,7 +1700,7 @@
    "raw": -3
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1730,7 +1712,7 @@
    "raw": 10
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "+33",
    "fmt": "sint",
    "rule": "em",
@@ -1742,7 +1724,7 @@
    "raw": 33
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "+28",
    "fmt": "sint",
    "rule": "em",
@@ -1754,7 +1736,7 @@
    "raw": 28
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "+14",
    "fmt": "sint",
    "rule": "em",
@@ -1766,7 +1748,7 @@
    "raw": 14
   },
   {
-   "id": "v143",
+   "id": "v137",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1778,7 +1760,7 @@
    "raw": 13
   },
   {
-   "id": "v144",
+   "id": "v138",
    "text": "+19",
    "fmt": "sint",
    "rule": "em",
@@ -1790,7 +1772,7 @@
    "raw": 19
   },
   {
-   "id": "v145",
+   "id": "v139",
    "text": "-11",
    "fmt": "sint",
    "rule": "em",
@@ -1802,7 +1784,7 @@
    "raw": -11
   },
   {
-   "id": "v146",
+   "id": "v140",
    "text": "-23",
    "fmt": "sint",
    "rule": "em",
@@ -1814,7 +1796,7 @@
    "raw": -23
   },
   {
-   "id": "v147",
+   "id": "v141",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1826,7 +1808,7 @@
    "raw": 9
   },
   {
-   "id": "v148",
+   "id": "v142",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1838,7 +1820,7 @@
    "raw": 10
   },
   {
-   "id": "v149",
+   "id": "v143",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1850,7 +1832,7 @@
    "raw": -6
   },
   {
-   "id": "v150",
+   "id": "v144",
    "text": "-18",
    "fmt": "sint",
    "rule": "em",
@@ -1862,7 +1844,7 @@
    "raw": -18
   },
   {
-   "id": "v151",
+   "id": "v145",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1874,7 +1856,7 @@
    "raw": 8
   },
   {
-   "id": "v152",
+   "id": "v146",
    "text": "-21",
    "fmt": "sint",
    "rule": "em",
@@ -1886,7 +1868,7 @@
    "raw": -21
   },
   {
-   "id": "v153",
+   "id": "v147",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1898,7 +1880,7 @@
    "raw": 11
   },
   {
-   "id": "v154",
+   "id": "v148",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -1910,7 +1892,7 @@
    "raw": -13
   },
   {
-   "id": "v155",
+   "id": "v149",
    "text": "+24",
    "fmt": "sint",
    "rule": "em",
@@ -1922,7 +1904,7 @@
    "raw": 24
   },
   {
-   "id": "v156",
+   "id": "v150",
    "text": "-8",
    "fmt": "sint",
    "rule": "em",
@@ -1934,7 +1916,7 @@
    "raw": -8
   },
   {
-   "id": "v157",
+   "id": "v151",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1946,7 +1928,7 @@
    "raw": 0
   },
   {
-   "id": "v158",
+   "id": "v152",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1958,7 +1940,7 @@
    "raw": 2
   },
   {
-   "id": "v159",
+   "id": "v153",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1970,7 +1952,7 @@
    "raw": -4
   },
   {
-   "id": "v160",
+   "id": "v154",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1982,7 +1964,7 @@
    "raw": -3
   },
   {
-   "id": "v161",
+   "id": "v155",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1994,7 +1976,7 @@
    "raw": -7
   },
   {
-   "id": "v162",
+   "id": "v156",
    "text": "-14",
    "fmt": "sint",
    "rule": "em",
@@ -2006,7 +1988,7 @@
    "raw": -14
   },
   {
-   "id": "v163",
+   "id": "v157",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -2018,7 +2000,7 @@
    "raw": 16
   },
   {
-   "id": "v164",
+   "id": "v158",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -2030,7 +2012,7 @@
    "raw": -1
   },
   {
-   "id": "v165",
+   "id": "v159",
    "text": "8.00",
    "fmt": "n2",
    "rule": "em",
@@ -2042,7 +2024,7 @@
    "raw": 8.0
   },
   {
-   "id": "v166",
+   "id": "v160",
    "text": "4.02",
    "fmt": "n2",
    "rule": "em",
@@ -2054,7 +2036,7 @@
    "raw": 4.017
   },
   {
-   "id": "v167",
+   "id": "v161",
    "text": "57%",
    "fmt": "pct0",
    "rule": "em",
@@ -2066,7 +2048,7 @@
    "raw": 0.5714
   },
   {
-   "id": "v168",
+   "id": "v162",
    "text": "51%",
    "fmt": "pct0",
    "rule": "em",
@@ -2078,7 +2060,7 @@
    "raw": 0.5114
   },
   {
-   "id": "v169",
+   "id": "v163",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -2090,7 +2072,7 @@
    "raw": 1.0
   },
   {
-   "id": "v170",
+   "id": "v164",
    "text": "76%",
    "fmt": "pct0",
    "rule": "em",
@@ -2102,7 +2084,7 @@
    "raw": 0.7619
   },
   {
-   "id": "v171",
+   "id": "v165",
    "text": "29%",
    "fmt": "pct0",
    "rule": "em",
@@ -2114,7 +2096,7 @@
    "raw": 0.2889
   },
   {
-   "id": "v172",
+   "id": "v166",
    "text": "23%",
    "fmt": "pct0",
    "rule": "em",
@@ -2126,7 +2108,7 @@
    "raw": 0.2319
   },
   {
-   "id": "v173",
+   "id": "v167",
    "text": "+25.1%",
    "fmt": "spp",
    "rule": "em",
@@ -2138,7 +2120,7 @@
    "raw": 0.2512
   },
   {
-   "id": "v174",
+   "id": "v168",
    "text": "+4.7%",
    "fmt": "spp",
    "rule": "em",
@@ -2150,7 +2132,7 @@
    "raw": 0.0467
   },
   {
-   "id": "v175",
+   "id": "v169",
    "text": "1%",
    "fmt": "pct0",
    "rule": "em",
@@ -2162,7 +2144,7 @@
    "raw": 0.0089
   },
   {
-   "id": "v176",
+   "id": "v170",
    "text": "18%",
    "fmt": "pct0",
    "rule": "em",
@@ -2174,7 +2156,7 @@
    "raw": 0.1829
   },
   {
-   "id": "v177",
+   "id": "v171",
    "text": "1.00",
    "fmt": "n2",
    "rule": "em",
@@ -2186,7 +2168,7 @@
    "raw": 1.0
   },
   {
-   "id": "v178",
+   "id": "v172",
    "text": "0.27",
    "fmt": "n2",
    "rule": "em",
@@ -2198,7 +2180,7 @@
    "raw": 0.268
   },
   {
-   "id": "v179",
+   "id": "v173",
    "text": "-0.27",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2214,7 +2196,7 @@
    "raw": -0.266
   },
   {
-   "id": "v180",
+   "id": "v174",
    "text": "+0.71",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2230,7 +2212,7 @@
    "raw": 0.709
   },
   {
-   "id": "v181",
+   "id": "v175",
    "text": "-0.50",
    "fmt": "s2",
    "rule": "em",
@@ -2242,7 +2224,7 @@
    "raw": -0.503
   },
   {
-   "id": "v182",
+   "id": "v176",
    "text": "+0.69",
    "fmt": "s2",
    "rule": "em",
@@ -2254,7 +2236,7 @@
    "raw": 0.687
   },
   {
-   "id": "v183",
+   "id": "v177",
    "text": "-0.40",
    "fmt": "s2",
    "rule": "em",
@@ -2266,7 +2248,7 @@
    "raw": -0.4
   },
   {
-   "id": "v184",
+   "id": "v178",
    "text": "+0.30",
    "fmt": "s2",
    "rule": "em",
@@ -2278,7 +2260,7 @@
    "raw": 0.304
   },
   {
-   "id": "v185",
+   "id": "v179",
    "text": "+0.07",
    "fmt": "s2",
    "rule": "em",
@@ -2290,7 +2272,7 @@
    "raw": 0.067
   },
   {
-   "id": "v186",
+   "id": "v180",
    "text": "+0.30",
    "fmt": "s2",
    "rule": "em",
@@ -2302,7 +2284,7 @@
    "raw": 0.298
   },
   {
-   "id": "v187",
+   "id": "v181",
    "text": "+0.07",
    "fmt": "s2",
    "rule": "em",
@@ -2314,7 +2296,7 @@
    "raw": 0.067
   },
   {
-   "id": "v188",
+   "id": "v182",
    "text": "+0.11",
    "fmt": "s2",
    "rule": "em",
@@ -2326,7 +2308,7 @@
    "raw": 0.107
   },
   {
-   "id": "v189",
+   "id": "v183",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -2338,7 +2320,7 @@
    "raw": 0.7534
   },
   {
-   "id": "v190",
+   "id": "v184",
    "text": "52%",
    "fmt": "pct0",
    "rule": "em",
@@ -2350,7 +2332,7 @@
    "raw": 0.5217
   },
   {
-   "id": "v191",
+   "id": "v185",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -2362,7 +2344,7 @@
    "raw": 1
   },
   {
-   "id": "v192",
+   "id": "v186",
    "text": "15.0",
    "fmt": "n1",
    "rule": "em",
@@ -2374,7 +2356,7 @@
    "raw": 15.0
   },
   {
-   "id": "v193",
+   "id": "v187",
    "text": "7.7",
    "fmt": "n1",
    "rule": "em",
@@ -2386,7 +2368,7 @@
    "raw": 7.652
   },
   {
-   "id": "v194",
+   "id": "v188",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -2398,7 +2380,7 @@
    "raw": 1
   },
   {
-   "id": "v195",
+   "id": "v189",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -2410,7 +2392,7 @@
    "raw": 0.0
   },
   {
-   "id": "v196",
+   "id": "v190",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -2422,7 +2404,7 @@
    "raw": 0.5
   },
   {
-   "id": "v197",
+   "id": "v191",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -2434,7 +2416,7 @@
    "raw": 1
   },
   {
-   "id": "v198",
+   "id": "v192",
    "text": "-667",
    "fmt": "ml",
    "rule": "fight",
@@ -2447,7 +2429,7 @@
    "raw": -667
   },
   {
-   "id": "v199",
+   "id": "v193",
    "text": "+262",
    "fmt": "ml",
    "rule": "fight",
@@ -2460,7 +2442,7 @@
    "raw": 262
   },
   {
-   "id": "v200",
+   "id": "v194",
    "text": "+255",
    "fmt": "ml",
    "rule": "fight",
@@ -2473,7 +2455,7 @@
    "raw": 255
   },
   {
-   "id": "v201",
+   "id": "v195",
    "text": "-112",
    "fmt": "ml",
    "rule": "fight",
@@ -2486,7 +2468,7 @@
    "raw": -112
   },
   {
-   "id": "v202",
+   "id": "v196",
    "text": "+154",
    "fmt": "ml",
    "rule": "fight",
@@ -2499,7 +2481,7 @@
    "raw": 154
   },
   {
-   "id": "v203",
+   "id": "v197",
    "text": "-102",
    "fmt": "ml",
    "rule": "fight",
@@ -2512,7 +2494,7 @@
    "raw": -102
   },
   {
-   "id": "v204",
+   "id": "v198",
    "text": "-139",
    "fmt": "ml",
    "rule": "fight",
@@ -2525,7 +2507,7 @@
    "raw": -139
   },
   {
-   "id": "v205",
+   "id": "v199",
    "text": "-130",
    "fmt": "ml",
    "rule": "fight",
@@ -2538,7 +2520,7 @@
    "raw": -130
   },
   {
-   "id": "v206",
+   "id": "v200",
    "text": "+150",
    "fmt": "ml",
    "rule": "fight",
@@ -2551,7 +2533,7 @@
    "raw": 150
   },
   {
-   "id": "v207",
+   "id": "v201",
    "text": "-196",
    "fmt": "ml",
    "rule": "fight",
@@ -2564,7 +2546,7 @@
    "raw": -196
   },
   {
-   "id": "v208",
+   "id": "v202",
    "text": "-233",
    "fmt": "ml",
    "rule": "fight",

@@ -153,44 +153,6 @@
   },
   {
    "id": "v13",
-   "text": "-187",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Abdul Hussein",
-    "field": "cost"
-   },
-   "desc": "Market ML Abdul Hussein",
-   "raw": -187
-  },
-  {
-   "id": "v14",
-   "text": "65.2%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Abdul Hussein"
-   },
-   "desc": "Market implied Abdul Hussein",
-   "raw": 0.6515679442508711
-  },
-  {
-   "id": "v15",
-   "text": "-185",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Abdul Hussein",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Abdul Hussein",
-   "raw": -185
-  },
-  {
-   "id": "v16",
    "text": "+0.0%",
    "fmt": "spp",
    "rule": "edge",
@@ -204,7 +166,7 @@
    "raw": 0.0003790348692404022
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "+175",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -215,7 +177,7 @@
    "raw": 0.3632573287671233
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "36.3%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -226,7 +188,7 @@
    "raw": 0.3632573287671233
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "+160",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -237,7 +199,7 @@
    "raw": 160
   },
   {
-   "id": "v20",
+   "id": "v17",
    "text": "38.5%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -248,59 +210,21 @@
    "raw": 0.38461538461538464
   },
   {
-   "id": "v21",
-   "text": "+153",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Hecher Sosa",
-    "field": "cost"
-   },
-   "desc": "Market ML Hecher Sosa",
-   "raw": 153
-  },
-  {
-   "id": "v22",
-   "text": "39.5%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Hecher Sosa"
-   },
-   "desc": "Market implied Hecher Sosa",
-   "raw": 0.3952569169960474
-  },
-  {
-   "id": "v23",
-   "text": "+155",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Hecher Sosa",
-    "book": "betmgm"
-   },
-   "desc": "Best US ML Hecher Sosa",
-   "raw": 155
-  },
-  {
-   "id": "v24",
+   "id": "v18",
    "text": "-2.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v18",
-     "v20"
+     "v15",
+     "v17"
     ]
    },
    "desc": "Edge ML Hecher Sosa",
    "raw": -0.021358055848261337
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "-110",
    "fmt": "mlp",
    "rule": "pub",
@@ -311,7 +235,7 @@
    "raw": 0.5242329986123333
   },
   {
-   "id": "v26",
+   "id": "v20",
    "text": "52.4%",
    "fmt": "pct1",
    "rule": "pub",
@@ -322,46 +246,45 @@
    "raw": 0.5242329986123333
   },
   {
-   "id": "v27",
-   "text": "-115",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v21",
+   "text": "-103",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": -115
+   "desc": "Listed GTD price",
+   "raw": 0.5071384349572808
   },
   {
-   "id": "v28",
-   "text": "53.5%",
+   "id": "v22",
+   "text": "50.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.5348837209302325
+   "desc": "Listed GTD %",
+   "raw": 0.5071384349572808
   },
   {
-   "id": "v29",
-   "text": "-1.1%",
+   "id": "v23",
+   "text": "+1.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v26",
-     "v28"
+     "v20",
+     "v22"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": -0.010650722317899208
+   "desc": "Edge GTD vs listed",
+   "raw": 0.017094563655052464
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "+110",
    "fmt": "mlp",
    "rule": "pub",
@@ -373,7 +296,7 @@
    "raw": 0.4757670013876667
   },
   {
-   "id": "v31",
+   "id": "v25",
    "text": "47.6%",
    "fmt": "pct1",
    "rule": "pub",
@@ -385,46 +308,59 @@
    "raw": 0.4757670013876667
   },
   {
-   "id": "v32",
-   "text": "-113",
+   "id": "v26",
+   "text": "+105",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -113
+   "desc": "Listed ITD book",
+   "raw": 105
   },
   {
-   "id": "v33",
-   "text": "53.1%",
+   "id": "v27",
+   "text": "48.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.5305164319248826
+   "desc": "Listed ITD book implied",
+   "raw": 0.4878048780487805
   },
   {
-   "id": "v34",
-   "text": "-5.5%",
+   "id": "v28",
+   "text": "-1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v31",
-     "v33"
+     "v25",
+     "v27"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.054749430537215926
+   "desc": "Edge ITD vs listed",
+   "raw": -0.012037876661113778
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "+251",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -436,7 +372,7 @@
    "raw": 0.2845072810313931
   },
   {
-   "id": "v36",
+   "id": "v30",
    "text": "28.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -448,46 +384,59 @@
    "raw": 0.2845072810313931
   },
   {
-   "id": "v37",
-   "text": "+200",
+   "id": "v31",
+   "text": "+210",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Abdul Hussein Points",
-    "field": "cost"
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "dec",
+    "fighter": "Abdul Hussein",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Abdul Hussein",
-   "raw": 200
+   "desc": "Listed dec book Abdul Hussein",
+   "raw": 210
   },
   {
-   "id": "v38",
-   "text": "33.3%",
+   "id": "v32",
+   "text": "32.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Abdul Hussein Points"
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "dec",
+    "fighter": "Abdul Hussein",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Abdul Hussein",
-   "raw": 0.3333333333333333
+   "desc": "Listed dec book Abdul Hussein implied",
+   "raw": 0.3225806451612903
   },
   {
-   "id": "v39",
-   "text": "-4.9%",
+   "id": "v33",
+   "text": "-3.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v36",
-     "v38"
+     "v30",
+     "v32"
     ]
    },
    "desc": "Edge dec Abdul Hussein",
-   "raw": -0.048826052301940204
+   "raw": -0.0380733641298972
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "+622",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -499,7 +448,7 @@
    "raw": 0.13841139584318718
   },
   {
-   "id": "v41",
+   "id": "v35",
    "text": "13.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -511,46 +460,47 @@
    "raw": 0.13841139584318718
   },
   {
-   "id": "v42",
-   "text": "+474",
+   "id": "v36",
+   "text": "+546",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Abdul Hussein KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Abdul Hussein",
-   "raw": 474
+   "desc": "Listed ko Abdul Hussein",
+   "raw": 546
   },
   {
-   "id": "v43",
-   "text": "17.4%",
+   "id": "v37",
+   "text": "15.5%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Abdul Hussein KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Abdul Hussein",
-   "raw": 0.17421602787456447
+   "desc": "Listed ko implied Abdul Hussein",
+   "raw": 0.15479876160990713
   },
   {
-   "id": "v44",
-   "text": "-3.6%",
+   "id": "v38",
+   "text": "-1.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v41",
-     "v43"
+     "v35",
+     "v37"
     ]
    },
    "desc": "Edge ko Abdul Hussein",
-   "raw": -0.03580463203137729
+   "raw": -0.016387365766719952
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "+368",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -562,7 +512,7 @@
    "raw": 0.2138239943582965
   },
   {
-   "id": "v46",
+   "id": "v40",
    "text": "21.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -574,46 +524,47 @@
    "raw": 0.2138239943582965
   },
   {
-   "id": "v47",
-   "text": "+335",
+   "id": "v41",
+   "text": "+350",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Abdul Hussein Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Abdul Hussein",
-   "raw": 335
+   "desc": "Listed sub Abdul Hussein",
+   "raw": 350
   },
   {
-   "id": "v48",
-   "text": "23.0%",
+   "id": "v42",
+   "text": "22.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Abdul Hussein Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Abdul Hussein",
-   "raw": 0.22988505747126436
+   "desc": "Listed sub implied Abdul Hussein",
+   "raw": 0.2222222222222222
   },
   {
-   "id": "v49",
-   "text": "-1.6%",
+   "id": "v43",
+   "text": "-0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v46",
-     "v48"
+     "v40",
+     "v42"
     ]
    },
    "desc": "Edge sub Abdul Hussein",
-   "raw": -0.01606106311296787
+   "raw": -0.008398227863925717
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "+184",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -625,7 +576,7 @@
    "raw": 0.35223539020148364
   },
   {
-   "id": "v51",
+   "id": "v45",
    "text": "35.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -637,51 +588,59 @@
    "raw": 0.35223539020148364
   },
   {
-   "id": "v52",
-   "text": "+147",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v46",
+   "text": "+195",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Abdul Hussein KO/TKO/DQ",
-     "Abdul Hussein Submission"
-    ]
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "itd",
+    "fighter": "Abdul Hussein",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Abdul Hussein",
-   "raw": 0.40410108534582884
+   "desc": "Listed itd book Abdul Hussein",
+   "raw": 195
   },
   {
-   "id": "v53",
-   "text": "40.4%",
+   "id": "v47",
+   "text": "33.9%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Abdul Hussein KO/TKO/DQ",
-     "Abdul Hussein Submission"
-    ]
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "itd",
+    "fighter": "Abdul Hussein",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Abdul Hussein",
-   "raw": 0.40410108534582884
+   "desc": "Listed itd book Abdul Hussein implied",
+   "raw": 0.3389830508474576
   },
   {
-   "id": "v54",
-   "text": "-5.2%",
+   "id": "v48",
+   "text": "+1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v51",
-     "v53"
+     "v45",
+     "v47"
     ]
    },
    "desc": "Edge itd Abdul Hussein",
-   "raw": -0.05186569514434519
+   "raw": 0.013252339354026033
   },
   {
-   "id": "v55",
+   "id": "v49",
    "text": "+317",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -693,7 +652,7 @@
    "raw": 0.23972571758094025
   },
   {
-   "id": "v56",
+   "id": "v50",
    "text": "24.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -705,46 +664,59 @@
    "raw": 0.23972571758094025
   },
   {
-   "id": "v57",
-   "text": "+314",
+   "id": "v51",
+   "text": "+330",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Hecher Sosa Points",
-    "field": "cost"
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "dec",
+    "fighter": "Hecher Sosa",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Hecher Sosa",
-   "raw": 314
+   "desc": "Listed dec book Hecher Sosa",
+   "raw": 330
   },
   {
-   "id": "v58",
-   "text": "24.2%",
+   "id": "v52",
+   "text": "23.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Hecher Sosa Points"
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "dec",
+    "fighter": "Hecher Sosa",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Hecher Sosa",
-   "raw": 0.24154589371980675
+   "desc": "Listed dec book Hecher Sosa implied",
+   "raw": 0.23255813953488372
   },
   {
-   "id": "v59",
-   "text": "-0.2%",
+   "id": "v53",
+   "text": "+0.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v56",
-     "v58"
+     "v50",
+     "v52"
     ]
    },
    "desc": "Edge dec Hecher Sosa",
-   "raw": -0.0018201761388665083
+   "raw": 0.0071675780460565275
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "+1008",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -756,7 +728,7 @@
    "raw": 0.09028206516020475
   },
   {
-   "id": "v61",
+   "id": "v55",
    "text": "9.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -768,46 +740,47 @@
    "raw": 0.09028206516020475
   },
   {
-   "id": "v62",
-   "text": "+574",
+   "id": "v56",
+   "text": "+529",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Hecher Sosa KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Hecher Sosa",
-   "raw": 574
+   "desc": "Listed ko Hecher Sosa",
+   "raw": 529
   },
   {
-   "id": "v63",
-   "text": "14.8%",
+   "id": "v57",
+   "text": "15.9%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Hecher Sosa KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Hecher Sosa",
-   "raw": 0.14836795252225518
+   "desc": "Listed ko implied Hecher Sosa",
+   "raw": 0.1589825119236884
   },
   {
-   "id": "v64",
-   "text": "-5.8%",
+   "id": "v58",
+   "text": "-6.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v61",
-     "v63"
+     "v55",
+     "v57"
     ]
    },
    "desc": "Edge ko Hecher Sosa",
-   "raw": -0.058085887362050434
+   "raw": -0.06870044676348365
   },
   {
-   "id": "v65",
+   "id": "v59",
    "text": "+2908",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -819,7 +792,7 @@
    "raw": 0.03324954602597831
   },
   {
-   "id": "v66",
+   "id": "v60",
    "text": "3.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -831,46 +804,47 @@
    "raw": 0.03324954602597831
   },
   {
-   "id": "v67",
-   "text": "+1448",
+   "id": "v61",
+   "text": "+1500",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Hecher Sosa Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Hecher Sosa",
-   "raw": 1448
+   "desc": "Listed sub Hecher Sosa",
+   "raw": 1500
   },
   {
-   "id": "v68",
-   "text": "6.5%",
+   "id": "v62",
+   "text": "6.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Hecher Sosa Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Hecher Sosa",
-   "raw": 0.06459948320413436
+   "desc": "Listed sub implied Hecher Sosa",
+   "raw": 0.0625
   },
   {
-   "id": "v69",
-   "text": "-3.1%",
+   "id": "v63",
+   "text": "-2.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v66",
-     "v68"
+     "v60",
+     "v62"
     ]
    },
    "desc": "Edge sub Hecher Sosa",
-   "raw": -0.031349937178156054
+   "raw": -0.029250453974021692
   },
   {
-   "id": "v70",
+   "id": "v64",
    "text": "+710",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -882,7 +856,7 @@
    "raw": 0.12353161118618305
   },
   {
-   "id": "v71",
+   "id": "v65",
    "text": "12.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -894,51 +868,59 @@
    "raw": 0.12353161118618305
   },
   {
-   "id": "v72",
-   "text": "+370",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v66",
+   "text": "+450",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Hecher Sosa KO/TKO/DQ",
-     "Hecher Sosa Submission"
-    ]
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "itd",
+    "fighter": "Hecher Sosa",
+    "book": "BetMGM",
+    "feed": "bp",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Hecher Sosa",
-   "raw": 0.21296743572638954
+   "desc": "Listed itd book Hecher Sosa",
+   "raw": 450
   },
   {
-   "id": "v73",
-   "text": "21.3%",
+   "id": "v67",
+   "text": "18.2%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Hecher Sosa KO/TKO/DQ",
-     "Hecher Sosa Submission"
-    ]
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "itd",
+    "fighter": "Hecher Sosa",
+    "book": "BetMGM",
+    "feed": "bp",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Hecher Sosa",
-   "raw": 0.21296743572638954
+   "desc": "Listed itd book Hecher Sosa implied",
+   "raw": 0.18181818181818182
   },
   {
-   "id": "v74",
-   "text": "-8.9%",
+   "id": "v68",
+   "text": "-5.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v71",
-     "v73"
+     "v65",
+     "v67"
     ]
    },
    "desc": "Edge itd Hecher Sosa",
-   "raw": -0.08943582454020649
+   "raw": -0.05828657063199877
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "-167",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -954,7 +936,7 @@
    "raw": -167
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "-185",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -971,7 +953,7 @@
    "raw": -185
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "2.4",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -986,7 +968,7 @@
    "raw": 0.02400000000000002
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "89%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +980,7 @@
    "raw": 0.8923
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "11%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +992,7 @@
    "raw": 0.1077
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1022,7 +1004,7 @@
    "raw": 0.0
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "64%",
    "fmt": "pct0",
    "rule": "em",
@@ -1034,7 +1016,7 @@
    "raw": 0.6442
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "24%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +1028,7 @@
    "raw": 0.2404
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "12%",
    "fmt": "pct0",
    "rule": "em",
@@ -1058,7 +1040,7 @@
    "raw": 0.1154
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +1052,7 @@
    "raw": 1
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1082,7 +1064,7 @@
    "raw": 1
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1094,7 +1076,7 @@
    "raw": 1.0
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1088,7 @@
    "raw": 1
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1118,7 +1100,7 @@
    "raw": 1
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1130,7 +1112,7 @@
    "raw": 0.0
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1142,7 +1124,7 @@
    "raw": 0
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1154,7 +1136,7 @@
    "raw": 0
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1166,7 +1148,7 @@
    "raw": 0.1973
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1178,7 +1160,7 @@
    "raw": 0.0
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1190,7 +1172,7 @@
    "raw": 0
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1202,7 +1184,7 @@
    "raw": 0
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1214,7 +1196,7 @@
    "raw": 0.0
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1226,7 +1208,7 @@
    "raw": 0
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1238,7 +1220,7 @@
    "raw": 0
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1250,7 +1232,7 @@
    "raw": 0.2159
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1262,7 +1244,7 @@
    "raw": 1
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1274,7 +1256,7 @@
    "raw": 1
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1286,7 +1268,7 @@
    "raw": 0.0
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "+1.8",
    "fmt": "s1",
    "rule": "em",
@@ -1298,7 +1280,7 @@
    "raw": 1.8
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1310,7 +1292,7 @@
    "raw": 1
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1322,7 +1304,7 @@
    "raw": 1.0
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "+2.0",
    "fmt": "s1",
    "rule": "em",
@@ -1334,7 +1316,7 @@
    "raw": 2.0
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1346,7 +1328,7 @@
    "raw": 1
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1358,7 +1340,7 @@
    "raw": 1.0
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "+0.6",
    "fmt": "s1",
    "rule": "em",
@@ -1370,7 +1352,7 @@
    "raw": 0.642
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1382,7 +1364,7 @@
    "raw": 1
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1394,7 +1376,7 @@
    "raw": 0.0
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "+0.6",
    "fmt": "s1",
    "rule": "em",
@@ -1406,7 +1388,7 @@
    "raw": 0.6
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1418,7 +1400,7 @@
    "raw": 1
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1430,7 +1412,7 @@
    "raw": 1.0
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "+3.8",
    "fmt": "s1",
    "rule": "em",
@@ -1442,7 +1424,7 @@
    "raw": 3.8
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1454,7 +1436,7 @@
    "raw": 1
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1466,7 +1448,7 @@
    "raw": 1.0
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "+4.0",
    "fmt": "s1",
    "rule": "em",
@@ -1478,7 +1460,7 @@
    "raw": 4.0
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1490,7 +1472,7 @@
    "raw": 1
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1502,7 +1484,7 @@
    "raw": 9
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1514,7 +1496,7 @@
    "raw": 10
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1526,7 +1508,7 @@
    "raw": 2
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1538,7 +1520,7 @@
    "raw": 3
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "+19",
    "fmt": "sint",
    "rule": "em",
@@ -1550,7 +1532,7 @@
    "raw": 19
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "+20",
    "fmt": "sint",
    "rule": "em",
@@ -1562,7 +1544,7 @@
    "raw": 20
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "1.14",
    "fmt": "n2",
    "rule": "em",
@@ -1574,7 +1556,7 @@
    "raw": 1.144
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1586,7 +1568,7 @@
    "raw": 0.0
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1598,7 +1580,7 @@
    "raw": 0.5
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1610,7 +1592,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "64%",
    "fmt": "pct0",
    "rule": "em",
@@ -1622,7 +1604,7 @@
    "raw": 0.6364
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "59%",
    "fmt": "pct0",
    "rule": "em",
@@ -1634,7 +1616,7 @@
    "raw": 0.5934
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "4%",
    "fmt": "pct0",
    "rule": "em",
@@ -1646,7 +1628,7 @@
    "raw": 0.0378
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "+45.8%",
    "fmt": "spp",
    "rule": "em",
@@ -1658,7 +1640,7 @@
    "raw": 0.4578
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "-19.1%",
    "fmt": "spp",
    "rule": "em",
@@ -1670,7 +1652,7 @@
    "raw": -0.1915
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "10%",
    "fmt": "pct0",
    "rule": "em",
@@ -1682,7 +1664,7 @@
    "raw": 0.0966
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "21%",
    "fmt": "pct0",
    "rule": "em",
@@ -1694,7 +1676,7 @@
    "raw": 0.2067
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "3.43",
    "fmt": "n2",
    "rule": "em",
@@ -1706,7 +1688,7 @@
    "raw": 3.431
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1718,7 +1700,7 @@
    "raw": 0.0
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "+1.60",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1734,7 +1716,7 @@
    "raw": 1.602
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "+2.80",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1750,7 +1732,7 @@
    "raw": 2.8000000000000003
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "+1.28",
    "fmt": "s2",
    "rule": "em",
@@ -1762,7 +1744,7 @@
    "raw": 1.28
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "+2.61",
    "fmt": "s2",
    "rule": "em",
@@ -1774,7 +1756,7 @@
    "raw": 2.614
   },
   {
-   "id": "v143",
+   "id": "v137",
    "text": "+3.43",
    "fmt": "s2",
    "rule": "em",
@@ -1786,7 +1768,7 @@
    "raw": 3.431
   },
   {
-   "id": "v144",
+   "id": "v138",
    "text": "+2.13",
    "fmt": "s2",
    "rule": "em",
@@ -1798,7 +1780,7 @@
    "raw": 2.133
   },
   {
-   "id": "v145",
+   "id": "v139",
    "text": "-1.37",
    "fmt": "s2",
    "rule": "em",
@@ -1810,7 +1792,7 @@
    "raw": -1.372
   },
   {
-   "id": "v146",
+   "id": "v140",
    "text": "+0.20",
    "fmt": "s2",
    "rule": "em",
@@ -1822,7 +1804,7 @@
    "raw": 0.2
   },
   {
-   "id": "v147",
+   "id": "v141",
    "text": "-0.46",
    "fmt": "s2",
    "rule": "em",
@@ -1834,7 +1816,7 @@
    "raw": -0.457
   },
   {
-   "id": "v148",
+   "id": "v142",
    "text": "+0.47",
    "fmt": "s2",
    "rule": "em",
@@ -1846,7 +1828,7 @@
    "raw": 0.467
   },
   {
-   "id": "v149",
+   "id": "v143",
    "text": "72%",
    "fmt": "pct0",
    "rule": "em",
@@ -1858,7 +1840,7 @@
    "raw": 0.7234
   },
   {
-   "id": "v150",
+   "id": "v144",
    "text": "70%",
    "fmt": "pct0",
    "rule": "em",
@@ -1870,7 +1852,7 @@
    "raw": 0.7034
   },
   {
-   "id": "v151",
+   "id": "v145",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1882,7 +1864,7 @@
    "raw": 1
   },
   {
-   "id": "v152",
+   "id": "v146",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1894,7 +1876,7 @@
    "raw": 1
   },
   {
-   "id": "v153",
+   "id": "v147",
    "text": "13.1",
    "fmt": "n1",
    "rule": "em",
@@ -1906,7 +1888,7 @@
    "raw": 13.117
   },
   {
-   "id": "v154",
+   "id": "v148",
    "text": "15.0",
    "fmt": "n1",
    "rule": "em",
@@ -1918,7 +1900,7 @@
    "raw": 15.0
   },
   {
-   "id": "v155",
+   "id": "v149",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1930,7 +1912,7 @@
    "raw": 1
   },
   {
-   "id": "v156",
+   "id": "v150",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1942,7 +1924,7 @@
    "raw": 1
   },
   {
-   "id": "v157",
+   "id": "v151",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1954,7 +1936,7 @@
    "raw": 0.0
   },
   {
-   "id": "v158",
+   "id": "v152",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1966,7 +1948,7 @@
    "raw": 0.0
   },
   {
-   "id": "v159",
+   "id": "v153",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1978,7 +1960,7 @@
    "raw": 1
   },
   {
-   "id": "v160",
+   "id": "v154",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1990,7 +1972,7 @@
    "raw": 1
   },
   {
-   "id": "v161",
+   "id": "v155",
    "text": "-400",
    "fmt": "ml",
    "rule": "fight",
@@ -2003,7 +1985,7 @@
    "raw": -400
   },
   {
-   "id": "v162",
+   "id": "v156",
    "text": "-244",
    "fmt": "ml",
    "rule": "fight",

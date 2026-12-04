@@ -61,3 +61,11 @@ To put a new card on the front page: add it to `cards.yml` (as before), run `scr
 - **Checks** (all must pass before pushing):
   `python3 scripts/verify_fight_embeds.py --slug ufc_334 --negative` re-derives every number in every embed from the sources, plus row order, numbering, cancelled bouts, badge, export-sourced Sean cells; the negative run plants errors and must catch all of them.
   `python3 scripts/check_site_projections.py --slug ufc_334 --negative` renders the card, home, print and fight pages with `form/app.js` (`scripts/site_render.js`, needs node or bun) and asserts every displayed Sean number equals the export.
+
+## Dec 4 2026: prop lines on the v4 embeds (Sean)
+
+- **Moneyline:** one price column, `Listed` = the sheet's price (export `inputs.dog_odds/fav_odds`, the best US-book price when Sean published). The BettingPros-consensus `Market` column is gone (it read n/a on any bout the feed lacks).
+- **GTD / ITD and method `Listed` cells**, in priority order: (1) the sheet's own price where the export has one (`gtd_listed`; `method_inputs.ko_/sub_<dog|fav>`), tagged `sheet`; (2) else the best US-regulated book price for that exact selection across the BettingPros feed (per book: DK/FD/MGM/CZR, never consensus) and the BestFightOdds pull `data/props/<slug>_bfo.json` (adds BR/BW/UNI/CZR/HR), tagged with the book; the newer feed wins a book both carry; exchanges (Kalshi, Polymarket, Novig) and offshore books never count; (3) else `no line yet`. Bout match needs both fighters' names, so a replaced opponent's prices never attach.
+- `data/props/<slug>_bfo.json` = trimmed copy of the research board's BFO pull (rows: fight, market GTD/Method/Inside distance, side, odds by book; `pulled_at` UTC). Its time is on the "Data as of" line as `BFO`. Refresh it and rebuild to move prop prices.
+- Registry rules: `pub` / `pub_imp` (sheet prop price + implied), `book_best` / `book_best_imp` (args kind, fighter, book, feed, cell). `verify_fight_embeds.py` recomputes the best book price with its own code, checks every Listed cell's source priority and book tag (`data-cell`), and requires exactly `no line yet` where no US book has a price.
+- "What these numbers mean" keys removed from every section.

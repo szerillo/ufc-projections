@@ -176,44 +176,6 @@
   },
   {
    "id": "v15",
-   "text": "-136",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Mateusz Rebecki",
-    "field": "cost"
-   },
-   "desc": "Market ML Mateusz Rebecki",
-   "raw": -136
-  },
-  {
-   "id": "v16",
-   "text": "57.6%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Mateusz Rebecki"
-   },
-   "desc": "Market implied Mateusz Rebecki",
-   "raw": 0.576271186440678
-  },
-  {
-   "id": "v17",
-   "text": "-134",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Mateusz Rebecki",
-    "book": "fanduel"
-   },
-   "desc": "Best US ML Mateusz Rebecki",
-   "raw": -134
-  },
-  {
-   "id": "v18",
    "text": "+2.7%",
    "fmt": "spp",
    "rule": "edge",
@@ -227,7 +189,7 @@
    "raw": 0.026757672292545776
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "+139",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -238,7 +200,7 @@
    "raw": 0.4176867721518987
   },
   {
-   "id": "v20",
+   "id": "v17",
    "text": "41.8%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -249,7 +211,7 @@
    "raw": 0.4176867721518987
   },
   {
-   "id": "v21",
+   "id": "v18",
    "text": "+115",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -260,7 +222,7 @@
    "raw": 115
   },
   {
-   "id": "v22",
+   "id": "v19",
    "text": "46.5%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -271,59 +233,21 @@
    "raw": 0.46511627906976744
   },
   {
-   "id": "v23",
-   "text": "+112",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Elves Brenner",
-    "field": "cost"
-   },
-   "desc": "Market ML Elves Brener",
-   "raw": 112
-  },
-  {
-   "id": "v24",
-   "text": "47.2%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Elves Brenner"
-   },
-   "desc": "Market implied Elves Brener",
-   "raw": 0.4716981132075472
-  },
-  {
-   "id": "v25",
-   "text": "+120",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Elves Brenner",
-    "book": "betmgm"
-   },
-   "desc": "Best US ML Elves Brener",
-   "raw": 120
-  },
-  {
-   "id": "v26",
+   "id": "v20",
    "text": "-4.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v20",
-     "v22"
+     "v17",
+     "v19"
     ]
    },
    "desc": "Edge ML Elves Brener",
    "raw": -0.047429506917868736
   },
   {
-   "id": "v27",
+   "id": "v21",
    "text": "+116",
    "fmt": "mlp",
    "rule": "pub",
@@ -334,7 +258,7 @@
    "raw": 0.46367105480491627
   },
   {
-   "id": "v28",
+   "id": "v22",
    "text": "46.4%",
    "fmt": "pct1",
    "rule": "pub",
@@ -345,46 +269,45 @@
    "raw": 0.46367105480491627
   },
   {
-   "id": "v29",
-   "text": "+100",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v23",
+   "text": "+115",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 100
+   "desc": "Listed GTD price",
+   "raw": 0.4651424882203697
   },
   {
-   "id": "v30",
-   "text": "50.0%",
+   "id": "v24",
+   "text": "46.5%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.5
+   "desc": "Listed GTD %",
+   "raw": 0.4651424882203697
   },
   {
-   "id": "v31",
-   "text": "-3.6%",
+   "id": "v25",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v28",
-     "v30"
+     "v22",
+     "v24"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": -0.03632894519508373
+   "desc": "Edge GTD vs listed",
+   "raw": -0.0014714334154534159
   },
   {
-   "id": "v32",
+   "id": "v26",
    "text": "-116",
    "fmt": "mlp",
    "rule": "pub",
@@ -396,7 +319,7 @@
    "raw": 0.5363289451950837
   },
   {
-   "id": "v33",
+   "id": "v27",
    "text": "53.6%",
    "fmt": "pct1",
    "rule": "pub",
@@ -408,46 +331,59 @@
    "raw": 0.5363289451950837
   },
   {
-   "id": "v34",
-   "text": "-132",
+   "id": "v28",
+   "text": "-110",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -132
+   "desc": "Listed ITD book",
+   "raw": -110
   },
   {
-   "id": "v35",
-   "text": "56.9%",
+   "id": "v29",
+   "text": "52.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.5689655172413793
+   "desc": "Listed ITD book implied",
+   "raw": 0.5238095238095238
   },
   {
-   "id": "v36",
-   "text": "-3.3%",
+   "id": "v30",
+   "text": "+1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v33",
-     "v35"
+     "v27",
+     "v29"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.032636572046295664
+   "desc": "Edge ITD vs listed",
+   "raw": 0.012519421385559837
   },
   {
-   "id": "v37",
+   "id": "v31",
    "text": "+245",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -459,7 +395,7 @@
    "raw": 0.2901804558337784
   },
   {
-   "id": "v38",
+   "id": "v32",
    "text": "29.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -471,46 +407,59 @@
    "raw": 0.2901804558337784
   },
   {
-   "id": "v39",
-   "text": "+232",
+   "id": "v33",
+   "text": "+260",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mateusz Rebecki Points",
-    "field": "cost"
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "dec",
+    "fighter": "Mateusz Rebecki",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Mateusz Rebecki",
-   "raw": 232
+   "desc": "Listed dec book Mateusz Rebecki",
+   "raw": 260
   },
   {
-   "id": "v40",
-   "text": "30.1%",
+   "id": "v34",
+   "text": "27.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mateusz Rebecki Points"
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "dec",
+    "fighter": "Mateusz Rebecki",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Mateusz Rebecki",
-   "raw": 0.30120481927710846
+   "desc": "Listed dec book Mateusz Rebecki implied",
+   "raw": 0.2777777777777778
   },
   {
-   "id": "v41",
-   "text": "-1.1%",
+   "id": "v35",
+   "text": "+1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v38",
-     "v40"
+     "v32",
+     "v34"
     ]
    },
    "desc": "Edge dec Mateusz Rebecki",
-   "raw": -0.011024363443330076
+   "raw": 0.012402678056000593
   },
   {
-   "id": "v42",
+   "id": "v36",
    "text": "+422",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -522,7 +471,7 @@
    "raw": 0.19160334905727577
   },
   {
-   "id": "v43",
+   "id": "v37",
    "text": "19.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -534,46 +483,47 @@
    "raw": 0.19160334905727577
   },
   {
-   "id": "v44",
-   "text": "+455",
+   "id": "v38",
+   "text": "+475",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mateusz Rebecki KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Mateusz Rebecki",
-   "raw": 455
+   "desc": "Listed ko Mateusz Rebecki",
+   "raw": 475
   },
   {
-   "id": "v45",
-   "text": "18.0%",
+   "id": "v39",
+   "text": "17.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mateusz Rebecki KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Mateusz Rebecki",
-   "raw": 0.18018018018018017
+   "desc": "Listed ko implied Mateusz Rebecki",
+   "raw": 0.17391304347826086
   },
   {
-   "id": "v46",
-   "text": "+1.1%",
+   "id": "v40",
+   "text": "+1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v43",
-     "v45"
+     "v37",
+     "v39"
     ]
    },
    "desc": "Edge ko Mateusz Rebecki",
-   "raw": 0.011423168877095602
+   "raw": 0.01769030557901491
   },
   {
-   "id": "v47",
+   "id": "v41",
    "text": "+895",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -585,7 +535,7 @@
    "raw": 0.10052942295704718
   },
   {
-   "id": "v48",
+   "id": "v42",
    "text": "10.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -597,46 +547,47 @@
    "raw": 0.10052942295704718
   },
   {
-   "id": "v49",
-   "text": "+495",
+   "id": "v43",
+   "text": "+482",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mateusz Rebecki Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Mateusz Rebecki",
-   "raw": 495
+   "desc": "Listed sub Mateusz Rebecki",
+   "raw": 482
   },
   {
-   "id": "v50",
-   "text": "16.8%",
+   "id": "v44",
+   "text": "17.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mateusz Rebecki Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Mateusz Rebecki",
-   "raw": 0.16806722689075632
+   "desc": "Listed sub implied Mateusz Rebecki",
+   "raw": 0.1718213058419244
   },
   {
-   "id": "v51",
-   "text": "-6.8%",
+   "id": "v45",
+   "text": "-7.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v48",
-     "v50"
+     "v42",
+     "v44"
     ]
    },
    "desc": "Edge sub Mateusz Rebecki",
-   "raw": -0.06753780393370913
+   "raw": -0.07129188288487721
   },
   {
-   "id": "v52",
+   "id": "v46",
    "text": "+242",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -648,7 +599,7 @@
    "raw": 0.292132772014323
   },
   {
-   "id": "v53",
+   "id": "v47",
    "text": "29.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -660,51 +611,59 @@
    "raw": 0.292132772014323
   },
   {
-   "id": "v54",
-   "text": "+187",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v48",
+   "text": "+225",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Mateusz Rebecki KO/TKO/DQ",
-     "Mateusz Rebecki Submission"
-    ]
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "itd",
+    "fighter": "Mateusz Rebecki",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Mateusz Rebecki",
-   "raw": 0.3482474070709365
+   "desc": "Listed itd book Mateusz Rebecki",
+   "raw": 225
   },
   {
-   "id": "v55",
-   "text": "34.8%",
+   "id": "v49",
+   "text": "30.8%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Mateusz Rebecki KO/TKO/DQ",
-     "Mateusz Rebecki Submission"
-    ]
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "itd",
+    "fighter": "Mateusz Rebecki",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Mateusz Rebecki",
-   "raw": 0.3482474070709365
+   "desc": "Listed itd book Mateusz Rebecki implied",
+   "raw": 0.3076923076923077
   },
   {
-   "id": "v56",
-   "text": "-5.6%",
+   "id": "v50",
+   "text": "-1.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v53",
-     "v55"
+     "v47",
+     "v49"
     ]
    },
    "desc": "Edge itd Mateusz Rebecki",
-   "raw": -0.056114635056613515
+   "raw": -0.015559535677984737
   },
   {
-   "id": "v57",
+   "id": "v51",
    "text": "+476",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -716,7 +675,7 @@
    "raw": 0.1734905989711379
   },
   {
-   "id": "v58",
+   "id": "v52",
    "text": "17.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -728,46 +687,59 @@
    "raw": 0.1734905989711379
   },
   {
-   "id": "v59",
-   "text": "+350",
+   "id": "v53",
+   "text": "+370",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Elves Brenner Points",
-    "field": "cost"
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "dec",
+    "fighter": "Elves Brener",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Elves Brener",
-   "raw": 350
+   "desc": "Listed dec book Elves Brener",
+   "raw": 370
   },
   {
-   "id": "v60",
-   "text": "22.2%",
+   "id": "v54",
+   "text": "21.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Elves Brenner Points"
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "dec",
+    "fighter": "Elves Brener",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Elves Brener",
-   "raw": 0.2222222222222222
+   "desc": "Listed dec book Elves Brener implied",
+   "raw": 0.2127659574468085
   },
   {
-   "id": "v61",
-   "text": "-4.9%",
+   "id": "v55",
+   "text": "-3.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v58",
-     "v60"
+     "v52",
+     "v54"
     ]
    },
    "desc": "Edge dec Elves Brener",
-   "raw": -0.04873162325108432
+   "raw": -0.039275358475670624
   },
   {
-   "id": "v62",
+   "id": "v56",
    "text": "+495",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -779,7 +751,7 @@
    "raw": 0.1681818547784618
   },
   {
-   "id": "v63",
+   "id": "v57",
    "text": "16.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -791,46 +763,47 @@
    "raw": 0.1681818547784618
   },
   {
-   "id": "v64",
-   "text": "+456",
+   "id": "v58",
+   "text": "+491",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Elves Brenner KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Elves Brener",
-   "raw": 456
+   "desc": "Listed ko Elves Brener",
+   "raw": 491
   },
   {
-   "id": "v65",
-   "text": "18.0%",
+   "id": "v59",
+   "text": "16.9%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Elves Brenner KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Elves Brener",
-   "raw": 0.17985611510791366
+   "desc": "Listed ko implied Elves Brener",
+   "raw": 0.1692047377326565
   },
   {
-   "id": "v66",
-   "text": "-1.2%",
+   "id": "v60",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v63",
-     "v65"
+     "v57",
+     "v59"
     ]
    },
    "desc": "Edge ko Elves Brener",
-   "raw": -0.011674260329451874
+   "raw": -0.001022882954194726
   },
   {
-   "id": "v67",
+   "id": "v61",
    "text": "+1216",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -842,7 +815,7 @@
    "raw": 0.07601431840229902
   },
   {
-   "id": "v68",
+   "id": "v62",
    "text": "7.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -854,46 +827,47 @@
    "raw": 0.07601431840229902
   },
   {
-   "id": "v69",
-   "text": "+750",
+   "id": "v63",
+   "text": "+697",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Elves Brenner Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Elves Brener",
-   "raw": 750
+   "desc": "Listed sub Elves Brener",
+   "raw": 697
   },
   {
-   "id": "v70",
-   "text": "11.8%",
+   "id": "v64",
+   "text": "12.5%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Elves Brenner Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Elves Brener",
-   "raw": 0.11764705882352941
+   "desc": "Listed sub implied Elves Brener",
+   "raw": 0.12547051442910917
   },
   {
-   "id": "v71",
-   "text": "-4.2%",
+   "id": "v65",
+   "text": "-4.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v68",
-     "v70"
+     "v62",
+     "v64"
     ]
    },
    "desc": "Edge sub Elves Brener",
-   "raw": -0.041632740421230385
+   "raw": -0.049456196026810145
   },
   {
-   "id": "v72",
+   "id": "v66",
    "text": "+310",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -905,7 +879,7 @@
    "raw": 0.2441961731807608
   },
   {
-   "id": "v73",
+   "id": "v67",
    "text": "24.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -917,51 +891,59 @@
    "raw": 0.2441961731807608
   },
   {
-   "id": "v74",
-   "text": "+236",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v68",
+   "text": "+310",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Elves Brenner KO/TKO/DQ",
-     "Elves Brenner Submission"
-    ]
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "itd",
+    "fighter": "Elves Brener",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Elves Brener",
-   "raw": 0.2975031739314431
+   "desc": "Listed itd book Elves Brener",
+   "raw": 310
   },
   {
-   "id": "v75",
-   "text": "29.8%",
+   "id": "v69",
+   "text": "24.4%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Elves Brenner KO/TKO/DQ",
-     "Elves Brenner Submission"
-    ]
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "itd",
+    "fighter": "Elves Brener",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Elves Brener",
-   "raw": 0.2975031739314431
+   "desc": "Listed itd book Elves Brener implied",
+   "raw": 0.24390243902439024
   },
   {
-   "id": "v76",
-   "text": "-5.3%",
+   "id": "v70",
+   "text": "+0.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v73",
-     "v75"
+     "v67",
+     "v69"
     ]
    },
    "desc": "Edge itd Elves Brener",
-   "raw": -0.05330700075068229
+   "raw": 0.0002937341563705731
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "+136",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -977,7 +959,7 @@
    "raw": 136
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "+110",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -994,7 +976,7 @@
    "raw": 110
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "4.5",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -1009,7 +991,7 @@
    "raw": 0.04499999999999993
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "72%",
    "fmt": "pct0",
    "rule": "em",
@@ -1021,7 +1003,7 @@
    "raw": 0.7211
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "15%",
    "fmt": "pct0",
    "rule": "em",
@@ -1033,7 +1015,7 @@
    "raw": 0.1456
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "13%",
    "fmt": "pct0",
    "rule": "em",
@@ -1045,7 +1027,7 @@
    "raw": 0.1333
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "56%",
    "fmt": "pct0",
    "rule": "em",
@@ -1057,7 +1039,7 @@
    "raw": 0.5648
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "19%",
    "fmt": "pct0",
    "rule": "em",
@@ -1069,7 +1051,7 @@
    "raw": 0.1917
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "24%",
    "fmt": "pct0",
    "rule": "em",
@@ -1081,7 +1063,7 @@
    "raw": 0.2435
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "9",
    "fmt": "int",
    "rule": "em",
@@ -1093,7 +1075,7 @@
    "raw": 9
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -1105,7 +1087,7 @@
    "raw": 7
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "40%",
    "fmt": "pct0",
    "rule": "em",
@@ -1117,7 +1099,7 @@
    "raw": 0.4017
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1129,7 +1111,7 @@
    "raw": 2
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1141,7 +1123,7 @@
    "raw": 4
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "44%",
    "fmt": "pct0",
    "rule": "em",
@@ -1153,7 +1135,7 @@
    "raw": 0.4406
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1165,7 +1147,7 @@
    "raw": 2
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1177,7 +1159,7 @@
    "raw": 3
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "23%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1189,7 +1171,7 @@
    "raw": 0.2328
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "7%",
    "fmt": "pct0",
    "rule": "em",
@@ -1201,7 +1183,7 @@
    "raw": 0.0743
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1213,7 +1195,7 @@
    "raw": 0
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1225,7 +1207,7 @@
    "raw": 1
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "29%",
    "fmt": "pct0",
    "rule": "em",
@@ -1237,7 +1219,7 @@
    "raw": 0.2908
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1249,7 +1231,7 @@
    "raw": 2
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1261,7 +1243,7 @@
    "raw": 2
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "26%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1273,7 +1255,7 @@
    "raw": 0.2597
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1285,7 +1267,7 @@
    "raw": 2
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1297,7 +1279,7 @@
    "raw": 1
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1309,7 +1291,7 @@
    "raw": 2
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1321,7 +1303,7 @@
    "raw": 2
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1333,7 +1315,7 @@
    "raw": 1
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1345,7 +1327,7 @@
    "raw": 1
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1357,7 +1339,7 @@
    "raw": 3
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1369,7 +1351,7 @@
    "raw": 1
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1381,7 +1363,7 @@
    "raw": 2
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1393,7 +1375,7 @@
    "raw": 1
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "78%",
    "fmt": "pct0",
    "rule": "em",
@@ -1405,7 +1387,7 @@
    "raw": 0.7778
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "+3.5",
    "fmt": "s1",
    "rule": "em",
@@ -1417,7 +1399,7 @@
    "raw": 3.527
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "9",
    "fmt": "int",
    "rule": "em",
@@ -1429,7 +1411,7 @@
    "raw": 9
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "57%",
    "fmt": "pct0",
    "rule": "em",
@@ -1441,7 +1423,7 @@
    "raw": 0.5714
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -1453,7 +1435,7 @@
    "raw": 0.092
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -1465,7 +1447,7 @@
    "raw": 7
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1477,7 +1459,7 @@
    "raw": 0.5
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "-1.2",
    "fmt": "s1",
    "rule": "em",
@@ -1489,7 +1471,7 @@
    "raw": -1.151
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "6",
    "fmt": "int",
    "rule": "em",
@@ -1501,7 +1483,7 @@
    "raw": 6
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "43%",
    "fmt": "pct0",
    "rule": "em",
@@ -1513,7 +1495,7 @@
    "raw": 0.4286
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "-0.4",
    "fmt": "s1",
    "rule": "em",
@@ -1525,7 +1507,7 @@
    "raw": -0.391
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -1537,7 +1519,7 @@
    "raw": 7
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em",
@@ -1549,7 +1531,7 @@
    "raw": 0.2
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "-1.0",
    "fmt": "s1",
    "rule": "em",
@@ -1561,7 +1543,7 @@
    "raw": -1.0
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "5",
    "fmt": "int",
    "rule": "em",
@@ -1573,7 +1555,7 @@
    "raw": 5
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em",
@@ -1585,7 +1567,7 @@
    "raw": 0.2
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "-1.4",
    "fmt": "s1",
    "rule": "em",
@@ -1597,7 +1579,7 @@
    "raw": -1.371
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "5",
    "fmt": "int",
    "rule": "em",
@@ -1609,7 +1591,7 @@
    "raw": 5
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "+73",
    "fmt": "sint",
    "rule": "em",
@@ -1621,7 +1603,7 @@
    "raw": 73
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1633,7 +1615,7 @@
    "raw": -5
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1645,7 +1627,7 @@
    "raw": -4
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1657,7 +1639,7 @@
    "raw": 13
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1669,7 +1651,7 @@
    "raw": 5
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1681,7 +1663,7 @@
    "raw": 9
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1693,7 +1675,7 @@
    "raw": 8
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "+18",
    "fmt": "sint",
    "rule": "em",
@@ -1705,7 +1687,7 @@
    "raw": 18
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "+34",
    "fmt": "sint",
    "rule": "em",
@@ -1717,7 +1699,7 @@
    "raw": 34
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1729,7 +1711,7 @@
    "raw": 4
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "-17",
    "fmt": "sint",
    "rule": "em",
@@ -1741,7 +1723,7 @@
    "raw": -17
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1753,7 +1735,7 @@
    "raw": 13
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1765,7 +1747,7 @@
    "raw": -2
   },
   {
-   "id": "v143",
+   "id": "v137",
    "text": "-24",
    "fmt": "sint",
    "rule": "em",
@@ -1777,7 +1759,7 @@
    "raw": -24
   },
   {
-   "id": "v144",
+   "id": "v138",
    "text": "+17",
    "fmt": "sint",
    "rule": "em",
@@ -1789,7 +1771,7 @@
    "raw": 17
   },
   {
-   "id": "v145",
+   "id": "v139",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1801,7 +1783,7 @@
    "raw": 12
   },
   {
-   "id": "v146",
+   "id": "v140",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1813,7 +1795,7 @@
    "raw": -1
   },
   {
-   "id": "v147",
+   "id": "v141",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1825,7 +1807,7 @@
    "raw": 11
   },
   {
-   "id": "v148",
+   "id": "v142",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1837,7 +1819,7 @@
    "raw": -4
   },
   {
-   "id": "v149",
+   "id": "v143",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1849,7 +1831,7 @@
    "raw": 7
   },
   {
-   "id": "v150",
+   "id": "v144",
    "text": "-56",
    "fmt": "sint",
    "rule": "em",
@@ -1861,7 +1843,7 @@
    "raw": -56
   },
   {
-   "id": "v151",
+   "id": "v145",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1873,7 +1855,7 @@
    "raw": 9
   },
   {
-   "id": "v152",
+   "id": "v146",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -1885,7 +1867,7 @@
    "raw": 16
   },
   {
-   "id": "v153",
+   "id": "v147",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1897,7 +1879,7 @@
    "raw": -3
   },
   {
-   "id": "v154",
+   "id": "v148",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1909,7 +1891,7 @@
    "raw": -10
   },
   {
-   "id": "v155",
+   "id": "v149",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1921,7 +1903,7 @@
    "raw": -10
   },
   {
-   "id": "v156",
+   "id": "v150",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1933,7 +1915,7 @@
    "raw": 8
   },
   {
-   "id": "v157",
+   "id": "v151",
    "text": "-21",
    "fmt": "sint",
    "rule": "em",
@@ -1945,7 +1927,7 @@
    "raw": -21
   },
   {
-   "id": "v158",
+   "id": "v152",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1957,7 +1939,7 @@
    "raw": 7
   },
   {
-   "id": "v159",
+   "id": "v153",
    "text": "+14",
    "fmt": "sint",
    "rule": "em",
@@ -1969,7 +1951,7 @@
    "raw": 14
   },
   {
-   "id": "v160",
+   "id": "v154",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -1981,7 +1963,7 @@
    "raw": -13
   },
   {
-   "id": "v161",
+   "id": "v155",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1993,7 +1975,7 @@
    "raw": -7
   },
   {
-   "id": "v162",
+   "id": "v156",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -2005,7 +1987,7 @@
    "raw": -6
   },
   {
-   "id": "v163",
+   "id": "v157",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -2017,7 +1999,7 @@
    "raw": -13
   },
   {
-   "id": "v164",
+   "id": "v158",
    "text": "-15",
    "fmt": "sint",
    "rule": "em",
@@ -2029,7 +2011,7 @@
    "raw": -15
   },
   {
-   "id": "v165",
+   "id": "v159",
    "text": "-27",
    "fmt": "sint",
    "rule": "em",
@@ -2041,7 +2023,7 @@
    "raw": -27
   },
   {
-   "id": "v166",
+   "id": "v160",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -2053,7 +2035,7 @@
    "raw": 0
   },
   {
-   "id": "v167",
+   "id": "v161",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -2065,7 +2047,7 @@
    "raw": 7
   },
   {
-   "id": "v168",
+   "id": "v162",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -2077,7 +2059,7 @@
    "raw": 5
   },
   {
-   "id": "v169",
+   "id": "v163",
    "text": "+3.5",
    "fmt": "s1",
    "rule": "em",
@@ -2089,7 +2071,7 @@
    "raw": 3.527
   },
   {
-   "id": "v170",
+   "id": "v164",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -2101,7 +2083,7 @@
    "raw": 0.092
   },
   {
-   "id": "v171",
+   "id": "v165",
    "text": "-1.2",
    "fmt": "s1",
    "rule": "em",
@@ -2113,7 +2095,7 @@
    "raw": -1.151
   },
   {
-   "id": "v172",
+   "id": "v166",
    "text": "-0.4",
    "fmt": "s1",
    "rule": "em",
@@ -2125,7 +2107,7 @@
    "raw": -0.391
   },
   {
-   "id": "v173",
+   "id": "v167",
    "text": "-1.0",
    "fmt": "s1",
    "rule": "em",
@@ -2137,7 +2119,7 @@
    "raw": -1.0
   },
   {
-   "id": "v174",
+   "id": "v168",
    "text": "-1.4",
    "fmt": "s1",
    "rule": "em",
@@ -2149,7 +2131,7 @@
    "raw": -1.371
   },
   {
-   "id": "v175",
+   "id": "v169",
    "text": "2.86",
    "fmt": "n2",
    "rule": "em",
@@ -2161,7 +2143,7 @@
    "raw": 2.858
   },
   {
-   "id": "v176",
+   "id": "v170",
    "text": "0.94",
    "fmt": "n2",
    "rule": "em",
@@ -2173,7 +2155,7 @@
    "raw": 0.936
   },
   {
-   "id": "v177",
+   "id": "v171",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -2185,7 +2167,7 @@
    "raw": 0.5
   },
   {
-   "id": "v178",
+   "id": "v172",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -2197,7 +2179,7 @@
    "raw": 0.1667
   },
   {
-   "id": "v179",
+   "id": "v173",
    "text": "53%",
    "fmt": "pct0",
    "rule": "em",
@@ -2209,7 +2191,7 @@
    "raw": 0.5333
   },
   {
-   "id": "v180",
+   "id": "v174",
    "text": "71%",
    "fmt": "pct0",
    "rule": "em",
@@ -2221,7 +2203,7 @@
    "raw": 0.7143
   },
   {
-   "id": "v181",
+   "id": "v175",
    "text": "29%",
    "fmt": "pct0",
    "rule": "em",
@@ -2233,7 +2215,7 @@
    "raw": 0.289
   },
   {
-   "id": "v182",
+   "id": "v176",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -2245,7 +2227,7 @@
    "raw": 0.0776
   },
   {
-   "id": "v183",
+   "id": "v177",
    "text": "+17.7%",
    "fmt": "spp",
    "rule": "em",
@@ -2257,7 +2239,7 @@
    "raw": 0.1768
   },
   {
-   "id": "v184",
+   "id": "v178",
    "text": "-10.0%",
    "fmt": "spp",
    "rule": "em",
@@ -2269,7 +2251,7 @@
    "raw": -0.0996
   },
   {
-   "id": "v185",
+   "id": "v179",
    "text": "12%",
    "fmt": "pct0",
    "rule": "em",
@@ -2281,7 +2263,7 @@
    "raw": 0.121
   },
   {
-   "id": "v186",
+   "id": "v180",
    "text": "18%",
    "fmt": "pct0",
    "rule": "em",
@@ -2293,7 +2275,7 @@
    "raw": 0.1772
   },
   {
-   "id": "v187",
+   "id": "v181",
    "text": "0.29",
    "fmt": "n2",
    "rule": "em",
@@ -2305,7 +2287,7 @@
    "raw": 0.286
   },
   {
-   "id": "v188",
+   "id": "v182",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -2317,7 +2299,7 @@
    "raw": 0.0
   },
   {
-   "id": "v189",
+   "id": "v183",
    "text": "+1.14",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2333,7 +2315,7 @@
    "raw": 1.142
   },
   {
-   "id": "v190",
+   "id": "v184",
    "text": "-0.85",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2349,7 +2331,7 @@
    "raw": -0.8479999999999999
   },
   {
-   "id": "v191",
+   "id": "v185",
    "text": "+1.22",
    "fmt": "s2",
    "rule": "em",
@@ -2361,7 +2343,7 @@
    "raw": 1.215
   },
   {
-   "id": "v192",
+   "id": "v186",
    "text": "-0.85",
    "fmt": "s2",
    "rule": "em",
@@ -2373,7 +2355,7 @@
    "raw": -0.848
   },
   {
-   "id": "v193",
+   "id": "v187",
    "text": "+0.69",
    "fmt": "s2",
    "rule": "em",
@@ -2385,7 +2367,7 @@
    "raw": 0.695
   },
   {
-   "id": "v194",
+   "id": "v188",
    "text": "-1.39",
    "fmt": "s2",
    "rule": "em",
@@ -2397,7 +2379,7 @@
    "raw": -1.385
   },
   {
-   "id": "v195",
+   "id": "v189",
    "text": "-0.05",
    "fmt": "s2",
    "rule": "em",
@@ -2409,7 +2391,7 @@
    "raw": -0.048
   },
   {
-   "id": "v196",
+   "id": "v190",
    "text": "-0.24",
    "fmt": "s2",
    "rule": "em",
@@ -2421,7 +2403,7 @@
    "raw": -0.237
   },
   {
-   "id": "v197",
+   "id": "v191",
    "text": "+0.49",
    "fmt": "s2",
    "rule": "em",
@@ -2433,7 +2415,7 @@
    "raw": 0.495
   },
   {
-   "id": "v198",
+   "id": "v192",
    "text": "+0.77",
    "fmt": "s2",
    "rule": "em",
@@ -2445,7 +2427,7 @@
    "raw": 0.774
   },
   {
-   "id": "v199",
+   "id": "v193",
    "text": "59%",
    "fmt": "pct0",
    "rule": "em",
@@ -2457,7 +2439,7 @@
    "raw": 0.5878
   },
   {
-   "id": "v200",
+   "id": "v194",
    "text": "57%",
    "fmt": "pct0",
    "rule": "em",
@@ -2469,7 +2451,7 @@
    "raw": 0.5671
   },
   {
-   "id": "v201",
+   "id": "v195",
    "text": "11.7",
    "fmt": "n1",
    "rule": "em",
@@ -2481,7 +2463,7 @@
    "raw": 11.663
   },
   {
-   "id": "v202",
+   "id": "v196",
    "text": "11.4",
    "fmt": "n1",
    "rule": "em",
@@ -2493,7 +2475,7 @@
    "raw": 11.448
   },
   {
-   "id": "v203",
+   "id": "v197",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -2505,7 +2487,7 @@
    "raw": 0.2222
   },
   {
-   "id": "v204",
+   "id": "v198",
    "text": "29%",
    "fmt": "pct0",
    "rule": "em",
@@ -2517,7 +2499,7 @@
    "raw": 0.2857
   },
   {
-   "id": "v205",
+   "id": "v199",
    "text": "+1.14",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2533,7 +2515,7 @@
    "raw": 1.142
   },
   {
-   "id": "v206",
+   "id": "v200",
    "text": "-0.85",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2549,7 +2531,7 @@
    "raw": -0.8479999999999999
   },
   {
-   "id": "v207",
+   "id": "v201",
    "text": "70.8%",
    "fmt": "pct1",
    "rule": "bt",
@@ -2561,7 +2543,7 @@
    "raw": 0.708
   },
   {
-   "id": "v208",
+   "id": "v202",
    "text": "62.1%",
    "fmt": "pct1",
    "rule": "bt",
@@ -2573,7 +2555,7 @@
    "raw": 0.6209
   },
   {
-   "id": "v209",
+   "id": "v203",
    "text": "+11.0%",
    "fmt": "spp",
    "rule": "bt",
@@ -2585,7 +2567,7 @@
    "raw": 0.1099
   },
   {
-   "id": "v210",
+   "id": "v204",
    "text": "+1.1%",
    "fmt": "spp",
    "rule": "bt",
@@ -2598,7 +2580,7 @@
    "raw": 0.0114
   },
   {
-   "id": "v211",
+   "id": "v205",
    "text": "+20.9%",
    "fmt": "spp",
    "rule": "bt",
@@ -2611,7 +2593,7 @@
    "raw": 0.2092
   },
   {
-   "id": "v212",
+   "id": "v206",
    "text": "250",
    "fmt": "int",
    "rule": "bt",
@@ -2623,7 +2605,7 @@
    "raw": 250
   },
   {
-   "id": "v213",
+   "id": "v207",
    "text": "-364",
    "fmt": "ml",
    "rule": "fight",
@@ -2636,7 +2618,7 @@
    "raw": -364
   },
   {
-   "id": "v214",
+   "id": "v208",
    "text": "+125",
    "fmt": "ml",
    "rule": "fight",
@@ -2649,7 +2631,7 @@
    "raw": 125
   },
   {
-   "id": "v215",
+   "id": "v209",
    "text": "+110",
    "fmt": "ml",
    "rule": "fight",
@@ -2662,7 +2644,7 @@
    "raw": 110
   },
   {
-   "id": "v216",
+   "id": "v210",
    "text": "-233",
    "fmt": "ml",
    "rule": "fight",
@@ -2675,7 +2657,7 @@
    "raw": -233
   },
   {
-   "id": "v217",
+   "id": "v211",
    "text": "+250",
    "fmt": "ml",
    "rule": "fight",
@@ -2688,7 +2670,7 @@
    "raw": 250
   },
   {
-   "id": "v218",
+   "id": "v212",
    "text": "-385",
    "fmt": "ml",
    "rule": "fight",
@@ -2701,7 +2683,7 @@
    "raw": -385
   },
   {
-   "id": "v219",
+   "id": "v213",
    "text": "-769",
    "fmt": "ml",
    "rule": "fight",
@@ -2714,7 +2696,7 @@
    "raw": -769
   },
   {
-   "id": "v220",
+   "id": "v214",
    "text": "-128",
    "fmt": "ml",
    "rule": "fight",
@@ -2727,7 +2709,7 @@
    "raw": -128
   },
   {
-   "id": "v221",
+   "id": "v215",
    "text": "-833",
    "fmt": "ml",
    "rule": "fight",

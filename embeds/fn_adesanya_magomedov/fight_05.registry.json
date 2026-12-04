@@ -141,44 +141,6 @@
   },
   {
    "id": "v12",
-   "text": "+105",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Modestino Rodrigues",
-    "field": "cost"
-   },
-   "desc": "Market ML Modestino Rodrigues",
-   "raw": 105
-  },
-  {
-   "id": "v13",
-   "text": "48.8%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Modestino Rodrigues"
-   },
-   "desc": "Market implied Modestino Rodrigues",
-   "raw": 0.4878048780487805
-  },
-  {
-   "id": "v14",
-   "text": "+125",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Modestino Rodrigues",
-    "book": "betmgm"
-   },
-   "desc": "Best US ML Modestino Rodrigues",
-   "raw": 125
-  },
-  {
-   "id": "v15",
    "text": "-1.4%",
    "fmt": "spp",
    "rule": "edge",
@@ -192,7 +154,7 @@
    "raw": -0.01423778388278385
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "-116",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -203,7 +165,7 @@
    "raw": 0.5380473076923077
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "53.8%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -214,7 +176,7 @@
    "raw": 0.5380473076923077
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "-125",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -225,7 +187,7 @@
    "raw": -125
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "55.6%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -236,59 +198,21 @@
    "raw": 0.5555555555555556
   },
   {
-   "id": "v20",
-   "text": "-127",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Matthieu Letho Duclos",
-    "field": "cost"
-   },
-   "desc": "Market ML Matthieu Duclos",
-   "raw": -127
-  },
-  {
-   "id": "v21",
-   "text": "55.9%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Matthieu Letho Duclos"
-   },
-   "desc": "Market implied Matthieu Duclos",
-   "raw": 0.5594713656387665
-  },
-  {
-   "id": "v22",
-   "text": "-125",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Matthieu Letho Duclos",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Matthieu Duclos",
-   "raw": -125
-  },
-  {
-   "id": "v23",
+   "id": "v17",
    "text": "-1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v17",
-     "v19"
+     "v14",
+     "v16"
     ]
    },
    "desc": "Edge ML Matthieu Duclos",
    "raw": -0.017508247863247894
   },
   {
-   "id": "v24",
+   "id": "v18",
    "text": "+306",
    "fmt": "mlp",
    "rule": "pub",
@@ -299,7 +223,7 @@
    "raw": 0.24637638032869108
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "24.6%",
    "fmt": "pct1",
    "rule": "pub",
@@ -310,46 +234,45 @@
    "raw": 0.24637638032869108
   },
   {
-   "id": "v26",
-   "text": "+329",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v20",
+   "text": "+381",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 329
+   "desc": "Listed GTD price",
+   "raw": 0.20804616124378905
   },
   {
-   "id": "v27",
-   "text": "23.3%",
+   "id": "v21",
+   "text": "20.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.2331002331002331
+   "desc": "Listed GTD %",
+   "raw": 0.20804616124378905
   },
   {
-   "id": "v28",
-   "text": "+1.3%",
+   "id": "v22",
+   "text": "+3.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v25",
-     "v27"
+     "v19",
+     "v21"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": 0.01327614722845799
+   "desc": "Edge GTD vs listed",
+   "raw": 0.03833021908490203
   },
   {
-   "id": "v29",
+   "id": "v23",
    "text": "-306",
    "fmt": "mlp",
    "rule": "pub",
@@ -361,7 +284,7 @@
    "raw": 0.7536236196713089
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "75.4%",
    "fmt": "pct1",
    "rule": "pub",
@@ -373,46 +296,59 @@
    "raw": 0.7536236196713089
   },
   {
-   "id": "v31",
-   "text": "-524",
+   "id": "v25",
+   "text": "-500",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "Caesars",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -524
+   "desc": "Listed ITD book",
+   "raw": -500
   },
   {
-   "id": "v32",
-   "text": "84.0%",
+   "id": "v26",
+   "text": "83.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "Caesars",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.8397435897435898
+   "desc": "Listed ITD book implied",
+   "raw": 0.8333333333333334
   },
   {
-   "id": "v33",
-   "text": "-8.6%",
+   "id": "v27",
+   "text": "-8.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v30",
-     "v32"
+     "v24",
+     "v26"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.0861199700722809
+   "desc": "Edge ITD vs listed",
+   "raw": -0.0797097136620245
   },
   {
-   "id": "v34",
+   "id": "v28",
    "text": "+747",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -424,7 +360,7 @@
    "raw": 0.1180815553637165
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "11.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -436,46 +372,59 @@
    "raw": 0.1180815553637165
   },
   {
-   "id": "v36",
-   "text": "+819",
+   "id": "v30",
+   "text": "+900",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Modestino Rodrigues Points",
-    "field": "cost"
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "dec",
+    "fighter": "Modestino Rodrigues",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Modestino Rodrigues",
-   "raw": 819
+   "desc": "Listed dec book Modestino Rodrigues",
+   "raw": 900
   },
   {
-   "id": "v37",
-   "text": "10.9%",
+   "id": "v31",
+   "text": "10.0%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Modestino Rodrigues Points"
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "dec",
+    "fighter": "Modestino Rodrigues",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Modestino Rodrigues",
-   "raw": 0.1088139281828074
+   "desc": "Listed dec book Modestino Rodrigues implied",
+   "raw": 0.1
   },
   {
-   "id": "v38",
-   "text": "+0.9%",
+   "id": "v32",
+   "text": "+1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v35",
-     "v37"
+     "v29",
+     "v31"
     ]
    },
    "desc": "Edge dec Modestino Rodrigues",
-   "raw": 0.009267627180909108
+   "raw": 0.0180815553637165
   },
   {
-   "id": "v39",
+   "id": "v33",
    "text": "+230",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -487,7 +436,7 @@
    "raw": 0.3029862056976605
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "30.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -499,46 +448,47 @@
    "raw": 0.3029862056976605
   },
   {
-   "id": "v41",
-   "text": "+157",
+   "id": "v35",
+   "text": "+165",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Modestino Rodrigues KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Modestino Rodrigues",
-   "raw": 157
+   "desc": "Listed ko Modestino Rodrigues",
+   "raw": 165
   },
   {
-   "id": "v42",
-   "text": "38.9%",
+   "id": "v36",
+   "text": "37.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Modestino Rodrigues KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Modestino Rodrigues",
-   "raw": 0.38910505836575876
+   "desc": "Listed ko implied Modestino Rodrigues",
+   "raw": 0.37735849056603776
   },
   {
-   "id": "v43",
-   "text": "-8.6%",
+   "id": "v37",
+   "text": "-7.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v40",
-     "v42"
+     "v34",
+     "v36"
     ]
    },
    "desc": "Edge ko Modestino Rodrigues",
-   "raw": -0.08611885266809827
+   "raw": -0.07437228486837727
   },
   {
-   "id": "v44",
+   "id": "v38",
    "text": "+2346",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -550,7 +500,7 @@
    "raw": 0.040884931246315294
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "4.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -562,46 +512,47 @@
    "raw": 0.040884931246315294
   },
   {
-   "id": "v46",
-   "text": "+1694",
+   "id": "v40",
+   "text": "+1600",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Modestino Rodrigues Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Modestino Rodrigues",
-   "raw": 1694
+   "desc": "Listed sub Modestino Rodrigues",
+   "raw": 1600
   },
   {
-   "id": "v47",
-   "text": "5.6%",
+   "id": "v41",
+   "text": "5.9%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Modestino Rodrigues Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Modestino Rodrigues",
-   "raw": 0.055741360089186176
+   "desc": "Listed sub implied Modestino Rodrigues",
+   "raw": 0.058823529411764705
   },
   {
-   "id": "v48",
-   "text": "-1.5%",
+   "id": "v42",
+   "text": "-1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v45",
-     "v47"
+     "v39",
+     "v41"
     ]
    },
    "desc": "Edge sub Modestino Rodrigues",
-   "raw": -0.014856428842870882
+   "raw": -0.01793859816544941
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+191",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -613,7 +564,7 @@
    "raw": 0.3438711369439758
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "34.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -625,51 +576,59 @@
    "raw": 0.3438711369439758
   },
   {
-   "id": "v51",
-   "text": "+125",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v45",
+   "text": "+150",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Modestino Rodrigues KO/TKO/DQ",
-     "Modestino Rodrigues Submission"
-    ]
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "itd",
+    "fighter": "Modestino Rodrigues",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Modestino Rodrigues",
-   "raw": 0.44484641845494494
+   "desc": "Listed itd book Modestino Rodrigues",
+   "raw": 150
   },
   {
-   "id": "v52",
-   "text": "44.5%",
+   "id": "v46",
+   "text": "40.0%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Modestino Rodrigues KO/TKO/DQ",
-     "Modestino Rodrigues Submission"
-    ]
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "itd",
+    "fighter": "Modestino Rodrigues",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Modestino Rodrigues",
-   "raw": 0.44484641845494494
+   "desc": "Listed itd book Modestino Rodrigues implied",
+   "raw": 0.4
   },
   {
-   "id": "v53",
-   "text": "-10.1%",
+   "id": "v47",
+   "text": "-5.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v50",
-     "v52"
+     "v44",
+     "v46"
     ]
    },
    "desc": "Edge itd Modestino Rodrigues",
-   "raw": -0.10097528151096913
+   "raw": -0.056128863056024214
   },
   {
-   "id": "v54",
+   "id": "v48",
    "text": "+679",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -681,7 +640,7 @@
    "raw": 0.12829482496497457
   },
   {
-   "id": "v55",
+   "id": "v49",
    "text": "12.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -693,46 +652,59 @@
    "raw": 0.12829482496497457
   },
   {
-   "id": "v56",
-   "text": "+624",
+   "id": "v50",
+   "text": "+600",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Matthieu Letho Duclos Points",
-    "field": "cost"
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "dec",
+    "fighter": "Matthieu Duclos",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Matthieu Duclos",
-   "raw": 624
+   "desc": "Listed dec book Matthieu Duclos",
+   "raw": 600
   },
   {
-   "id": "v57",
-   "text": "13.8%",
+   "id": "v51",
+   "text": "14.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Matthieu Letho Duclos Points"
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "dec",
+    "fighter": "Matthieu Duclos",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Matthieu Duclos",
-   "raw": 0.13812154696132597
+   "desc": "Listed dec book Matthieu Duclos implied",
+   "raw": 0.14285714285714285
   },
   {
-   "id": "v58",
-   "text": "-1.0%",
+   "id": "v52",
+   "text": "-1.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v55",
-     "v57"
+     "v49",
+     "v51"
     ]
    },
    "desc": "Edge dec Matthieu Duclos",
-   "raw": -0.0098267219963514
+   "raw": -0.014562317892168275
   },
   {
-   "id": "v59",
+   "id": "v53",
    "text": "+170",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -744,7 +716,7 @@
    "raw": 0.37047232911590244
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "37.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -756,46 +728,47 @@
    "raw": 0.37047232911590244
   },
   {
-   "id": "v61",
-   "text": "+125",
+   "id": "v55",
+   "text": "+130",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Matthieu Letho Duclos KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Matthieu Duclos",
-   "raw": 125
+   "desc": "Listed ko Matthieu Duclos",
+   "raw": 130
   },
   {
-   "id": "v62",
-   "text": "44.4%",
+   "id": "v56",
+   "text": "43.5%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Matthieu Letho Duclos KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Matthieu Duclos",
-   "raw": 0.4444444444444444
+   "desc": "Listed ko implied Matthieu Duclos",
+   "raw": 0.43478260869565216
   },
   {
-   "id": "v63",
-   "text": "-7.4%",
+   "id": "v57",
+   "text": "-6.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v60",
-     "v62"
+     "v54",
+     "v56"
     ]
    },
    "desc": "Edge ko Matthieu Duclos",
-   "raw": -0.07397211532854198
+   "raw": -0.06431027957974972
   },
   {
-   "id": "v64",
+   "id": "v58",
    "text": "+2446",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -807,7 +780,7 @@
    "raw": 0.03928015361143069
   },
   {
-   "id": "v65",
+   "id": "v59",
    "text": "3.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -819,46 +792,47 @@
    "raw": 0.03928015361143069
   },
   {
-   "id": "v66",
-   "text": "+1749",
+   "id": "v60",
+   "text": "+2000",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Matthieu Letho Duclos Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Matthieu Duclos",
-   "raw": 1749
+   "desc": "Listed sub Matthieu Duclos",
+   "raw": 2000
   },
   {
-   "id": "v67",
-   "text": "5.4%",
+   "id": "v61",
+   "text": "4.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Matthieu Letho Duclos Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Matthieu Duclos",
-   "raw": 0.05408328826392644
+   "desc": "Listed sub implied Matthieu Duclos",
+   "raw": 0.047619047619047616
   },
   {
-   "id": "v68",
-   "text": "-1.5%",
+   "id": "v62",
+   "text": "-0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v65",
-     "v67"
+     "v59",
+     "v61"
     ]
    },
    "desc": "Edge sub Matthieu Duclos",
-   "raw": -0.014803134652495754
+   "raw": -0.008338894007616927
   },
   {
-   "id": "v69",
+   "id": "v63",
    "text": "+144",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -870,7 +844,7 @@
    "raw": 0.4097524827273331
   },
   {
-   "id": "v70",
+   "id": "v64",
    "text": "41.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -882,51 +856,59 @@
    "raw": 0.4097524827273331
   },
   {
-   "id": "v71",
-   "text": "+101",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v65",
+   "text": "+120",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Matthieu Letho Duclos KO/TKO/DQ",
-     "Matthieu Letho Duclos Submission"
-    ]
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "itd",
+    "fighter": "Matthieu Duclos",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Matthieu Duclos",
-   "raw": 0.49852773270837086
+   "desc": "Listed itd book Matthieu Duclos",
+   "raw": 120
   },
   {
-   "id": "v72",
-   "text": "49.9%",
+   "id": "v66",
+   "text": "45.5%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Matthieu Letho Duclos KO/TKO/DQ",
-     "Matthieu Letho Duclos Submission"
-    ]
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "itd",
+    "fighter": "Matthieu Duclos",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Matthieu Duclos",
-   "raw": 0.49852773270837086
+   "desc": "Listed itd book Matthieu Duclos implied",
+   "raw": 0.45454545454545453
   },
   {
-   "id": "v73",
-   "text": "-8.9%",
+   "id": "v67",
+   "text": "-4.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v70",
-     "v72"
+     "v64",
+     "v66"
     ]
    },
    "desc": "Edge itd Matthieu Duclos",
-   "raw": -0.08877524998103775
+   "raw": -0.04479297181812142
   },
   {
-   "id": "v74",
+   "id": "v68",
    "text": "+125",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -942,7 +924,7 @@
    "raw": 125
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "+110",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -959,7 +941,7 @@
    "raw": 110
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "2.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -974,7 +956,7 @@
    "raw": 0.028000000000000025
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "72%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +968,7 @@
    "raw": 0.7222
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +980,7 @@
    "raw": 0.2222
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "6%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +992,7 @@
    "raw": 0.0556
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1022,7 +1004,7 @@
    "raw": 0
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1034,7 +1016,7 @@
    "raw": 1
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +1028,7 @@
    "raw": 1.0
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1058,7 +1040,7 @@
    "raw": 1
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +1052,7 @@
    "raw": 1
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1082,7 +1064,7 @@
    "raw": 0.2178
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1094,7 +1076,7 @@
    "raw": 0.0
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1088,7 @@
    "raw": 0
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1118,7 +1100,7 @@
    "raw": 0
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1130,7 +1112,7 @@
    "raw": 0.2529
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1142,7 +1124,7 @@
    "raw": 1
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1154,7 +1136,7 @@
    "raw": 1.0
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "-0.9",
    "fmt": "s1",
    "rule": "em",
@@ -1166,7 +1148,7 @@
    "raw": -0.873
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1178,7 +1160,7 @@
    "raw": 1
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1190,7 +1172,7 @@
    "raw": -4
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1202,7 +1184,7 @@
    "raw": 0.0
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "2%",
    "fmt": "pct0",
    "rule": "em",
@@ -1214,7 +1196,7 @@
    "raw": 0.0182
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "-10.5%",
    "fmt": "spp",
    "rule": "em",
@@ -1226,7 +1208,7 @@
    "raw": -0.1055
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "12%",
    "fmt": "pct0",
    "rule": "em",
@@ -1238,7 +1220,7 @@
    "raw": 0.12
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1250,7 +1232,7 @@
    "raw": 0.0
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "-0.87",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1266,7 +1248,7 @@
    "raw": -0.872
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "-0.90",
    "fmt": "s2",
    "rule": "em",
@@ -1278,7 +1260,7 @@
    "raw": -0.903
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "-0.44",
    "fmt": "s2",
    "rule": "em",
@@ -1290,7 +1272,7 @@
    "raw": -0.436
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -1302,7 +1284,7 @@
    "raw": 0.0
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "-0.44",
    "fmt": "s2",
    "rule": "em",
@@ -1314,7 +1296,7 @@
    "raw": -0.436
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -1326,7 +1308,7 @@
    "raw": 0.6053
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1338,7 +1320,7 @@
    "raw": 1
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "4.6",
    "fmt": "n1",
    "rule": "em",
@@ -1350,7 +1332,7 @@
    "raw": 4.583
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1362,7 +1344,7 @@
    "raw": 1
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1374,7 +1356,7 @@
    "raw": 1.0
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1386,7 +1368,7 @@
    "raw": 1
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "-127",
    "fmt": "ml",
    "rule": "fight",

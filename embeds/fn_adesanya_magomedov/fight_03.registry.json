@@ -107,44 +107,6 @@
   },
   {
    "id": "v9",
-   "text": "-136",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Pavel Andrusca",
-    "field": "cost"
-   },
-   "desc": "Market ML Pavel Andrusca",
-   "raw": -136
-  },
-  {
-   "id": "v10",
-   "text": "57.6%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Pavel Andrusca"
-   },
-   "desc": "Market implied Pavel Andrusca",
-   "raw": 0.576271186440678
-  },
-  {
-   "id": "v11",
-   "text": "-135",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Pavel Andrusca",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Pavel Andrusca",
-   "raw": -135
-  },
-  {
-   "id": "v12",
    "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
@@ -158,7 +120,7 @@
    "raw": -0.0025081826789674633
   },
   {
-   "id": "v13",
+   "id": "v10",
    "text": "+134",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -169,7 +131,7 @@
    "raw": 0.4280400975725845
   },
   {
-   "id": "v14",
+   "id": "v11",
    "text": "42.8%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -180,7 +142,7 @@
    "raw": 0.4280400975725845
   },
   {
-   "id": "v15",
+   "id": "v12",
    "text": "+115",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -191,7 +153,7 @@
    "raw": 115
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "46.5%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -202,59 +164,21 @@
    "raw": 0.46511627906976744
   },
   {
-   "id": "v17",
-   "text": "+112",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Mehemmedeli Osmanli",
-    "field": "cost"
-   },
-   "desc": "Market ML Mahammadali Osmanli",
-   "raw": 112
-  },
-  {
-   "id": "v18",
-   "text": "47.2%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Mehemmedeli Osmanli"
-   },
-   "desc": "Market implied Mahammadali Osmanli",
-   "raw": 0.4716981132075472
-  },
-  {
-   "id": "v19",
-   "text": "+114",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Mehemmedeli Osmanli",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Mahammadali Osmanli",
-   "raw": 114
-  },
-  {
-   "id": "v20",
+   "id": "v14",
    "text": "-3.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v14",
-     "v16"
+     "v11",
+     "v13"
     ]
    },
    "desc": "Edge ML Mahammadali Osmanli",
    "raw": -0.03707618149718295
   },
   {
-   "id": "v21",
+   "id": "v15",
    "text": "-106",
    "fmt": "mlp",
    "rule": "pub",
@@ -265,7 +189,7 @@
    "raw": 0.5151436231542321
   },
   {
-   "id": "v22",
+   "id": "v16",
    "text": "51.5%",
    "fmt": "pct1",
    "rule": "pub",
@@ -276,46 +200,45 @@
    "raw": 0.5151436231542321
   },
   {
-   "id": "v23",
-   "text": "-125",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v17",
+   "text": "-108",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": -125
+   "desc": "Listed GTD price",
+   "raw": 0.5191532258064516
   },
   {
-   "id": "v24",
-   "text": "55.6%",
+   "id": "v18",
+   "text": "51.9%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.5555555555555556
+   "desc": "Listed GTD %",
+   "raw": 0.5191532258064516
   },
   {
-   "id": "v25",
-   "text": "-4.0%",
+   "id": "v19",
+   "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v22",
-     "v24"
+     "v16",
+     "v18"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": -0.04041193240132346
+   "desc": "Edge GTD vs listed",
+   "raw": -0.004009602652219502
   },
   {
-   "id": "v26",
+   "id": "v20",
    "text": "+106",
    "fmt": "mlp",
    "rule": "pub",
@@ -327,7 +250,7 @@
    "raw": 0.4848563768457679
   },
   {
-   "id": "v27",
+   "id": "v21",
    "text": "48.5%",
    "fmt": "pct1",
    "rule": "pub",
@@ -339,46 +262,59 @@
    "raw": 0.4848563768457679
   },
   {
-   "id": "v28",
-   "text": "-106",
+   "id": "v22",
+   "text": "-105",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -106
+   "desc": "Listed ITD book",
+   "raw": -105
   },
   {
-   "id": "v29",
-   "text": "51.5%",
+   "id": "v23",
+   "text": "51.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.5145631067961165
+   "desc": "Listed ITD book implied",
+   "raw": 0.5121951219512195
   },
   {
-   "id": "v30",
-   "text": "-3.0%",
+   "id": "v24",
+   "text": "-2.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v27",
-     "v29"
+     "v21",
+     "v23"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.02970672995034862
+   "desc": "Edge ITD vs listed",
+   "raw": -0.027338745105451645
   },
   {
-   "id": "v31",
+   "id": "v25",
    "text": "+232",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -390,7 +326,7 @@
    "raw": 0.3010027772964239
   },
   {
-   "id": "v32",
+   "id": "v26",
    "text": "30.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -402,46 +338,59 @@
    "raw": 0.3010027772964239
   },
   {
-   "id": "v33",
-   "text": "+200",
+   "id": "v27",
+   "text": "+205",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Pavel Andrusca Points",
-    "field": "cost"
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "dec",
+    "fighter": "Pavel Andrusca",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Pavel Andrusca",
-   "raw": 200
+   "desc": "Listed dec book Pavel Andrusca",
+   "raw": 205
   },
   {
-   "id": "v34",
-   "text": "33.3%",
+   "id": "v28",
+   "text": "32.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Pavel Andrusca Points"
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "dec",
+    "fighter": "Pavel Andrusca",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Pavel Andrusca",
-   "raw": 0.3333333333333333
+   "desc": "Listed dec book Pavel Andrusca implied",
+   "raw": 0.32786885245901637
   },
   {
-   "id": "v35",
-   "text": "-3.2%",
+   "id": "v29",
+   "text": "-2.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v32",
-     "v34"
+     "v26",
+     "v28"
     ]
    },
    "desc": "Edge dec Pavel Andrusca",
-   "raw": -0.03233055603690943
+   "raw": -0.026866075162592484
   },
   {
-   "id": "v36",
+   "id": "v30",
    "text": "+353",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -453,7 +402,7 @@
    "raw": 0.22050929265680203
   },
   {
-   "id": "v37",
+   "id": "v31",
    "text": "22.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -465,46 +414,47 @@
    "raw": 0.22050929265680203
   },
   {
-   "id": "v38",
-   "text": "+275",
+   "id": "v32",
+   "text": "+295",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Pavel Andrusca KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Pavel Andrusca",
-   "raw": 275
+   "desc": "Listed ko Pavel Andrusca",
+   "raw": 295
   },
   {
-   "id": "v39",
-   "text": "26.7%",
+   "id": "v33",
+   "text": "25.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Pavel Andrusca KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Pavel Andrusca",
-   "raw": 0.26666666666666666
+   "desc": "Listed ko implied Pavel Andrusca",
+   "raw": 0.25316455696202533
   },
   {
-   "id": "v40",
-   "text": "-4.6%",
+   "id": "v34",
+   "text": "-3.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v37",
-     "v39"
+     "v31",
+     "v33"
     ]
    },
    "desc": "Edge ko Pavel Andrusca",
-   "raw": -0.04615737400986464
+   "raw": -0.03265526430522331
   },
   {
-   "id": "v41",
+   "id": "v35",
    "text": "+1882",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -516,7 +466,7 @@
    "raw": 0.05044783247418965
   },
   {
-   "id": "v42",
+   "id": "v36",
    "text": "5.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -528,46 +478,47 @@
    "raw": 0.05044783247418965
   },
   {
-   "id": "v43",
-   "text": "+1800",
+   "id": "v37",
+   "text": "+2000",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Pavel Andrusca Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Pavel Andrusca",
-   "raw": 1800
+   "desc": "Listed sub Pavel Andrusca",
+   "raw": 2000
   },
   {
-   "id": "v44",
-   "text": "5.3%",
+   "id": "v38",
+   "text": "4.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Pavel Andrusca Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Pavel Andrusca",
-   "raw": 0.05263157894736842
+   "desc": "Listed sub implied Pavel Andrusca",
+   "raw": 0.047619047619047616
   },
   {
-   "id": "v45",
-   "text": "-0.2%",
+   "id": "v39",
+   "text": "+0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v42",
-     "v44"
+     "v36",
+     "v38"
     ]
    },
    "desc": "Edge sub Pavel Andrusca",
-   "raw": -0.0021837464731787673
+   "raw": 0.0028287848551420344
   },
   {
-   "id": "v46",
+   "id": "v40",
    "text": "+269",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -579,7 +530,7 @@
    "raw": 0.2709571251309917
   },
   {
-   "id": "v47",
+   "id": "v41",
    "text": "27.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -591,51 +542,59 @@
    "raw": 0.2709571251309917
   },
   {
-   "id": "v48",
-   "text": "+213",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v42",
+   "text": "+265",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Pavel Andrusca KO/TKO/DQ",
-     "Pavel Andrusca Submission"
-    ]
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "itd",
+    "fighter": "Pavel Andrusca",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Pavel Andrusca",
-   "raw": 0.3192982456140351
+   "desc": "Listed itd book Pavel Andrusca",
+   "raw": 265
   },
   {
-   "id": "v49",
-   "text": "31.9%",
+   "id": "v43",
+   "text": "27.4%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Pavel Andrusca KO/TKO/DQ",
-     "Pavel Andrusca Submission"
-    ]
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "itd",
+    "fighter": "Pavel Andrusca",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Pavel Andrusca",
-   "raw": 0.3192982456140351
+   "desc": "Listed itd book Pavel Andrusca implied",
+   "raw": 0.273972602739726
   },
   {
-   "id": "v50",
-   "text": "-4.8%",
+   "id": "v44",
+   "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v47",
-     "v49"
+     "v41",
+     "v43"
     ]
    },
    "desc": "Edge itd Pavel Andrusca",
-   "raw": -0.0483411204830434
+   "raw": -0.0030154776087343294
   },
   {
-   "id": "v51",
+   "id": "v45",
    "text": "+367",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -647,7 +606,7 @@
    "raw": 0.21414084585780827
   },
   {
-   "id": "v52",
+   "id": "v46",
    "text": "21.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -659,46 +618,59 @@
    "raw": 0.21414084585780827
   },
   {
-   "id": "v53",
-   "text": "+275",
+   "id": "v47",
+   "text": "+310",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mehemmedeli Osmanli Points",
-    "field": "cost"
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "dec",
+    "fighter": "Mahammadali Osmanli",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Mahammadali Osmanli",
-   "raw": 275
+   "desc": "Listed dec book Mahammadali Osmanli",
+   "raw": 310
   },
   {
-   "id": "v54",
-   "text": "26.7%",
+   "id": "v48",
+   "text": "24.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mehemmedeli Osmanli Points"
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "dec",
+    "fighter": "Mahammadali Osmanli",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Mahammadali Osmanli",
-   "raw": 0.26666666666666666
+   "desc": "Listed dec book Mahammadali Osmanli implied",
+   "raw": 0.24390243902439024
   },
   {
-   "id": "v55",
-   "text": "-5.3%",
+   "id": "v49",
+   "text": "-3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v52",
-     "v54"
+     "v46",
+     "v48"
     ]
    },
    "desc": "Edge dec Mahammadali Osmanli",
-   "raw": -0.0525258208088584
+   "raw": -0.029761593166581973
   },
   {
-   "id": "v56",
+   "id": "v50",
    "text": "+826",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -710,7 +682,7 @@
    "raw": 0.10800280355753597
   },
   {
-   "id": "v57",
+   "id": "v51",
    "text": "10.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -722,46 +694,47 @@
    "raw": 0.10800280355753597
   },
   {
-   "id": "v58",
+   "id": "v52",
    "text": "+750",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mehemmedeli Osmanli KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Mahammadali Osmanli",
+   "desc": "Listed ko Mahammadali Osmanli",
    "raw": 750
   },
   {
-   "id": "v59",
+   "id": "v53",
    "text": "11.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mehemmedeli Osmanli KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Mahammadali Osmanli",
+   "desc": "Listed ko implied Mahammadali Osmanli",
    "raw": 0.11764705882352941
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "-1.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v57",
-     "v59"
+     "v51",
+     "v53"
     ]
    },
    "desc": "Edge ko Mahammadali Osmanli",
    "raw": -0.00964425526599344
   },
   {
-   "id": "v61",
+   "id": "v55",
    "text": "+844",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -773,7 +746,7 @@
    "raw": 0.10589644815724024
   },
   {
-   "id": "v62",
+   "id": "v56",
    "text": "10.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -785,46 +758,47 @@
    "raw": 0.10589644815724024
   },
   {
-   "id": "v63",
-   "text": "+465",
+   "id": "v57",
+   "text": "+510",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mehemmedeli Osmanli Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Mahammadali Osmanli",
-   "raw": 465
+   "desc": "Listed sub Mahammadali Osmanli",
+   "raw": 510
   },
   {
-   "id": "v64",
-   "text": "17.7%",
+   "id": "v58",
+   "text": "16.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mehemmedeli Osmanli Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Mahammadali Osmanli",
-   "raw": 0.17699115044247787
+   "desc": "Listed sub implied Mahammadali Osmanli",
+   "raw": 0.16393442622950818
   },
   {
-   "id": "v65",
-   "text": "-7.1%",
+   "id": "v59",
+   "text": "-5.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v62",
-     "v64"
+     "v56",
+     "v58"
     ]
    },
    "desc": "Edge sub Mahammadali Osmanli",
-   "raw": -0.07109470228523763
+   "raw": -0.058037978072267946
   },
   {
-   "id": "v66",
+   "id": "v60",
    "text": "+368",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -836,7 +810,7 @@
    "raw": 0.21389925171477622
   },
   {
-   "id": "v67",
+   "id": "v61",
    "text": "21.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -848,51 +822,59 @@
    "raw": 0.21389925171477622
   },
   {
-   "id": "v68",
-   "text": "+239",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v62",
+   "text": "+300",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Mehemmedeli Osmanli KO/TKO/DQ",
-     "Mehemmedeli Osmanli Submission"
-    ]
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "itd",
+    "fighter": "Mahammadali Osmanli",
+    "book": "BetMGM",
+    "feed": "bp",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Mahammadali Osmanli",
-   "raw": 0.29463820926600726
+   "desc": "Listed itd book Mahammadali Osmanli",
+   "raw": 300
   },
   {
-   "id": "v69",
-   "text": "29.5%",
+   "id": "v63",
+   "text": "25.0%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Mehemmedeli Osmanli KO/TKO/DQ",
-     "Mehemmedeli Osmanli Submission"
-    ]
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "itd",
+    "fighter": "Mahammadali Osmanli",
+    "book": "BetMGM",
+    "feed": "bp",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Mahammadali Osmanli",
-   "raw": 0.29463820926600726
+   "desc": "Listed itd book Mahammadali Osmanli implied",
+   "raw": 0.25
   },
   {
-   "id": "v70",
-   "text": "-8.1%",
+   "id": "v64",
+   "text": "-3.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v67",
-     "v69"
+     "v61",
+     "v63"
     ]
    },
    "desc": "Edge itd Mahammadali Osmanli",
-   "raw": -0.08073895755123103
+   "raw": -0.03610074828522378
   },
   {
-   "id": "v71",
+   "id": "v65",
    "text": "+117",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -908,7 +890,7 @@
    "raw": 117
   },
   {
-   "id": "v72",
+   "id": "v66",
    "text": "+112",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -925,7 +907,7 @@
    "raw": 112
   },
   {
-   "id": "v73",
+   "id": "v67",
    "text": "0.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -940,7 +922,7 @@
    "raw": 0.008000000000000007
   },
   {
-   "id": "v74",
+   "id": "v68",
    "text": "88%",
    "fmt": "pct0",
    "rule": "em",
@@ -952,7 +934,7 @@
    "raw": 0.88
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -964,7 +946,7 @@
    "raw": 0.08
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "4%",
    "fmt": "pct0",
    "rule": "em",
@@ -976,7 +958,7 @@
    "raw": 0.04
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -988,7 +970,7 @@
    "raw": 0.5
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "33%",
    "fmt": "pct0",
    "rule": "em",
@@ -1000,7 +982,7 @@
    "raw": 0.3333
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -1012,7 +994,7 @@
    "raw": 0.1667
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1024,7 +1006,7 @@
    "raw": 1
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1036,7 +1018,7 @@
    "raw": 1
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1048,7 +1030,7 @@
    "raw": 0.0
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1060,7 +1042,7 @@
    "raw": 0
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1072,7 +1054,7 @@
    "raw": 0
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1084,7 +1066,7 @@
    "raw": 0.0
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1096,7 +1078,7 @@
    "raw": 0
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1108,7 +1090,7 @@
    "raw": 0
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1120,7 +1102,7 @@
    "raw": 0.1973
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1132,7 +1114,7 @@
    "raw": 1.0
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1144,7 +1126,7 @@
    "raw": 1
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1156,7 +1138,7 @@
    "raw": 1
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1168,7 +1150,7 @@
    "raw": 0.0
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1180,7 +1162,7 @@
    "raw": 0
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1192,7 +1174,7 @@
    "raw": 0
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1204,7 +1186,7 @@
    "raw": 0.2159
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1216,7 +1198,7 @@
    "raw": 1
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1228,7 +1210,7 @@
    "raw": 1.0
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "+1.2",
    "fmt": "s1",
    "rule": "em",
@@ -1240,7 +1222,7 @@
    "raw": 1.2
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1252,7 +1234,7 @@
    "raw": 1
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1264,7 +1246,7 @@
    "raw": 1.0
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "+0.4",
    "fmt": "s1",
    "rule": "em",
@@ -1276,7 +1258,7 @@
    "raw": 0.4
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1288,7 +1270,7 @@
    "raw": 1
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1300,7 +1282,7 @@
    "raw": 1.0
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "+2.8",
    "fmt": "s1",
    "rule": "em",
@@ -1312,7 +1294,7 @@
    "raw": 2.8
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1324,7 +1306,7 @@
    "raw": 1
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1336,7 +1318,7 @@
    "raw": 0.0
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "+0.0",
    "fmt": "s1",
    "rule": "em",
@@ -1348,7 +1330,7 @@
    "raw": 0.0
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1360,7 +1342,7 @@
    "raw": 1
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1372,7 +1354,7 @@
    "raw": 6
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1384,7 +1366,7 @@
    "raw": 2
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "+14",
    "fmt": "sint",
    "rule": "em",
@@ -1396,7 +1378,7 @@
    "raw": 14
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1408,7 +1390,7 @@
    "raw": 0
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "4.00",
    "fmt": "n2",
    "rule": "em",
@@ -1420,7 +1402,7 @@
    "raw": 4.0
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1432,7 +1414,7 @@
    "raw": 0.0
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "21%",
    "fmt": "pct0",
    "rule": "em",
@@ -1444,7 +1426,7 @@
    "raw": 0.2105
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1456,7 +1438,7 @@
    "raw": 0.5
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "41%",
    "fmt": "pct0",
    "rule": "em",
@@ -1468,7 +1450,7 @@
    "raw": 0.4067
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1480,7 +1462,7 @@
    "raw": 0.0
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "+43.2%",
    "fmt": "spp",
    "rule": "em",
@@ -1492,7 +1474,7 @@
    "raw": 0.4321
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "-40.9%",
    "fmt": "spp",
    "rule": "em",
@@ -1504,7 +1486,7 @@
    "raw": -0.4092
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "1%",
    "fmt": "pct0",
    "rule": "em",
@@ -1516,7 +1498,7 @@
    "raw": 0.01
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "40%",
    "fmt": "pct0",
    "rule": "em",
@@ -1528,7 +1510,7 @@
    "raw": 0.3957
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "1.00",
    "fmt": "n2",
    "rule": "em",
@@ -1540,7 +1522,7 @@
    "raw": 1.0
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1552,7 +1534,7 @@
    "raw": 0.0
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "+1.47",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1568,7 +1550,7 @@
    "raw": 1.467
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1584,7 +1566,7 @@
    "raw": 0.0
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "+1.76",
    "fmt": "s2",
    "rule": "em",
@@ -1596,7 +1578,7 @@
    "raw": 1.757
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "+1.80",
    "fmt": "s2",
    "rule": "em",
@@ -1608,7 +1590,7 @@
    "raw": 1.8
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "+0.43",
    "fmt": "s2",
    "rule": "em",
@@ -1620,7 +1602,7 @@
    "raw": 0.432
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "-0.20",
    "fmt": "s2",
    "rule": "em",
@@ -1632,7 +1614,7 @@
    "raw": -0.2
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "-0.43",
    "fmt": "s2",
    "rule": "em",
@@ -1644,7 +1626,7 @@
    "raw": -0.432
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "-0.13",
    "fmt": "s2",
    "rule": "em",
@@ -1656,7 +1638,7 @@
    "raw": -0.133
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -1668,7 +1650,7 @@
    "raw": 0.0
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "73%",
    "fmt": "pct0",
    "rule": "em",
@@ -1680,7 +1662,7 @@
    "raw": 0.7302
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -1692,7 +1674,7 @@
    "raw": 0.75
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1704,7 +1686,7 @@
    "raw": 1
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1716,7 +1698,7 @@
    "raw": 1
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "15.0",
    "fmt": "n1",
    "rule": "em",
@@ -1728,7 +1710,7 @@
    "raw": 15.0
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "2.3",
    "fmt": "n1",
    "rule": "em",
@@ -1740,7 +1722,7 @@
    "raw": 2.317
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1752,7 +1734,7 @@
    "raw": 1
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1764,7 +1746,7 @@
    "raw": 1
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1776,7 +1758,7 @@
    "raw": 0.0
   },
   {
-   "id": "v143",
+   "id": "v137",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1788,7 +1770,7 @@
    "raw": 1.0
   },
   {
-   "id": "v144",
+   "id": "v138",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1800,7 +1782,7 @@
    "raw": 1
   },
   {
-   "id": "v145",
+   "id": "v139",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1812,7 +1794,7 @@
    "raw": 1
   },
   {
-   "id": "v146",
+   "id": "v140",
    "text": "-312",
    "fmt": "ml",
    "rule": "fight",

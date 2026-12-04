@@ -176,44 +176,6 @@
   },
   {
    "id": "v15",
-   "text": "-185",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Marco Tulio",
-    "field": "cost"
-   },
-   "desc": "Market ML Marco Tulio",
-   "raw": -185
-  },
-  {
-   "id": "v16",
-   "text": "64.9%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Marco Tulio"
-   },
-   "desc": "Market implied Marco Tulio",
-   "raw": 0.6491228070175439
-  },
-  {
-   "id": "v17",
-   "text": "-176",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Marco Tulio",
-    "book": "fanduel"
-   },
-   "desc": "Best US ML Marco Tulio",
-   "raw": -176
-  },
-  {
-   "id": "v18",
    "text": "-2.3%",
    "fmt": "spp",
    "rule": "edge",
@@ -227,7 +189,7 @@
    "raw": -0.023423548644338155
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "+158",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -238,7 +200,7 @@
    "raw": 0.3870599122807018
   },
   {
-   "id": "v20",
+   "id": "v17",
    "text": "38.7%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -249,7 +211,7 @@
    "raw": 0.3870599122807018
   },
   {
-   "id": "v21",
+   "id": "v18",
    "text": "+150",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -260,7 +222,7 @@
    "raw": 150
   },
   {
-   "id": "v22",
+   "id": "v19",
    "text": "40.0%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -271,59 +233,21 @@
    "raw": 0.4
   },
   {
-   "id": "v23",
-   "text": "+149",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Jun Yong Park",
-    "field": "cost"
-   },
-   "desc": "Market ML JunYong Park",
-   "raw": 149
-  },
-  {
-   "id": "v24",
-   "text": "40.2%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Jun Yong Park"
-   },
-   "desc": "Market implied JunYong Park",
-   "raw": 0.40160642570281124
-  },
-  {
-   "id": "v25",
-   "text": "+154",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Jun Yong Park",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML JunYong Park",
-   "raw": 154
-  },
-  {
-   "id": "v26",
+   "id": "v20",
    "text": "-1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v20",
-     "v22"
+     "v17",
+     "v19"
     ]
    },
    "desc": "Edge ML JunYong Park",
    "raw": -0.012940087719298221
   },
   {
-   "id": "v27",
+   "id": "v21",
    "text": "+108",
    "fmt": "mlp",
    "rule": "pub",
@@ -334,7 +258,7 @@
    "raw": 0.48043597071304633
   },
   {
-   "id": "v28",
+   "id": "v22",
    "text": "48.0%",
    "fmt": "pct1",
    "rule": "pub",
@@ -345,46 +269,45 @@
    "raw": 0.48043597071304633
   },
   {
-   "id": "v29",
-   "text": "+100",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v23",
+   "text": "+111",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 100
+   "desc": "Listed GTD price",
+   "raw": 0.4730431309904154
   },
   {
-   "id": "v30",
-   "text": "50.0%",
+   "id": "v24",
+   "text": "47.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.5
+   "desc": "Listed GTD %",
+   "raw": 0.4730431309904154
   },
   {
-   "id": "v31",
-   "text": "-2.0%",
+   "id": "v25",
+   "text": "+0.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v28",
-     "v30"
+     "v22",
+     "v24"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": -0.019564029286953666
+   "desc": "Edge GTD vs listed",
+   "raw": 0.0073928397226309395
   },
   {
-   "id": "v32",
+   "id": "v26",
    "text": "-108",
    "fmt": "mlp",
    "rule": "pub",
@@ -396,7 +319,7 @@
    "raw": 0.5195640292869537
   },
   {
-   "id": "v33",
+   "id": "v27",
    "text": "52.0%",
    "fmt": "pct1",
    "rule": "pub",
@@ -408,46 +331,59 @@
    "raw": 0.5195640292869537
   },
   {
-   "id": "v34",
-   "text": "-130",
+   "id": "v28",
+   "text": "-110",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -130
+   "desc": "Listed ITD book",
+   "raw": -110
   },
   {
-   "id": "v35",
-   "text": "56.5%",
+   "id": "v29",
+   "text": "52.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.5652173913043478
+   "desc": "Listed ITD book implied",
+   "raw": 0.5238095238095238
   },
   {
-   "id": "v36",
-   "text": "-4.6%",
+   "id": "v30",
+   "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v33",
-     "v35"
+     "v27",
+     "v29"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.04565336201739412
+   "desc": "Edge ITD vs listed",
+   "raw": -0.00424549452257017
   },
   {
-   "id": "v37",
+   "id": "v31",
    "text": "+242",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -459,7 +395,7 @@
    "raw": 0.29237313647742874
   },
   {
-   "id": "v38",
+   "id": "v32",
    "text": "29.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -471,46 +407,59 @@
    "raw": 0.29237313647742874
   },
   {
-   "id": "v39",
-   "text": "+230",
+   "id": "v33",
+   "text": "+240",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Marco Tulio Points",
-    "field": "cost"
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "dec",
+    "fighter": "Marco Tulio",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Marco Tulio",
-   "raw": 230
+   "desc": "Listed dec book Marco Tulio",
+   "raw": 240
   },
   {
-   "id": "v40",
-   "text": "30.3%",
+   "id": "v34",
+   "text": "29.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Marco Tulio Points"
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "dec",
+    "fighter": "Marco Tulio",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Marco Tulio",
-   "raw": 0.30303030303030304
+   "desc": "Listed dec book Marco Tulio implied",
+   "raw": 0.29411764705882354
   },
   {
-   "id": "v41",
-   "text": "-1.1%",
+   "id": "v35",
+   "text": "-0.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v38",
-     "v40"
+     "v32",
+     "v34"
     ]
    },
    "desc": "Edge dec Marco Tulio",
-   "raw": -0.010657166552874298
+   "raw": -0.001744510581394798
   },
   {
-   "id": "v42",
+   "id": "v36",
    "text": "+255",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -522,7 +471,7 @@
    "raw": 0.28132506142304237
   },
   {
-   "id": "v43",
+   "id": "v37",
    "text": "28.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -534,46 +483,47 @@
    "raw": 0.28132506142304237
   },
   {
-   "id": "v44",
-   "text": "+150",
+   "id": "v38",
+   "text": "+175",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Marco Tulio KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Marco Tulio",
-   "raw": 150
+   "desc": "Listed ko Marco Tulio",
+   "raw": 175
   },
   {
-   "id": "v45",
-   "text": "40.0%",
+   "id": "v39",
+   "text": "36.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Marco Tulio KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Marco Tulio",
-   "raw": 0.4
+   "desc": "Listed ko implied Marco Tulio",
+   "raw": 0.36363636363636365
   },
   {
-   "id": "v46",
-   "text": "-11.9%",
+   "id": "v40",
+   "text": "-8.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v43",
-     "v45"
+     "v37",
+     "v39"
     ]
    },
    "desc": "Edge ko Marco Tulio",
-   "raw": -0.11867493857695766
+   "raw": -0.08231130221332128
   },
   {
-   "id": "v47",
+   "id": "v41",
    "text": "+2448",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -585,7 +535,7 @@
    "raw": 0.0392418898188271
   },
   {
-   "id": "v48",
+   "id": "v42",
    "text": "3.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -597,46 +547,47 @@
    "raw": 0.0392418898188271
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+2000",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Marco Tulio Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Marco Tulio",
+   "desc": "Listed sub Marco Tulio",
    "raw": 2000
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "4.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Marco Tulio Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Marco Tulio",
+   "desc": "Listed sub implied Marco Tulio",
    "raw": 0.047619047619047616
   },
   {
-   "id": "v51",
+   "id": "v45",
    "text": "-0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v48",
-     "v50"
+     "v42",
+     "v44"
     ]
    },
    "desc": "Edge sub Marco Tulio",
    "raw": -0.008377157800220518
   },
   {
-   "id": "v52",
+   "id": "v46",
    "text": "+212",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -648,7 +599,7 @@
    "raw": 0.32056695124186946
   },
   {
-   "id": "v53",
+   "id": "v47",
    "text": "32.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -660,51 +611,59 @@
    "raw": 0.32056695124186946
   },
   {
-   "id": "v54",
-   "text": "+123",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v48",
+   "text": "+170",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Marco Tulio KO/TKO/DQ",
-     "Marco Tulio Submission"
-    ]
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "itd",
+    "fighter": "Marco Tulio",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Marco Tulio",
-   "raw": 0.44761904761904764
+   "desc": "Listed itd book Marco Tulio",
+   "raw": 170
   },
   {
-   "id": "v55",
-   "text": "44.8%",
+   "id": "v49",
+   "text": "37.0%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Marco Tulio KO/TKO/DQ",
-     "Marco Tulio Submission"
-    ]
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "itd",
+    "fighter": "Marco Tulio",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Marco Tulio",
-   "raw": 0.44761904761904764
+   "desc": "Listed itd book Marco Tulio implied",
+   "raw": 0.37037037037037035
   },
   {
-   "id": "v56",
-   "text": "-12.7%",
+   "id": "v50",
+   "text": "-5.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v53",
-     "v55"
+     "v47",
+     "v49"
     ]
    },
    "desc": "Edge itd Marco Tulio",
-   "raw": -0.12705209637717818
+   "raw": -0.04980341912850089
   },
   {
-   "id": "v57",
+   "id": "v51",
    "text": "+432",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -716,7 +675,7 @@
    "raw": 0.18806283423561757
   },
   {
-   "id": "v58",
+   "id": "v52",
    "text": "18.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -728,46 +687,59 @@
    "raw": 0.18806283423561757
   },
   {
-   "id": "v59",
-   "text": "+300",
+   "id": "v53",
+   "text": "+350",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Jun Yong Park Points",
-    "field": "cost"
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "dec",
+    "fighter": "JunYong Park",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "b-dec"
    },
-   "desc": "Market dec JunYong Park",
-   "raw": 300
+   "desc": "Listed dec book JunYong Park",
+   "raw": 350
   },
   {
-   "id": "v60",
-   "text": "25.0%",
+   "id": "v54",
+   "text": "22.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Jun Yong Park Points"
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "dec",
+    "fighter": "JunYong Park",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied JunYong Park",
-   "raw": 0.25
+   "desc": "Listed dec book JunYong Park implied",
+   "raw": 0.2222222222222222
   },
   {
-   "id": "v61",
-   "text": "-6.2%",
+   "id": "v55",
+   "text": "-3.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v58",
-     "v60"
+     "v52",
+     "v54"
     ]
    },
    "desc": "Edge dec JunYong Park",
-   "raw": -0.061937165764382435
+   "raw": -0.034159387986604645
   },
   {
-   "id": "v62",
+   "id": "v56",
    "text": "+858",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -779,7 +751,7 @@
    "raw": 0.1044179347850516
   },
   {
-   "id": "v63",
+   "id": "v57",
    "text": "10.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -791,46 +763,47 @@
    "raw": 0.1044179347850516
   },
   {
-   "id": "v64",
-   "text": "+998",
+   "id": "v58",
+   "text": "+850",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Jun Yong Park KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko JunYong Park",
-   "raw": 998
+   "desc": "Listed ko JunYong Park",
+   "raw": 850
   },
   {
-   "id": "v65",
-   "text": "9.1%",
+   "id": "v59",
+   "text": "10.5%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Jun Yong Park KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied JunYong Park",
-   "raw": 0.09107468123861566
+   "desc": "Listed ko implied JunYong Park",
+   "raw": 0.10526315789473684
   },
   {
-   "id": "v66",
-   "text": "+1.3%",
+   "id": "v60",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v63",
-     "v65"
+     "v57",
+     "v59"
     ]
    },
    "desc": "Edge ko JunYong Park",
-   "raw": 0.013343253546435938
+   "raw": -0.0008452231096852392
   },
   {
-   "id": "v67",
+   "id": "v61",
    "text": "+957",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -842,7 +815,7 @@
    "raw": 0.09457914326003262
   },
   {
-   "id": "v68",
+   "id": "v62",
    "text": "9.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -854,46 +827,47 @@
    "raw": 0.09457914326003262
   },
   {
-   "id": "v69",
-   "text": "+674",
+   "id": "v63",
+   "text": "+650",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Jun Yong Park Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub JunYong Park",
-   "raw": 674
+   "desc": "Listed sub JunYong Park",
+   "raw": 650
   },
   {
-   "id": "v70",
-   "text": "12.9%",
+   "id": "v64",
+   "text": "13.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Jun Yong Park Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied JunYong Park",
-   "raw": 0.12919896640826872
+   "desc": "Listed sub implied JunYong Park",
+   "raw": 0.13333333333333333
   },
   {
-   "id": "v71",
-   "text": "-3.5%",
+   "id": "v65",
+   "text": "-3.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v68",
-     "v70"
+     "v62",
+     "v64"
     ]
    },
    "desc": "Edge sub JunYong Park",
-   "raw": -0.0346198231482361
+   "raw": -0.03875419007330071
   },
   {
-   "id": "v72",
+   "id": "v66",
    "text": "+403",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -905,7 +879,7 @@
    "raw": 0.19899707804508424
   },
   {
-   "id": "v73",
+   "id": "v67",
    "text": "19.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -917,51 +891,59 @@
    "raw": 0.19899707804508424
   },
   {
-   "id": "v74",
-   "text": "+354",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v68",
+   "text": "+450",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Jun Yong Park KO/TKO/DQ",
-     "Jun Yong Park Submission"
-    ]
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "itd",
+    "fighter": "JunYong Park",
+    "book": "BetMGM",
+    "feed": "bp",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price JunYong Park",
-   "raw": 0.2202736476468844
+   "desc": "Listed itd book JunYong Park",
+   "raw": 450
   },
   {
-   "id": "v75",
-   "text": "22.0%",
+   "id": "v69",
+   "text": "18.2%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Jun Yong Park KO/TKO/DQ",
-     "Jun Yong Park Submission"
-    ]
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "itd",
+    "fighter": "JunYong Park",
+    "book": "BetMGM",
+    "feed": "bp",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied JunYong Park",
-   "raw": 0.2202736476468844
+   "desc": "Listed itd book JunYong Park implied",
+   "raw": 0.18181818181818182
   },
   {
-   "id": "v76",
-   "text": "-2.1%",
+   "id": "v70",
+   "text": "+1.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v73",
-     "v75"
+     "v67",
+     "v69"
     ]
    },
    "desc": "Edge itd JunYong Park",
-   "raw": -0.02127656960180016
+   "raw": 0.017178896226902413
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "-175",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -977,7 +959,7 @@
    "raw": -175
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "-179",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -994,7 +976,7 @@
    "raw": -179
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "0.7",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -1009,7 +991,7 @@
    "raw": 0.007000000000000006
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "55%",
    "fmt": "pct0",
    "rule": "em",
@@ -1021,7 +1003,7 @@
    "raw": 0.551
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "27%",
    "fmt": "pct0",
    "rule": "em",
@@ -1033,7 +1015,7 @@
    "raw": 0.2694
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "18%",
    "fmt": "pct0",
    "rule": "em",
@@ -1045,7 +1027,7 @@
    "raw": 0.1796
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "81%",
    "fmt": "pct0",
    "rule": "em",
@@ -1057,7 +1039,7 @@
    "raw": 0.8073
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "10%",
    "fmt": "pct0",
    "rule": "em",
@@ -1069,7 +1051,7 @@
    "raw": 0.0957
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "10%",
    "fmt": "pct0",
    "rule": "em",
@@ -1081,7 +1063,7 @@
    "raw": 0.097
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1093,7 +1075,7 @@
    "raw": 4
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "13",
    "fmt": "int",
    "rule": "em",
@@ -1105,7 +1087,7 @@
    "raw": 13
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "39%",
    "fmt": "pct0",
    "rule": "em",
@@ -1117,7 +1099,7 @@
    "raw": 0.3865
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1129,7 +1111,7 @@
    "raw": 2
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1141,7 +1123,7 @@
    "raw": 2
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "9%",
    "fmt": "pct0",
    "rule": "em",
@@ -1153,7 +1135,7 @@
    "raw": 0.0861
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1165,7 +1147,7 @@
    "raw": 1
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1177,7 +1159,7 @@
    "raw": 1
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1189,7 +1171,7 @@
    "raw": 0.2178
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -1201,7 +1183,7 @@
    "raw": 0.6135
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1213,7 +1195,7 @@
    "raw": 2
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1225,7 +1207,7 @@
    "raw": 2
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "3%",
    "fmt": "pct0",
    "rule": "em",
@@ -1237,7 +1219,7 @@
    "raw": 0.0342
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1249,7 +1231,7 @@
    "raw": 0
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1261,7 +1243,7 @@
    "raw": 1
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1273,7 +1255,7 @@
    "raw": 0.2529
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1285,7 +1267,7 @@
    "raw": 2
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1297,7 +1279,7 @@
    "raw": 1
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1309,7 +1291,7 @@
    "raw": 1
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1321,7 +1303,7 @@
    "raw": 3
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "6",
    "fmt": "int",
    "rule": "em",
@@ -1333,7 +1315,7 @@
    "raw": 6
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1345,7 +1327,7 @@
    "raw": 2
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1357,7 +1339,7 @@
    "raw": 1.0
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "+5.2",
    "fmt": "s1",
    "rule": "em",
@@ -1369,7 +1351,7 @@
    "raw": 5.203
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1381,7 +1363,7 @@
    "raw": 4
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "33%",
    "fmt": "pct0",
    "rule": "em",
@@ -1393,7 +1375,7 @@
    "raw": 0.3333
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "+4.7",
    "fmt": "s1",
    "rule": "em",
@@ -1405,7 +1387,7 @@
    "raw": 4.655
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1417,7 +1399,7 @@
    "raw": 3
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1429,7 +1411,7 @@
    "raw": 0.0
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "-2.0",
    "fmt": "s1",
    "rule": "em",
@@ -1441,7 +1423,7 @@
    "raw": -2.0
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1453,7 +1435,7 @@
    "raw": 1
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "54%",
    "fmt": "pct0",
    "rule": "em",
@@ -1465,7 +1447,7 @@
    "raw": 0.5385
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -1477,7 +1459,7 @@
    "raw": 0.109
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "13",
    "fmt": "int",
    "rule": "em",
@@ -1489,7 +1471,7 @@
    "raw": 13
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1501,7 +1483,7 @@
    "raw": 0.5
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "+1.1",
    "fmt": "s1",
    "rule": "em",
@@ -1513,7 +1495,7 @@
    "raw": 1.078
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "12",
    "fmt": "int",
    "rule": "em",
@@ -1525,7 +1507,7 @@
    "raw": 12
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "88%",
    "fmt": "pct0",
    "rule": "em",
@@ -1537,7 +1519,7 @@
    "raw": 0.875
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "+1.6",
    "fmt": "s1",
    "rule": "em",
@@ -1549,7 +1531,7 @@
    "raw": 1.6
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "8",
    "fmt": "int",
    "rule": "em",
@@ -1561,7 +1543,7 @@
    "raw": 8
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1573,7 +1555,7 @@
    "raw": 7
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1585,7 +1567,7 @@
    "raw": 0
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "+64",
    "fmt": "sint",
    "rule": "em",
@@ -1597,7 +1579,7 @@
    "raw": 64
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "+23",
    "fmt": "sint",
    "rule": "em",
@@ -1609,7 +1591,7 @@
    "raw": 23
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1621,7 +1603,7 @@
    "raw": 4
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1633,7 +1615,7 @@
    "raw": 4
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "+46",
    "fmt": "sint",
    "rule": "em",
@@ -1645,7 +1627,7 @@
    "raw": 46
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1657,7 +1639,7 @@
    "raw": -10
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "-18",
    "fmt": "sint",
    "rule": "em",
@@ -1669,7 +1651,7 @@
    "raw": -18
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "-26",
    "fmt": "sint",
    "rule": "em",
@@ -1681,7 +1663,7 @@
    "raw": -26
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1693,7 +1675,7 @@
    "raw": -7
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1705,7 +1687,7 @@
    "raw": 10
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1717,7 +1699,7 @@
    "raw": 5
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "+17",
    "fmt": "sint",
    "rule": "em",
@@ -1729,7 +1711,7 @@
    "raw": 17
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1741,7 +1723,7 @@
    "raw": -6
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1753,7 +1735,7 @@
    "raw": 9
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "-15",
    "fmt": "sint",
    "rule": "em",
@@ -1765,7 +1747,7 @@
    "raw": -15
   },
   {
-   "id": "v143",
+   "id": "v137",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1777,7 +1759,7 @@
    "raw": 0
   },
   {
-   "id": "v144",
+   "id": "v138",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1789,7 +1771,7 @@
    "raw": 3
   },
   {
-   "id": "v145",
+   "id": "v139",
    "text": "+17",
    "fmt": "sint",
    "rule": "em",
@@ -1801,7 +1783,7 @@
    "raw": 17
   },
   {
-   "id": "v146",
+   "id": "v140",
    "text": "+18",
    "fmt": "sint",
    "rule": "em",
@@ -1813,7 +1795,7 @@
    "raw": 18
   },
   {
-   "id": "v147",
+   "id": "v141",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1825,7 +1807,7 @@
    "raw": 3
   },
   {
-   "id": "v148",
+   "id": "v142",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1837,7 +1819,7 @@
    "raw": -10
   },
   {
-   "id": "v149",
+   "id": "v143",
    "text": "+36",
    "fmt": "sint",
    "rule": "em",
@@ -1849,7 +1831,7 @@
    "raw": 36
   },
   {
-   "id": "v150",
+   "id": "v144",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1861,7 +1843,7 @@
    "raw": -3
   },
   {
-   "id": "v151",
+   "id": "v145",
    "text": "+14",
    "fmt": "sint",
    "rule": "em",
@@ -1873,7 +1855,7 @@
    "raw": 14
   },
   {
-   "id": "v152",
+   "id": "v146",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1885,7 +1867,7 @@
    "raw": 4
   },
   {
-   "id": "v153",
+   "id": "v147",
    "text": "+15",
    "fmt": "sint",
    "rule": "em",
@@ -1897,7 +1879,7 @@
    "raw": 15
   },
   {
-   "id": "v154",
+   "id": "v148",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1909,7 +1891,7 @@
    "raw": 3
   },
   {
-   "id": "v155",
+   "id": "v149",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1921,7 +1903,7 @@
    "raw": -5
   },
   {
-   "id": "v156",
+   "id": "v150",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1933,7 +1915,7 @@
    "raw": -2
   },
   {
-   "id": "v157",
+   "id": "v151",
    "text": "+1",
    "fmt": "sint",
    "rule": "em",
@@ -1945,7 +1927,7 @@
    "raw": 1
   },
   {
-   "id": "v158",
+   "id": "v152",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1957,7 +1939,7 @@
    "raw": 4
   },
   {
-   "id": "v159",
+   "id": "v153",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1969,7 +1951,7 @@
    "raw": 2
   },
   {
-   "id": "v160",
+   "id": "v154",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1981,7 +1963,7 @@
    "raw": 5
   },
   {
-   "id": "v161",
+   "id": "v155",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1993,7 +1975,7 @@
    "raw": 5
   },
   {
-   "id": "v162",
+   "id": "v156",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -2005,7 +1987,7 @@
    "raw": 6
   },
   {
-   "id": "v163",
+   "id": "v157",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -2017,7 +1999,7 @@
    "raw": 16
   },
   {
-   "id": "v164",
+   "id": "v158",
    "text": "+18",
    "fmt": "sint",
    "rule": "em",
@@ -2029,7 +2011,7 @@
    "raw": 18
   },
   {
-   "id": "v165",
+   "id": "v159",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -2041,7 +2023,7 @@
    "raw": 4
   },
   {
-   "id": "v166",
+   "id": "v160",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -2053,7 +2035,7 @@
    "raw": 8
   },
   {
-   "id": "v167",
+   "id": "v161",
    "text": "0.86",
    "fmt": "n2",
    "rule": "em",
@@ -2065,7 +2047,7 @@
    "raw": 0.865
   },
   {
-   "id": "v168",
+   "id": "v162",
    "text": "1.69",
    "fmt": "n2",
    "rule": "em",
@@ -2077,7 +2059,7 @@
    "raw": 1.69
   },
   {
-   "id": "v169",
+   "id": "v163",
    "text": "40%",
    "fmt": "pct0",
    "rule": "em",
@@ -2089,7 +2071,7 @@
    "raw": 0.4
   },
   {
-   "id": "v170",
+   "id": "v164",
    "text": "43%",
    "fmt": "pct0",
    "rule": "em",
@@ -2101,7 +2083,7 @@
    "raw": 0.4286
   },
   {
-   "id": "v171",
+   "id": "v165",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -2113,7 +2095,7 @@
    "raw": 0.0
   },
   {
-   "id": "v172",
+   "id": "v166",
    "text": "55%",
    "fmt": "pct0",
    "rule": "em",
@@ -2125,7 +2107,7 @@
    "raw": 0.5455
   },
   {
-   "id": "v173",
+   "id": "v167",
    "text": "11%",
    "fmt": "pct0",
    "rule": "em",
@@ -2137,7 +2119,7 @@
    "raw": 0.1067
   },
   {
-   "id": "v174",
+   "id": "v168",
    "text": "30%",
    "fmt": "pct0",
    "rule": "em",
@@ -2149,7 +2131,7 @@
    "raw": 0.2988
   },
   {
-   "id": "v175",
+   "id": "v169",
    "text": "-0.8%",
    "fmt": "spp",
    "rule": "em",
@@ -2161,7 +2143,7 @@
    "raw": -0.0082
   },
   {
-   "id": "v176",
+   "id": "v170",
    "text": "+8.6%",
    "fmt": "spp",
    "rule": "em",
@@ -2173,7 +2155,7 @@
    "raw": 0.0864
   },
   {
-   "id": "v177",
+   "id": "v171",
    "text": "11%",
    "fmt": "pct0",
    "rule": "em",
@@ -2185,7 +2167,7 @@
    "raw": 0.1106
   },
   {
-   "id": "v178",
+   "id": "v172",
    "text": "21%",
    "fmt": "pct0",
    "rule": "em",
@@ -2197,7 +2179,7 @@
    "raw": 0.2066
   },
   {
-   "id": "v179",
+   "id": "v173",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -2209,7 +2191,7 @@
    "raw": 0.0
   },
   {
-   "id": "v180",
+   "id": "v174",
    "text": "0.84",
    "fmt": "n2",
    "rule": "em",
@@ -2221,7 +2203,7 @@
    "raw": 0.845
   },
   {
-   "id": "v181",
+   "id": "v175",
    "text": "+3.98",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2237,7 +2219,7 @@
    "raw": 3.981
   },
   {
-   "id": "v182",
+   "id": "v176",
    "text": "+0.82",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2253,7 +2235,7 @@
    "raw": 0.821
   },
   {
-   "id": "v183",
+   "id": "v177",
    "text": "+3.94",
    "fmt": "s2",
    "rule": "em",
@@ -2265,7 +2247,7 @@
    "raw": 3.945
   },
   {
-   "id": "v184",
+   "id": "v178",
    "text": "+0.77",
    "fmt": "s2",
    "rule": "em",
@@ -2277,7 +2259,7 @@
    "raw": 0.772
   },
   {
-   "id": "v185",
+   "id": "v179",
    "text": "+1.90",
    "fmt": "s2",
    "rule": "em",
@@ -2289,7 +2271,7 @@
    "raw": 1.904
   },
   {
-   "id": "v186",
+   "id": "v180",
    "text": "+1.32",
    "fmt": "s2",
    "rule": "em",
@@ -2301,7 +2283,7 @@
    "raw": 1.321
   },
   {
-   "id": "v187",
+   "id": "v181",
    "text": "+1.36",
    "fmt": "s2",
    "rule": "em",
@@ -2313,7 +2295,7 @@
    "raw": 1.356
   },
   {
-   "id": "v188",
+   "id": "v182",
    "text": "-0.47",
    "fmt": "s2",
    "rule": "em",
@@ -2325,7 +2307,7 @@
    "raw": -0.469
   },
   {
-   "id": "v189",
+   "id": "v183",
    "text": "+0.72",
    "fmt": "s2",
    "rule": "em",
@@ -2337,7 +2319,7 @@
    "raw": 0.721
   },
   {
-   "id": "v190",
+   "id": "v184",
    "text": "-0.03",
    "fmt": "s2",
    "rule": "em",
@@ -2349,7 +2331,7 @@
    "raw": -0.031
   },
   {
-   "id": "v191",
+   "id": "v185",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -2361,7 +2343,7 @@
    "raw": 0.6145
   },
   {
-   "id": "v192",
+   "id": "v186",
    "text": "59%",
    "fmt": "pct0",
    "rule": "em",
@@ -2373,7 +2355,7 @@
    "raw": 0.5937
   },
   {
-   "id": "v193",
+   "id": "v187",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -2385,7 +2367,7 @@
    "raw": 4
   },
   {
-   "id": "v194",
+   "id": "v188",
    "text": "8.7",
    "fmt": "n1",
    "rule": "em",
@@ -2397,7 +2379,7 @@
    "raw": 8.667
   },
   {
-   "id": "v195",
+   "id": "v189",
    "text": "12.3",
    "fmt": "n1",
    "rule": "em",
@@ -2409,7 +2391,7 @@
    "raw": 12.29
   },
   {
-   "id": "v196",
+   "id": "v190",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -2421,7 +2403,7 @@
    "raw": 0.25
   },
   {
-   "id": "v197",
+   "id": "v191",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -2433,7 +2415,7 @@
    "raw": 0.0769
   },
   {
-   "id": "v198",
+   "id": "v192",
    "text": "+3.98",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2449,7 +2431,7 @@
    "raw": 3.981
   },
   {
-   "id": "v199",
+   "id": "v193",
    "text": "+0.82",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2465,7 +2447,7 @@
    "raw": 0.821
   },
   {
-   "id": "v200",
+   "id": "v194",
    "text": "70.8%",
    "fmt": "pct1",
    "rule": "bt",
@@ -2477,7 +2459,7 @@
    "raw": 0.708
   },
   {
-   "id": "v201",
+   "id": "v195",
    "text": "62.1%",
    "fmt": "pct1",
    "rule": "bt",
@@ -2489,7 +2471,7 @@
    "raw": 0.6209
   },
   {
-   "id": "v202",
+   "id": "v196",
    "text": "+11.0%",
    "fmt": "spp",
    "rule": "bt",
@@ -2501,7 +2483,7 @@
    "raw": 0.1099
   },
   {
-   "id": "v203",
+   "id": "v197",
    "text": "+1.1%",
    "fmt": "spp",
    "rule": "bt",
@@ -2514,7 +2496,7 @@
    "raw": 0.0114
   },
   {
-   "id": "v204",
+   "id": "v198",
    "text": "+20.9%",
    "fmt": "spp",
    "rule": "bt",
@@ -2527,7 +2509,7 @@
    "raw": 0.2092
   },
   {
-   "id": "v205",
+   "id": "v199",
    "text": "250",
    "fmt": "int",
    "rule": "bt",
@@ -2539,7 +2521,7 @@
    "raw": 250
   },
   {
-   "id": "v206",
+   "id": "v200",
    "text": "-182",
    "fmt": "ml",
    "rule": "fight",
@@ -2552,7 +2534,7 @@
    "raw": -182
   },
   {
-   "id": "v207",
+   "id": "v201",
    "text": "-161",
    "fmt": "ml",
    "rule": "fight",
@@ -2565,7 +2547,7 @@
    "raw": -161
   },
   {
-   "id": "v208",
+   "id": "v202",
    "text": "-556",
    "fmt": "ml",
    "rule": "fight",
@@ -2578,7 +2560,7 @@
    "raw": -556
   },
   {
-   "id": "v209",
+   "id": "v203",
    "text": "-500",
    "fmt": "ml",
    "rule": "fight",
@@ -2591,7 +2573,7 @@
    "raw": -500
   },
   {
-   "id": "v210",
+   "id": "v204",
    "text": "+184",
    "fmt": "ml",
    "rule": "fight",
@@ -2604,7 +2586,7 @@
    "raw": 184
   },
   {
-   "id": "v211",
+   "id": "v205",
    "text": "-189",
    "fmt": "ml",
    "rule": "fight",
@@ -2617,7 +2599,7 @@
    "raw": -189
   },
   {
-   "id": "v212",
+   "id": "v206",
    "text": "-222",
    "fmt": "ml",
    "rule": "fight",
@@ -2630,7 +2612,7 @@
    "raw": -222
   },
   {
-   "id": "v213",
+   "id": "v207",
    "text": "-196",
    "fmt": "ml",
    "rule": "fight",
@@ -2643,7 +2625,7 @@
    "raw": -196
   },
   {
-   "id": "v214",
+   "id": "v208",
    "text": "-146",
    "fmt": "ml",
    "rule": "fight",
@@ -2656,7 +2638,7 @@
    "raw": -146
   },
   {
-   "id": "v215",
+   "id": "v209",
    "text": "-227",
    "fmt": "ml",
    "rule": "fight",
@@ -2669,7 +2651,7 @@
    "raw": -227
   },
   {
-   "id": "v216",
+   "id": "v210",
    "text": "-230",
    "fmt": "ml",
    "rule": "fight",
@@ -2682,7 +2664,7 @@
    "raw": -230
   },
   {
-   "id": "v217",
+   "id": "v211",
    "text": "-200",
    "fmt": "ml",
    "rule": "fight",

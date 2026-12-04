@@ -141,44 +141,6 @@
   },
   {
    "id": "v12",
-   "text": "-127",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Luke Riley",
-    "field": "cost"
-   },
-   "desc": "Market ML Luke Riley",
-   "raw": -127
-  },
-  {
-   "id": "v13",
-   "text": "55.9%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Luke Riley"
-   },
-   "desc": "Market implied Luke Riley",
-   "raw": 0.5594713656387665
-  },
-  {
-   "id": "v14",
-   "text": "-125",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Luke Riley",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Luke Riley",
-   "raw": -125
-  },
-  {
-   "id": "v15",
    "text": "-1.3%",
    "fmt": "spp",
    "rule": "edge",
@@ -192,7 +154,7 @@
    "raw": -0.013303152958152986
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "+118",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -203,7 +165,7 @@
    "raw": 0.4577475974025974
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "45.8%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -214,7 +176,7 @@
    "raw": 0.4577475974025974
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "+105",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -225,7 +187,7 @@
    "raw": 105
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "48.8%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -236,59 +198,21 @@
    "raw": 0.4878048780487805
   },
   {
-   "id": "v20",
-   "text": "+104",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Gabriel Santos",
-    "field": "cost"
-   },
-   "desc": "Market ML Gabriel Santos",
-   "raw": 104
-  },
-  {
-   "id": "v21",
-   "text": "49.0%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Gabriel Santos"
-   },
-   "desc": "Market implied Gabriel Santos",
-   "raw": 0.49019607843137253
-  },
-  {
-   "id": "v22",
-   "text": "+105",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Gabriel Santos",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Gabriel Santos",
-   "raw": 105
-  },
-  {
-   "id": "v23",
+   "id": "v17",
    "text": "-3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v17",
-     "v19"
+     "v14",
+     "v16"
     ]
    },
    "desc": "Edge ML Gabriel Santos",
    "raw": -0.03005728064618307
   },
   {
-   "id": "v24",
+   "id": "v18",
    "text": "+138",
    "fmt": "mlp",
    "rule": "pub",
@@ -299,7 +223,7 @@
    "raw": 0.42092816265964905
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "42.1%",
    "fmt": "pct1",
    "rule": "pub",
@@ -310,46 +234,45 @@
    "raw": 0.42092816265964905
   },
   {
-   "id": "v26",
-   "text": "+134",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v20",
+   "text": "+151",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 134
+   "desc": "Listed GTD price",
+   "raw": 0.39788208192192587
   },
   {
-   "id": "v27",
-   "text": "42.7%",
+   "id": "v21",
+   "text": "39.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.42735042735042733
+   "desc": "Listed GTD %",
+   "raw": 0.39788208192192587
   },
   {
-   "id": "v28",
-   "text": "-0.6%",
+   "id": "v22",
+   "text": "+2.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v25",
-     "v27"
+     "v19",
+     "v21"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": -0.006422264690778279
+   "desc": "Edge GTD vs listed",
+   "raw": 0.023046080737723185
   },
   {
-   "id": "v29",
+   "id": "v23",
    "text": "-138",
    "fmt": "mlp",
    "rule": "pub",
@@ -361,7 +284,7 @@
    "raw": 0.579071837340351
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "57.9%",
    "fmt": "pct1",
    "rule": "pub",
@@ -373,46 +296,59 @@
    "raw": 0.579071837340351
   },
   {
-   "id": "v31",
-   "text": "-172",
+   "id": "v25",
+   "text": "-170",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -172
+   "desc": "Listed ITD book",
+   "raw": -170
   },
   {
-   "id": "v32",
-   "text": "63.2%",
+   "id": "v26",
+   "text": "63.0%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.6323529411764706
+   "desc": "Listed ITD book implied",
+   "raw": 0.6296296296296297
   },
   {
-   "id": "v33",
-   "text": "-5.3%",
+   "id": "v27",
+   "text": "-5.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v30",
-     "v32"
+     "v24",
+     "v26"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.053281103836119614
+   "desc": "Edge ITD vs listed",
+   "raw": -0.0505577922892787
   },
   {
-   "id": "v34",
+   "id": "v28",
    "text": "+351",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -424,7 +360,7 @@
    "raw": 0.22174380737183755
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "22.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -436,46 +372,59 @@
    "raw": 0.22174380737183755
   },
   {
-   "id": "v36",
-   "text": "+330",
+   "id": "v30",
+   "text": "+360",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Luke Riley Points",
-    "field": "cost"
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "dec",
+    "fighter": "Luke Riley",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Luke Riley",
-   "raw": 330
+   "desc": "Listed dec book Luke Riley",
+   "raw": 360
   },
   {
-   "id": "v37",
-   "text": "23.3%",
+   "id": "v31",
+   "text": "21.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Luke Riley Points"
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "dec",
+    "fighter": "Luke Riley",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Luke Riley",
-   "raw": 0.23255813953488372
+   "desc": "Listed dec book Luke Riley implied",
+   "raw": 0.21739130434782608
   },
   {
-   "id": "v38",
-   "text": "-1.1%",
+   "id": "v32",
+   "text": "+0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v35",
-     "v37"
+     "v29",
+     "v31"
     ]
    },
    "desc": "Edge dec Luke Riley",
-   "raw": -0.01081433216304617
+   "raw": 0.004352503024011467
   },
   {
-   "id": "v39",
+   "id": "v33",
    "text": "+253",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -487,7 +436,7 @@
    "raw": 0.2832629794200919
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "28.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -499,46 +448,47 @@
    "raw": 0.2832629794200919
   },
   {
-   "id": "v41",
-   "text": "+188",
+   "id": "v35",
+   "text": "+194",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Luke Riley KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Luke Riley",
-   "raw": 188
+   "desc": "Listed ko Luke Riley",
+   "raw": 194
   },
   {
-   "id": "v42",
-   "text": "34.7%",
+   "id": "v36",
+   "text": "34.0%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Luke Riley KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Luke Riley",
-   "raw": 0.3472222222222222
+   "desc": "Listed ko implied Luke Riley",
+   "raw": 0.3401360544217687
   },
   {
-   "id": "v43",
-   "text": "-6.4%",
+   "id": "v37",
+   "text": "-5.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v40",
-     "v42"
+     "v34",
+     "v36"
     ]
    },
    "desc": "Edge ko Luke Riley",
-   "raw": -0.06395924280213033
+   "raw": -0.05687307500167682
   },
   {
-   "id": "v44",
+   "id": "v38",
    "text": "+2585",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -550,7 +500,7 @@
    "raw": 0.03724561580547317
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "3.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -562,46 +512,47 @@
    "raw": 0.03724561580547317
   },
   {
-   "id": "v46",
-   "text": "+2000",
+   "id": "v40",
+   "text": "+2095",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Luke Riley Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Luke Riley",
-   "raw": 2000
+   "desc": "Listed sub Luke Riley",
+   "raw": 2095
   },
   {
-   "id": "v47",
-   "text": "4.8%",
+   "id": "v41",
+   "text": "4.6%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Luke Riley Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Luke Riley",
-   "raw": 0.047619047619047616
+   "desc": "Listed sub implied Luke Riley",
+   "raw": 0.04555808656036447
   },
   {
-   "id": "v48",
-   "text": "-1.0%",
+   "id": "v42",
+   "text": "-0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v45",
-     "v47"
+     "v39",
+     "v41"
     ]
    },
    "desc": "Edge sub Luke Riley",
-   "raw": -0.010373431813574446
+   "raw": -0.008312470754891298
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+212",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -613,7 +564,7 @@
    "raw": 0.320508595225565
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "32.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -625,51 +576,59 @@
    "raw": 0.320508595225565
   },
   {
-   "id": "v51",
-   "text": "+153",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v45",
+   "text": "+175",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Luke Riley KO/TKO/DQ",
-     "Luke Riley Submission"
-    ]
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "itd",
+    "fighter": "Luke Riley",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Luke Riley",
-   "raw": 0.3948412698412698
+   "desc": "Listed itd book Luke Riley",
+   "raw": 175
   },
   {
-   "id": "v52",
-   "text": "39.5%",
+   "id": "v46",
+   "text": "36.4%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Luke Riley KO/TKO/DQ",
-     "Luke Riley Submission"
-    ]
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "itd",
+    "fighter": "Luke Riley",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Luke Riley",
-   "raw": 0.3948412698412698
+   "desc": "Listed itd book Luke Riley implied",
+   "raw": 0.36363636363636365
   },
   {
-   "id": "v53",
-   "text": "-7.4%",
+   "id": "v47",
+   "text": "-4.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v50",
-     "v52"
+     "v44",
+     "v46"
     ]
    },
    "desc": "Edge itd Luke Riley",
-   "raw": -0.07433267461570481
+   "raw": -0.04312776841079863
   },
   {
-   "id": "v54",
+   "id": "v48",
    "text": "+402",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -681,7 +640,7 @@
    "raw": 0.19918435528781153
   },
   {
-   "id": "v55",
+   "id": "v49",
    "text": "19.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -693,46 +652,59 @@
    "raw": 0.19918435528781153
   },
   {
-   "id": "v56",
+   "id": "v50",
    "text": "+360",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Gabriel Santos Points",
-    "field": "cost"
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "dec",
+    "fighter": "Gabriel Santos",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Gabriel Santos",
+   "desc": "Listed dec book Gabriel Santos",
    "raw": 360
   },
   {
-   "id": "v57",
+   "id": "v51",
    "text": "21.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Gabriel Santos Points"
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "dec",
+    "fighter": "Gabriel Santos",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Gabriel Santos",
+   "desc": "Listed dec book Gabriel Santos implied",
    "raw": 0.21739130434782608
   },
   {
-   "id": "v58",
+   "id": "v52",
    "text": "-1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v55",
-     "v57"
+     "v49",
+     "v51"
     ]
    },
    "desc": "Edge dec Gabriel Santos",
    "raw": -0.01820694906001455
   },
   {
-   "id": "v59",
+   "id": "v53",
    "text": "+738",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -744,7 +716,7 @@
    "raw": 0.11932818527639819
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "11.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -756,46 +728,47 @@
    "raw": 0.11932818527639819
   },
   {
-   "id": "v61",
-   "text": "+500",
+   "id": "v55",
+   "text": "+519",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Gabriel Santos KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Gabriel Santos",
-   "raw": 500
+   "desc": "Listed ko Gabriel Santos",
+   "raw": 519
   },
   {
-   "id": "v62",
-   "text": "16.7%",
+   "id": "v56",
+   "text": "16.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Gabriel Santos KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Gabriel Santos",
-   "raw": 0.16666666666666666
+   "desc": "Listed ko implied Gabriel Santos",
+   "raw": 0.16155088852988692
   },
   {
-   "id": "v63",
-   "text": "-4.7%",
+   "id": "v57",
+   "text": "-4.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v60",
-     "v62"
+     "v54",
+     "v56"
     ]
    },
    "desc": "Edge ko Gabriel Santos",
-   "raw": -0.04733848139026847
+   "raw": -0.04222270325348873
   },
   {
-   "id": "v64",
+   "id": "v58",
    "text": "+618",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -807,7 +780,7 @@
    "raw": 0.1392350568383877
   },
   {
-   "id": "v65",
+   "id": "v59",
    "text": "13.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -819,46 +792,47 @@
    "raw": 0.1392350568383877
   },
   {
-   "id": "v66",
-   "text": "+475",
+   "id": "v60",
+   "text": "+487",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Gabriel Santos Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Gabriel Santos",
-   "raw": 475
+   "desc": "Listed sub Gabriel Santos",
+   "raw": 487
   },
   {
-   "id": "v67",
-   "text": "17.4%",
+   "id": "v61",
+   "text": "17.0%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Gabriel Santos Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Gabriel Santos",
-   "raw": 0.17391304347826086
+   "desc": "Listed sub implied Gabriel Santos",
+   "raw": 0.17035775127768313
   },
   {
-   "id": "v68",
-   "text": "-3.5%",
+   "id": "v62",
+   "text": "-3.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v65",
-     "v67"
+     "v59",
+     "v61"
     ]
    },
    "desc": "Edge sub Gabriel Santos",
-   "raw": -0.034677986639873176
+   "raw": -0.03112269443929544
   },
   {
-   "id": "v69",
+   "id": "v63",
    "text": "+287",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -870,7 +844,7 @@
    "raw": 0.2585632421147859
   },
   {
-   "id": "v70",
+   "id": "v64",
    "text": "25.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -882,51 +856,59 @@
    "raw": 0.2585632421147859
   },
   {
-   "id": "v71",
-   "text": "+194",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v65",
+   "text": "+235",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Gabriel Santos KO/TKO/DQ",
-     "Gabriel Santos Submission"
-    ]
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "itd",
+    "fighter": "Gabriel Santos",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Gabriel Santos",
-   "raw": 0.3405797101449275
+   "desc": "Listed itd book Gabriel Santos",
+   "raw": 235
   },
   {
-   "id": "v72",
-   "text": "34.1%",
+   "id": "v66",
+   "text": "29.9%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Gabriel Santos KO/TKO/DQ",
-     "Gabriel Santos Submission"
-    ]
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "itd",
+    "fighter": "Gabriel Santos",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Gabriel Santos",
-   "raw": 0.3405797101449275
+   "desc": "Listed itd book Gabriel Santos implied",
+   "raw": 0.29850746268656714
   },
   {
-   "id": "v73",
-   "text": "-8.2%",
+   "id": "v67",
+   "text": "-4.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v70",
-     "v72"
+     "v64",
+     "v66"
     ]
    },
    "desc": "Edge itd Gabriel Santos",
-   "raw": -0.08201646803014162
+   "raw": -0.039944220571781264
   },
   {
-   "id": "v74",
+   "id": "v68",
    "text": "+105",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -942,7 +924,7 @@
    "raw": 105
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "+105",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -959,7 +941,7 @@
    "raw": 105
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "0.5",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -974,7 +956,7 @@
    "raw": 0.0050000000000000044
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "68%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +968,7 @@
    "raw": 0.6752
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "26%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +980,7 @@
    "raw": 0.2611
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "6%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +992,7 @@
    "raw": 0.0637
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "56%",
    "fmt": "pct0",
    "rule": "em",
@@ -1022,7 +1004,7 @@
    "raw": 0.5605
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -1034,7 +1016,7 @@
    "raw": 0.2511
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "19%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +1028,7 @@
    "raw": 0.1883
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1058,7 +1040,7 @@
    "raw": 3
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +1052,7 @@
    "raw": 4
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1082,7 +1064,7 @@
    "raw": 0.6725
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1094,7 +1076,7 @@
    "raw": 2
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1088,7 @@
    "raw": 2
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "27%",
    "fmt": "pct0",
    "rule": "em",
@@ -1118,7 +1100,7 @@
    "raw": 0.2715
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1130,7 +1112,7 @@
    "raw": 1
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1142,7 +1124,7 @@
    "raw": 1
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1154,7 +1136,7 @@
    "raw": 0.2245
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1166,7 +1148,7 @@
    "raw": 0.0
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1178,7 +1160,7 @@
    "raw": 0
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1190,7 +1172,7 @@
    "raw": 0
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "56%",
    "fmt": "pct0",
    "rule": "em",
@@ -1202,7 +1184,7 @@
    "raw": 0.5575
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1214,7 +1196,7 @@
    "raw": 2
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1226,7 +1208,7 @@
    "raw": 2
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1238,7 +1220,7 @@
    "raw": 0.2494
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1250,7 +1232,7 @@
    "raw": 2
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1262,7 +1244,7 @@
    "raw": 1
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1274,7 +1256,7 @@
    "raw": 1
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1286,7 +1268,7 @@
    "raw": 1
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1298,7 +1280,7 @@
    "raw": 1
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1310,7 +1292,7 @@
    "raw": 1
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1322,7 +1304,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "+2.3",
    "fmt": "s1",
    "rule": "em",
@@ -1334,7 +1316,7 @@
    "raw": 2.299
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1346,7 +1328,7 @@
    "raw": 3
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1358,7 +1340,7 @@
    "raw": 1.0
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "+2.7",
    "fmt": "s1",
    "rule": "em",
@@ -1370,7 +1352,7 @@
    "raw": 2.727
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1382,7 +1364,7 @@
    "raw": 2
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1394,7 +1376,7 @@
    "raw": 1.0
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "+4.2",
    "fmt": "s1",
    "rule": "em",
@@ -1406,7 +1388,7 @@
    "raw": 4.2
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1418,7 +1400,7 @@
    "raw": 1
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -1430,7 +1412,7 @@
    "raw": 0.75
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "+0.2",
    "fmt": "s1",
    "rule": "em",
@@ -1442,7 +1424,7 @@
    "raw": 0.25
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1454,7 +1436,7 @@
    "raw": 4
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1466,7 +1448,7 @@
    "raw": 0.5
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "-0.1",
    "fmt": "s1",
    "rule": "em",
@@ -1478,7 +1460,7 @@
    "raw": -0.052
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1490,7 +1472,7 @@
    "raw": 4
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1502,7 +1484,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "-0.2",
    "fmt": "s1",
    "rule": "em",
@@ -1514,7 +1496,7 @@
    "raw": -0.165
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1526,7 +1508,7 @@
    "raw": 3
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "+20",
    "fmt": "sint",
    "rule": "em",
@@ -1538,7 +1520,7 @@
    "raw": 20
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1550,7 +1532,7 @@
    "raw": 13
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1562,7 +1544,7 @@
    "raw": -3
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1574,7 +1556,7 @@
    "raw": 5
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1586,7 +1568,7 @@
    "raw": 10
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "+21",
    "fmt": "sint",
    "rule": "em",
@@ -1598,7 +1580,7 @@
    "raw": 21
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "-19",
    "fmt": "sint",
    "rule": "em",
@@ -1610,7 +1592,7 @@
    "raw": -19
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "+23",
    "fmt": "sint",
    "rule": "em",
@@ -1622,7 +1604,7 @@
    "raw": 23
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1634,7 +1616,7 @@
    "raw": -2
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1646,7 +1628,7 @@
    "raw": 3
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "+19",
    "fmt": "sint",
    "rule": "em",
@@ -1658,7 +1640,7 @@
    "raw": 19
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1670,7 +1652,7 @@
    "raw": 4
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "-12",
    "fmt": "sint",
    "rule": "em",
@@ -1682,7 +1664,7 @@
    "raw": -12
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "-12",
    "fmt": "sint",
    "rule": "em",
@@ -1694,7 +1676,7 @@
    "raw": -12
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1706,7 +1688,7 @@
    "raw": 5
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1718,7 +1700,7 @@
    "raw": 8
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "-15",
    "fmt": "sint",
    "rule": "em",
@@ -1730,7 +1712,7 @@
    "raw": -15
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1742,7 +1724,7 @@
    "raw": 0.0
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "3.80",
    "fmt": "n2",
    "rule": "em",
@@ -1754,7 +1736,7 @@
    "raw": 3.8
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "54%",
    "fmt": "pct0",
    "rule": "em",
@@ -1766,7 +1748,7 @@
    "raw": 0.5417
   },
   {
-   "id": "v143",
+   "id": "v137",
    "text": "38%",
    "fmt": "pct0",
    "rule": "em",
@@ -1778,7 +1760,7 @@
    "raw": 0.375
   },
   {
-   "id": "v144",
+   "id": "v138",
    "text": "88%",
    "fmt": "pct0",
    "rule": "em",
@@ -1790,7 +1772,7 @@
    "raw": 0.875
   },
   {
-   "id": "v145",
+   "id": "v139",
    "text": "1%",
    "fmt": "pct0",
    "rule": "em",
@@ -1802,7 +1784,7 @@
    "raw": 0.012
   },
   {
-   "id": "v146",
+   "id": "v140",
    "text": "36%",
    "fmt": "pct0",
    "rule": "em",
@@ -1814,7 +1796,7 @@
    "raw": 0.3589
   },
   {
-   "id": "v147",
+   "id": "v141",
    "text": "-28.6%",
    "fmt": "spp",
    "rule": "em",
@@ -1826,7 +1808,7 @@
    "raw": -0.2858
   },
   {
-   "id": "v148",
+   "id": "v142",
    "text": "+20.8%",
    "fmt": "spp",
    "rule": "em",
@@ -1838,7 +1820,7 @@
    "raw": 0.208
   },
   {
-   "id": "v149",
+   "id": "v143",
    "text": "29%",
    "fmt": "pct0",
    "rule": "em",
@@ -1850,7 +1832,7 @@
    "raw": 0.2859
   },
   {
-   "id": "v150",
+   "id": "v144",
    "text": "15%",
    "fmt": "pct0",
    "rule": "em",
@@ -1862,7 +1844,7 @@
    "raw": 0.1478
   },
   {
-   "id": "v151",
+   "id": "v145",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1874,7 +1856,7 @@
    "raw": 0.0
   },
   {
-   "id": "v152",
+   "id": "v146",
    "text": "1.17",
    "fmt": "n2",
    "rule": "em",
@@ -1886,7 +1868,7 @@
    "raw": 1.169
   },
   {
-   "id": "v153",
+   "id": "v147",
    "text": "+2.80",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1902,7 +1884,7 @@
    "raw": 2.803
   },
   {
-   "id": "v154",
+   "id": "v148",
    "text": "+0.04",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1918,7 +1900,7 @@
    "raw": 0.039000000000000035
   },
   {
-   "id": "v155",
+   "id": "v149",
    "text": "+2.70",
    "fmt": "s2",
    "rule": "em",
@@ -1930,7 +1912,7 @@
    "raw": 2.704
   },
   {
-   "id": "v156",
+   "id": "v150",
    "text": "+0.01",
    "fmt": "s2",
    "rule": "em",
@@ -1942,7 +1924,7 @@
    "raw": 0.013
   },
   {
-   "id": "v157",
+   "id": "v151",
    "text": "+1.83",
    "fmt": "s2",
    "rule": "em",
@@ -1954,7 +1936,7 @@
    "raw": 1.826
   },
   {
-   "id": "v158",
+   "id": "v152",
    "text": "-0.56",
    "fmt": "s2",
    "rule": "em",
@@ -1966,7 +1948,7 @@
    "raw": -0.565
   },
   {
-   "id": "v159",
+   "id": "v153",
    "text": "+0.98",
    "fmt": "s2",
    "rule": "em",
@@ -1978,7 +1960,7 @@
    "raw": 0.977
   },
   {
-   "id": "v160",
+   "id": "v154",
    "text": "+0.25",
    "fmt": "s2",
    "rule": "em",
@@ -1990,7 +1972,7 @@
    "raw": 0.253
   },
   {
-   "id": "v161",
+   "id": "v155",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -2002,7 +1984,7 @@
    "raw": 0.0
   },
   {
-   "id": "v162",
+   "id": "v156",
    "text": "+0.35",
    "fmt": "s2",
    "rule": "em",
@@ -2014,7 +1996,7 @@
    "raw": 0.351
   },
   {
-   "id": "v163",
+   "id": "v157",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -2026,7 +2008,7 @@
    "raw": 0.6736
   },
   {
-   "id": "v164",
+   "id": "v158",
    "text": "52%",
    "fmt": "pct0",
    "rule": "em",
@@ -2038,7 +2020,7 @@
    "raw": 0.5157
   },
   {
-   "id": "v165",
+   "id": "v159",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -2050,7 +2032,7 @@
    "raw": 3
   },
   {
-   "id": "v166",
+   "id": "v160",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -2062,7 +2044,7 @@
    "raw": 4
   },
   {
-   "id": "v167",
+   "id": "v161",
    "text": "7.8",
    "fmt": "n1",
    "rule": "em",
@@ -2074,7 +2056,7 @@
    "raw": 7.85
   },
   {
-   "id": "v168",
+   "id": "v162",
    "text": "12.8",
    "fmt": "n1",
    "rule": "em",
@@ -2086,7 +2068,7 @@
    "raw": 12.829
   },
   {
-   "id": "v169",
+   "id": "v163",
    "text": "33%",
    "fmt": "pct0",
    "rule": "em",
@@ -2098,7 +2080,7 @@
    "raw": 0.3333
   },
   {
-   "id": "v170",
+   "id": "v164",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -2110,7 +2092,7 @@
    "raw": 0.0
   },
   {
-   "id": "v171",
+   "id": "v165",
    "text": "-247",
    "fmt": "ml",
    "rule": "fight",
@@ -2123,7 +2105,7 @@
    "raw": -247
   },
   {
-   "id": "v172",
+   "id": "v166",
    "text": "-208",
    "fmt": "ml",
    "rule": "fight",
@@ -2136,7 +2118,7 @@
    "raw": -208
   },
   {
-   "id": "v173",
+   "id": "v167",
    "text": "-260",
    "fmt": "ml",
    "rule": "fight",
@@ -2149,7 +2131,7 @@
    "raw": -260
   },
   {
-   "id": "v174",
+   "id": "v168",
    "text": "-230",
    "fmt": "ml",
    "rule": "fight",
@@ -2162,7 +2144,7 @@
    "raw": -230
   },
   {
-   "id": "v175",
+   "id": "v169",
    "text": "-227",
    "fmt": "ml",
    "rule": "fight",
@@ -2175,7 +2157,7 @@
    "raw": -227
   },
   {
-   "id": "v176",
+   "id": "v170",
    "text": "+151",
    "fmt": "ml",
    "rule": "fight",

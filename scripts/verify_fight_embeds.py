@@ -60,7 +60,43 @@ def load_sources(slug):
     exp = [p for p in (REPO / "data" / f"{slug}_projections.json", REPO / "data" / "pending" / f"{slug}_projections.json") if p.exists()]
     G["PUBF"] = str(exp[0].relative_to(REPO)) if exp else None
     G["PUB"] = json.load(open(exp[0])) if exp else {"fights": []}
+    pp_ = REPO / "data" / "props" / f"{slug}_bfo.json"   # Dec 4: BestFightOdds prop pull (prop lines' second book feed)
+    G["PROPS"] = json.load(open(pp_)) if pp_.exists() else None
     return G
+
+# Dec 4 (Sean): prop lines. Own recompute of the best US-regulated book price for one selection, from the two book feeds
+# (BettingPros per book, BestFightOdds pull), written apart from the builder: books by display name, the newer feed wins a
+# book both carry, exchanges/offshore never count, both fighters' names must match the bout.
+USB = [("DraftKings", "DK"), ("FanDuel", "FD"), ("BetMGM", "MGM"), ("Caesars", "CZR"), ("BetRivers", "BR"), ("BetWay", "BW"), ("Unibet", "UNI"), ("HardRockBet", "HR")]
+BP_BK = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars"}
+def best_book(G, A, B, bpf, kind, fighter, bp_bad):
+    us_ = dict(USB); quotes = {}
+    for r in (G.get("PROPS") or {}).get("rows", []):
+        p_, q_ = r["fight"].split(" v ")
+        if not bout(p_, q_, A, B): continue
+        who, what = (r["side"].rsplit(" ", 1) + [""])[:2]
+        if kind == "gtd": ok_ = r["market"] == "GTD" and r["side"] == "Goes distance"
+        elif kind == "itd_fight": ok_ = r["market"] == "GTD" and r["side"] == "ITD"
+        elif kind == "itd": ok_ = r["market"] == "Inside distance" and what == "ITD" and is_(who, fighter)
+        else: ok_ = r["market"] == "Method" and what == kind.upper() and is_(who, fighter)
+        if ok_: quotes.update({b: (c, "bfo") for b, c in r["odds"].items() if b in us_ and c is not None})
+    if bpf and not bp_bad:
+        bp_new = G["ODDS"]["updated_at"] >= (G.get("PROPS") or {}).get("pulled_at", "")
+        if kind in ("gtd", "itd_fight"): want_ = lambda lab: lab == ("Yes" if kind == "gtd" else "No"); mk = "fight_distance"
+        else:
+            suf = {"dec": "Points", "ko": "KO/TKO/DQ", "sub": "Submission", "itd": "KO/TKO/DQ/SUBMISSION"}[kind]; mk = "method_of_victory"
+            nm_ = next(n for n in (bpf["fighter_a"]["name"], bpf["fighter_b"]["name"]) if is_(n, fighter))
+            want_ = lambda lab: lab == f"{nm_} {suf}"
+        for s in bpf["markets"].get(mk, []):
+            if not want_(s["label"]): continue
+            for bk, nm in BP_BK.items():
+                c = (s.get("books") or {}).get(bk, {}).get("cost")
+                if c is not None and (bp_new or nm not in quotes): quotes[nm] = (c, "bp")
+    if not quotes: return None
+    order = [b for b, _ in USB]
+    dec = lambda m: 1 + m / 100 if m > 0 else 1 + 100 / -m
+    b = sorted(quotes, key=lambda b: (-dec(quotes[b][0]), order.index(b)))[0]
+    return quotes[b][0], b, us_[b]
 
 def check(D, htmlfile, G):
     page = open(D / htmlfile).read(); reg = json.load(open(D / htmlfile.replace(".html", ".registry.json")))
@@ -104,6 +140,16 @@ def check(D, htmlfile, G):
         p = fairp(f_["odds"]["close"]["p"]) if a["base"] == "fair(odds.close.p)" else f_["form"]["p"]
         return (p if sd == "a" else 1 - p), f_
 
+    # Dec 4: feed sanity (rule v3, own code) decides whether BettingPros per-book prop prices may count for this bout
+    PBAD = {}
+    if bpf:
+        ipf = lambda m: 100 / (m + 100) if m > 0 else -m / (-m + 100)
+        nmb_ = [bpf["fighter_a"]["name"], bpf["fighter_b"]["name"]]
+        exb_ = [x for x in bpf["markets"].get("method_of_victory") or [] if x["label"] == "Draw" or any(x["label"] == f"{n_} {m_}" for n_ in nmb_ for m_ in ("KO/TKO/DQ", "Submission", "Points"))]
+        ttb_ = sum(ipf(x["books"]["consensus"]["cost"]) for x in exb_)
+        mbad_ = (ttb_ > 1.40 or (len(exb_) >= 7 and ttb_ < 1.0) or any(x["label"] == "Draw" and x["books"]["consensus"]["cost"] < 1000 for x in exb_) or sum(1 for x in exb_ if x.get("opening_cost") == 100) >= 2)
+        dbad_ = not {"Yes", "No"} <= {x["label"] for x in (bpf["markets"].get("fight_distance") or [])}
+        PBAD = {"gtd": dbad_, "itd_fight": dbad_, "dec": mbad_, "ko": mbad_, "sub": mbad_, "itd": mbad_}
     ok, bad = 0, []
     vals = {}   # Block 59: values this script recomputed, by row id, for the edge rule
     for r in reg["rows"]:
@@ -156,6 +202,12 @@ def check(D, htmlfile, G):
                     s1_, s2_ = a["section"].split(".")
                     v = next(u[sd][a["key"]] for u in LJ[s1_][s2_] for sd in ("a", "b") if isinstance(u.get(sd), dict) and u[sd].get("s") == a["slug"] and u[sd].get(a["key"]) is not None)
             elif rule == "bp_imp_sum": v = sum(implied(bp_cost(a["market"], lb)) for lb in a["labels"])
+            elif rule == "pub_imp": v = implied(dig(pub, a["key"]))   # Dec 4: a sheet prop price's straight implied %
+            elif rule in ("book_best", "book_best_imp"):   # Dec 4: best US book price, own recompute; the named book must be ours too
+                bb_ = best_book(G, A, B, bpf, a["kind"], NM["a"] if a.get("fighter") and is_(a["fighter"], A) else (NM["b"] if a.get("fighter") else None), PBAD.get(a["kind"]))
+                if bb_ is None: raise ValueError("no US book price for this selection")
+                if bb_[1] != a["book"]: raise ValueError(f"best book is {bb_[1]}, page row says {a['book']}")
+                v = bb_[0] if rule == "book_best" else implied(bb_[0])
             elif rule == "pubp": v = PUB["params"][a["key"]]
             elif rule == "bp": v = bp_cost(a["market"], a["label"], a["field"])
             elif rule == "mk":   # Nov 19: Markov number straight from C4's flags file (not the card JSON the builder read)
@@ -393,6 +445,37 @@ def check(D, htmlfile, G):
             want_cls = "flat" if want_uv else "pos" if e_ >= 2.0 else "neg" if e_ <= -2.0 else "flat"
             if cls_ != want_cls: bad.append(("edge", "colour", f"{r_['desc']} {t_} is {cls_}, rule says {want_cls}"))
             if bool(uv_) != want_uv: bad.append(("edge", "unverified", f"{r_['desc']}: 'price unverified' {'missing' if want_uv else 'not expected'}"))
+        # Dec 4 (Sean): one price column on the moneyline, no "What these numbers mean" key anywhere
+        if "What these numbers mean" in page or 'class="xpl"' in page: bad.append(("page", "explainer", "'What these numbers mean' section on the page"))
+        if G.get("PROPS") and pub is not None and re.search(r"<th>Market</th>|<th>Best US</th>", page): bad.append(("page", "columns", "Market column back on the moneyline"))
+        # Dec 4 (Sean): every prop Listed cell, from the right source in priority order: the sheet's own price where the
+        # export has one, else the best US book price (own recompute, book tag must match), else exactly "no line yet"
+        if G.get("PROPS") and pub is not None:
+            role_ = {s: ("dog" if is_(pub["dog"], NM[s]) else "fav") for s in "ab"}
+            want_cells = {"gtd": ("gtd", None, "gtd_listed" if pub.get("gtd_listed") is not None else None), "itdf": ("itd_fight", None, None)}
+            for s in "ab":
+                for k in ("dec", "ko", "sub", "itd"):
+                    sk_ = f"method_inputs.{k}_{role_[s]}" if k in ("ko", "sub") and (pub.get("method_inputs") or {}).get(f"{k}_{role_[s]}") is not None else None
+                    want_cells[f"{s}-{k}"] = (k, NM[s], sk_)
+            for ck, (kind, who, skey) in want_cells.items():
+                m_ = re.search(r'<td[^>]*data-cell="%s"[^>]*>(.*?)</td>' % re.escape(ck), page, re.S)
+                if not m_: bad.append(("props", ck, "Listed cell missing")); continue
+                chunk = m_.group(1); ids_ = re.findall(r'data-id="(v\d+)"', chunk)
+                tag_ = re.findall(r'<div class="bus src">([^<]*)</div>', chunk)
+                rows_ = [next((r for r in reg["rows"] if r["id"] == i_), None) for i_ in ids_]
+                if skey:
+                    if tag_ != ["sheet"] or not rows_ or rows_[0] is None or rows_[0]["rule"] != "pub" or rows_[0]["args"].get("key") != skey:
+                        bad.append(("props", ck, f"want the sheet's {skey}, cell shows tag {tag_} rules {[r and r['rule'] for r in rows_]}"))
+                    continue
+                bb_ = best_book(G, A, B, bpf, kind, who, PBAD.get(kind))
+                if bb_ is None:
+                    if ids_ or tag_ or "no line yet" not in chunk or re.search(r"\d", re.sub(r"<[^>]+>", "", chunk)):
+                        bad.append(("props", ck, f"no US book line, cell must read only 'no line yet': {re.sub(r'<[^>]+>', ' ', chunk).strip()[:60]!r}"))
+                    continue
+                if tag_ != [bb_[2]] or not rows_ or rows_[0] is None or rows_[0]["rule"] != "book_best" or rows_[0]["args"].get("kind") != kind:
+                    bad.append(("props", ck, f"want best US book {bb_[2]} {sml(bb_[0])}, cell shows tag {tag_} rules {[r and r['rule'] for r in rows_]}"))
+                elif who and not is_(rows_[0]["args"].get("fighter") or "", who):
+                    bad.append(("props", ck, f"price row is for {rows_[0]['args'].get('fighter')}, cell is {who}"))
         # Block 59n: no book or offshore name anywhere on the page
         for bk_ in ("Pinnacle", "BetOnline", "LowVig", "Bovada", "DraftKings", "FanDuel", "BetMGM", "Caesars", "BetRivers", "Circa", "Kalshi", "Polymarket", "Novig"):
             if bk_.lower() in text.lower(): bad.append(("page", "book name", f"{bk_} named on the page"))
@@ -412,6 +495,7 @@ def check(D, htmlfile, G):
             if mbad and "method_of_victory" in used: bad.append(("feed", "method", "number shown from a market that fails the sanity rule"))
             if dbad and "fight_distance" in used: bad.append(("feed", "distance", "number shown from a market that fails the sanity rule"))
             npu = page.count(">price unavailable<"); want_pu = (8 if mbad else 0) + (2 if dbad else 0)
+            if G.get("PROPS") and pub is not None: want_pu = 0   # Dec 4: prop cells read per-book prices (a failing feed just drops out)
             if npu != want_pu: bad.append(("feed", "label", f"{npu} 'price unavailable' cells, want {want_pu}"))
         # Block 59k: the line move must carry its own "as of" time, equal to the event file's last snapshot
         f_ev = next((x for x in EV[reg["event"]]["fights"] if {sq(ALIAS.get(sq(x["a"]["name"]), x["a"]["name"])), sq(ALIAS.get(sq(x["b"]["name"]), x["b"]["name"]))} == {sq(ALIAS.get(sq(p_), p_)) for p_ in reg["pair"]}), None) if reg.get("event") in EV else None
@@ -427,8 +511,9 @@ def check(D, htmlfile, G):
         # fighter; a wrong-side match would pass it. The shown moneyline split must agree with the line-history close
         # (a different feed, matched by different code) within 8 points; a swap shows as about 20+.
         if lrec.get("current"):
-            mk_ = {r_["args"].get("label"): r_ for r_ in reg["rows"] if r_["desc"].startswith("Market ML ")}
-            shown = {r_["desc"].replace("Market ML ", ""): float(re.sub(r"[^0-9+-]", "", r_["text"])) for r_ in reg["rows"] if r_["desc"].startswith("Market ML ")}
+            # Dec 4: the Market column is gone on cards with a prop pull; the sheet's Listed moneyline carries the side check there
+            mlp_ = "Market ML " if any(r_["desc"].startswith("Market ML ") for r_ in reg["rows"]) else "Listed ML "
+            shown = {r_["desc"].replace(mlp_, ""): float(re.sub(r"[^0-9+-]", "", r_["text"])) for r_ in reg["rows"] if r_["desc"].startswith(mlp_)}
             if len(shown) == 2:
                 ia = {k: (100 / (v + 100) if v > 0 else -v / (-v + 100)) for k, v in shown.items()}
                 first = reg["pair"][0]
@@ -446,7 +531,7 @@ def check(D, htmlfile, G):
         else:
             exp_pub = json.loads(Path(REPO / reg["proj_file"]).read_text()).get("published_at") if (reg.get("proj_file") or "").endswith("projections.json") else None
             lm_ = sh_(lrec["current"]["t"]) if lrec.get("current") and lrec.get("open") else (sh_(lrec["open"]["t"]) + " (opener only)" if lrec.get("open") else "n/a")
-            want_line = f'Data as of: sheet {sh_(exp_pub) if exp_pub else "n/a"} · odds {sh_(G["ODDS"]["updated_at"])} · line move {lm_}'
+            want_line = f'Data as of: sheet {sh_(exp_pub) if exp_pub else "n/a"} · odds {sh_(G["ODDS"]["updated_at"])}' + (f' · BFO {sh_(G["PROPS"]["pulled_at"])}' if G.get("PROPS") else "") + f' · line move {lm_}'
             want_line += ' · <a href="https://szerillo.github.io/ufc-projections/form/corrections.html" target="_blank" rel="noopener">Corrections</a>'
             if not (REPO / "form/corrections.html").exists(): bad.append(("footer", "corrections", "form/corrections.html missing"))
             if H.unescape(st_.group(1)) != want_line: bad.append(("footer", "stamps", f"{H.unescape(st_.group(1))!r} != {want_line!r}"))
@@ -887,6 +972,10 @@ def negative(D, G, slug):
         m = G_["PUB"]["fights"][1]["method"]["dog"]; m["ko"], m["sub"] = m["sub"], m["ko"]
     def export_gtd(T, G_):
         G_["PUB"]["fights"][2]["gtd"] += 0.01
+    def export_koprice(T, G_):   # Dec 4: the sheet's listed KO price (method_inputs) moves after the build
+        f_ = next((f for f in G_["PUB"]["fights"] if (f.get("method_inputs") or {}).get("ko_dog") is not None), None)
+        if not f_: raise AssertionError("plant applied to no fight page")
+        f_["method_inputs"]["ko_dog"] += 10
     # Kirk round 28 D: a held number left behind somewhere the site shows it
     REC_ = json.loads((REPO / "audits/round28/hold_values.json").read_text()) if (REPO / "audits/round28/hold_values.json").exists() else {"form_line": {}}
     def held_key():
@@ -1000,6 +1089,37 @@ def negative(D, G, slug):
                     if s2 != s_: h.write_text(s2); return
                 raise AssertionError("plant applied to no fight page")
             return go
+        def bump_rule_fmt(rule, fmt_):
+            def go(T, G_):
+                for p in sorted(T.glob("fight_*.registry.json")):
+                    reg_ = json.load(open(p)); r = next((r for r in reg_["rows"] if r["rule"] == rule and r["fmt"] == fmt_), None)
+                    if not r: continue
+                    h = T / p.name.replace(".registry.json", ".html"); s_ = h.read_text()
+                    t2 = re.sub(r"(\d)(?!.*\d)", lambda m: str((int(m.group(1)) + 1) % 10), r["text"])
+                    s2 = s_.replace(f'<span data-id="{r["id"]}">{H.escape(r["text"])}</span>', f'<span data-id="{r["id"]}">{H.escape(t2)}</span>', 1)
+                    if s2 != s_: h.write_text(s2); return
+                raise AssertionError("plant applied to no fight page")
+            return go
+        def props_shift(T, G_):   # the shown best price's own BFO row moves 25 cents better (a page built from stale data)
+            if not G_.get("PROPS"): raise AssertionError("plant applied to no fight page")
+            for p in sorted(T.glob("fight_*.registry.json")):
+                r = next((r for r in json.load(open(p))["rows"] if r["rule"] == "book_best" and r["args"].get("feed") == "bfo"), None)
+                if not r: continue
+                for row in G_["PROPS"]["rows"]:
+                    for b_, c_ in row["odds"].items():
+                        if b_ == r["args"]["book"] and c_ == r["raw"]:
+                            row["odds"][b_] = c_ + 25; return
+            raise AssertionError("plant applied to no fight page")
+        def props_new_line(T, G_):
+            rows_ = (G_.get("PROPS") or {}).get("rows") or []
+            r = next((r for r in rows_ if r["market"] == "Method" and not any(b_ in dict(USB) for b_ in r["odds"])), None)
+            if not r: raise AssertionError("plant applied to no fight page")
+            r["odds"]["DraftKings"] = 450
+        def props_exchange(T, G_):
+            rows_ = (G_.get("PROPS") or {}).get("rows") or []
+            r = next((r for r in rows_ if "Kalshi" in r["odds"] and not any(b_ in dict(USB) for b_ in r["odds"])), None)
+            if not r: raise AssertionError("plant applied to no fight page")
+            r["odds"]["DraftKings"] = r["odds"].pop("Kalshi")
         lp_page = next((p.name.replace(".registry.json", ".html") for p in sorted(D.glob("fight_*.registry.json"))
                         if json.load(open(p)).get("proj_src") == "line_pending"), None)
         plants = [
@@ -1009,6 +1129,18 @@ def negative(D, G, slug):
             ("published: an edge chip off by one", bump_rule("edge")),
             ("published: a market moneyline price off by one", bump_rule("bp")),
             ("published: a best US price off by one", bump_rule("bp_best")),
+            # Dec 4 (Sean): prop lines (sheet price first, else best US book, else "no line yet")
+            ("props: a best-US-book prop price off by one on the page", bump_rule("book_best")),
+            ("props: a sheet prop price (KO/SUB) off by one on the page", bump_rule_fmt("pub", "ml")),
+            ("props: the book tag on a prop price swapped", plant_any(lambda s_: re.sub(r'<div class="bus src">(DK|FD|MGM|CZR|BR|BW|UNI|HR)</div>', lambda m: '<div class="bus src">' + ("FD" if m.group(1) != "FD" else "DK") + "</div>", s_, count=1))),
+            ("props: a sheet price relabelled as a book price", plant_any(lambda s_: s_.replace('<div class="bus src">sheet</div>', '<div class="bus src">FD</div>', 1))),
+            ("props: a posted line dropped to 'no line yet'", plant_any(lambda s_: re.sub(r'(<td data-k="dec" class="mkc" data-cell="a-dec">).*?(</td>)', r'\1<span class="dim nl">no line yet</span>\2', s_, count=1, flags=re.S))),
+            ("props: a price from the old pairing put on a 'no line yet' cell (main event, Kopylov)", plant_any(lambda s_: s_.replace('<span class="dim nl">no line yet</span></td>', '<span class="odds">+250</span><div class="bus src">DK</div></td>', 1))),
+            ("props: a BFO price moved after the build (source file)", props_shift),
+            ("props: a US book posts a main-event line after the build (source file)", props_new_line),
+            ("props: an exchange price counted as a book (source file: Kalshi renamed DraftKings)", props_exchange),
+            ("page: 'What these numbers mean' put back", plant_any(lambda s_: s_.replace('@@NOPE@@', '').replace('<div class="note lsrc">', '<details class="xpl"><summary>What these numbers mean</summary></details><div class="note lsrc">', 1))),
+            ("page: the Market column put back on the moneyline", plant_any(lambda s_: s_.replace("<th>Listed</th><th>Edge</th>", "<th>Listed</th><th>Market</th><th>Edge</th>", 1))),
             ("published: the line move opener off by one", bump_rule("lh_open_ml")),
             ("published: a fighter reach off by one", bump_rule("bio_reach")),
             ("published: KO and SUB cells swapped in a method stack", plant_any(lambda s_: s_.replace('<td data-k="ko">', '<td data-k="@@">', 1).replace('<td data-k="sub">', '<td data-k="ko">', 1).replace('<td data-k="@@">', '<td data-k="sub">', 1))),
@@ -1021,6 +1153,7 @@ def negative(D, G, slug):
             ("export: first fight's true % moved 0.2 pts after the build", export_shift),
             ("export: one dog's KO/SUB split swapped after the build", export_method),
             ("export: one GTD moved 1 pt after the build", export_gtd),
+            ("export: a sheet KO price edited after the build", export_koprice),
         ]
         if lp_page:
             plants += [("line pending: a model cell slipped onto the held bout", plant_text(lp_page, lambda s_: s_.replace('<td class="l nm">', '<td class="model">+120</td><td class="l nm">', 1))),

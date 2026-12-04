@@ -141,44 +141,6 @@
   },
   {
    "id": "v12",
-   "text": "+260",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Mairon Santos",
-    "field": "cost"
-   },
-   "desc": "Market ML Mairon Santos",
-   "raw": 260
-  },
-  {
-   "id": "v13",
-   "text": "27.8%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Mairon Santos"
-   },
-   "desc": "Market implied Mairon Santos",
-   "raw": 0.2777777777777778
-  },
-  {
-   "id": "v14",
-   "text": "+275",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Mairon Santos",
-    "book": "betmgm"
-   },
-   "desc": "Best US ML Mairon Santos",
-   "raw": 275
-  },
-  {
-   "id": "v15",
    "text": "-2.1%",
    "fmt": "spp",
    "rule": "edge",
@@ -192,7 +154,7 @@
    "raw": -0.021172261667692538
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "-284",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -203,7 +165,7 @@
    "raw": 0.7394821208226221
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "73.9%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -214,7 +176,7 @@
    "raw": 0.7394821208226221
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "-320",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -225,7 +187,7 @@
    "raw": -320
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "76.2%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -236,59 +198,21 @@
    "raw": 0.7619047619047619
   },
   {
-   "id": "v20",
-   "text": "-337",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Akbar Abdullaev",
-    "field": "cost"
-   },
-   "desc": "Market ML Akbar Abdullaev",
-   "raw": -337
-  },
-  {
-   "id": "v21",
-   "text": "77.1%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Akbar Abdullaev"
-   },
-   "desc": "Market implied Akbar Abdullaev",
-   "raw": 0.7711670480549199
-  },
-  {
-   "id": "v22",
-   "text": "-325",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Akbar Abdullaev",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Akbar Abdullaev",
-   "raw": -325
-  },
-  {
-   "id": "v23",
+   "id": "v17",
    "text": "-2.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v17",
-     "v19"
+     "v14",
+     "v16"
     ]
    },
    "desc": "Edge ML Akbar Abdullaev",
    "raw": -0.02242264108213976
   },
   {
-   "id": "v24",
+   "id": "v18",
    "text": "+167",
    "fmt": "mlp",
    "rule": "pub",
@@ -299,7 +223,7 @@
    "raw": 0.37397234675282176
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "37.4%",
    "fmt": "pct1",
    "rule": "pub",
@@ -310,46 +234,45 @@
    "raw": 0.37397234675282176
   },
   {
-   "id": "v26",
-   "text": "+175",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v20",
+   "text": "+188",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 175
+   "desc": "Listed GTD price",
+   "raw": 0.347411313403191
   },
   {
-   "id": "v27",
-   "text": "36.4%",
+   "id": "v21",
+   "text": "34.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.36363636363636365
+   "desc": "Listed GTD %",
+   "raw": 0.347411313403191
   },
   {
-   "id": "v28",
-   "text": "+1.0%",
+   "id": "v22",
+   "text": "+2.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v25",
-     "v27"
+     "v19",
+     "v21"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": 0.010335983116458114
+   "desc": "Edge GTD vs listed",
+   "raw": 0.02656103334963078
   },
   {
-   "id": "v29",
+   "id": "v23",
    "text": "-167",
    "fmt": "mlp",
    "rule": "pub",
@@ -361,7 +284,7 @@
    "raw": 0.6260276532471782
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "62.6%",
    "fmt": "pct1",
    "rule": "pub",
@@ -373,46 +296,59 @@
    "raw": 0.6260276532471782
   },
   {
-   "id": "v31",
-   "text": "-240",
+   "id": "v25",
+   "text": "-215",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -240
+   "desc": "Listed ITD book",
+   "raw": -215
   },
   {
-   "id": "v32",
-   "text": "70.6%",
+   "id": "v26",
+   "text": "68.3%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.7058823529411765
+   "desc": "Listed ITD book implied",
+   "raw": 0.6825396825396826
   },
   {
-   "id": "v33",
-   "text": "-8.0%",
+   "id": "v27",
+   "text": "-5.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v30",
-     "v32"
+     "v24",
+     "v26"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.07985469969399828
+   "desc": "Edge ITD vs listed",
+   "raw": -0.05651202929250432
   },
   {
-   "id": "v34",
+   "id": "v28",
    "text": "+700",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -424,7 +360,7 @@
    "raw": 0.12505991383691745
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "12.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -436,46 +372,59 @@
    "raw": 0.12505991383691745
   },
   {
-   "id": "v36",
+   "id": "v30",
    "text": "+700",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mairon Santos Points",
-    "field": "cost"
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "dec",
+    "fighter": "Mairon Santos",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Mairon Santos",
+   "desc": "Listed dec book Mairon Santos",
    "raw": 700
   },
   {
-   "id": "v37",
+   "id": "v31",
    "text": "12.5%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mairon Santos Points"
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "dec",
+    "fighter": "Mairon Santos",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Mairon Santos",
+   "desc": "Listed dec book Mairon Santos implied",
    "raw": 0.125
   },
   {
-   "id": "v38",
+   "id": "v32",
    "text": "+0.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v35",
-     "v37"
+     "v29",
+     "v31"
     ]
    },
    "desc": "Edge dec Mairon Santos",
    "raw": 5.991383691744678e-05
   },
   {
-   "id": "v39",
+   "id": "v33",
    "text": "+829",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -487,7 +436,7 @@
    "raw": 0.1076727068291534
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "10.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -499,46 +448,47 @@
    "raw": 0.1076727068291534
   },
   {
-   "id": "v41",
-   "text": "+550",
+   "id": "v35",
+   "text": "+562",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mairon Santos KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Mairon Santos",
-   "raw": 550
+   "desc": "Listed ko Mairon Santos",
+   "raw": 562
   },
   {
-   "id": "v42",
-   "text": "15.4%",
+   "id": "v36",
+   "text": "15.1%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mairon Santos KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Mairon Santos",
-   "raw": 0.15384615384615385
+   "desc": "Listed ko implied Mairon Santos",
+   "raw": 0.1510574018126888
   },
   {
-   "id": "v43",
-   "text": "-4.6%",
+   "id": "v37",
+   "text": "-4.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v40",
-     "v42"
+     "v34",
+     "v36"
     ]
    },
    "desc": "Edge ko Mairon Santos",
-   "raw": -0.04617344701700045
+   "raw": -0.04338469498353541
   },
   {
-   "id": "v44",
+   "id": "v38",
    "text": "+3499",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -550,7 +500,7 @@
    "raw": 0.027785258511307042
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "2.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -562,46 +512,47 @@
    "raw": 0.027785258511307042
   },
   {
-   "id": "v46",
-   "text": "+2842",
+   "id": "v40",
+   "text": "+2300",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mairon Santos Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Mairon Santos",
-   "raw": 2842
+   "desc": "Listed sub Mairon Santos",
+   "raw": 2300
   },
   {
-   "id": "v47",
-   "text": "3.4%",
+   "id": "v41",
+   "text": "4.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Mairon Santos Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Mairon Santos",
-   "raw": 0.03399048266485384
+   "desc": "Listed sub implied Mairon Santos",
+   "raw": 0.041666666666666664
   },
   {
-   "id": "v48",
-   "text": "-0.6%",
+   "id": "v42",
+   "text": "-1.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v45",
-     "v47"
+     "v39",
+     "v41"
     ]
    },
    "desc": "Edge sub Mairon Santos",
-   "raw": -0.006205224153546799
+   "raw": -0.013881408155359622
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+638",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -613,7 +564,7 @@
    "raw": 0.13545796534046045
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "13.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -625,51 +576,59 @@
    "raw": 0.13545796534046045
   },
   {
-   "id": "v51",
-   "text": "+432",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v45",
+   "text": "+525",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Mairon Santos KO/TKO/DQ",
-     "Mairon Santos Submission"
-    ]
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "itd",
+    "fighter": "Mairon Santos",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Mairon Santos",
-   "raw": 0.18783663651100768
+   "desc": "Listed itd book Mairon Santos",
+   "raw": 525
   },
   {
-   "id": "v52",
-   "text": "18.8%",
+   "id": "v46",
+   "text": "16.0%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Mairon Santos KO/TKO/DQ",
-     "Mairon Santos Submission"
-    ]
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "itd",
+    "fighter": "Mairon Santos",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Mairon Santos",
-   "raw": 0.18783663651100768
+   "desc": "Listed itd book Mairon Santos implied",
+   "raw": 0.16
   },
   {
-   "id": "v53",
-   "text": "-5.2%",
+   "id": "v47",
+   "text": "-2.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v50",
-     "v52"
+     "v44",
+     "v46"
     ]
    },
    "desc": "Edge itd Mairon Santos",
-   "raw": -0.05237867117054723
+   "raw": -0.024542034659539552
   },
   {
-   "id": "v54",
+   "id": "v48",
    "text": "+302",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -681,7 +640,7 @@
    "raw": 0.24891243291590429
   },
   {
-   "id": "v55",
+   "id": "v49",
    "text": "24.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -693,46 +652,59 @@
    "raw": 0.24891243291590429
   },
   {
-   "id": "v56",
-   "text": "+275",
+   "id": "v50",
+   "text": "+310",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Akbar Abdullaev Points",
-    "field": "cost"
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "dec",
+    "fighter": "Akbar Abdullaev",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Akbar Abdullaev",
-   "raw": 275
+   "desc": "Listed dec book Akbar Abdullaev",
+   "raw": 310
   },
   {
-   "id": "v57",
-   "text": "26.7%",
+   "id": "v51",
+   "text": "24.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Akbar Abdullaev Points"
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "dec",
+    "fighter": "Akbar Abdullaev",
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Akbar Abdullaev",
-   "raw": 0.26666666666666666
+   "desc": "Listed dec book Akbar Abdullaev implied",
+   "raw": 0.24390243902439024
   },
   {
-   "id": "v58",
-   "text": "-1.8%",
+   "id": "v52",
+   "text": "+0.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v55",
-     "v57"
+     "v49",
+     "v51"
     ]
    },
    "desc": "Edge dec Akbar Abdullaev",
-   "raw": -0.017754233750762377
+   "raw": 0.005009993891514047
   },
   {
-   "id": "v59",
+   "id": "v53",
    "text": "+132",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -744,7 +716,7 @@
    "raw": 0.43183854725760856
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "43.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -756,46 +728,47 @@
    "raw": 0.43183854725760856
   },
   {
-   "id": "v61",
-   "text": "-113",
+   "id": "v55",
+   "text": "-105",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Akbar Abdullaev KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Akbar Abdullaev",
-   "raw": -113
+   "desc": "Listed ko Akbar Abdullaev",
+   "raw": -105
   },
   {
-   "id": "v62",
-   "text": "53.1%",
+   "id": "v56",
+   "text": "51.2%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Akbar Abdullaev KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Akbar Abdullaev",
-   "raw": 0.5305164319248826
+   "desc": "Listed ko implied Akbar Abdullaev",
+   "raw": 0.5121951219512195
   },
   {
-   "id": "v63",
-   "text": "-9.9%",
+   "id": "v57",
+   "text": "-8.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v60",
-     "v62"
+     "v54",
+     "v56"
     ]
    },
    "desc": "Edge ko Akbar Abdullaev",
-   "raw": -0.09867788466727406
+   "raw": -0.08035657469361096
   },
   {
-   "id": "v64",
+   "id": "v58",
    "text": "+1603",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -807,7 +780,7 @@
    "raw": 0.058731140649109274
   },
   {
-   "id": "v65",
+   "id": "v59",
    "text": "5.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -819,46 +792,47 @@
    "raw": 0.058731140649109274
   },
   {
-   "id": "v66",
-   "text": "+1348",
+   "id": "v60",
+   "text": "+1393",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Akbar Abdullaev Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Akbar Abdullaev",
-   "raw": 1348
+   "desc": "Listed sub Akbar Abdullaev",
+   "raw": 1393
   },
   {
-   "id": "v67",
-   "text": "6.9%",
+   "id": "v61",
+   "text": "6.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Akbar Abdullaev Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Akbar Abdullaev",
-   "raw": 0.06906077348066299
+   "desc": "Listed sub implied Akbar Abdullaev",
+   "raw": 0.06697923643670463
   },
   {
-   "id": "v68",
-   "text": "-1.0%",
+   "id": "v62",
+   "text": "-0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v65",
-     "v67"
+     "v59",
+     "v61"
     ]
    },
    "desc": "Edge sub Akbar Abdullaev",
-   "raw": -0.010329632831553713
+   "raw": -0.008248095787595354
   },
   {
-   "id": "v69",
+   "id": "v63",
    "text": "+104",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -870,7 +844,7 @@
    "raw": 0.4905696879067178
   },
   {
-   "id": "v70",
+   "id": "v64",
    "text": "49.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -882,51 +856,59 @@
    "raw": 0.4905696879067178
   },
   {
-   "id": "v71",
-   "text": "-150",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v65",
+   "text": "-113",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Akbar Abdullaev KO/TKO/DQ",
-     "Akbar Abdullaev Submission"
-    ]
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "itd",
+    "fighter": "Akbar Abdullaev",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Akbar Abdullaev",
-   "raw": 0.5995772054055456
+   "desc": "Listed itd book Akbar Abdullaev",
+   "raw": -113
   },
   {
-   "id": "v72",
-   "text": "60.0%",
+   "id": "v66",
+   "text": "53.1%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Akbar Abdullaev KO/TKO/DQ",
-     "Akbar Abdullaev Submission"
-    ]
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "itd",
+    "fighter": "Akbar Abdullaev",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Akbar Abdullaev",
-   "raw": 0.5995772054055456
+   "desc": "Listed itd book Akbar Abdullaev implied",
+   "raw": 0.5305164319248826
   },
   {
-   "id": "v73",
-   "text": "-10.9%",
+   "id": "v67",
+   "text": "-4.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v70",
-     "v72"
+     "v64",
+     "v66"
     ]
    },
    "desc": "Edge itd Akbar Abdullaev",
-   "raw": -0.10900751749882781
+   "raw": -0.03994674401816484
   },
   {
-   "id": "v74",
+   "id": "v68",
    "text": "-250",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -942,7 +924,7 @@
    "raw": -250
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "-323",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -959,7 +941,7 @@
    "raw": -323
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "5.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -974,7 +956,7 @@
    "raw": 0.057999999999999996
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "49%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +968,7 @@
    "raw": 0.4936
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "26%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +980,7 @@
    "raw": 0.2628
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "24%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +992,7 @@
    "raw": 0.2436
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1022,7 +1004,7 @@
    "raw": 4
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1034,7 +1016,7 @@
    "raw": 0
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "51%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +1028,7 @@
    "raw": 0.5131
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1058,7 +1040,7 @@
    "raw": 2
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +1052,7 @@
    "raw": 2
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "23%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1082,7 +1064,7 @@
    "raw": 0.2328
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1094,7 +1076,7 @@
    "raw": 0.0
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1088,7 @@
    "raw": 0
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1118,7 +1100,7 @@
    "raw": 0
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "26%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1130,7 +1112,7 @@
    "raw": 0.2597
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1142,7 +1124,7 @@
    "raw": 2
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1154,7 +1136,7 @@
    "raw": 2
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -1166,7 +1148,7 @@
    "raw": 0.25
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "+0.0",
    "fmt": "s1",
    "rule": "em",
@@ -1178,7 +1160,7 @@
    "raw": 0.0
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1190,7 +1172,7 @@
    "raw": 4
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1202,7 +1184,7 @@
    "raw": 1.0
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "+2.1",
    "fmt": "s1",
    "rule": "em",
@@ -1214,7 +1196,7 @@
    "raw": 2.061
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1226,7 +1208,7 @@
    "raw": 4
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1238,7 +1220,7 @@
    "raw": 1.0
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "+1.6",
    "fmt": "s1",
    "rule": "em",
@@ -1250,7 +1232,7 @@
    "raw": 1.643
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1262,7 +1244,7 @@
    "raw": 3
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1274,7 +1256,7 @@
    "raw": -4
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1286,7 +1268,7 @@
    "raw": -10
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1298,7 +1280,7 @@
    "raw": 2
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1310,7 +1292,7 @@
    "raw": 12
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1322,7 +1304,7 @@
    "raw": 10
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1334,7 +1316,7 @@
    "raw": 6
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1346,7 +1328,7 @@
    "raw": 11
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1358,7 +1340,7 @@
    "raw": 7
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1370,7 +1352,7 @@
    "raw": 3
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1382,7 +1364,7 @@
    "raw": 8
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1394,7 +1376,7 @@
    "raw": 6
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1406,7 +1388,7 @@
    "raw": 0.0
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1418,7 +1400,7 @@
    "raw": 0.0
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "69%",
    "fmt": "pct0",
    "rule": "em",
@@ -1430,7 +1412,7 @@
    "raw": 0.6923
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "6%",
    "fmt": "pct0",
    "rule": "em",
@@ -1442,7 +1424,7 @@
    "raw": 0.0598
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "-11.5%",
    "fmt": "spp",
    "rule": "em",
@@ -1454,7 +1436,7 @@
    "raw": -0.1151
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "18%",
    "fmt": "pct0",
    "rule": "em",
@@ -1466,7 +1448,7 @@
    "raw": 0.1772
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1478,7 +1460,7 @@
    "raw": 0.0
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "+1.09",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1494,7 +1476,7 @@
    "raw": 1.089
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "+1.11",
    "fmt": "s2",
    "rule": "em",
@@ -1506,7 +1488,7 @@
    "raw": 1.107
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "+0.41",
    "fmt": "s2",
    "rule": "em",
@@ -1518,7 +1500,7 @@
    "raw": 0.406
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "+0.51",
    "fmt": "s2",
    "rule": "em",
@@ -1530,7 +1512,7 @@
    "raw": 0.512
   },
   {
-   "id": "v123",
+   "id": "v117",
    "text": "+0.17",
    "fmt": "s2",
    "rule": "em",
@@ -1542,7 +1524,7 @@
    "raw": 0.171
   },
   {
-   "id": "v124",
+   "id": "v118",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -1554,7 +1536,7 @@
    "raw": 0.7489
   },
   {
-   "id": "v125",
+   "id": "v119",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1566,7 +1548,7 @@
    "raw": 4
   },
   {
-   "id": "v126",
+   "id": "v120",
    "text": "11.7",
    "fmt": "n1",
    "rule": "em",
@@ -1578,7 +1560,7 @@
    "raw": 11.713
   },
   {
-   "id": "v127",
+   "id": "v121",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1590,7 +1572,7 @@
    "raw": 0.0
   },
   {
-   "id": "v128",
+   "id": "v122",
    "text": "4",
    "fmt": "int",
    "rule": "ufc_n",
@@ -1602,7 +1584,7 @@
    "raw": 4
   },
   {
-   "id": "v129",
+   "id": "v123",
    "text": "49.8%",
    "fmt": "pct1",
    "rule": "rs_angle",
@@ -1614,7 +1596,7 @@
    "raw": 0.4979
   },
   {
-   "id": "v130",
+   "id": "v124",
    "text": "233",
    "fmt": "intc",
    "rule": "rs_angle",
@@ -1626,7 +1608,7 @@
    "raw": 233
   },
   {
-   "id": "v131",
+   "id": "v125",
    "text": "50.4%",
    "fmt": "pct1",
    "rule": "rs_angle",
@@ -1638,7 +1620,7 @@
    "raw": 0.5044
   },
   {
-   "id": "v132",
+   "id": "v126",
    "text": "43.4%",
    "fmt": "pct1",
    "rule": "dbstat",
@@ -1650,7 +1632,7 @@
    "raw": 0.4337
   },
   {
-   "id": "v133",
+   "id": "v127",
    "text": "56.2%",
    "fmt": "pct1",
    "rule": "dbstat",
@@ -1662,7 +1644,7 @@
    "raw": 0.5621
   },
   {
-   "id": "v134",
+   "id": "v128",
    "text": "233",
    "fmt": "intc",
    "rule": "rs_angle",
@@ -1674,7 +1656,7 @@
    "raw": 233
   },
   {
-   "id": "v135",
+   "id": "v129",
    "text": "-11.9%",
    "fmt": "spp",
    "rule": "rs_angle",
@@ -1686,7 +1668,7 @@
    "raw": -0.119
   },
   {
-   "id": "v136",
+   "id": "v130",
    "text": "-23.7%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1698,7 +1680,7 @@
    "raw": -0.2374
   },
   {
-   "id": "v137",
+   "id": "v131",
    "text": "+0.7%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1710,7 +1692,7 @@
    "raw": 0.0069
   },
   {
-   "id": "v138",
+   "id": "v132",
    "text": "-4.1%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1721,7 +1703,7 @@
    "raw": -0.0407
   },
   {
-   "id": "v139",
+   "id": "v133",
    "text": "-244",
    "fmt": "ml",
    "rule": "fight",
@@ -1734,7 +1716,7 @@
    "raw": -244
   },
   {
-   "id": "v140",
+   "id": "v134",
    "text": "-149",
    "fmt": "ml",
    "rule": "fight",
@@ -1747,7 +1729,7 @@
    "raw": -149
   },
   {
-   "id": "v141",
+   "id": "v135",
    "text": "-256",
    "fmt": "ml",
    "rule": "fight",
@@ -1760,7 +1742,7 @@
    "raw": -256
   },
   {
-   "id": "v142",
+   "id": "v136",
    "text": "-227",
    "fmt": "ml",
    "rule": "fight",

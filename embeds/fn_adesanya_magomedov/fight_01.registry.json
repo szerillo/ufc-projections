@@ -141,44 +141,6 @@
   },
   {
    "id": "v12",
-   "text": "-285",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Anvarbek Daniyalbekov",
-    "field": "cost"
-   },
-   "desc": "Market ML Anvarbek Daniyalbekov",
-   "raw": -285
-  },
-  {
-   "id": "v13",
-   "text": "74.0%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Anvarbek Daniyalbekov"
-   },
-   "desc": "Market implied Anvarbek Daniyalbekov",
-   "raw": 0.7402597402597403
-  },
-  {
-   "id": "v14",
-   "text": "-265",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Anvarbek Daniyalbekov",
-    "book": "fanduel"
-   },
-   "desc": "Best US ML Anvarbek Daniyalbekov",
-   "raw": -265
-  },
-  {
-   "id": "v15",
    "text": "-3.2%",
    "fmt": "spp",
    "rule": "edge",
@@ -192,7 +154,7 @@
    "raw": -0.03216634502923965
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "+235",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -203,7 +165,7 @@
    "raw": 0.2988330116959064
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "29.9%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -214,7 +176,7 @@
    "raw": 0.2988330116959064
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "+230",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -225,7 +187,7 @@
    "raw": 230
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "30.3%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -236,59 +198,21 @@
    "raw": 0.30303030303030304
   },
   {
-   "id": "v20",
-   "text": "+227",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Robert Bryczek",
-    "field": "cost"
-   },
-   "desc": "Market ML Robert Bryczek",
-   "raw": 227
-  },
-  {
-   "id": "v21",
-   "text": "30.6%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Robert Bryczek"
-   },
-   "desc": "Market implied Robert Bryczek",
-   "raw": 0.3058103975535168
-  },
-  {
-   "id": "v22",
-   "text": "+230",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Robert Bryczek",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Robert Bryczek",
-   "raw": 230
-  },
-  {
-   "id": "v23",
+   "id": "v17",
    "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v17",
-     "v19"
+     "v14",
+     "v16"
     ]
    },
    "desc": "Edge ML Robert Bryczek",
    "raw": -0.004197291334396613
   },
   {
-   "id": "v24",
+   "id": "v18",
    "text": "+153",
    "fmt": "mlp",
    "rule": "pub",
@@ -299,7 +223,7 @@
    "raw": 0.3959140111963705
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "39.6%",
    "fmt": "pct1",
    "rule": "pub",
@@ -310,46 +234,45 @@
    "raw": 0.3959140111963705
   },
   {
-   "id": "v26",
-   "text": "+165",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v20",
+   "text": "+191",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 165
+   "desc": "Listed GTD price",
+   "raw": 0.34389246531447437
   },
   {
-   "id": "v27",
-   "text": "37.7%",
+   "id": "v21",
+   "text": "34.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.37735849056603776
+   "desc": "Listed GTD %",
+   "raw": 0.34389246531447437
   },
   {
-   "id": "v28",
-   "text": "+1.9%",
+   "id": "v22",
+   "text": "+5.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v25",
-     "v27"
+     "v19",
+     "v21"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": 0.018555520630332722
+   "desc": "Edge GTD vs listed",
+   "raw": 0.052021545881896114
   },
   {
-   "id": "v29",
+   "id": "v23",
    "text": "-153",
    "fmt": "mlp",
    "rule": "pub",
@@ -361,7 +284,7 @@
    "raw": 0.6040859888036295
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "60.4%",
    "fmt": "pct1",
    "rule": "pub",
@@ -373,46 +296,59 @@
    "raw": 0.6040859888036295
   },
   {
-   "id": "v31",
-   "text": "-222",
+   "id": "v25",
+   "text": "-220",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -222
+   "desc": "Listed ITD book",
+   "raw": -220
   },
   {
-   "id": "v32",
-   "text": "68.9%",
+   "id": "v26",
+   "text": "68.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.6894409937888198
+   "desc": "Listed ITD book implied",
+   "raw": 0.6875
   },
   {
-   "id": "v33",
-   "text": "-8.5%",
+   "id": "v27",
+   "text": "-8.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v30",
-     "v32"
+     "v24",
+     "v26"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.08535500498519033
+   "desc": "Edge ITD vs listed",
+   "raw": -0.08341401119637049
   },
   {
-   "id": "v34",
+   "id": "v28",
    "text": "+236",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -424,7 +360,7 @@
    "raw": 0.298047059798153
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "29.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -436,46 +372,59 @@
    "raw": 0.298047059798153
   },
   {
-   "id": "v36",
-   "text": "+232",
+   "id": "v30",
+   "text": "+240",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Anvarbek Daniyalbekov Points",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "dec",
+    "fighter": "Anvarbek Daniyalbekov",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Anvarbek Daniyalbekov",
-   "raw": 232
+   "desc": "Listed dec book Anvarbek Daniyalbekov",
+   "raw": 240
   },
   {
-   "id": "v37",
-   "text": "30.1%",
+   "id": "v31",
+   "text": "29.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Anvarbek Daniyalbekov Points"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "dec",
+    "fighter": "Anvarbek Daniyalbekov",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Anvarbek Daniyalbekov",
-   "raw": 0.30120481927710846
+   "desc": "Listed dec book Anvarbek Daniyalbekov implied",
+   "raw": 0.29411764705882354
   },
   {
-   "id": "v38",
-   "text": "-0.3%",
+   "id": "v32",
+   "text": "+0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v35",
-     "v37"
+     "v29",
+     "v31"
     ]
    },
    "desc": "Edge dec Anvarbek Daniyalbekov",
-   "raw": -0.0031577594789554686
+   "raw": 0.003929412739329452
   },
   {
-   "id": "v39",
+   "id": "v33",
    "text": "+200",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -487,7 +436,7 @@
    "raw": 0.33310801875472545
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "33.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -499,46 +448,59 @@
    "raw": 0.33310801875472545
   },
   {
-   "id": "v41",
-   "text": "+105",
+   "id": "v35",
+   "text": "+110",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Anvarbek Daniyalbekov KO/TKO/DQ",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "ko",
+    "fighter": "Anvarbek Daniyalbekov",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Anvarbek Daniyalbekov",
-   "raw": 105
+   "desc": "Listed ko book Anvarbek Daniyalbekov",
+   "raw": 110
   },
   {
-   "id": "v42",
-   "text": "48.8%",
+   "id": "v36",
+   "text": "47.6%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Anvarbek Daniyalbekov KO/TKO/DQ"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "ko",
+    "fighter": "Anvarbek Daniyalbekov",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Anvarbek Daniyalbekov",
-   "raw": 0.4878048780487805
+   "desc": "Listed ko book Anvarbek Daniyalbekov implied",
+   "raw": 0.47619047619047616
   },
   {
-   "id": "v43",
-   "text": "-15.5%",
+   "id": "v37",
+   "text": "-14.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v40",
-     "v42"
+     "v34",
+     "v36"
     ]
    },
    "desc": "Edge ko Anvarbek Daniyalbekov",
-   "raw": -0.15469685929405502
+   "raw": -0.1430824574357507
   },
   {
-   "id": "v44",
+   "id": "v38",
    "text": "+1328",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -550,7 +512,7 @@
    "raw": 0.07001190975121517
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "7.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -562,46 +524,59 @@
    "raw": 0.07001190975121517
   },
   {
-   "id": "v46",
+   "id": "v40",
    "text": "+1400",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Anvarbek Daniyalbekov Submission",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "sub",
+    "fighter": "Anvarbek Daniyalbekov",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Anvarbek Daniyalbekov",
+   "desc": "Listed sub book Anvarbek Daniyalbekov",
    "raw": 1400
   },
   {
-   "id": "v47",
+   "id": "v41",
    "text": "6.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Anvarbek Daniyalbekov Submission"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "sub",
+    "fighter": "Anvarbek Daniyalbekov",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Anvarbek Daniyalbekov",
+   "desc": "Listed sub book Anvarbek Daniyalbekov implied",
    "raw": 0.06666666666666667
   },
   {
-   "id": "v48",
+   "id": "v42",
    "text": "+0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v45",
-     "v47"
+     "v39",
+     "v41"
     ]
    },
    "desc": "Edge sub Anvarbek Daniyalbekov",
    "raw": 0.003345243084548505
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+148",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -613,7 +588,7 @@
    "raw": 0.40311992850594064
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "40.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -625,51 +600,7 @@
    "raw": 0.40311992850594064
   },
   {
-   "id": "v51",
-   "text": "-124",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
-   "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Anvarbek Daniyalbekov KO/TKO/DQ",
-     "Anvarbek Daniyalbekov Submission"
-    ]
-   },
-   "desc": "Market ITD price Anvarbek Daniyalbekov",
-   "raw": 0.5544715447154471
-  },
-  {
-   "id": "v52",
-   "text": "55.4%",
-   "fmt": "pct1",
-   "rule": "bp_imp_sum",
-   "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Anvarbek Daniyalbekov KO/TKO/DQ",
-     "Anvarbek Daniyalbekov Submission"
-    ]
-   },
-   "desc": "Market ITD implied Anvarbek Daniyalbekov",
-   "raw": 0.5544715447154471
-  },
-  {
-   "id": "v53",
-   "text": "-15.1%",
-   "fmt": "spp",
-   "rule": "edge",
-   "args": {
-    "of": [
-     "v50",
-     "v52"
-    ]
-   },
-   "desc": "Edge itd Anvarbek Daniyalbekov",
-   "raw": -0.1513516162095065
-  },
-  {
-   "id": "v54",
+   "id": "v45",
    "text": "+922",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -681,7 +612,7 @@
    "raw": 0.09786695139821752
   },
   {
-   "id": "v55",
+   "id": "v46",
    "text": "9.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -693,46 +624,59 @@
    "raw": 0.09786695139821752
   },
   {
-   "id": "v56",
+   "id": "v47",
    "text": "+800",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Robert Bryczek Points",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "dec",
+    "fighter": "Robert Bryczek",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Robert Bryczek",
+   "desc": "Listed dec book Robert Bryczek",
    "raw": 800
   },
   {
-   "id": "v57",
+   "id": "v48",
    "text": "11.1%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Robert Bryczek Points"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "dec",
+    "fighter": "Robert Bryczek",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Robert Bryczek",
+   "desc": "Listed dec book Robert Bryczek implied",
    "raw": 0.1111111111111111
   },
   {
-   "id": "v58",
+   "id": "v49",
    "text": "-1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v55",
-     "v57"
+     "v46",
+     "v48"
     ]
    },
    "desc": "Edge dec Robert Bryczek",
    "raw": -0.013244159712893583
   },
   {
-   "id": "v59",
+   "id": "v50",
    "text": "+472",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -744,7 +688,7 @@
    "raw": 0.1748341448850988
   },
   {
-   "id": "v60",
+   "id": "v51",
    "text": "17.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -756,46 +700,59 @@
    "raw": 0.1748341448850988
   },
   {
-   "id": "v61",
-   "text": "+351",
+   "id": "v52",
+   "text": "+380",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Robert Bryczek KO/TKO/DQ",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "ko",
+    "fighter": "Robert Bryczek",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Robert Bryczek",
-   "raw": 351
+   "desc": "Listed ko book Robert Bryczek",
+   "raw": 380
   },
   {
-   "id": "v62",
-   "text": "22.2%",
+   "id": "v53",
+   "text": "20.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Robert Bryczek KO/TKO/DQ"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "ko",
+    "fighter": "Robert Bryczek",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Robert Bryczek",
-   "raw": 0.22172949002217296
+   "desc": "Listed ko book Robert Bryczek implied",
+   "raw": 0.20833333333333334
   },
   {
-   "id": "v63",
-   "text": "-4.7%",
+   "id": "v54",
+   "text": "-3.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v60",
-     "v62"
+     "v51",
+     "v53"
     ]
    },
    "desc": "Edge ko Robert Bryczek",
-   "raw": -0.04689534513707416
+   "raw": -0.033499188448234546
   },
   {
-   "id": "v64",
+   "id": "v55",
    "text": "+3727",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -807,7 +764,7 @@
    "raw": 0.02613191541259009
   },
   {
-   "id": "v65",
+   "id": "v56",
    "text": "2.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -819,46 +776,59 @@
    "raw": 0.02613191541259009
   },
   {
-   "id": "v66",
+   "id": "v57",
    "text": "+3500",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Robert Bryczek Submission",
-    "field": "cost"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "sub",
+    "fighter": "Robert Bryczek",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Robert Bryczek",
+   "desc": "Listed sub book Robert Bryczek",
    "raw": 3500
   },
   {
-   "id": "v67",
+   "id": "v58",
    "text": "2.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Robert Bryczek Submission"
+    "pair": [
+     "Anvarbek Daniyalbekov",
+     "Robert Bryczek"
+    ],
+    "kind": "sub",
+    "fighter": "Robert Bryczek",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Robert Bryczek",
+   "desc": "Listed sub book Robert Bryczek implied",
    "raw": 0.027777777777777776
   },
   {
-   "id": "v68",
+   "id": "v59",
    "text": "-0.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v65",
-     "v67"
+     "v56",
+     "v58"
     ]
    },
    "desc": "Edge sub Robert Bryczek",
    "raw": -0.001645862365187687
   },
   {
-   "id": "v69",
+   "id": "v60",
    "text": "+398",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -870,7 +840,7 @@
    "raw": 0.2009660602976889
   },
   {
-   "id": "v70",
+   "id": "v61",
    "text": "20.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -882,51 +852,7 @@
    "raw": 0.2009660602976889
   },
   {
-   "id": "v71",
-   "text": "+301",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
-   "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Robert Bryczek KO/TKO/DQ",
-     "Robert Bryczek Submission"
-    ]
-   },
-   "desc": "Market ITD price Robert Bryczek",
-   "raw": 0.24950726779995075
-  },
-  {
-   "id": "v72",
-   "text": "25.0%",
-   "fmt": "pct1",
-   "rule": "bp_imp_sum",
-   "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Robert Bryczek KO/TKO/DQ",
-     "Robert Bryczek Submission"
-    ]
-   },
-   "desc": "Market ITD implied Robert Bryczek",
-   "raw": 0.24950726779995075
-  },
-  {
-   "id": "v73",
-   "text": "-4.9%",
-   "fmt": "spp",
-   "rule": "edge",
-   "args": {
-    "of": [
-     "v70",
-     "v72"
-    ]
-   },
-   "desc": "Edge itd Robert Bryczek",
-   "raw": -0.048541207502261846
-  },
-  {
-   "id": "v74",
+   "id": "v62",
    "text": "-233",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -942,7 +868,7 @@
    "raw": -233
   },
   {
-   "id": "v75",
+   "id": "v63",
    "text": "-286",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -959,7 +885,7 @@
    "raw": -286
   },
   {
-   "id": "v76",
+   "id": "v64",
    "text": "3.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -974,7 +900,7 @@
    "raw": 0.03799999999999992
   },
   {
-   "id": "v77",
+   "id": "v65",
    "text": "66%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +912,7 @@
    "raw": 0.6623
   },
   {
-   "id": "v78",
+   "id": "v66",
    "text": "26%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +924,7 @@
    "raw": 0.2597
   },
   {
-   "id": "v79",
+   "id": "v67",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +936,7 @@
    "raw": 0.0779
   },
   {
-   "id": "v80",
+   "id": "v68",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1022,7 +948,7 @@
    "raw": 0
   },
   {
-   "id": "v81",
+   "id": "v69",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1034,7 +960,7 @@
    "raw": 4
   },
   {
-   "id": "v82",
+   "id": "v70",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +972,7 @@
    "raw": 0.2155
   },
   {
-   "id": "v83",
+   "id": "v71",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1058,7 +984,7 @@
    "raw": 1
   },
   {
-   "id": "v84",
+   "id": "v72",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +996,7 @@
    "raw": 1
   },
   {
-   "id": "v85",
+   "id": "v73",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1082,7 +1008,7 @@
    "raw": 0.2178
   },
   {
-   "id": "v86",
+   "id": "v74",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -1094,7 +1020,7 @@
    "raw": 0.171
   },
   {
-   "id": "v87",
+   "id": "v75",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1032,7 @@
    "raw": 1
   },
   {
-   "id": "v88",
+   "id": "v76",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1118,7 +1044,7 @@
    "raw": 1
   },
   {
-   "id": "v89",
+   "id": "v77",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -1130,7 +1056,7 @@
    "raw": 0.2529
   },
   {
-   "id": "v90",
+   "id": "v78",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1142,7 +1068,7 @@
    "raw": 1
   },
   {
-   "id": "v91",
+   "id": "v79",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1154,7 +1080,7 @@
    "raw": 3
   },
   {
-   "id": "v92",
+   "id": "v80",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -1166,7 +1092,7 @@
    "raw": 0.25
   },
   {
-   "id": "v93",
+   "id": "v81",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -1178,7 +1104,7 @@
    "raw": 0.15
   },
   {
-   "id": "v94",
+   "id": "v82",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1190,7 +1116,7 @@
    "raw": 4
   },
   {
-   "id": "v95",
+   "id": "v83",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1202,7 +1128,7 @@
    "raw": 0.0
   },
   {
-   "id": "v96",
+   "id": "v84",
    "text": "-2.2",
    "fmt": "s1",
    "rule": "em",
@@ -1214,7 +1140,7 @@
    "raw": -2.2
   },
   {
-   "id": "v97",
+   "id": "v85",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1226,7 +1152,7 @@
    "raw": 4
   },
   {
-   "id": "v98",
+   "id": "v86",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1238,7 +1164,7 @@
    "raw": 0.5
   },
   {
-   "id": "v99",
+   "id": "v87",
    "text": "-1.0",
    "fmt": "s1",
    "rule": "em",
@@ -1250,7 +1176,7 @@
    "raw": -1.017
   },
   {
-   "id": "v100",
+   "id": "v88",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1262,7 +1188,7 @@
    "raw": 4
   },
   {
-   "id": "v101",
+   "id": "v89",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1274,7 +1200,7 @@
    "raw": -1
   },
   {
-   "id": "v102",
+   "id": "v90",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -1286,7 +1212,7 @@
    "raw": -16
   },
   {
-   "id": "v103",
+   "id": "v91",
    "text": "+22",
    "fmt": "sint",
    "rule": "em",
@@ -1298,7 +1224,7 @@
    "raw": 22
   },
   {
-   "id": "v104",
+   "id": "v92",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1310,7 +1236,7 @@
    "raw": -2
   },
   {
-   "id": "v105",
+   "id": "v93",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1322,7 +1248,7 @@
    "raw": 3
   },
   {
-   "id": "v106",
+   "id": "v94",
    "text": "-25",
    "fmt": "sint",
    "rule": "em",
@@ -1334,7 +1260,7 @@
    "raw": -25
   },
   {
-   "id": "v107",
+   "id": "v95",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1346,7 +1272,7 @@
    "raw": -6
   },
   {
-   "id": "v108",
+   "id": "v96",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -1358,7 +1284,7 @@
    "raw": -16
   },
   {
-   "id": "v109",
+   "id": "v97",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1370,7 +1296,7 @@
    "raw": 11
   },
   {
-   "id": "v110",
+   "id": "v98",
    "text": "-21",
    "fmt": "sint",
    "rule": "em",
@@ -1382,7 +1308,7 @@
    "raw": -21
   },
   {
-   "id": "v111",
+   "id": "v99",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1394,7 +1320,7 @@
    "raw": 10
   },
   {
-   "id": "v112",
+   "id": "v100",
    "text": "-17",
    "fmt": "sint",
    "rule": "em",
@@ -1406,7 +1332,7 @@
    "raw": -17
   },
   {
-   "id": "v113",
+   "id": "v101",
    "text": "0.26",
    "fmt": "n2",
    "rule": "em",
@@ -1418,7 +1344,7 @@
    "raw": 0.264
   },
   {
-   "id": "v114",
+   "id": "v102",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1430,7 +1356,7 @@
    "raw": 1.0
   },
   {
-   "id": "v115",
+   "id": "v103",
    "text": "79%",
    "fmt": "pct0",
    "rule": "em",
@@ -1442,7 +1368,7 @@
    "raw": 0.7931
   },
   {
-   "id": "v116",
+   "id": "v104",
    "text": "3%",
    "fmt": "pct0",
    "rule": "em",
@@ -1454,7 +1380,7 @@
    "raw": 0.0344
   },
   {
-   "id": "v117",
+   "id": "v105",
    "text": "-41.0%",
    "fmt": "spp",
    "rule": "em",
@@ -1466,7 +1392,7 @@
    "raw": -0.4102
   },
   {
-   "id": "v118",
+   "id": "v106",
    "text": "44%",
    "fmt": "pct0",
    "rule": "em",
@@ -1478,7 +1404,7 @@
    "raw": 0.4411
   },
   {
-   "id": "v119",
+   "id": "v107",
    "text": "0.26",
    "fmt": "n2",
    "rule": "em",
@@ -1490,7 +1416,7 @@
    "raw": 0.264
   },
   {
-   "id": "v120",
+   "id": "v108",
    "text": "-1.02",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1506,7 +1432,7 @@
    "raw": -1.022
   },
   {
-   "id": "v121",
+   "id": "v109",
    "text": "-1.05",
    "fmt": "s2",
    "rule": "em",
@@ -1518,7 +1444,7 @@
    "raw": -1.051
   },
   {
-   "id": "v122",
+   "id": "v110",
    "text": "-0.76",
    "fmt": "s2",
    "rule": "em",
@@ -1530,7 +1456,7 @@
    "raw": -0.758
   },
   {
-   "id": "v123",
+   "id": "v111",
    "text": "+0.35",
    "fmt": "s2",
    "rule": "em",
@@ -1542,7 +1468,7 @@
    "raw": 0.353
   },
   {
-   "id": "v124",
+   "id": "v112",
    "text": "-0.62",
    "fmt": "s2",
    "rule": "em",
@@ -1554,7 +1480,7 @@
    "raw": -0.617
   },
   {
-   "id": "v125",
+   "id": "v113",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -1566,7 +1492,7 @@
    "raw": 0.6133
   },
   {
-   "id": "v126",
+   "id": "v114",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1578,7 +1504,7 @@
    "raw": 4
   },
   {
-   "id": "v127",
+   "id": "v115",
    "text": "14.2",
    "fmt": "n1",
    "rule": "em",
@@ -1590,7 +1516,7 @@
    "raw": 14.179
   },
   {
-   "id": "v128",
+   "id": "v116",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1602,7 +1528,7 @@
    "raw": 0.0
   },
   {
-   "id": "v129",
+   "id": "v117",
    "text": "4",
    "fmt": "int",
    "rule": "ufc_n",
@@ -1614,7 +1540,7 @@
    "raw": 4
   },
   {
-   "id": "v130",
+   "id": "v118",
    "text": "49.8%",
    "fmt": "pct1",
    "rule": "rs_angle",
@@ -1626,7 +1552,7 @@
    "raw": 0.4979
   },
   {
-   "id": "v131",
+   "id": "v119",
    "text": "233",
    "fmt": "intc",
    "rule": "rs_angle",
@@ -1638,7 +1564,7 @@
    "raw": 233
   },
   {
-   "id": "v132",
+   "id": "v120",
    "text": "50.4%",
    "fmt": "pct1",
    "rule": "rs_angle",
@@ -1650,7 +1576,7 @@
    "raw": 0.5044
   },
   {
-   "id": "v133",
+   "id": "v121",
    "text": "43.4%",
    "fmt": "pct1",
    "rule": "dbstat",
@@ -1662,7 +1588,7 @@
    "raw": 0.4337
   },
   {
-   "id": "v134",
+   "id": "v122",
    "text": "56.2%",
    "fmt": "pct1",
    "rule": "dbstat",
@@ -1674,7 +1600,7 @@
    "raw": 0.5621
   },
   {
-   "id": "v135",
+   "id": "v123",
    "text": "233",
    "fmt": "intc",
    "rule": "rs_angle",
@@ -1686,7 +1612,7 @@
    "raw": 233
   },
   {
-   "id": "v136",
+   "id": "v124",
    "text": "-11.9%",
    "fmt": "spp",
    "rule": "rs_angle",
@@ -1698,7 +1624,7 @@
    "raw": -0.119
   },
   {
-   "id": "v137",
+   "id": "v125",
    "text": "-23.7%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1710,7 +1636,7 @@
    "raw": -0.2374
   },
   {
-   "id": "v138",
+   "id": "v126",
    "text": "+0.7%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1722,7 +1648,7 @@
    "raw": 0.0069
   },
   {
-   "id": "v139",
+   "id": "v127",
    "text": "-4.1%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1733,7 +1659,7 @@
    "raw": -0.0407
   },
   {
-   "id": "v140",
+   "id": "v128",
    "text": "+145",
    "fmt": "ml",
    "rule": "fight",
@@ -1746,7 +1672,7 @@
    "raw": 145
   },
   {
-   "id": "v141",
+   "id": "v129",
    "text": "+210",
    "fmt": "ml",
    "rule": "fight",
@@ -1759,7 +1685,7 @@
    "raw": 210
   },
   {
-   "id": "v142",
+   "id": "v130",
    "text": "+180",
    "fmt": "ml",
    "rule": "fight",
@@ -1772,7 +1698,7 @@
    "raw": 180
   },
   {
-   "id": "v143",
+   "id": "v131",
    "text": "-175",
    "fmt": "ml",
    "rule": "fight",

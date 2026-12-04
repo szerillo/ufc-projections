@@ -141,44 +141,6 @@
   },
   {
    "id": "v12",
-   "text": "-143",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Uran Satybaldiev",
-    "field": "cost"
-   },
-   "desc": "Market ML Uran Satybaldiev",
-   "raw": -143
-  },
-  {
-   "id": "v13",
-   "text": "58.8%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Uran Satybaldiev"
-   },
-   "desc": "Market implied Uran Satybaldiev",
-   "raw": 0.588477366255144
-  },
-  {
-   "id": "v14",
-   "text": "-142",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Uran Satybaldiev",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Uran Satybaldiev",
-   "raw": -142
-  },
-  {
-   "id": "v15",
    "text": "+0.4%",
    "fmt": "spp",
    "rule": "edge",
@@ -192,7 +154,7 @@
    "raw": 0.0035278329480431525
   },
   {
-   "id": "v16",
+   "id": "v13",
    "text": "+145",
    "fmt": "mlp",
    "rule": "pub_win",
@@ -203,7 +165,7 @@
    "raw": 0.40799480079681283
   },
   {
-   "id": "v17",
+   "id": "v14",
    "text": "40.8%",
    "fmt": "pct1",
    "rule": "pub_win",
@@ -214,7 +176,7 @@
    "raw": 0.40799480079681283
   },
   {
-   "id": "v18",
+   "id": "v15",
    "text": "+125",
    "fmt": "ml",
    "rule": "pub_ml",
@@ -225,7 +187,7 @@
    "raw": 125
   },
   {
-   "id": "v19",
+   "id": "v16",
    "text": "44.4%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
@@ -236,59 +198,21 @@
    "raw": 0.4444444444444444
   },
   {
-   "id": "v20",
-   "text": "+119",
-   "fmt": "ml",
-   "rule": "bp",
-   "args": {
-    "market": "moneyline",
-    "label": "Ivan Gnizditskiy",
-    "field": "cost"
-   },
-   "desc": "Market ML Ivan Gnizditskiy",
-   "raw": 119
-  },
-  {
-   "id": "v21",
-   "text": "45.7%",
-   "fmt": "pct1",
-   "rule": "bp_imp",
-   "args": {
-    "market": "moneyline",
-    "label": "Ivan Gnizditskiy"
-   },
-   "desc": "Market implied Ivan Gnizditskiy",
-   "raw": 0.45662100456621
-  },
-  {
-   "id": "v22",
-   "text": "+120",
-   "fmt": "ml",
-   "rule": "bp_best",
-   "args": {
-    "market": "moneyline",
-    "label": "Ivan Gnizditskiy",
-    "book": "draftkings"
-   },
-   "desc": "Best US ML Ivan Gnizditskiy",
-   "raw": 120
-  },
-  {
-   "id": "v23",
+   "id": "v17",
    "text": "-3.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v17",
-     "v19"
+     "v14",
+     "v16"
     ]
    },
    "desc": "Edge ML Ivan Gnizditskiy",
    "raw": -0.03644964364763159
   },
   {
-   "id": "v24",
+   "id": "v18",
    "text": "+237",
    "fmt": "mlp",
    "rule": "pub",
@@ -299,7 +223,7 @@
    "raw": 0.2970412626601795
   },
   {
-   "id": "v25",
+   "id": "v19",
    "text": "29.7%",
    "fmt": "pct1",
    "rule": "pub",
@@ -310,46 +234,45 @@
    "raw": 0.2970412626601795
   },
   {
-   "id": "v26",
-   "text": "+245",
-   "fmt": "ml",
-   "rule": "bp",
+   "id": "v20",
+   "text": "+246",
+   "fmt": "mlp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes",
-    "field": "cost"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD yes",
-   "raw": 245
+   "desc": "Listed GTD price",
+   "raw": 0.2888752176755221
   },
   {
-   "id": "v27",
-   "text": "29.0%",
+   "id": "v21",
+   "text": "28.9%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub",
    "args": {
-    "market": "fight_distance",
-    "label": "Yes"
+    "key": "gtd_listed",
+    "cell": "gtd"
    },
-   "desc": "Market GTD implied",
-   "raw": 0.2898550724637681
+   "desc": "Listed GTD %",
+   "raw": 0.2888752176755221
   },
   {
-   "id": "v28",
-   "text": "+0.7%",
+   "id": "v22",
+   "text": "+0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v25",
-     "v27"
+     "v19",
+     "v21"
     ]
    },
-   "desc": "Edge GTD vs market",
-   "raw": 0.007186190196411368
+   "desc": "Edge GTD vs listed",
+   "raw": 0.008166044984657395
   },
   {
-   "id": "v29",
+   "id": "v23",
    "text": "-237",
    "fmt": "mlp",
    "rule": "pub",
@@ -361,7 +284,7 @@
    "raw": 0.7029587373398205
   },
   {
-   "id": "v30",
+   "id": "v24",
    "text": "70.3%",
    "fmt": "pct1",
    "rule": "pub",
@@ -373,46 +296,59 @@
    "raw": 0.7029587373398205
   },
   {
-   "id": "v31",
-   "text": "-354",
+   "id": "v25",
+   "text": "-295",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "fight_distance",
-    "label": "No",
-    "field": "cost"
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD no",
-   "raw": -354
+   "desc": "Listed ITD book",
+   "raw": -295
   },
   {
-   "id": "v32",
-   "text": "78.0%",
+   "id": "v26",
+   "text": "74.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "fight_distance",
-    "label": "No"
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
+    "cell": "itdf"
    },
-   "desc": "Market ITD implied",
-   "raw": 0.7797356828193832
+   "desc": "Listed ITD book implied",
+   "raw": 0.7468354430379747
   },
   {
-   "id": "v33",
-   "text": "-7.7%",
+   "id": "v27",
+   "text": "-4.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v30",
-     "v32"
+     "v24",
+     "v26"
     ]
    },
-   "desc": "Edge ITD vs market",
-   "raw": -0.07677694547956271
+   "desc": "Edge ITD vs listed",
+   "raw": -0.04387670569815416
   },
   {
-   "id": "v34",
+   "id": "v28",
    "text": "+463",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -424,7 +360,7 @@
    "raw": 0.17767800158799482
   },
   {
-   "id": "v35",
+   "id": "v29",
    "text": "17.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -436,46 +372,59 @@
    "raw": 0.17767800158799482
   },
   {
-   "id": "v36",
-   "text": "+500",
+   "id": "v30",
+   "text": "+540",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Uran Satybaldiev Points",
-    "field": "cost"
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "dec",
+    "fighter": "Uran Satybaldiev",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec Uran Satybaldiev",
-   "raw": 500
+   "desc": "Listed dec book Uran Satybaldiev",
+   "raw": 540
   },
   {
-   "id": "v37",
-   "text": "16.7%",
+   "id": "v31",
+   "text": "15.6%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Uran Satybaldiev Points"
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "dec",
+    "fighter": "Uran Satybaldiev",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-dec"
    },
-   "desc": "Market dec implied Uran Satybaldiev",
-   "raw": 0.16666666666666666
+   "desc": "Listed dec book Uran Satybaldiev implied",
+   "raw": 0.15625
   },
   {
-   "id": "v38",
-   "text": "+1.1%",
+   "id": "v32",
+   "text": "+2.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v35",
-     "v37"
+     "v29",
+     "v31"
     ]
    },
    "desc": "Edge dec Uran Satybaldiev",
-   "raw": 0.011011334921328164
+   "raw": 0.02142800158799482
   },
   {
-   "id": "v39",
+   "id": "v33",
    "text": "+362",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -487,7 +436,7 @@
    "raw": 0.21645939528129432
   },
   {
-   "id": "v40",
+   "id": "v34",
    "text": "21.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -499,46 +448,47 @@
    "raw": 0.21645939528129432
   },
   {
-   "id": "v41",
-   "text": "+242",
+   "id": "v35",
+   "text": "+265",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Uran Satybaldiev KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko Uran Satybaldiev",
-   "raw": 242
+   "desc": "Listed ko Uran Satybaldiev",
+   "raw": 265
   },
   {
-   "id": "v42",
-   "text": "29.2%",
+   "id": "v36",
+   "text": "27.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Uran Satybaldiev KO/TKO/DQ"
+    "key": "method_inputs.ko_fav",
+    "k": "ko",
+    "cell": "a-ko"
    },
-   "desc": "Market ko implied Uran Satybaldiev",
-   "raw": 0.29239766081871343
+   "desc": "Listed ko implied Uran Satybaldiev",
+   "raw": 0.273972602739726
   },
   {
-   "id": "v43",
-   "text": "-7.6%",
+   "id": "v37",
+   "text": "-5.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v40",
-     "v42"
+     "v34",
+     "v36"
     ]
    },
    "desc": "Edge ko Uran Satybaldiev",
-   "raw": -0.07593826553741911
+   "raw": -0.05751320745843169
   },
   {
-   "id": "v44",
+   "id": "v38",
    "text": "+405",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -550,7 +500,7 @@
    "raw": 0.19786780233389803
   },
   {
-   "id": "v45",
+   "id": "v39",
    "text": "19.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -562,46 +512,47 @@
    "raw": 0.19786780233389803
   },
   {
-   "id": "v46",
-   "text": "+360",
+   "id": "v40",
+   "text": "+389",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Uran Satybaldiev Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub Uran Satybaldiev",
-   "raw": 360
+   "desc": "Listed sub Uran Satybaldiev",
+   "raw": 389
   },
   {
-   "id": "v47",
-   "text": "21.7%",
+   "id": "v41",
+   "text": "20.4%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Uran Satybaldiev Submission"
+    "key": "method_inputs.sub_fav",
+    "k": "sub",
+    "cell": "a-sub"
    },
-   "desc": "Market sub implied Uran Satybaldiev",
-   "raw": 0.21739130434782608
+   "desc": "Listed sub implied Uran Satybaldiev",
+   "raw": 0.20449897750511248
   },
   {
-   "id": "v48",
-   "text": "-2.0%",
+   "id": "v42",
+   "text": "-0.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v45",
-     "v47"
+     "v39",
+     "v41"
     ]
    },
    "desc": "Edge sub Uran Satybaldiev",
-   "raw": -0.01952350201392805
+   "raw": -0.0066311751712144484
   },
   {
-   "id": "v49",
+   "id": "v43",
    "text": "+141",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -613,7 +564,7 @@
    "raw": 0.4143271976151924
   },
   {
-   "id": "v50",
+   "id": "v44",
    "text": "41.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -625,51 +576,59 @@
    "raw": 0.4143271976151924
   },
   {
-   "id": "v51",
-   "text": "-104",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v45",
+   "text": "+175",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Uran Satybaldiev KO/TKO/DQ",
-     "Uran Satybaldiev Submission"
-    ]
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "itd",
+    "fighter": "Uran Satybaldiev",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD price Uran Satybaldiev",
-   "raw": 0.5097889651665395
+   "desc": "Listed itd book Uran Satybaldiev",
+   "raw": 175
   },
   {
-   "id": "v52",
-   "text": "51.0%",
+   "id": "v46",
+   "text": "36.4%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Uran Satybaldiev KO/TKO/DQ",
-     "Uran Satybaldiev Submission"
-    ]
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "itd",
+    "fighter": "Uran Satybaldiev",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "a-itd"
    },
-   "desc": "Market ITD implied Uran Satybaldiev",
-   "raw": 0.5097889651665395
+   "desc": "Listed itd book Uran Satybaldiev implied",
+   "raw": 0.36363636363636365
   },
   {
-   "id": "v53",
-   "text": "-9.5%",
+   "id": "v47",
+   "text": "+5.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v50",
-     "v52"
+     "v44",
+     "v46"
     ]
    },
    "desc": "Edge itd Uran Satybaldiev",
-   "raw": -0.09546176755134711
+   "raw": 0.05069083397882873
   },
   {
-   "id": "v54",
+   "id": "v48",
    "text": "+738",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -681,7 +640,7 @@
    "raw": 0.1193632610721847
   },
   {
-   "id": "v55",
+   "id": "v49",
    "text": "11.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -693,46 +652,59 @@
    "raw": 0.1193632610721847
   },
   {
-   "id": "v56",
-   "text": "+637",
+   "id": "v50",
+   "text": "+750",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ivan Gnizditskiy Points",
-    "field": "cost"
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "dec",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec Ivan Gnizditskiy",
-   "raw": 637
+   "desc": "Listed dec book Ivan Gnizditskiy",
+   "raw": 750
   },
   {
-   "id": "v57",
-   "text": "13.6%",
+   "id": "v51",
+   "text": "11.8%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ivan Gnizditskiy Points"
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "dec",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "DraftKings",
+    "feed": "bp",
+    "cell": "b-dec"
    },
-   "desc": "Market dec implied Ivan Gnizditskiy",
-   "raw": 0.13568521031207598
+   "desc": "Listed dec book Ivan Gnizditskiy implied",
+   "raw": 0.11764705882352941
   },
   {
-   "id": "v58",
-   "text": "-1.6%",
+   "id": "v52",
+   "text": "+0.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v55",
-     "v57"
+     "v49",
+     "v51"
     ]
    },
    "desc": "Edge dec Ivan Gnizditskiy",
-   "raw": -0.016321949239891276
+   "raw": 0.0017162022486552908
   },
   {
-   "id": "v59",
+   "id": "v53",
    "text": "+308",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -744,7 +716,7 @@
    "raw": 0.24529816865369025
   },
   {
-   "id": "v60",
+   "id": "v54",
    "text": "24.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -756,46 +728,47 @@
    "raw": 0.24529816865369025
   },
   {
-   "id": "v61",
-   "text": "+239",
+   "id": "v55",
+   "text": "+257",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ivan Gnizditskiy KO/TKO/DQ",
-    "field": "cost"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko Ivan Gnizditskiy",
-   "raw": 239
+   "desc": "Listed ko Ivan Gnizditskiy",
+   "raw": 257
   },
   {
-   "id": "v62",
-   "text": "29.5%",
+   "id": "v56",
+   "text": "28.0%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ivan Gnizditskiy KO/TKO/DQ"
+    "key": "method_inputs.ko_dog",
+    "k": "ko",
+    "cell": "b-ko"
    },
-   "desc": "Market ko implied Ivan Gnizditskiy",
-   "raw": 0.2949852507374631
+   "desc": "Listed ko implied Ivan Gnizditskiy",
+   "raw": 0.2801120448179272
   },
   {
-   "id": "v63",
-   "text": "-5.0%",
+   "id": "v57",
+   "text": "-3.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v60",
-     "v62"
+     "v54",
+     "v56"
     ]
    },
    "desc": "Edge ko Ivan Gnizditskiy",
-   "raw": -0.04968708208377287
+   "raw": -0.03481387616423692
   },
   {
-   "id": "v64",
+   "id": "v58",
    "text": "+2208",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -807,7 +780,7 @@
    "raw": 0.043333371070937876
   },
   {
-   "id": "v65",
+   "id": "v59",
    "text": "4.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -819,46 +792,47 @@
    "raw": 0.043333371070937876
   },
   {
-   "id": "v66",
-   "text": "+991",
+   "id": "v60",
+   "text": "+1200",
    "fmt": "ml",
-   "rule": "bp",
+   "rule": "pub",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ivan Gnizditskiy Submission",
-    "field": "cost"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub Ivan Gnizditskiy",
-   "raw": 991
+   "desc": "Listed sub Ivan Gnizditskiy",
+   "raw": 1200
   },
   {
-   "id": "v67",
-   "text": "9.2%",
+   "id": "v61",
+   "text": "7.7%",
    "fmt": "pct1",
-   "rule": "bp_imp",
+   "rule": "pub_imp",
    "args": {
-    "market": "method_of_victory",
-    "label": "Ivan Gnizditskiy Submission"
+    "key": "method_inputs.sub_dog",
+    "k": "sub",
+    "cell": "b-sub"
    },
-   "desc": "Market sub implied Ivan Gnizditskiy",
-   "raw": 0.09165902841429881
+   "desc": "Listed sub implied Ivan Gnizditskiy",
+   "raw": 0.07692307692307693
   },
   {
-   "id": "v68",
-   "text": "-4.8%",
+   "id": "v62",
+   "text": "-3.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v65",
-     "v67"
+     "v59",
+     "v61"
     ]
    },
    "desc": "Edge sub Ivan Gnizditskiy",
-   "raw": -0.04832565734336093
+   "raw": -0.03358970585213905
   },
   {
-   "id": "v69",
+   "id": "v63",
    "text": "+246",
    "fmt": "mlp",
    "rule": "pub_meth",
@@ -870,7 +844,7 @@
    "raw": 0.28863153972462813
   },
   {
-   "id": "v70",
+   "id": "v64",
    "text": "28.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
@@ -882,51 +856,59 @@
    "raw": 0.28863153972462813
   },
   {
-   "id": "v71",
-   "text": "+159",
-   "fmt": "mlp",
-   "rule": "bp_imp_sum",
+   "id": "v65",
+   "text": "+210",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Ivan Gnizditskiy KO/TKO/DQ",
-     "Ivan Gnizditskiy Submission"
-    ]
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "itd",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD price Ivan Gnizditskiy",
-   "raw": 0.3866442791517619
+   "desc": "Listed itd book Ivan Gnizditskiy",
+   "raw": 210
   },
   {
-   "id": "v72",
-   "text": "38.7%",
+   "id": "v66",
+   "text": "32.3%",
    "fmt": "pct1",
-   "rule": "bp_imp_sum",
+   "rule": "book_best_imp",
    "args": {
-    "market": "method_of_victory",
-    "labels": [
-     "Ivan Gnizditskiy KO/TKO/DQ",
-     "Ivan Gnizditskiy Submission"
-    ]
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "itd",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
    },
-   "desc": "Market ITD implied Ivan Gnizditskiy",
-   "raw": 0.3866442791517619
+   "desc": "Listed itd book Ivan Gnizditskiy implied",
+   "raw": 0.3225806451612903
   },
   {
-   "id": "v73",
-   "text": "-9.8%",
+   "id": "v67",
+   "text": "-3.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
     "of": [
-     "v70",
-     "v72"
+     "v64",
+     "v66"
     ]
    },
    "desc": "Edge itd Ivan Gnizditskiy",
-   "raw": -0.09801273942713379
+   "raw": -0.033949105436662186
   },
   {
-   "id": "v74",
+   "id": "v68",
    "text": "-108",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -942,7 +924,7 @@
    "raw": -108
   },
   {
-   "id": "v75",
+   "id": "v69",
    "text": "-143",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -959,7 +941,7 @@
    "raw": -143
   },
   {
-   "id": "v76",
+   "id": "v70",
    "text": "6.5",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -974,7 +956,7 @@
    "raw": 0.06499999999999995
   },
   {
-   "id": "v77",
+   "id": "v71",
    "text": "53%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +968,7 @@
    "raw": 0.5263
   },
   {
-   "id": "v78",
+   "id": "v72",
    "text": "16%",
    "fmt": "pct0",
    "rule": "em",
@@ -998,7 +980,7 @@
    "raw": 0.1579
   },
   {
-   "id": "v79",
+   "id": "v73",
    "text": "32%",
    "fmt": "pct0",
    "rule": "em",
@@ -1010,7 +992,7 @@
    "raw": 0.3158
   },
   {
-   "id": "v80",
+   "id": "v74",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1022,7 +1004,7 @@
    "raw": 2
   },
   {
-   "id": "v81",
+   "id": "v75",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1034,7 +1016,7 @@
    "raw": 0
   },
   {
-   "id": "v82",
+   "id": "v76",
    "text": "56%",
    "fmt": "pct0",
    "rule": "em",
@@ -1046,7 +1028,7 @@
    "raw": 0.5575
   },
   {
-   "id": "v83",
+   "id": "v77",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1058,7 +1040,7 @@
    "raw": 1
   },
   {
-   "id": "v84",
+   "id": "v78",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1070,7 +1052,7 @@
    "raw": 1
   },
   {
-   "id": "v85",
+   "id": "v79",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1082,7 +1064,7 @@
    "raw": 0.0
   },
   {
-   "id": "v86",
+   "id": "v80",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1094,7 +1076,7 @@
    "raw": 0
   },
   {
-   "id": "v87",
+   "id": "v81",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -1106,7 +1088,7 @@
    "raw": 0
   },
   {
-   "id": "v88",
+   "id": "v82",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1118,7 +1100,7 @@
    "raw": 1
   },
   {
-   "id": "v89",
+   "id": "v83",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1130,7 +1112,7 @@
    "raw": 1
   },
   {
-   "id": "v90",
+   "id": "v84",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1142,7 +1124,7 @@
    "raw": 0.5
   },
   {
-   "id": "v91",
+   "id": "v85",
    "text": "-1.0",
    "fmt": "s1",
    "rule": "em",
@@ -1154,7 +1136,7 @@
    "raw": -1.032
   },
   {
-   "id": "v92",
+   "id": "v86",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1166,7 +1148,7 @@
    "raw": 2
   },
   {
-   "id": "v93",
+   "id": "v87",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1178,7 +1160,7 @@
    "raw": 0.0
   },
   {
-   "id": "v94",
+   "id": "v88",
    "text": "-3.2",
    "fmt": "s1",
    "rule": "em",
@@ -1190,7 +1172,7 @@
    "raw": -3.2
   },
   {
-   "id": "v95",
+   "id": "v89",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1202,7 +1184,7 @@
    "raw": 1
   },
   {
-   "id": "v96",
+   "id": "v90",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1214,7 +1196,7 @@
    "raw": 0.0
   },
   {
-   "id": "v97",
+   "id": "v91",
    "text": "-0.6",
    "fmt": "s1",
    "rule": "em",
@@ -1226,7 +1208,7 @@
    "raw": -0.6
   },
   {
-   "id": "v98",
+   "id": "v92",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1238,7 +1220,7 @@
    "raw": 1
   },
   {
-   "id": "v99",
+   "id": "v93",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1250,7 +1232,7 @@
    "raw": -5
   },
   {
-   "id": "v100",
+   "id": "v94",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1262,7 +1244,7 @@
    "raw": -3
   },
   {
-   "id": "v101",
+   "id": "v95",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -1274,7 +1256,7 @@
    "raw": -16
   },
   {
-   "id": "v102",
+   "id": "v96",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1286,7 +1268,7 @@
    "raw": -3
   },
   {
-   "id": "v103",
+   "id": "v97",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1298,7 +1280,7 @@
    "raw": 0.0
   },
   {
-   "id": "v104",
+   "id": "v98",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1310,7 +1292,7 @@
    "raw": 0.0
   },
   {
-   "id": "v105",
+   "id": "v99",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1322,7 +1304,7 @@
    "raw": 0.5
   },
   {
-   "id": "v106",
+   "id": "v100",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -1334,7 +1316,7 @@
    "raw": 0.0845
   },
   {
-   "id": "v107",
+   "id": "v101",
    "text": "-20.7%",
    "fmt": "spp",
    "rule": "em",
@@ -1346,7 +1328,7 @@
    "raw": -0.2074
   },
   {
-   "id": "v108",
+   "id": "v102",
    "text": "30%",
    "fmt": "pct0",
    "rule": "em",
@@ -1358,7 +1340,7 @@
    "raw": 0.3042
   },
   {
-   "id": "v109",
+   "id": "v103",
    "text": "1.69",
    "fmt": "n2",
    "rule": "em",
@@ -1370,7 +1352,7 @@
    "raw": 1.69
   },
   {
-   "id": "v110",
+   "id": "v104",
    "text": "-1.52",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1386,7 +1368,7 @@
    "raw": -1.521
   },
   {
-   "id": "v111",
+   "id": "v105",
    "text": "-1.37",
    "fmt": "s2",
    "rule": "em",
@@ -1398,7 +1380,7 @@
    "raw": -1.366
   },
   {
-   "id": "v112",
+   "id": "v106",
    "text": "-0.56",
    "fmt": "s2",
    "rule": "em",
@@ -1410,7 +1392,7 @@
    "raw": -0.563
   },
   {
-   "id": "v113",
+   "id": "v107",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -1422,7 +1404,7 @@
    "raw": 0.0
   },
   {
-   "id": "v114",
+   "id": "v108",
    "text": "-0.96",
    "fmt": "s2",
    "rule": "em",
@@ -1434,7 +1416,7 @@
    "raw": -0.958
   },
   {
-   "id": "v115",
+   "id": "v109",
    "text": "60%",
    "fmt": "pct0",
    "rule": "em",
@@ -1446,7 +1428,7 @@
    "raw": 0.6
   },
   {
-   "id": "v116",
+   "id": "v110",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1458,7 +1440,7 @@
    "raw": 2
   },
   {
-   "id": "v117",
+   "id": "v111",
    "text": "8.9",
    "fmt": "n1",
    "rule": "em",
@@ -1470,7 +1452,7 @@
    "raw": 8.875
   },
   {
-   "id": "v118",
+   "id": "v112",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1482,7 +1464,7 @@
    "raw": 2
   },
   {
-   "id": "v119",
+   "id": "v113",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1494,7 +1476,7 @@
    "raw": 0.5
   },
   {
-   "id": "v120",
+   "id": "v114",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1506,7 +1488,7 @@
    "raw": 2
   },
   {
-   "id": "v121",
+   "id": "v115",
    "text": "-111",
    "fmt": "ml",
    "rule": "fight",
@@ -1519,7 +1501,7 @@
    "raw": -111
   },
   {
-   "id": "v122",
+   "id": "v116",
    "text": "+145",
    "fmt": "ml",
    "rule": "fight",

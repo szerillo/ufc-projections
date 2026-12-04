@@ -130,6 +130,44 @@ def best_us(sel):
     got = [(sel["books"][b]["cost"], b) for b in US_BOOK if b in sel.get("books", {}) and sel["books"][b].get("cost") is not None]
     return max(got, key=lambda x: (dec(x[0]), -list(US_BOOK).index(x[1]))) if got else (None, None)
 
+# Dec 4 (Sean): prop lines. Listed = the sheet's own price where the export has one (gtd_listed, method_inputs ko_/sub_);
+# else the best US-regulated book price for that exact selection across the BettingPros feed (per book, not consensus) and the
+# BestFightOdds pull in data/props/<slug>_bfo.json. Same book in both feeds: the newer feed's price. Exchanges and offshore
+# books never count. No price anywhere = "no line yet". Bout match needs both fighters' names (a replaced opponent's prices never attach).
+PROPS_P = REPO / "data" / "props" / f"{SLUG}_bfo.json"
+PROPS = json.load(open(PROPS_P)) if PROPS_P.exists() else None
+PBOOK = {"DraftKings": "DK", "FanDuel": "FD", "BetMGM": "MGM", "Caesars": "CZR", "BetRivers": "BR", "BetWay": "BW", "Unibet": "UNI", "HardRockBet": "HR"}
+BP2BOOK = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars"}
+BFO_SIDE = {"dec": "DEC", "ko": "KO", "sub": "SUB"}
+BP_SIDE = {"dec": "Points", "ko": "KO/TKO/DQ", "sub": "Submission", "itd": "KO/TKO/DQ/SUBMISSION"}
+def book_line(an, bn, kind, F=None, bp_ok=True):
+    """kind: gtd / itd_fight (fight length) or dec / ko / sub / itd (fighter F). Returns (price, book, feed) or (None, None, None)."""
+    q = {}   # book -> (price, feed)
+    if PROPS:
+        for r in PROPS["rows"]:
+            x_, y_ = r["fight"].split(" v ")
+            if not pair(x_, y_, an, bn): continue
+            if kind in ("gtd", "itd_fight"):
+                hit = r["market"] == "GTD" and r["side"] == ("Goes distance" if kind == "gtd" else "ITD")
+            elif kind == "itd":
+                hit = r["market"] == "Inside distance" and r["side"].endswith(" ITD") and same(r["side"][:-4], F)
+            else:
+                hit = r["market"] == "Method" and r["side"].rsplit(" ", 1)[-1] == BFO_SIDE[kind] and same(r["side"].rsplit(" ", 1)[0], F)
+            if hit:
+                for b_, c_ in r["odds"].items():
+                    if b_ in PBOOK and c_ is not None: q[b_] = (c_, "bfo")
+    bf_ = bp_fight(an, bn)
+    if bf_ and bp_ok:
+        newer = BPO["updated_at"] >= (PROPS or {}).get("pulled_at", "")
+        if kind in ("gtd", "itd_fight"): sel_ = bp_sel(bf_, "fight_distance", "Yes" if kind == "gtd" else "No")
+        else: sel_ = bp_sel(bf_, "method_of_victory", f"{bp_name(bf_, F)} {BP_SIDE[kind]}")
+        for bk_, b_ in BP2BOOK.items():
+            c_ = ((sel_ or {}).get("books") or {}).get(bk_, {}).get("cost")
+            if c_ is not None and (newer or b_ not in q): q[b_] = (c_, "bp")
+    if not q: return None, None, None
+    b_ = max(q, key=lambda b_: (dec_odds(q[b_][0]), -list(PBOOK).index(b_)))
+    return q[b_][0], b_, q[b_][1]
+
 def agg(lines):
     a = dict(n=0, w=0, l=0, d=0, nc=0, secs=0, s=[0] * 13)
     for x in lines:
@@ -358,7 +396,7 @@ def build(names, outname):
     # Block 59n (Kirk round 6, 4a): one small muted "Data as of" line; no source, book or method names
     sh_ = lambda t_: t_[5:16].replace("-", "/").replace("T", " ") + " UTC"
     lm_t = sh_(o["close"]["t"]) if o else (sh_(o_open["t"]) + " (opener only)" if o_open else "n/a")
-    stamps = f'Data as of: sheet {esc(sh_(PUB["published_at"]) if (pf or lp) else "n/a")} · odds {esc(sh_(BPO["updated_at"]))} · line move {esc(lm_t)}'
+    stamps = f'Data as of: sheet {esc(sh_(PUB["published_at"]) if (pf or lp) else "n/a")} · odds {esc(sh_(BPO["updated_at"]))}' + (f' · BFO {esc(sh_(PROPS["pulled_at"]))}' if PROPS else "") + f' · line move {esc(lm_t)}'
     status = f'<div class="ff-odds-status"><span class="dot"></span>Odds updated {esc(bp_t)}</div>'
     def meta(F, g, side, key):
         fig = fm[key] if fm else None
@@ -432,24 +470,42 @@ def build(names, outname):
             mp_ = next((m for m in MANUAL if pair(m["dog"], m["fav"], an, bn) and same(m[m["side"]], F)), None)
             if mp_ and SHOW_MANUAL_LABEL:   # Kirk round 35 label; off since Sean, Nov 13 13:00 (the price check still runs)
                 lst = lst[:-5] + f'<div class="mpl" title="{esc(mp_.get("seen", ""))}">{esc(mp_.get("label") or "manual price")}</div></td>'
-            if bf:
-                lab_ = bp_name(bf, F); c_ = bp_sel(bf, "moneyline", lab_)["books"]["consensus"]["cost"]
-                mk = cell(R(c_, "ml", "bp", "Market ML " + F, market="moneyline", label=lab_, field="cost"), R(imp(c_), "pct1", "bp_imp", "Market implied " + F, market="moneyline", label=lab_))
-                bc_, bk_ = best_us(bp_sel(bf, "moneyline", lab_))
-                if bc_ is not None:
-                    mk = mk[:-5] + f'<div class="bus">best {R(bc_, "ml", "bp_best", "Best US ML " + F, market="moneyline", label=lab_, book=bk_)} {US_BOOK[bk_]}</div></td>'
-            else:
-                mk = '<td class="dim">n/a</td>'
+            # Dec 4 (Sean): one price column. Listed = the sheet's price (the best US-book price when it published); the
+            # BettingPros consensus "Market" column is gone (it read n/a on any bout the feed lacks).
+            mk = ""
             nmcell = f'<td class="l nm"><i class="dot {side_cls[sd]}"></i>{esc(F)}<div class="nb op-{opp_cls[sd]}"><i class="{side_cls[sd]}" style="width:{p_*100:.1f}%"></i></div></td>'
             body += f'<tr>{nmcell}{mdl}{lst}{mk}<td>{chip(m_id, l_id, "Edge ML " + F, unver=not listed_ok(sd))}</td></tr>'
-        proj += stack("Moneyline · model vs market", ["Fighter", "Model", "Listed", "Market", "Edge"], body).replace("</table></div>", "</table>@@MOVE@@@@ANGLES@@</div>", 1)
+        proj += stack("Moneyline · model vs market", ["Fighter", "Model", "Listed", "Edge"], body).replace("</table></div>", "</table>@@MOVE@@@@ANGLES@@</div>", 1)
         # fight length (Sean, Nov 13): Projection | Listed | Edge, odds only. Listed = the market price (US-regulated consensus);
         # the sheet's listed GTD is used only when the market has no fight-distance price. Edge = model % minus listed implied %.
         body = ""
         g = pf["gtd"]
         mdl = cell1(R(g, "mlp", "pub", "Model GTD", key="gtd"), R(g, "pct1", "pub", "Model GTD %", key="gtd"), "model"); m_id = lid()
         gl = pf.get("gtd_listed")
-        if bf and d_ok:
+        def src_tag(t_): return f'<div class="bus src">{t_}</div>'
+        def bline(kind, F_, desc, cellk, bp_ok):   # best US book price cell content (price + implied + tag), or None
+            c_, b_, fd_ = book_line(an, bn, kind, F_, bp_ok)
+            if c_ is None: return None, None
+            a_ = dict(pair=PAIR, kind=kind, fighter=F_, book=b_, feed=fd_, cell=cellk)
+            p_html = R(c_, "ml", "book_best", desc, **a_); i_html = R(imp(c_), "pct1", "book_best_imp", desc + " implied", **a_)
+            return (p_html, i_html, PBOOK[b_]), lid()
+        NOLINE = '<span class="dim nl">no line yet</span>'
+        if PROPS:
+            # Dec 4 (Sean): GTD = the sheet's listed GTD, else best US book; ITD = best US book (the sheet has no ITD price)
+            if gl is not None:
+                lst = cell1(R(gl, "mlp", "pub", "Listed GTD price", key="gtd_listed", cell="gtd"), R(gl, "pct1", "pub", "Listed GTD %", key="gtd_listed", cell="gtd")); l_id = lid()
+                lst = lst[:-5] + src_tag("sheet") + "</td>"; ed = chip(m_id, l_id, "Edge GTD vs listed")
+            else:
+                bl_, l_id = bline("gtd", None, "Listed GTD book", "gtd", d_ok)
+                if bl_: lst = cell1(bl_[0], bl_[1])[:-5] + src_tag(bl_[2]) + "</td>"; ed = chip(m_id, l_id, "Edge GTD vs listed")
+                else: lst, ed = f'<td>{NOLINE}</td>', ""
+            body += f'<tr><td class="l nm">Goes the distance</td>{mdl}{lst.replace("<td", "<td data-cell=\"gtd\"", 1)}<td>{ed}</td></tr>'
+            mdl = cell1(R(1 - g, "mlp", "pub", "Model ITD", key="gtd", inv=True), R(1 - g, "pct1", "pub", "Model ITD %", key="gtd", inv=True), "model"); m_id = lid()
+            bl_, l_id = bline("itd_fight", None, "Listed ITD book", "itdf", d_ok)
+            if bl_: lst = cell1(bl_[0], bl_[1])[:-5] + src_tag(bl_[2]) + "</td>"; ed = chip(m_id, l_id, "Edge ITD vs listed")
+            else: lst, ed = f'<td>{NOLINE}</td>', ""
+            body += f'<tr><td class="l nm">Inside the distance</td>{mdl}{lst.replace("<td", "<td data-cell=\"itdf\"", 1)}<td>{ed}</td></tr>'
+        elif bf and d_ok:
             y = bp_sel(bf, "fight_distance", "Yes")["books"]["consensus"]["cost"]
             lst = cell1(R(y, "ml", "bp", "Market GTD yes", market="fight_distance", label="Yes", field="cost"), R(imp(y), "pct1", "bp_imp", "Market GTD implied", market="fight_distance", label="Yes")); y_id = lid()
             ed = chip(m_id, y_id, "Edge GTD vs market")
@@ -458,15 +514,15 @@ def build(names, outname):
             ed = chip(m_id, l_id, "Edge GTD vs listed")
         else:
             lst, ed = ('<td class="dim pu">price unavailable</td>' if bf and not d_ok else '<td class="dim">n/a</td>'), '<span class="dim">n/a</span>'
-        body += f'<tr><td class="l nm">Goes the distance</td>{mdl}{lst}<td>{ed}</td></tr>'
-        mdl = cell1(R(1 - g, "mlp", "pub", "Model ITD", key="gtd", inv=True), R(1 - g, "pct1", "pub", "Model ITD %", key="gtd", inv=True), "model"); m_id = lid()
-        if bf and d_ok:
+        if not PROPS: body += f'<tr><td class="l nm">Goes the distance</td>{mdl}{lst}<td>{ed}</td></tr>'
+        if not PROPS: mdl = cell1(R(1 - g, "mlp", "pub", "Model ITD", key="gtd", inv=True), R(1 - g, "pct1", "pub", "Model ITD %", key="gtd", inv=True), "model"); m_id = lid()
+        if not PROPS and bf and d_ok:
             no = bp_sel(bf, "fight_distance", "No")["books"]["consensus"]["cost"]
             lst = cell1(R(no, "ml", "bp", "Market ITD no", market="fight_distance", label="No", field="cost"), R(imp(no), "pct1", "bp_imp", "Market ITD implied", market="fight_distance", label="No")); n_id = lid()
             ed = chip(m_id, n_id, "Edge ITD vs market")
-        else:
+        elif not PROPS:
             lst, ed = ('<td class="dim pu">price unavailable</td>' if bf and not d_ok else '<td class="dim">n/a</td>'), '<span class="dim">n/a</span>'
-        body += f'<tr><td class="l nm">Inside the distance</td>{mdl}{lst}<td>{ed}</td></tr>'
+        if not PROPS: body += f'<tr><td class="l nm">Inside the distance</td>{mdl}{lst}<td>{ed}</td></tr>'
         proj += stack("Fight length · GTD and ITD", ["Outcome", "Projection", "Listed", "Edge"], body)
         mx = max(pwin(sd) * (pf["method"][role(sd)]["ko"] + pf["method"][role(sd)]["sub"]) for sd in "ab")
         mx = max([mx] + [pwin(sd) * pf["method"][role(sd)][k] for sd in "ab" for k in ("dec", "ko", "sub")]) or 1
@@ -478,6 +534,22 @@ def build(names, outname):
                 mp = R(v, "mlp", "pub_meth", f"Model {k} ML {F}", side=sd, k=k); mpc = R(v, "pct1", "pub_meth", f"Model {k} % {F}", side=sd, k=k); m_id = lid()
                 broken = bool(bf) and any(("draw" in w_ or "opening" in w_ or "margin" in w_ or "under 100" in w_) for w_ in bad_why)
                 own_ok = bf and not broken and all(bp_sel(bf, "method_of_victory", f"{bp_name(bf, F)} {MOVL[x]}") for x in ("dec", "ko", "sub"))
+                if PROPS:   # Dec 4 (Sean): KO/SUB = the sheet's listed price, else best US book; DEC and ITD = best US book
+                    ck_ = f"{sd}-{k}"; sp_ = pf.get("method_inputs", {}).get(f"{k}_{role(sd)}") if k in ("ko", "sub") else None
+                    if sp_ is not None:
+                        key_ = f"method_inputs.{k}_{role(sd)}"
+                        live = (f'<span class="odds">{R(sp_, "ml", "pub", f"Listed {k} {F}", key=key_, k=k, cell=ck_)}</span>'
+                                f'<span class="sr">{R(imp(sp_), "pct1", "pub_imp", f"Listed {k} implied {F}", key=key_, k=k, cell=ck_)}</span>' + src_tag("sheet"))
+                        x_id = lid(); ed = chip(m_id, x_id, f"Edge {k} {F}")
+                    else:
+                        bl_, x_id = bline(k, F, f"Listed {k} book {F}", ck_, not broken)
+                        if bl_:
+                            live = f'<span class="odds">{bl_[0]}</span><span class="sr">{bl_[1]}</span>' + src_tag(bl_[2]); ed = chip(m_id, x_id, f"Edge {k} {F}")
+                        else: live, ed = NOLINE, ""
+                    tds += f'<td data-k="{k}"><span class="odds">{mp}</span><div class="pct sr">{mpc}</div></td>'
+                    tdm += f'<td data-k="{k}" class="mkc" data-cell="{ck_}">{live}</td>'
+                    tde += f'<td data-k="{k}" class="edc">{ed}</td>'
+                    continue
                 if own_ok:
                     if k == "itd":
                         labs_ = [f"{bp_name(bf, F)} {MOVL[x]}" for x in ("ko", "sub")]
@@ -501,7 +573,9 @@ def build(names, outname):
         proj += stack("Method of victory · projection vs listed", ["Fighter", "", "DEC", "KO", "SUB", "ITD"], body)
         if not bf:   # Dec 4 (Kirk): a published bout the odds feed lacks (added, or replaced with the feed still on the old opponent)
             proj += '<div class="note">No odds feed price for this bout yet.</div>'
-        proj += "@@LIVE@@" + explain(XPL["proj"])   # Sean, Nov 13 13:00: the Listed / Edge footnote line removed
+        if PROPS:   # Dec 4 (Sean): where the prop prices come from, in one line (book abbreviations only; no book names on the page)
+            proj += '<div class="note lsrc">Listed: the sheet&#x27;s price where it has one, else the best US-regulated book price (book shown). No line yet = no US book has posted it.</div>'
+        proj += "@@LIVE@@"   # Dec 4 (Sean): "What these numbers mean" removed from the embeds
     elif lp:   # Kirk round 34: the card page's "Line pending" state; market, line move and stats sections still build
         proj += (f'<div class="stk" data-part="ml"><div class="stk-h"><span class="bullet"></span>Line pending</div>'
                  f'<div class="note">{esc(PENDING_TEXT.format(a=an, b=bn))}'
@@ -559,7 +633,7 @@ def build(names, outname):
             proj += stack("Method of victory · market", ["Fighter", "DEC", "KO", "SUB", "ITD"], body)
         else:
             proj += '<div class="stk" data-part="ml">@@MOVE@@@@ANGLES@@</div>'
-        proj += "@@LIVE@@" + explain(XPL["proj"])
+        proj += "@@LIVE@@"
     top = proj
 
     PANELS = {}
@@ -901,7 +975,7 @@ def build(names, outname):
     groups = [(k, t, h, grp(h, b)) for k, t, h, b in groups if b]
     stats_html = ('<div class="sgt" role="group" aria-label="Stat groups">' + "".join(f'<button type="button" data-g="{k}" aria-pressed="{"true" if i_ == 0 else "false"}">{t}</button>' for i_, (k, t, _, _) in enumerate(groups)) + '</div>'
                   + (f'<div class="tape"><div class="row hdr"><div class="a">{esc(last(an))}</div><div class="k vs">VS</div><div class="b">{esc(last(bn))}</div></div></div>' if not ARGS.no_vs_bar else "")
-                  + "".join(f'<div class="sgw" data-g="{k}" data-part="{GPART[k]}">{h}{explain(XPL[k] + [("Note", GEN)])}</div>' for k, _, _, h in groups))
+                  + "".join(f'<div class="sgw" data-g="{k}" data-part="{GPART[k]}">{h}</div>' for k, _, _, h in groups))
     # Block 59n (Kirk round 6): "Spot to watch" replaces the live guide, the flip flag and the striking-angle box. It shows
     # only when a tested angle fires (Round6_PREREG.md A). Backtest numbers come from data/embeds/spot_tests.json (copied from
     # the backtest's out/results.json, sha recorded there); the comeback numbers from labs.json cardio.wf.
