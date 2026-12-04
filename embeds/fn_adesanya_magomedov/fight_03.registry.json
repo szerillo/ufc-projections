@@ -13,8 +13,8 @@
  "file": "fight_03.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -201,31 +201,45 @@
   },
   {
    "id": "v17",
-   "text": "-108",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "-120",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.5191532258064516
+   "desc": "Listed GTD book",
+   "raw": -120
   },
   {
    "id": "v18",
-   "text": "51.9%",
+   "text": "54.5%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.5191532258064516
+   "desc": "Listed GTD book implied",
+   "raw": 0.5454545454545454
   },
   {
    "id": "v19",
-   "text": "-0.4%",
+   "text": "-3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -235,7 +249,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": -0.004009602652219502
+   "raw": -0.030310922300313292
   },
   {
    "id": "v20",
@@ -417,26 +431,38 @@
    "id": "v32",
    "text": "+295",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "ko",
+    "fighter": "Pavel Andrusca",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Pavel Andrusca",
+   "desc": "Listed ko book Pavel Andrusca",
    "raw": 295
   },
   {
    "id": "v33",
    "text": "25.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "ko",
+    "fighter": "Pavel Andrusca",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Pavel Andrusca",
+   "desc": "Listed ko book Pavel Andrusca implied",
    "raw": 0.25316455696202533
   },
   {
@@ -479,33 +505,45 @@
   },
   {
    "id": "v37",
-   "text": "+2000",
+   "text": "+2200",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "sub",
+    "fighter": "Pavel Andrusca",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Pavel Andrusca",
-   "raw": 2000
+   "desc": "Listed sub book Pavel Andrusca",
+   "raw": 2200
   },
   {
    "id": "v38",
-   "text": "4.8%",
+   "text": "4.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "sub",
+    "fighter": "Pavel Andrusca",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Pavel Andrusca",
-   "raw": 0.047619047619047616
+   "desc": "Listed sub book Pavel Andrusca implied",
+   "raw": 0.043478260869565216
   },
   {
    "id": "v39",
-   "text": "+0.3%",
+   "text": "+0.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -515,7 +553,7 @@
     ]
    },
    "desc": "Edge sub Pavel Andrusca",
-   "raw": 0.0028287848551420344
+   "raw": 0.006969571604624435
   },
   {
    "id": "v40",
@@ -695,33 +733,45 @@
   },
   {
    "id": "v52",
-   "text": "+750",
+   "text": "+800",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "ko",
+    "fighter": "Mahammadali Osmanli",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Mahammadali Osmanli",
-   "raw": 750
+   "desc": "Listed ko book Mahammadali Osmanli",
+   "raw": 800
   },
   {
    "id": "v53",
-   "text": "11.8%",
+   "text": "11.1%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "ko",
+    "fighter": "Mahammadali Osmanli",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Mahammadali Osmanli",
-   "raw": 0.11764705882352941
+   "desc": "Listed ko book Mahammadali Osmanli implied",
+   "raw": 0.1111111111111111
   },
   {
    "id": "v54",
-   "text": "-1.0%",
+   "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -731,7 +781,7 @@
     ]
    },
    "desc": "Edge ko Mahammadali Osmanli",
-   "raw": -0.00964425526599344
+   "raw": -0.0031083075535751348
   },
   {
    "id": "v55",
@@ -759,33 +809,45 @@
   },
   {
    "id": "v57",
-   "text": "+510",
+   "text": "+550",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "sub",
+    "fighter": "Mahammadali Osmanli",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Mahammadali Osmanli",
-   "raw": 510
+   "desc": "Listed sub book Mahammadali Osmanli",
+   "raw": 550
   },
   {
    "id": "v58",
-   "text": "16.4%",
+   "text": "15.4%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Pavel Andrusca",
+     "Mahammadali Osmanli"
+    ],
+    "kind": "sub",
+    "fighter": "Mahammadali Osmanli",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Mahammadali Osmanli",
-   "raw": 0.16393442622950818
+   "desc": "Listed sub book Mahammadali Osmanli implied",
+   "raw": 0.15384615384615385
   },
   {
    "id": "v59",
-   "text": "-5.8%",
+   "text": "-4.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -795,7 +857,7 @@
     ]
    },
    "desc": "Edge sub Mahammadali Osmanli",
-   "raw": -0.058037978072267946
+   "raw": -0.047949705688913616
   },
   {
    "id": "v60",

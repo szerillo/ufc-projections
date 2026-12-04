@@ -13,8 +13,8 @@
  "file": "fight_14.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -248,29 +248,81 @@
   },
   {
    "id": "v21",
-   "text": "+147",
+   "text": "+136",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.40547842733343986
+   "raw": 0.42458843352762143
   },
   {
    "id": "v22",
-   "text": "40.5%",
+   "text": "42.5%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.40547842733343986
+   "raw": 0.42458843352762143
   },
   {
    "id": "v23",
-   "text": "-147",
+   "text": "+130",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "gtd"
+   },
+   "desc": "Listed GTD book",
+   "raw": 130
+  },
+  {
+   "id": "v24",
+   "text": "43.5%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "gtd"
+   },
+   "desc": "Listed GTD book implied",
+   "raw": 0.43478260869565216
+  },
+  {
+   "id": "v25",
+   "text": "-1.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge GTD vs listed",
+   "raw": -0.010194175168030728
+  },
+  {
+   "id": "v26",
+   "text": "-136",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -278,11 +330,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.5945215726665601
+   "raw": 0.5754115664723786
   },
   {
-   "id": "v24",
-   "text": "59.5%",
+   "id": "v27",
+   "text": "57.5%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -290,11 +342,63 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.5945215726665601
+   "raw": 0.5754115664723786
   },
   {
-   "id": "v25",
-   "text": "+291",
+   "id": "v28",
+   "text": "-143",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "itdf"
+   },
+   "desc": "Listed ITD book",
+   "raw": -143
+  },
+  {
+   "id": "v29",
+   "text": "58.8%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "itd_fight",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "itdf"
+   },
+   "desc": "Listed ITD book implied",
+   "raw": 0.588477366255144
+  },
+  {
+   "id": "v30",
+   "text": "-1.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge ITD vs listed",
+   "raw": -0.013065799782765453
+  },
+  {
+   "id": "v31",
+   "text": "+276",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -302,11 +406,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Israel Adesanya",
-   "raw": 0.25606541705440405
+   "raw": 0.26579145226364415
   },
   {
-   "id": "v26",
-   "text": "25.6%",
+   "id": "v32",
+   "text": "26.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -314,11 +418,63 @@
     "k": "dec"
    },
    "desc": "Model dec % Israel Adesanya",
-   "raw": 0.25606541705440405
+   "raw": 0.26579145226364415
   },
   {
-   "id": "v27",
-   "text": "+265",
+   "id": "v33",
+   "text": "+180",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "dec",
+    "fighter": "Israel Adesanya",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "a-dec"
+   },
+   "desc": "Listed dec book Israel Adesanya",
+   "raw": 180
+  },
+  {
+   "id": "v34",
+   "text": "35.7%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "dec",
+    "fighter": "Israel Adesanya",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "a-dec"
+   },
+   "desc": "Listed dec book Israel Adesanya implied",
+   "raw": 0.35714285714285715
+  },
+  {
+   "id": "v35",
+   "text": "-9.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge dec Israel Adesanya",
+   "raw": -0.091351404879213
+  },
+  {
+   "id": "v36",
+   "text": "+281",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -326,11 +482,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Israel Adesanya",
-   "raw": 0.27407279406536816
+   "raw": 0.26253900391447793
   },
   {
-   "id": "v28",
-   "text": "27.4%",
+   "id": "v37",
+   "text": "26.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -338,11 +494,63 @@
     "k": "ko"
    },
    "desc": "Model ko % Israel Adesanya",
-   "raw": 0.27407279406536816
+   "raw": 0.26253900391447793
   },
   {
-   "id": "v29",
-   "text": "+3408",
+   "id": "v38",
+   "text": "+245",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "ko",
+    "fighter": "Israel Adesanya",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-ko"
+   },
+   "desc": "Listed ko book Israel Adesanya",
+   "raw": 245
+  },
+  {
+   "id": "v39",
+   "text": "29.0%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "ko",
+    "fighter": "Israel Adesanya",
+    "book": "BetRivers",
+    "feed": "bfo",
+    "cell": "a-ko"
+   },
+   "desc": "Listed ko book Israel Adesanya implied",
+   "raw": 0.2898550724637681
+  },
+  {
+   "id": "v40",
+   "text": "-2.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge ko Israel Adesanya",
+   "raw": -0.027316068549290196
+  },
+  {
+   "id": "v41",
+   "text": "+3199",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -350,11 +558,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Israel Adesanya",
-   "raw": 0.028508884331383655
+   "raw": 0.030316639273033758
   },
   {
-   "id": "v30",
-   "text": "2.9%",
+   "id": "v42",
+   "text": "3.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -362,11 +570,63 @@
     "k": "sub"
    },
    "desc": "Model sub % Israel Adesanya",
-   "raw": 0.028508884331383655
+   "raw": 0.030316639273033758
   },
   {
-   "id": "v31",
-   "text": "+230",
+   "id": "v43",
+   "text": "+2700",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "sub",
+    "fighter": "Israel Adesanya",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "a-sub"
+   },
+   "desc": "Listed sub book Israel Adesanya",
+   "raw": 2700
+  },
+  {
+   "id": "v44",
+   "text": "3.6%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "sub",
+    "fighter": "Israel Adesanya",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "a-sub"
+   },
+   "desc": "Listed sub book Israel Adesanya implied",
+   "raw": 0.03571428571428571
+  },
+  {
+   "id": "v45",
+   "text": "-0.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge sub Israel Adesanya",
+   "raw": -0.005397646441251954
+  },
+  {
+   "id": "v46",
+   "text": "+241",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -374,11 +634,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Israel Adesanya",
-   "raw": 0.3025816783967518
+   "raw": 0.2928556431875117
   },
   {
-   "id": "v32",
-   "text": "30.3%",
+   "id": "v47",
+   "text": "29.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -386,11 +646,63 @@
     "k": "itd"
    },
    "desc": "Model itd % Israel Adesanya",
-   "raw": 0.3025816783967518
+   "raw": 0.2928556431875117
   },
   {
-   "id": "v33",
-   "text": "+569",
+   "id": "v48",
+   "text": "+235",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "itd",
+    "fighter": "Israel Adesanya",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
+   },
+   "desc": "Listed itd book Israel Adesanya",
+   "raw": 235
+  },
+  {
+   "id": "v49",
+   "text": "29.9%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "itd",
+    "fighter": "Israel Adesanya",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "a-itd"
+   },
+   "desc": "Listed itd book Israel Adesanya implied",
+   "raw": 0.29850746268656714
+  },
+  {
+   "id": "v50",
+   "text": "-0.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge itd Israel Adesanya",
+   "raw": -0.0056518194990554105
+  },
+  {
+   "id": "v51",
+   "text": "+530",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -398,11 +710,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Roman Kopylov",
-   "raw": 0.14941301027903583
+   "raw": 0.15879698126397732
   },
   {
-   "id": "v34",
-   "text": "14.9%",
+   "id": "v52",
+   "text": "15.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -410,11 +722,63 @@
     "k": "dec"
    },
    "desc": "Model dec % Roman Kopylov",
-   "raw": 0.14941301027903583
+   "raw": 0.15879698126397732
   },
   {
-   "id": "v35",
-   "text": "+280",
+   "id": "v53",
+   "text": "+750",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "dec",
+    "fighter": "Roman Kopylov",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "b-dec"
+   },
+   "desc": "Listed dec book Roman Kopylov",
+   "raw": 750
+  },
+  {
+   "id": "v54",
+   "text": "11.8%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "dec",
+    "fighter": "Roman Kopylov",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "b-dec"
+   },
+   "desc": "Listed dec book Roman Kopylov implied",
+   "raw": 0.11764705882352941
+  },
+  {
+   "id": "v55",
+   "text": "+4.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge dec Roman Kopylov",
+   "raw": 0.041149922440447906
+  },
+  {
+   "id": "v56",
+   "text": "+301",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -422,11 +786,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Roman Kopylov",
-   "raw": 0.262855799825277
+   "raw": 0.24922429056307294
   },
   {
-   "id": "v36",
-   "text": "26.3%",
+   "id": "v57",
+   "text": "24.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -434,11 +798,63 @@
     "k": "ko"
    },
    "desc": "Model ko % Roman Kopylov",
-   "raw": 0.262855799825277
+   "raw": 0.24922429056307294
   },
   {
-   "id": "v37",
-   "text": "+3338",
+   "id": "v58",
+   "text": "+260",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "ko",
+    "fighter": "Roman Kopylov",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "b-ko"
+   },
+   "desc": "Listed ko book Roman Kopylov",
+   "raw": 260
+  },
+  {
+   "id": "v59",
+   "text": "27.8%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "ko",
+    "fighter": "Roman Kopylov",
+    "book": "FanDuel",
+    "feed": "bfo",
+    "cell": "b-ko"
+   },
+   "desc": "Listed ko book Roman Kopylov implied",
+   "raw": 0.2777777777777778
+  },
+  {
+   "id": "v60",
+   "text": "-2.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge ko Roman Kopylov",
+   "raw": -0.028553487214704854
+  },
+  {
+   "id": "v61",
+   "text": "+2900",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -446,11 +862,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Roman Kopylov",
-   "raw": 0.029084094444531253
+   "raw": 0.033331632721793875
   },
   {
-   "id": "v38",
-   "text": "2.9%",
+   "id": "v62",
+   "text": "3.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -458,11 +874,63 @@
     "k": "sub"
    },
    "desc": "Model sub % Roman Kopylov",
-   "raw": 0.029084094444531253
+   "raw": 0.033331632721793875
   },
   {
-   "id": "v39",
-   "text": "+243",
+   "id": "v63",
+   "text": "+2800",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "sub",
+    "fighter": "Roman Kopylov",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "b-sub"
+   },
+   "desc": "Listed sub book Roman Kopylov",
+   "raw": 2800
+  },
+  {
+   "id": "v64",
+   "text": "3.4%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "sub",
+    "fighter": "Roman Kopylov",
+    "book": "BetWay",
+    "feed": "bfo",
+    "cell": "b-sub"
+   },
+   "desc": "Listed sub book Roman Kopylov implied",
+   "raw": 0.034482758620689655
+  },
+  {
+   "id": "v65",
+   "text": "-0.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge sub Roman Kopylov",
+   "raw": -0.00115112589889578
+  },
+  {
+   "id": "v66",
+   "text": "+254",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -470,11 +938,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Roman Kopylov",
-   "raw": 0.2919398942698083
+   "raw": 0.28255592328486684
   },
   {
-   "id": "v40",
-   "text": "29.2%",
+   "id": "v67",
+   "text": "28.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -482,10 +950,62 @@
     "k": "itd"
    },
    "desc": "Model itd % Roman Kopylov",
-   "raw": 0.2919398942698083
+   "raw": 0.28255592328486684
   },
   {
-   "id": "v41",
+   "id": "v68",
+   "text": "+235",
+   "fmt": "ml",
+   "rule": "book_best",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "itd",
+    "fighter": "Roman Kopylov",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
+   },
+   "desc": "Listed itd book Roman Kopylov",
+   "raw": 235
+  },
+  {
+   "id": "v69",
+   "text": "29.9%",
+   "fmt": "pct1",
+   "rule": "book_best_imp",
+   "args": {
+    "pair": [
+     "Israel Adesanya",
+     "Roman Kopylov"
+    ],
+    "kind": "itd",
+    "fighter": "Roman Kopylov",
+    "book": "Unibet",
+    "feed": "bfo",
+    "cell": "b-itd"
+   },
+   "desc": "Listed itd book Roman Kopylov implied",
+   "raw": 0.29850746268656714
+  },
+  {
+   "id": "v70",
+   "text": "-1.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v67",
+     "v69"
+    ]
+   },
+   "desc": "Edge itd Roman Kopylov",
+   "raw": -0.0159515394017003
+  },
+  {
+   "id": "v71",
    "text": "49%",
    "fmt": "pct0",
    "rule": "em",
@@ -497,7 +1017,7 @@
    "raw": 0.4912
   },
   {
-   "id": "v42",
+   "id": "v72",
    "text": "21%",
    "fmt": "pct0",
    "rule": "em",
@@ -509,7 +1029,7 @@
    "raw": 0.2087
   },
   {
-   "id": "v43",
+   "id": "v73",
    "text": "30%",
    "fmt": "pct0",
    "rule": "em",
@@ -521,7 +1041,7 @@
    "raw": 0.3001
   },
   {
-   "id": "v44",
+   "id": "v74",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -533,7 +1053,7 @@
    "raw": 0.6652
   },
   {
-   "id": "v45",
+   "id": "v75",
    "text": "19%",
    "fmt": "pct0",
    "rule": "em",
@@ -545,7 +1065,7 @@
    "raw": 0.1878
   },
   {
-   "id": "v46",
+   "id": "v76",
    "text": "15%",
    "fmt": "pct0",
    "rule": "em",
@@ -557,7 +1077,7 @@
    "raw": 0.147
   },
   {
-   "id": "v47",
+   "id": "v77",
    "text": "19",
    "fmt": "int",
    "rule": "em",
@@ -569,7 +1089,7 @@
    "raw": 19
   },
   {
-   "id": "v48",
+   "id": "v78",
    "text": "13",
    "fmt": "int",
    "rule": "em",
@@ -581,7 +1101,7 @@
    "raw": 13
   },
   {
-   "id": "v49",
+   "id": "v79",
    "text": "18%",
    "fmt": "pct0",
    "rule": "em",
@@ -593,7 +1113,7 @@
    "raw": 0.1783
   },
   {
-   "id": "v50",
+   "id": "v80",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -605,7 +1125,7 @@
    "raw": 1
   },
   {
-   "id": "v51",
+   "id": "v81",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -617,7 +1137,7 @@
    "raw": 7
   },
   {
-   "id": "v52",
+   "id": "v82",
    "text": "69%",
    "fmt": "pct0",
    "rule": "em",
@@ -629,7 +1149,7 @@
    "raw": 0.6869
   },
   {
-   "id": "v53",
+   "id": "v83",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -641,7 +1161,7 @@
    "raw": 3
   },
   {
-   "id": "v54",
+   "id": "v84",
    "text": "9",
    "fmt": "int",
    "rule": "em",
@@ -653,7 +1173,7 @@
    "raw": 9
   },
   {
-   "id": "v55",
+   "id": "v85",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -665,7 +1185,7 @@
    "raw": 0.2178
   },
   {
-   "id": "v56",
+   "id": "v86",
    "text": "54%",
    "fmt": "pct0",
    "rule": "em",
@@ -677,7 +1197,7 @@
    "raw": 0.5449
   },
   {
-   "id": "v57",
+   "id": "v87",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -689,7 +1209,7 @@
    "raw": 3
   },
   {
-   "id": "v58",
+   "id": "v88",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -701,7 +1221,7 @@
    "raw": 4
   },
   {
-   "id": "v59",
+   "id": "v89",
    "text": "11%",
    "fmt": "pct0",
    "rule": "em",
@@ -713,7 +1233,7 @@
    "raw": 0.1085
   },
   {
-   "id": "v60",
+   "id": "v90",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -725,7 +1245,7 @@
    "raw": 1
   },
   {
-   "id": "v61",
+   "id": "v91",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -737,7 +1257,7 @@
    "raw": 1
   },
   {
-   "id": "v62",
+   "id": "v92",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -749,7 +1269,7 @@
    "raw": 0.2529
   },
   {
-   "id": "v63",
+   "id": "v93",
    "text": "5",
    "fmt": "int",
    "rule": "em",
@@ -761,7 +1281,7 @@
    "raw": 5
   },
   {
-   "id": "v64",
+   "id": "v94",
    "text": "8",
    "fmt": "int",
    "rule": "em",
@@ -773,7 +1293,7 @@
    "raw": 8
   },
   {
-   "id": "v65",
+   "id": "v95",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -785,7 +1305,7 @@
    "raw": 2
   },
   {
-   "id": "v66",
+   "id": "v96",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -797,7 +1317,7 @@
    "raw": 3
   },
   {
-   "id": "v67",
+   "id": "v97",
    "text": "6",
    "fmt": "int",
    "rule": "em",
@@ -809,7 +1329,7 @@
    "raw": 6
   },
   {
-   "id": "v68",
+   "id": "v98",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -821,7 +1341,7 @@
    "raw": 2
   },
   {
-   "id": "v69",
+   "id": "v99",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -833,7 +1353,7 @@
    "raw": 3
   },
   {
-   "id": "v70",
+   "id": "v100",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -845,7 +1365,7 @@
    "raw": 2
   },
   {
-   "id": "v71",
+   "id": "v101",
    "text": "58%",
    "fmt": "pct0",
    "rule": "em",
@@ -857,7 +1377,7 @@
    "raw": 0.5789
   },
   {
-   "id": "v72",
+   "id": "v102",
    "text": "+0.6",
    "fmt": "s1",
    "rule": "em",
@@ -869,7 +1389,7 @@
    "raw": 0.611
   },
   {
-   "id": "v73",
+   "id": "v103",
    "text": "19",
    "fmt": "int",
    "rule": "em",
@@ -881,7 +1401,7 @@
    "raw": 19
   },
   {
-   "id": "v74",
+   "id": "v104",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -893,7 +1413,7 @@
    "raw": 0.6111
   },
   {
-   "id": "v75",
+   "id": "v105",
    "text": "+1.6",
    "fmt": "s1",
    "rule": "em",
@@ -905,7 +1425,7 @@
    "raw": 1.606
   },
   {
-   "id": "v76",
+   "id": "v106",
    "text": "18",
    "fmt": "int",
    "rule": "em",
@@ -917,7 +1437,7 @@
    "raw": 18
   },
   {
-   "id": "v77",
+   "id": "v107",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -929,7 +1449,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v78",
+   "id": "v108",
    "text": "+1.2",
    "fmt": "s1",
    "rule": "em",
@@ -941,7 +1461,7 @@
    "raw": 1.217
   },
   {
-   "id": "v79",
+   "id": "v109",
    "text": "12",
    "fmt": "int",
    "rule": "em",
@@ -953,7 +1473,7 @@
    "raw": 12
   },
   {
-   "id": "v80",
+   "id": "v110",
    "text": "40%",
    "fmt": "pct0",
    "rule": "em",
@@ -965,7 +1485,7 @@
    "raw": 0.4
   },
   {
-   "id": "v81",
+   "id": "v111",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -977,7 +1497,7 @@
    "raw": 0.103
   },
   {
-   "id": "v82",
+   "id": "v112",
    "text": "10",
    "fmt": "int",
    "rule": "em",
@@ -989,7 +1509,7 @@
    "raw": 10
   },
   {
-   "id": "v83",
+   "id": "v113",
    "text": "33%",
    "fmt": "pct0",
    "rule": "em",
@@ -1001,7 +1521,7 @@
    "raw": 0.3333
   },
   {
-   "id": "v84",
+   "id": "v114",
    "text": "-0.0",
    "fmt": "s1",
    "rule": "em",
@@ -1013,7 +1533,7 @@
    "raw": -0.024
   },
   {
-   "id": "v85",
+   "id": "v115",
    "text": "9",
    "fmt": "int",
    "rule": "em",
@@ -1025,7 +1545,7 @@
    "raw": 9
   },
   {
-   "id": "v86",
+   "id": "v116",
    "text": "54%",
    "fmt": "pct0",
    "rule": "em",
@@ -1037,7 +1557,7 @@
    "raw": 0.5385
   },
   {
-   "id": "v87",
+   "id": "v117",
    "text": "-0.2",
    "fmt": "s1",
    "rule": "em",
@@ -1049,7 +1569,7 @@
    "raw": -0.222
   },
   {
-   "id": "v88",
+   "id": "v118",
    "text": "13",
    "fmt": "int",
    "rule": "em",
@@ -1061,7 +1581,7 @@
    "raw": 13
   },
   {
-   "id": "v89",
+   "id": "v119",
    "text": "42%",
    "fmt": "pct0",
    "rule": "em",
@@ -1073,7 +1593,7 @@
    "raw": 0.4167
   },
   {
-   "id": "v90",
+   "id": "v120",
    "text": "-1.1",
    "fmt": "s1",
    "rule": "em",
@@ -1085,7 +1605,7 @@
    "raw": -1.116
   },
   {
-   "id": "v91",
+   "id": "v121",
    "text": "12",
    "fmt": "int",
    "rule": "em",
@@ -1097,7 +1617,7 @@
    "raw": 12
   },
   {
-   "id": "v92",
+   "id": "v122",
    "text": "62%",
    "fmt": "pct0",
    "rule": "em",
@@ -1109,7 +1629,7 @@
    "raw": 0.625
   },
   {
-   "id": "v93",
+   "id": "v123",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -1121,7 +1641,7 @@
    "raw": 0.142
   },
   {
-   "id": "v94",
+   "id": "v124",
    "text": "8",
    "fmt": "int",
    "rule": "em",
@@ -1133,7 +1653,7 @@
    "raw": 8
   },
   {
-   "id": "v95",
+   "id": "v125",
    "text": "+15",
    "fmt": "sint",
    "rule": "em",
@@ -1145,7 +1665,7 @@
    "raw": 15
   },
   {
-   "id": "v96",
+   "id": "v126",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1157,7 +1677,7 @@
    "raw": 12
   },
   {
-   "id": "v97",
+   "id": "v127",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1169,7 +1689,7 @@
    "raw": -6
   },
   {
-   "id": "v98",
+   "id": "v128",
    "text": "-15",
    "fmt": "sint",
    "rule": "em",
@@ -1181,7 +1701,7 @@
    "raw": -15
   },
   {
-   "id": "v99",
+   "id": "v129",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1193,7 +1713,7 @@
    "raw": -5
   },
   {
-   "id": "v100",
+   "id": "v130",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1205,7 +1725,7 @@
    "raw": 0
   },
   {
-   "id": "v101",
+   "id": "v131",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1217,7 +1737,7 @@
    "raw": 4
   },
   {
-   "id": "v102",
+   "id": "v132",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1229,7 +1749,7 @@
    "raw": 9
   },
   {
-   "id": "v103",
+   "id": "v133",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1241,7 +1761,7 @@
    "raw": 7
   },
   {
-   "id": "v104",
+   "id": "v134",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1253,7 +1773,7 @@
    "raw": -5
   },
   {
-   "id": "v105",
+   "id": "v135",
    "text": "+15",
    "fmt": "sint",
    "rule": "em",
@@ -1265,7 +1785,7 @@
    "raw": 15
   },
   {
-   "id": "v106",
+   "id": "v136",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1277,7 +1797,7 @@
    "raw": -2
   },
   {
-   "id": "v107",
+   "id": "v137",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1289,7 +1809,7 @@
    "raw": 3
   },
   {
-   "id": "v108",
+   "id": "v138",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1301,7 +1821,7 @@
    "raw": -2
   },
   {
-   "id": "v109",
+   "id": "v139",
    "text": "+14",
    "fmt": "sint",
    "rule": "em",
@@ -1313,7 +1833,7 @@
    "raw": 14
   },
   {
-   "id": "v110",
+   "id": "v140",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1325,7 +1845,7 @@
    "raw": 10
   },
   {
-   "id": "v111",
+   "id": "v141",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1337,7 +1857,7 @@
    "raw": 5
   },
   {
-   "id": "v112",
+   "id": "v142",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1349,7 +1869,7 @@
    "raw": 6
   },
   {
-   "id": "v113",
+   "id": "v143",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1361,7 +1881,7 @@
    "raw": -7
   },
   {
-   "id": "v114",
+   "id": "v144",
    "text": "-9",
    "fmt": "sint",
    "rule": "em",
@@ -1373,7 +1893,7 @@
    "raw": -9
   },
   {
-   "id": "v115",
+   "id": "v145",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1385,7 +1905,7 @@
    "raw": -1
   },
   {
-   "id": "v116",
+   "id": "v146",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1397,7 +1917,7 @@
    "raw": 4
   },
   {
-   "id": "v117",
+   "id": "v147",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1409,7 +1929,7 @@
    "raw": 4
   },
   {
-   "id": "v118",
+   "id": "v148",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1421,7 +1941,7 @@
    "raw": -3
   },
   {
-   "id": "v119",
+   "id": "v149",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1433,7 +1953,7 @@
    "raw": 3
   },
   {
-   "id": "v120",
+   "id": "v150",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1445,7 +1965,7 @@
    "raw": 9
   },
   {
-   "id": "v121",
+   "id": "v151",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1457,7 +1977,7 @@
    "raw": 4
   },
   {
-   "id": "v122",
+   "id": "v152",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1469,7 +1989,7 @@
    "raw": 12
   },
   {
-   "id": "v123",
+   "id": "v153",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1481,7 +2001,7 @@
    "raw": -2
   },
   {
-   "id": "v124",
+   "id": "v154",
    "text": "+28",
    "fmt": "sint",
    "rule": "em",
@@ -1493,7 +2013,7 @@
    "raw": 28
   },
   {
-   "id": "v125",
+   "id": "v155",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1505,7 +2025,7 @@
    "raw": 4
   },
   {
-   "id": "v126",
+   "id": "v156",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1517,7 +2037,7 @@
    "raw": 5
   },
   {
-   "id": "v127",
+   "id": "v157",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1529,7 +2049,7 @@
    "raw": 9
   },
   {
-   "id": "v128",
+   "id": "v158",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1541,7 +2061,7 @@
    "raw": 0
   },
   {
-   "id": "v129",
+   "id": "v159",
    "text": "+17",
    "fmt": "sint",
    "rule": "em",
@@ -1553,7 +2073,7 @@
    "raw": 17
   },
   {
-   "id": "v130",
+   "id": "v160",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1565,7 +2085,7 @@
    "raw": 8
   },
   {
-   "id": "v131",
+   "id": "v161",
    "text": "+37",
    "fmt": "sint",
    "rule": "em",
@@ -1577,7 +2097,7 @@
    "raw": 37
   },
   {
-   "id": "v132",
+   "id": "v162",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1589,7 +2109,7 @@
    "raw": 9
   },
   {
-   "id": "v133",
+   "id": "v163",
    "text": "+1",
    "fmt": "sint",
    "rule": "em",
@@ -1601,7 +2121,7 @@
    "raw": 1
   },
   {
-   "id": "v134",
+   "id": "v164",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1613,7 +2133,7 @@
    "raw": 6
   },
   {
-   "id": "v135",
+   "id": "v165",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1625,7 +2145,7 @@
    "raw": 0
   },
   {
-   "id": "v136",
+   "id": "v166",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1637,7 +2157,7 @@
    "raw": 5
   },
   {
-   "id": "v137",
+   "id": "v167",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1649,7 +2169,7 @@
    "raw": 13
   },
   {
-   "id": "v138",
+   "id": "v168",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1661,7 +2181,7 @@
    "raw": -3
   },
   {
-   "id": "v139",
+   "id": "v169",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1673,7 +2193,7 @@
    "raw": 3
   },
   {
-   "id": "v140",
+   "id": "v170",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1685,7 +2205,7 @@
    "raw": 4
   },
   {
-   "id": "v141",
+   "id": "v171",
    "text": "+20",
    "fmt": "sint",
    "rule": "em",
@@ -1697,7 +2217,7 @@
    "raw": 20
   },
   {
-   "id": "v142",
+   "id": "v172",
    "text": "+18",
    "fmt": "sint",
    "rule": "em",
@@ -1709,7 +2229,7 @@
    "raw": 18
   },
   {
-   "id": "v143",
+   "id": "v173",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1721,7 +2241,7 @@
    "raw": -3
   },
   {
-   "id": "v144",
+   "id": "v174",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1733,7 +2253,7 @@
    "raw": 0
   },
   {
-   "id": "v145",
+   "id": "v175",
    "text": "-18",
    "fmt": "sint",
    "rule": "em",
@@ -1745,7 +2265,7 @@
    "raw": -18
   },
   {
-   "id": "v146",
+   "id": "v176",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1757,7 +2277,7 @@
    "raw": 5
   },
   {
-   "id": "v147",
+   "id": "v177",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1769,7 +2289,7 @@
    "raw": 8
   },
   {
-   "id": "v148",
+   "id": "v178",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1781,7 +2301,7 @@
    "raw": -1
   },
   {
-   "id": "v149",
+   "id": "v179",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1793,7 +2313,7 @@
    "raw": 4
   },
   {
-   "id": "v150",
+   "id": "v180",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1805,7 +2325,7 @@
    "raw": -3
   },
   {
-   "id": "v151",
+   "id": "v181",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1817,7 +2337,7 @@
    "raw": 5
   },
   {
-   "id": "v152",
+   "id": "v182",
    "text": "-15",
    "fmt": "sint",
    "rule": "em",
@@ -1829,7 +2349,7 @@
    "raw": -15
   },
   {
-   "id": "v153",
+   "id": "v183",
    "text": "+20",
    "fmt": "sint",
    "rule": "em",
@@ -1841,7 +2361,7 @@
    "raw": 20
   },
   {
-   "id": "v154",
+   "id": "v184",
    "text": "-15",
    "fmt": "sint",
    "rule": "em",
@@ -1853,7 +2373,7 @@
    "raw": -15
   },
   {
-   "id": "v155",
+   "id": "v185",
    "text": "-19",
    "fmt": "sint",
    "rule": "em",
@@ -1865,7 +2385,7 @@
    "raw": -19
   },
   {
-   "id": "v156",
+   "id": "v186",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1877,7 +2397,7 @@
    "raw": 5
   },
   {
-   "id": "v157",
+   "id": "v187",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1889,7 +2409,7 @@
    "raw": 3
   },
   {
-   "id": "v158",
+   "id": "v188",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1901,7 +2421,7 @@
    "raw": 2
   },
   {
-   "id": "v159",
+   "id": "v189",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -1913,7 +2433,7 @@
    "raw": -16
   },
   {
-   "id": "v160",
+   "id": "v190",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1925,7 +2445,7 @@
    "raw": -2
   },
   {
-   "id": "v161",
+   "id": "v191",
    "text": "+22",
    "fmt": "sint",
    "rule": "em",
@@ -1937,7 +2457,7 @@
    "raw": 22
   },
   {
-   "id": "v162",
+   "id": "v192",
    "text": "+19",
    "fmt": "sint",
    "rule": "em",
@@ -1949,7 +2469,7 @@
    "raw": 19
   },
   {
-   "id": "v163",
+   "id": "v193",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1961,7 +2481,7 @@
    "raw": 12
   },
   {
-   "id": "v164",
+   "id": "v194",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1973,7 +2493,7 @@
    "raw": -7
   },
   {
-   "id": "v165",
+   "id": "v195",
    "text": "-11",
    "fmt": "sint",
    "rule": "em",
@@ -1985,7 +2505,7 @@
    "raw": -11
   },
   {
-   "id": "v166",
+   "id": "v196",
    "text": "-23",
    "fmt": "sint",
    "rule": "em",
@@ -1997,7 +2517,7 @@
    "raw": -23
   },
   {
-   "id": "v167",
+   "id": "v197",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -2009,7 +2529,7 @@
    "raw": 6
   },
   {
-   "id": "v168",
+   "id": "v198",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -2021,7 +2541,7 @@
    "raw": -5
   },
   {
-   "id": "v169",
+   "id": "v199",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -2033,7 +2553,7 @@
    "raw": -4
   },
   {
-   "id": "v170",
+   "id": "v200",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -2045,7 +2565,7 @@
    "raw": 5
   },
   {
-   "id": "v171",
+   "id": "v201",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -2057,7 +2577,7 @@
    "raw": -1
   },
   {
-   "id": "v172",
+   "id": "v202",
    "text": "+17",
    "fmt": "sint",
    "rule": "em",
@@ -2069,7 +2589,7 @@
    "raw": 17
   },
   {
-   "id": "v173",
+   "id": "v203",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -2081,7 +2601,7 @@
    "raw": 7
   },
   {
-   "id": "v174",
+   "id": "v204",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -2093,7 +2613,7 @@
    "raw": -13
   },
   {
-   "id": "v175",
+   "id": "v205",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -2105,7 +2625,7 @@
    "raw": 3
   },
   {
-   "id": "v176",
+   "id": "v206",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -2117,7 +2637,7 @@
    "raw": -4
   },
   {
-   "id": "v177",
+   "id": "v207",
    "text": "-14",
    "fmt": "sint",
    "rule": "em",
@@ -2129,7 +2649,7 @@
    "raw": -14
   },
   {
-   "id": "v178",
+   "id": "v208",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -2141,7 +2661,7 @@
    "raw": -16
   },
   {
-   "id": "v179",
+   "id": "v209",
    "text": "-20",
    "fmt": "sint",
    "rule": "em",
@@ -2153,7 +2673,7 @@
    "raw": -20
   },
   {
-   "id": "v180",
+   "id": "v210",
    "text": "-11",
    "fmt": "sint",
    "rule": "em",
@@ -2165,7 +2685,7 @@
    "raw": -11
   },
   {
-   "id": "v181",
+   "id": "v211",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -2177,7 +2697,7 @@
    "raw": 5
   },
   {
-   "id": "v182",
+   "id": "v212",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -2189,7 +2709,7 @@
    "raw": 6
   },
   {
-   "id": "v183",
+   "id": "v213",
    "text": "+1",
    "fmt": "sint",
    "rule": "em",
@@ -2201,7 +2721,7 @@
    "raw": 1
   },
   {
-   "id": "v184",
+   "id": "v214",
    "text": "+26",
    "fmt": "sint",
    "rule": "em",
@@ -2213,7 +2733,7 @@
    "raw": 26
   },
   {
-   "id": "v185",
+   "id": "v215",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -2225,7 +2745,7 @@
    "raw": 0
   },
   {
-   "id": "v186",
+   "id": "v216",
    "text": "-24",
    "fmt": "sint",
    "rule": "em",
@@ -2237,7 +2757,7 @@
    "raw": -24
   },
   {
-   "id": "v187",
+   "id": "v217",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -2249,7 +2769,7 @@
    "raw": -7
   },
   {
-   "id": "v188",
+   "id": "v218",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -2261,7 +2781,7 @@
    "raw": 10
   },
   {
-   "id": "v189",
+   "id": "v219",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -2273,7 +2793,7 @@
    "raw": -13
   },
   {
-   "id": "v190",
+   "id": "v220",
    "text": "-12",
    "fmt": "sint",
    "rule": "em",
@@ -2285,7 +2805,7 @@
    "raw": -12
   },
   {
-   "id": "v191",
+   "id": "v221",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -2297,7 +2817,7 @@
    "raw": 2
   },
   {
-   "id": "v192",
+   "id": "v222",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -2309,7 +2829,7 @@
    "raw": -1
   },
   {
-   "id": "v193",
+   "id": "v223",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -2321,7 +2841,7 @@
    "raw": 13
   },
   {
-   "id": "v194",
+   "id": "v224",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -2333,7 +2853,7 @@
    "raw": 8
   },
   {
-   "id": "v195",
+   "id": "v225",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -2345,7 +2865,7 @@
    "raw": -2
   },
   {
-   "id": "v196",
+   "id": "v226",
    "text": "+0.6",
    "fmt": "s1",
    "rule": "em",
@@ -2357,7 +2877,7 @@
    "raw": 0.611
   },
   {
-   "id": "v197",
+   "id": "v227",
    "text": "+1.6",
    "fmt": "s1",
    "rule": "em",
@@ -2369,7 +2889,7 @@
    "raw": 1.606
   },
   {
-   "id": "v198",
+   "id": "v228",
    "text": "+1.2",
    "fmt": "s1",
    "rule": "em",
@@ -2381,7 +2901,7 @@
    "raw": 1.217
   },
   {
-   "id": "v199",
+   "id": "v229",
    "text": "-0.2",
    "fmt": "s1",
    "rule": "em",
@@ -2393,7 +2913,7 @@
    "raw": -0.222
   },
   {
-   "id": "v200",
+   "id": "v230",
    "text": "-1.1",
    "fmt": "s1",
    "rule": "em",
@@ -2405,7 +2925,7 @@
    "raw": -1.116
   },
   {
-   "id": "v201",
+   "id": "v231",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -2417,7 +2937,7 @@
    "raw": 0.142
   },
   {
-   "id": "v202",
+   "id": "v232",
    "text": "10",
    "fmt": "int",
    "rule": "em",
@@ -2429,7 +2949,7 @@
    "raw": 10
   },
   {
-   "id": "v203",
+   "id": "v233",
    "text": "4.1",
    "fmt": "n1",
    "rule": "em",
@@ -2441,7 +2961,7 @@
    "raw": 4.074
   },
   {
-   "id": "v204",
+   "id": "v234",
    "text": "3.9",
    "fmt": "n1",
    "rule": "em",
@@ -2453,7 +2973,7 @@
    "raw": 3.916
   },
   {
-   "id": "v205",
+   "id": "v235",
    "text": "+0.0",
    "fmt": "s1",
    "rule": "em",
@@ -2465,7 +2985,7 @@
    "raw": 0.044
   },
   {
-   "id": "v206",
+   "id": "v236",
    "text": "0.05",
    "fmt": "n2",
    "rule": "em",
@@ -2477,7 +2997,7 @@
    "raw": 0.046
   },
   {
-   "id": "v207",
+   "id": "v237",
    "text": "1.10",
    "fmt": "n2",
    "rule": "em",
@@ -2489,7 +3009,7 @@
    "raw": 1.098
   },
   {
-   "id": "v208",
+   "id": "v238",
    "text": "9%",
    "fmt": "pct0",
    "rule": "em",
@@ -2501,7 +3021,7 @@
    "raw": 0.0909
   },
   {
-   "id": "v209",
+   "id": "v239",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -2513,7 +3033,7 @@
    "raw": 0.5
   },
   {
-   "id": "v210",
+   "id": "v240",
    "text": "76%",
    "fmt": "pct0",
    "rule": "em",
@@ -2525,7 +3045,7 @@
    "raw": 0.7642
   },
   {
-   "id": "v211",
+   "id": "v241",
    "text": "89%",
    "fmt": "pct0",
    "rule": "em",
@@ -2537,7 +3057,7 @@
    "raw": 0.8889
   },
   {
-   "id": "v212",
+   "id": "v242",
    "text": "3%",
    "fmt": "pct0",
    "rule": "em",
@@ -2549,7 +3069,7 @@
    "raw": 0.0315
   },
   {
-   "id": "v213",
+   "id": "v243",
    "text": "9%",
    "fmt": "pct0",
    "rule": "em",
@@ -2561,7 +3081,7 @@
    "raw": 0.0894
   },
   {
-   "id": "v214",
+   "id": "v244",
    "text": "-6.5%",
    "fmt": "spp",
    "rule": "em",
@@ -2573,7 +3093,7 @@
    "raw": -0.0648
   },
   {
-   "id": "v215",
+   "id": "v245",
    "text": "-0.0%",
    "fmt": "spp",
    "rule": "em",
@@ -2585,7 +3105,7 @@
    "raw": -0.0001
   },
   {
-   "id": "v216",
+   "id": "v246",
    "text": "13%",
    "fmt": "pct0",
    "rule": "em",
@@ -2597,7 +3117,7 @@
    "raw": 0.1296
   },
   {
-   "id": "v217",
+   "id": "v247",
    "text": "9%",
    "fmt": "pct0",
    "rule": "em",
@@ -2609,7 +3129,7 @@
    "raw": 0.0891
   },
   {
-   "id": "v218",
+   "id": "v248",
    "text": "0.14",
    "fmt": "n2",
    "rule": "em",
@@ -2621,7 +3141,7 @@
    "raw": 0.138
   },
   {
-   "id": "v219",
+   "id": "v249",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -2633,7 +3153,7 @@
    "raw": 0.0
   },
   {
-   "id": "v220",
+   "id": "v250",
    "text": "+0.81",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2649,7 +3169,7 @@
    "raw": 0.809
   },
   {
-   "id": "v221",
+   "id": "v251",
    "text": "-0.44",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2665,7 +3185,7 @@
    "raw": -0.44499999999999995
   },
   {
-   "id": "v222",
+   "id": "v252",
    "text": "+1.08",
    "fmt": "s2",
    "rule": "em",
@@ -2677,7 +3197,7 @@
    "raw": 1.084
   },
   {
-   "id": "v223",
+   "id": "v253",
    "text": "-0.45",
    "fmt": "s2",
    "rule": "em",
@@ -2689,7 +3209,7 @@
    "raw": -0.449
   },
   {
-   "id": "v224",
+   "id": "v254",
    "text": "+0.11",
    "fmt": "s2",
    "rule": "em",
@@ -2701,7 +3221,7 @@
    "raw": 0.11
   },
   {
-   "id": "v225",
+   "id": "v255",
    "text": "+0.08",
    "fmt": "s2",
    "rule": "em",
@@ -2713,7 +3233,7 @@
    "raw": 0.08
   },
   {
-   "id": "v226",
+   "id": "v256",
    "text": "+0.15",
    "fmt": "s2",
    "rule": "em",
@@ -2725,7 +3245,7 @@
    "raw": 0.153
   },
   {
-   "id": "v227",
+   "id": "v257",
    "text": "-0.36",
    "fmt": "s2",
    "rule": "em",
@@ -2737,7 +3257,7 @@
    "raw": -0.359
   },
   {
-   "id": "v228",
+   "id": "v258",
    "text": "+0.55",
    "fmt": "s2",
    "rule": "em",
@@ -2749,7 +3269,7 @@
    "raw": 0.546
   },
   {
-   "id": "v229",
+   "id": "v259",
    "text": "-0.17",
    "fmt": "s2",
    "rule": "em",
@@ -2761,7 +3281,7 @@
    "raw": -0.166
   },
   {
-   "id": "v230",
+   "id": "v260",
    "text": "66%",
    "fmt": "pct0",
    "rule": "em",
@@ -2773,7 +3293,7 @@
    "raw": 0.6553
   },
   {
-   "id": "v231",
+   "id": "v261",
    "text": "63%",
    "fmt": "pct0",
    "rule": "em",
@@ -2785,7 +3305,7 @@
    "raw": 0.6301
   },
   {
-   "id": "v232",
+   "id": "v262",
    "text": "17.1",
    "fmt": "n1",
    "rule": "em",
@@ -2797,7 +3317,7 @@
    "raw": 17.147
   },
   {
-   "id": "v233",
+   "id": "v263",
    "text": "11.6",
    "fmt": "n1",
    "rule": "em",
@@ -2809,7 +3329,7 @@
    "raw": 11.564
   },
   {
-   "id": "v234",
+   "id": "v264",
    "text": "5%",
    "fmt": "pct0",
    "rule": "em",
@@ -2821,7 +3341,7 @@
    "raw": 0.0526
   },
   {
-   "id": "v235",
+   "id": "v265",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -2833,7 +3353,7 @@
    "raw": 0.0769
   },
   {
-   "id": "v236",
+   "id": "v266",
    "text": "-141",
    "fmt": "ml",
    "rule": "fight",
@@ -2846,7 +3366,7 @@
    "raw": -141
   },
   {
-   "id": "v237",
+   "id": "v267",
    "text": "-156",
    "fmt": "ml",
    "rule": "fight",
@@ -2859,7 +3379,7 @@
    "raw": -156
   },
   {
-   "id": "v238",
+   "id": "v268",
    "text": "-115",
    "fmt": "ml",
    "rule": "fight",
@@ -2872,7 +3392,7 @@
    "raw": -115
   },
   {
-   "id": "v239",
+   "id": "v269",
    "text": "-667",
    "fmt": "ml",
    "rule": "fight",
@@ -2885,7 +3405,7 @@
    "raw": -667
   },
   {
-   "id": "v240",
+   "id": "v270",
    "text": "-135",
    "fmt": "ml",
    "rule": "fight",
@@ -2898,7 +3418,7 @@
    "raw": -135
   },
   {
-   "id": "v241",
+   "id": "v271",
    "text": "-227",
    "fmt": "ml",
    "rule": "fight",
@@ -2911,7 +3431,7 @@
    "raw": -227
   },
   {
-   "id": "v242",
+   "id": "v272",
    "text": "-556",
    "fmt": "ml",
    "rule": "fight",
@@ -2924,7 +3444,7 @@
    "raw": -556
   },
   {
-   "id": "v243",
+   "id": "v273",
    "text": "-294",
    "fmt": "ml",
    "rule": "fight",
@@ -2937,7 +3457,7 @@
    "raw": -294
   },
   {
-   "id": "v244",
+   "id": "v274",
    "text": "+196",
    "fmt": "ml",
    "rule": "fight",
@@ -2950,7 +3470,7 @@
    "raw": 196
   },
   {
-   "id": "v245",
+   "id": "v275",
    "text": "+151",
    "fmt": "ml",
    "rule": "fight",
@@ -2963,7 +3483,7 @@
    "raw": 151
   },
   {
-   "id": "v246",
+   "id": "v276",
    "text": "+161",
    "fmt": "ml",
    "rule": "fight",
@@ -2976,7 +3496,7 @@
    "raw": 161
   },
   {
-   "id": "v247",
+   "id": "v277",
    "text": "-222",
    "fmt": "ml",
    "rule": "fight",
@@ -2989,7 +3509,7 @@
    "raw": -222
   },
   {
-   "id": "v248",
+   "id": "v278",
    "text": "-225",
    "fmt": "ml",
    "rule": "fight",
@@ -3002,7 +3522,7 @@
    "raw": -225
   },
   {
-   "id": "v249",
+   "id": "v279",
    "text": "+105",
    "fmt": "ml",
    "rule": "fight",
@@ -3015,7 +3535,7 @@
    "raw": 105
   },
   {
-   "id": "v250",
+   "id": "v280",
    "text": "+175",
    "fmt": "ml",
    "rule": "fight",
@@ -3028,7 +3548,7 @@
    "raw": 175
   },
   {
-   "id": "v251",
+   "id": "v281",
    "text": "-323",
    "fmt": "ml",
    "rule": "fight",
@@ -3041,7 +3561,7 @@
    "raw": -323
   },
   {
-   "id": "v252",
+   "id": "v282",
    "text": "-213",
    "fmt": "ml",
    "rule": "fight",
@@ -3054,7 +3574,7 @@
    "raw": -213
   },
   {
-   "id": "v253",
+   "id": "v283",
    "text": "+120",
    "fmt": "ml",
    "rule": "fight",
@@ -3067,7 +3587,7 @@
    "raw": 120
   },
   {
-   "id": "v254",
+   "id": "v284",
    "text": "-110",
    "fmt": "ml",
    "rule": "fight",

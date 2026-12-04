@@ -13,8 +13,8 @@
  "file": "fight_04.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -270,31 +270,45 @@
   },
   {
    "id": "v23",
-   "text": "+111",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+100",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.4730431309904154
+   "desc": "Listed GTD book",
+   "raw": 100
   },
   {
    "id": "v24",
-   "text": "47.3%",
+   "text": "50.0%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.4730431309904154
+   "desc": "Listed GTD book implied",
+   "raw": 0.5
   },
   {
    "id": "v25",
-   "text": "-1.4%",
+   "text": "-4.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -304,7 +318,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": -0.013743553255506857
+   "raw": -0.04070042226509146
   },
   {
    "id": "v26",
@@ -484,33 +498,45 @@
   },
   {
    "id": "v38",
-   "text": "+480",
+   "text": "+500",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "ko",
+    "fighter": "Bruno Silva",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Bruno Silva",
-   "raw": 480
+   "desc": "Listed ko book Bruno Silva",
+   "raw": 500
   },
   {
    "id": "v39",
-   "text": "17.2%",
+   "text": "16.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "ko",
+    "fighter": "Bruno Silva",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Bruno Silva",
-   "raw": 0.1724137931034483
+   "desc": "Listed ko book Bruno Silva implied",
+   "raw": 0.16666666666666666
   },
   {
    "id": "v40",
-   "text": "-3.7%",
+   "text": "-3.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -520,7 +546,7 @@
     ]
    },
    "desc": "Edge ko Bruno Silva",
-   "raw": -0.03717179934062498
+   "raw": -0.03142467290384335
   },
   {
    "id": "v41",
@@ -550,26 +576,38 @@
    "id": "v43",
    "text": "+750",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "sub",
+    "fighter": "Bruno Silva",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Bruno Silva",
+   "desc": "Listed sub book Bruno Silva",
    "raw": 750
   },
   {
    "id": "v44",
    "text": "11.8%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "sub",
+    "fighter": "Bruno Silva",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Bruno Silva",
+   "desc": "Listed sub book Bruno Silva implied",
    "raw": 0.11764705882352941
   },
   {
@@ -764,33 +802,45 @@
   },
   {
    "id": "v58",
-   "text": "+900",
+   "text": "+950",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "ko",
+    "fighter": "Jafel Filho",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Jafel Filho",
-   "raw": 900
+   "desc": "Listed ko book Jafel Filho",
+   "raw": 950
   },
   {
    "id": "v59",
-   "text": "10.0%",
+   "text": "9.5%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "ko",
+    "fighter": "Jafel Filho",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Jafel Filho",
-   "raw": 0.1
+   "desc": "Listed ko book Jafel Filho implied",
+   "raw": 0.09523809523809523
   },
   {
    "id": "v60",
-   "text": "-2.6%",
+   "text": "-2.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -800,7 +850,7 @@
     ]
    },
    "desc": "Edge ko Jafel Filho",
-   "raw": -0.025830072518615257
+   "raw": -0.021068167756710485
   },
   {
    "id": "v61",
@@ -830,26 +880,38 @@
    "id": "v63",
    "text": "+300",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "sub",
+    "fighter": "Jafel Filho",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Jafel Filho",
+   "desc": "Listed sub book Jafel Filho",
    "raw": 300
   },
   {
    "id": "v64",
    "text": "25.0%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Bruno Silva",
+     "Jafel Filho"
+    ],
+    "kind": "sub",
+    "fighter": "Jafel Filho",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Jafel Filho",
+   "desc": "Listed sub book Jafel Filho implied",
    "raw": 0.25
   },
   {

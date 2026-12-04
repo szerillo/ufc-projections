@@ -13,8 +13,8 @@
  "file": "fight_08.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -235,31 +235,45 @@
   },
   {
    "id": "v20",
-   "text": "+246",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.2888752176755221
+   "desc": "Listed GTD book",
+   "raw": 275
   },
   {
    "id": "v21",
-   "text": "28.9%",
+   "text": "26.7%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.2888752176755221
+   "desc": "Listed GTD book implied",
+   "raw": 0.26666666666666666
   },
   {
    "id": "v22",
-   "text": "+0.8%",
+   "text": "+3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -269,7 +283,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.008166044984657395
+   "raw": 0.030374595993512832
   },
   {
    "id": "v23",
@@ -297,7 +311,7 @@
   },
   {
    "id": "v25",
-   "text": "-295",
+   "text": "-310",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -312,11 +326,11 @@
     "cell": "itdf"
    },
    "desc": "Listed ITD book",
-   "raw": -295
+   "raw": -310
   },
   {
    "id": "v26",
-   "text": "74.7%",
+   "text": "75.6%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -331,11 +345,11 @@
     "cell": "itdf"
    },
    "desc": "Listed ITD book implied",
-   "raw": 0.7468354430379747
+   "raw": 0.7560975609756098
   },
   {
    "id": "v27",
-   "text": "-4.4%",
+   "text": "-5.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -345,7 +359,7 @@
     ]
    },
    "desc": "Edge ITD vs listed",
-   "raw": -0.04387670569815416
+   "raw": -0.053138823635789256
   },
   {
    "id": "v28",
@@ -449,33 +463,45 @@
   },
   {
    "id": "v35",
-   "text": "+265",
+   "text": "+270",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "ko",
+    "fighter": "Uran Satybaldiev",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Uran Satybaldiev",
-   "raw": 265
+   "desc": "Listed ko book Uran Satybaldiev",
+   "raw": 270
   },
   {
    "id": "v36",
-   "text": "27.4%",
+   "text": "27.0%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "ko",
+    "fighter": "Uran Satybaldiev",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Uran Satybaldiev",
-   "raw": 0.273972602739726
+   "desc": "Listed ko book Uran Satybaldiev implied",
+   "raw": 0.2702702702702703
   },
   {
    "id": "v37",
-   "text": "-5.8%",
+   "text": "-5.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -485,7 +511,7 @@
     ]
    },
    "desc": "Edge ko Uran Satybaldiev",
-   "raw": -0.05751320745843169
+   "raw": -0.053810874988975965
   },
   {
    "id": "v38",
@@ -513,33 +539,45 @@
   },
   {
    "id": "v40",
-   "text": "+389",
+   "text": "+410",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "sub",
+    "fighter": "Uran Satybaldiev",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Uran Satybaldiev",
-   "raw": 389
+   "desc": "Listed sub book Uran Satybaldiev",
+   "raw": 410
   },
   {
    "id": "v41",
-   "text": "20.4%",
+   "text": "19.6%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "sub",
+    "fighter": "Uran Satybaldiev",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Uran Satybaldiev",
-   "raw": 0.20449897750511248
+   "desc": "Listed sub book Uran Satybaldiev implied",
+   "raw": 0.19607843137254902
   },
   {
    "id": "v42",
-   "text": "-0.7%",
+   "text": "+0.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -549,7 +587,7 @@
     ]
    },
    "desc": "Edge sub Uran Satybaldiev",
-   "raw": -0.0066311751712144484
+   "raw": 0.0017893709613490127
   },
   {
    "id": "v43",
@@ -729,33 +767,45 @@
   },
   {
    "id": "v55",
-   "text": "+257",
+   "text": "+275",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "ko",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Ivan Gnizditskiy",
-   "raw": 257
+   "desc": "Listed ko book Ivan Gnizditskiy",
+   "raw": 275
   },
   {
    "id": "v56",
-   "text": "28.0%",
+   "text": "26.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "ko",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Ivan Gnizditskiy",
-   "raw": 0.2801120448179272
+   "desc": "Listed ko book Ivan Gnizditskiy implied",
+   "raw": 0.26666666666666666
   },
   {
    "id": "v57",
-   "text": "-3.5%",
+   "text": "-2.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -765,7 +815,7 @@
     ]
    },
    "desc": "Edge ko Ivan Gnizditskiy",
-   "raw": -0.03481387616423692
+   "raw": -0.02136849801297641
   },
   {
    "id": "v58",
@@ -793,33 +843,45 @@
   },
   {
    "id": "v60",
-   "text": "+1200",
+   "text": "+1300",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "sub",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Ivan Gnizditskiy",
-   "raw": 1200
+   "desc": "Listed sub book Ivan Gnizditskiy",
+   "raw": 1300
   },
   {
    "id": "v61",
-   "text": "7.7%",
+   "text": "7.1%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Uran Satybaldiev",
+     "Ivan Gnizditskiy"
+    ],
+    "kind": "sub",
+    "fighter": "Ivan Gnizditskiy",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Ivan Gnizditskiy",
-   "raw": 0.07692307692307693
+   "desc": "Listed sub book Ivan Gnizditskiy implied",
+   "raw": 0.07142857142857142
   },
   {
    "id": "v62",
-   "text": "-3.4%",
+   "text": "-2.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -829,7 +891,7 @@
     ]
    },
    "desc": "Edge sub Ivan Gnizditskiy",
-   "raw": -0.03358970585213905
+   "raw": -0.02809520035763355
   },
   {
    "id": "v63",

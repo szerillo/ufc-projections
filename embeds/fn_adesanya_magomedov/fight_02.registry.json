@@ -13,8 +13,8 @@
  "file": "fight_02.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -270,31 +270,45 @@
   },
   {
    "id": "v23",
-   "text": "+111",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+100",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.4730431309904154
+   "desc": "Listed GTD book",
+   "raw": 100
   },
   {
    "id": "v24",
-   "text": "47.3%",
+   "text": "50.0%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.4730431309904154
+   "desc": "Listed GTD book implied",
+   "raw": 0.5
   },
   {
    "id": "v25",
-   "text": "+0.7%",
+   "text": "-2.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -304,7 +318,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.0073928397226309395
+   "raw": -0.019564029286953666
   },
   {
    "id": "v26",
@@ -486,26 +500,38 @@
    "id": "v38",
    "text": "+175",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "ko",
+    "fighter": "Marco Tulio",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Marco Tulio",
+   "desc": "Listed ko book Marco Tulio",
    "raw": 175
   },
   {
    "id": "v39",
    "text": "36.4%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "ko",
+    "fighter": "Marco Tulio",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Marco Tulio",
+   "desc": "Listed ko book Marco Tulio implied",
    "raw": 0.36363636363636365
   },
   {
@@ -550,26 +576,38 @@
    "id": "v43",
    "text": "+2000",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "sub",
+    "fighter": "Marco Tulio",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Marco Tulio",
+   "desc": "Listed sub book Marco Tulio",
    "raw": 2000
   },
   {
    "id": "v44",
    "text": "4.8%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "sub",
+    "fighter": "Marco Tulio",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Marco Tulio",
+   "desc": "Listed sub book Marco Tulio implied",
    "raw": 0.047619047619047616
   },
   {
@@ -764,33 +802,45 @@
   },
   {
    "id": "v58",
-   "text": "+850",
+   "text": "+1200",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "ko",
+    "fighter": "JunYong Park",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko JunYong Park",
-   "raw": 850
+   "desc": "Listed ko book JunYong Park",
+   "raw": 1200
   },
   {
    "id": "v59",
-   "text": "10.5%",
+   "text": "7.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "ko",
+    "fighter": "JunYong Park",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied JunYong Park",
-   "raw": 0.10526315789473684
+   "desc": "Listed ko book JunYong Park implied",
+   "raw": 0.07692307692307693
   },
   {
    "id": "v60",
-   "text": "-0.1%",
+   "text": "+2.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -800,7 +850,7 @@
     ]
    },
    "desc": "Edge ko JunYong Park",
-   "raw": -0.0008452231096852392
+   "raw": 0.02749485786197467
   },
   {
    "id": "v61",
@@ -828,33 +878,45 @@
   },
   {
    "id": "v63",
-   "text": "+650",
+   "text": "+700",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "sub",
+    "fighter": "JunYong Park",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub JunYong Park",
-   "raw": 650
+   "desc": "Listed sub book JunYong Park",
+   "raw": 700
   },
   {
    "id": "v64",
-   "text": "13.3%",
+   "text": "12.5%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Marco Tulio",
+     "JunYong Park"
+    ],
+    "kind": "sub",
+    "fighter": "JunYong Park",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied JunYong Park",
-   "raw": 0.13333333333333333
+   "desc": "Listed sub book JunYong Park implied",
+   "raw": 0.125
   },
   {
    "id": "v65",
-   "text": "-3.9%",
+   "text": "-3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -864,7 +926,7 @@
     ]
    },
    "desc": "Edge sub JunYong Park",
-   "raw": -0.03875419007330071
+   "raw": -0.030420856739967375
   },
   {
    "id": "v66",

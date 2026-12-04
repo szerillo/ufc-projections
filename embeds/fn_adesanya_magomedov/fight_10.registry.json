@@ -13,8 +13,8 @@
  "file": "fight_10.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -213,53 +213,67 @@
   },
   {
    "id": "v18",
-   "text": "+167",
+   "text": "+165",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.37397234675282176
+   "raw": 0.37760752507370654
   },
   {
    "id": "v19",
-   "text": "37.4%",
+   "text": "37.8%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.37397234675282176
+   "raw": 0.37760752507370654
   },
   {
    "id": "v20",
-   "text": "+188",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+176",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.347411313403191
+   "desc": "Listed GTD book",
+   "raw": 176
   },
   {
    "id": "v21",
-   "text": "34.7%",
+   "text": "36.2%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.347411313403191
+   "desc": "Listed GTD book implied",
+   "raw": 0.36231884057971014
   },
   {
    "id": "v22",
-   "text": "+2.7%",
+   "text": "+1.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -269,11 +283,11 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.02656103334963078
+   "raw": 0.015288684493996396
   },
   {
    "id": "v23",
-   "text": "-167",
+   "text": "-165",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -281,11 +295,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.6260276532471782
+   "raw": 0.6223924749262935
   },
   {
    "id": "v24",
-   "text": "62.6%",
+   "text": "62.2%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -293,7 +307,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.6260276532471782
+   "raw": 0.6223924749262935
   },
   {
    "id": "v25",
@@ -335,7 +349,7 @@
   },
   {
    "id": "v27",
-   "text": "-5.7%",
+   "text": "-6.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -345,11 +359,11 @@
     ]
    },
    "desc": "Edge ITD vs listed",
-   "raw": -0.05651202929250432
+   "raw": -0.0601472076133891
   },
   {
    "id": "v28",
-   "text": "+700",
+   "text": "+695",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -357,11 +371,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Mairon Santos",
-   "raw": 0.12505991383691745
+   "raw": 0.12584648269923956
   },
   {
    "id": "v29",
-   "text": "12.5%",
+   "text": "12.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -369,7 +383,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Mairon Santos",
-   "raw": 0.12505991383691745
+   "raw": 0.12584648269923956
   },
   {
    "id": "v30",
@@ -411,7 +425,7 @@
   },
   {
    "id": "v32",
-   "text": "+0.0%",
+   "text": "+0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -421,11 +435,11 @@
     ]
    },
    "desc": "Edge dec Mairon Santos",
-   "raw": 5.991383691744678e-05
+   "raw": 0.0008464826992395647
   },
   {
    "id": "v33",
-   "text": "+829",
+   "text": "+834",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -433,11 +447,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Mairon Santos",
-   "raw": 0.1076727068291534
+   "raw": 0.1070273609179138
   },
   {
    "id": "v34",
-   "text": "10.8%",
+   "text": "10.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -445,37 +459,49 @@
     "k": "ko"
    },
    "desc": "Model ko % Mairon Santos",
-   "raw": 0.1076727068291534
+   "raw": 0.1070273609179138
   },
   {
    "id": "v35",
-   "text": "+562",
+   "text": "+575",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "ko",
+    "fighter": "Mairon Santos",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Mairon Santos",
-   "raw": 562
+   "desc": "Listed ko book Mairon Santos",
+   "raw": 575
   },
   {
    "id": "v36",
-   "text": "15.1%",
+   "text": "14.8%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "ko",
+    "fighter": "Mairon Santos",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Mairon Santos",
-   "raw": 0.1510574018126888
+   "desc": "Listed ko book Mairon Santos implied",
+   "raw": 0.14814814814814814
   },
   {
    "id": "v37",
-   "text": "-4.3%",
+   "text": "-4.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -485,11 +511,11 @@
     ]
    },
    "desc": "Edge ko Mairon Santos",
-   "raw": -0.04338469498353541
+   "raw": -0.04112078723023434
   },
   {
    "id": "v38",
-   "text": "+3499",
+   "text": "+3517",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -497,7 +523,7 @@
     "k": "sub"
    },
    "desc": "Model sub ML Mairon Santos",
-   "raw": 0.027785258511307042
+   "raw": 0.02764403556022452
   },
   {
    "id": "v39",
@@ -509,37 +535,49 @@
     "k": "sub"
    },
    "desc": "Model sub % Mairon Santos",
-   "raw": 0.027785258511307042
+   "raw": 0.02764403556022452
   },
   {
    "id": "v40",
-   "text": "+2300",
+   "text": "+3000",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "sub",
+    "fighter": "Mairon Santos",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Mairon Santos",
-   "raw": 2300
+   "desc": "Listed sub book Mairon Santos",
+   "raw": 3000
   },
   {
    "id": "v41",
-   "text": "4.2%",
+   "text": "3.2%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "sub",
+    "fighter": "Mairon Santos",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Mairon Santos",
-   "raw": 0.041666666666666664
+   "desc": "Listed sub book Mairon Santos implied",
+   "raw": 0.03225806451612903
   },
   {
    "id": "v42",
-   "text": "-1.4%",
+   "text": "-0.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -549,11 +587,11 @@
     ]
    },
    "desc": "Edge sub Mairon Santos",
-   "raw": -0.013881408155359622
+   "raw": -0.004614028955904511
   },
   {
    "id": "v43",
-   "text": "+638",
+   "text": "+643",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -561,7 +599,7 @@
     "k": "itd"
    },
    "desc": "Model itd ML Mairon Santos",
-   "raw": 0.13545796534046045
+   "raw": 0.13467139647813833
   },
   {
    "id": "v44",
@@ -573,7 +611,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Mairon Santos",
-   "raw": 0.13545796534046045
+   "raw": 0.13467139647813833
   },
   {
    "id": "v45",
@@ -625,11 +663,11 @@
     ]
    },
    "desc": "Edge itd Mairon Santos",
-   "raw": -0.024542034659539552
+   "raw": -0.02532860352186167
   },
   {
    "id": "v48",
-   "text": "+302",
+   "text": "+297",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -637,11 +675,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Akbar Abdullaev",
-   "raw": 0.24891243291590429
+   "raw": 0.25176104237446695
   },
   {
    "id": "v49",
-   "text": "24.9%",
+   "text": "25.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -649,11 +687,11 @@
     "k": "dec"
    },
    "desc": "Model dec % Akbar Abdullaev",
-   "raw": 0.24891243291590429
+   "raw": 0.25176104237446695
   },
   {
    "id": "v50",
-   "text": "+310",
+   "text": "+290",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -668,11 +706,11 @@
     "cell": "b-dec"
    },
    "desc": "Listed dec book Akbar Abdullaev",
-   "raw": 310
+   "raw": 290
   },
   {
    "id": "v51",
-   "text": "24.4%",
+   "text": "25.6%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -687,11 +725,11 @@
     "cell": "b-dec"
    },
    "desc": "Listed dec book Akbar Abdullaev implied",
-   "raw": 0.24390243902439024
+   "raw": 0.2564102564102564
   },
   {
    "id": "v52",
-   "text": "+0.5%",
+   "text": "-0.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -701,11 +739,11 @@
     ]
    },
    "desc": "Edge dec Akbar Abdullaev",
-   "raw": 0.005009993891514047
+   "raw": -0.00464921403578944
   },
   {
    "id": "v53",
-   "text": "+132",
+   "text": "+131",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -713,7 +751,7 @@
     "k": "ko"
    },
    "desc": "Model ko ML Akbar Abdullaev",
-   "raw": 0.43183854725760856
+   "raw": 0.4322173403013475
   },
   {
    "id": "v54",
@@ -725,32 +763,44 @@
     "k": "ko"
    },
    "desc": "Model ko % Akbar Abdullaev",
-   "raw": 0.43183854725760856
+   "raw": 0.4322173403013475
   },
   {
    "id": "v55",
    "text": "-105",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "ko",
+    "fighter": "Akbar Abdullaev",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Akbar Abdullaev",
+   "desc": "Listed ko book Akbar Abdullaev",
    "raw": -105
   },
   {
    "id": "v56",
    "text": "51.2%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "ko",
+    "fighter": "Akbar Abdullaev",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Akbar Abdullaev",
+   "desc": "Listed ko book Akbar Abdullaev implied",
    "raw": 0.5121951219512195
   },
   {
@@ -765,11 +815,11 @@
     ]
    },
    "desc": "Edge ko Akbar Abdullaev",
-   "raw": -0.08035657469361096
+   "raw": -0.07997778164987202
   },
   {
    "id": "v58",
-   "text": "+1603",
+   "text": "+1702",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -777,11 +827,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Akbar Abdullaev",
-   "raw": 0.058731140649109274
+   "raw": 0.05550373814680765
   },
   {
    "id": "v59",
-   "text": "5.9%",
+   "text": "5.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -789,37 +839,49 @@
     "k": "sub"
    },
    "desc": "Model sub % Akbar Abdullaev",
-   "raw": 0.058731140649109274
+   "raw": 0.05550373814680765
   },
   {
    "id": "v60",
-   "text": "+1393",
+   "text": "+1700",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "sub",
+    "fighter": "Akbar Abdullaev",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Akbar Abdullaev",
-   "raw": 1393
+   "desc": "Listed sub book Akbar Abdullaev",
+   "raw": 1700
   },
   {
    "id": "v61",
-   "text": "6.7%",
+   "text": "5.6%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Mairon Santos",
+     "Akbar Abdullaev"
+    ],
+    "kind": "sub",
+    "fighter": "Akbar Abdullaev",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Akbar Abdullaev",
-   "raw": 0.06697923643670463
+   "desc": "Listed sub book Akbar Abdullaev implied",
+   "raw": 0.05555555555555555
   },
   {
    "id": "v62",
-   "text": "-0.8%",
+   "text": "-0.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -829,11 +891,11 @@
     ]
    },
    "desc": "Edge sub Akbar Abdullaev",
-   "raw": -0.008248095787595354
+   "raw": -5.181740874789925e-05
   },
   {
    "id": "v63",
-   "text": "+104",
+   "text": "+105",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -841,11 +903,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Akbar Abdullaev",
-   "raw": 0.4905696879067178
+   "raw": 0.48772107844815515
   },
   {
    "id": "v64",
-   "text": "49.1%",
+   "text": "48.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -853,7 +915,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Akbar Abdullaev",
-   "raw": 0.4905696879067178
+   "raw": 0.48772107844815515
   },
   {
    "id": "v65",
@@ -895,7 +957,7 @@
   },
   {
    "id": "v67",
-   "text": "-4.0%",
+   "text": "-4.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -905,7 +967,7 @@
     ]
    },
    "desc": "Edge itd Akbar Abdullaev",
-   "raw": -0.03994674401816484
+   "raw": -0.04279535347672747
   },
   {
    "id": "v68",

@@ -13,8 +13,8 @@
  "file": "fight_12.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -235,31 +235,45 @@
   },
   {
    "id": "v20",
-   "text": "+151",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+138",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.39788208192192587
+   "desc": "Listed GTD book",
+   "raw": 138
   },
   {
    "id": "v21",
-   "text": "39.8%",
+   "text": "42.0%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.39788208192192587
+   "desc": "Listed GTD book implied",
+   "raw": 0.42016806722689076
   },
   {
    "id": "v22",
-   "text": "+2.3%",
+   "text": "+0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -269,7 +283,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.023046080737723185
+   "raw": 0.0007600954327582898
   },
   {
    "id": "v23",
@@ -449,33 +463,45 @@
   },
   {
    "id": "v35",
-   "text": "+194",
+   "text": "+200",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "ko",
+    "fighter": "Luke Riley",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Luke Riley",
-   "raw": 194
+   "desc": "Listed ko book Luke Riley",
+   "raw": 200
   },
   {
    "id": "v36",
-   "text": "34.0%",
+   "text": "33.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "ko",
+    "fighter": "Luke Riley",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Luke Riley",
-   "raw": 0.3401360544217687
+   "desc": "Listed ko book Luke Riley implied",
+   "raw": 0.3333333333333333
   },
   {
    "id": "v37",
-   "text": "-5.7%",
+   "text": "-5.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -485,7 +511,7 @@
     ]
    },
    "desc": "Edge ko Luke Riley",
-   "raw": -0.05687307500167682
+   "raw": -0.05007035391324144
   },
   {
    "id": "v38",
@@ -513,33 +539,45 @@
   },
   {
    "id": "v40",
-   "text": "+2095",
+   "text": "+2200",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "sub",
+    "fighter": "Luke Riley",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Luke Riley",
-   "raw": 2095
+   "desc": "Listed sub book Luke Riley",
+   "raw": 2200
   },
   {
    "id": "v41",
-   "text": "4.6%",
+   "text": "4.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "sub",
+    "fighter": "Luke Riley",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Luke Riley",
-   "raw": 0.04555808656036447
+   "desc": "Listed sub book Luke Riley implied",
+   "raw": 0.043478260869565216
   },
   {
    "id": "v42",
-   "text": "-0.8%",
+   "text": "-0.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -549,7 +587,7 @@
     ]
    },
    "desc": "Edge sub Luke Riley",
-   "raw": -0.008312470754891298
+   "raw": -0.006232645064092046
   },
   {
    "id": "v43",
@@ -729,33 +767,45 @@
   },
   {
    "id": "v55",
-   "text": "+519",
+   "text": "+550",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "ko",
+    "fighter": "Gabriel Santos",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Gabriel Santos",
-   "raw": 519
+   "desc": "Listed ko book Gabriel Santos",
+   "raw": 550
   },
   {
    "id": "v56",
-   "text": "16.2%",
+   "text": "15.4%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "ko",
+    "fighter": "Gabriel Santos",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Gabriel Santos",
-   "raw": 0.16155088852988692
+   "desc": "Listed ko book Gabriel Santos implied",
+   "raw": 0.15384615384615385
   },
   {
    "id": "v57",
-   "text": "-4.2%",
+   "text": "-3.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -765,7 +815,7 @@
     ]
    },
    "desc": "Edge ko Gabriel Santos",
-   "raw": -0.04222270325348873
+   "raw": -0.03451796856975567
   },
   {
    "id": "v58",
@@ -793,33 +843,45 @@
   },
   {
    "id": "v60",
-   "text": "+487",
+   "text": "+500",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "sub",
+    "fighter": "Gabriel Santos",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Gabriel Santos",
-   "raw": 487
+   "desc": "Listed sub book Gabriel Santos",
+   "raw": 500
   },
   {
    "id": "v61",
-   "text": "17.0%",
+   "text": "16.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Luke Riley",
+     "Gabriel Santos"
+    ],
+    "kind": "sub",
+    "fighter": "Gabriel Santos",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Gabriel Santos",
-   "raw": 0.17035775127768313
+   "desc": "Listed sub book Gabriel Santos implied",
+   "raw": 0.16666666666666666
   },
   {
    "id": "v62",
-   "text": "-3.1%",
+   "text": "-2.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -829,7 +891,7 @@
     ]
    },
    "desc": "Edge sub Gabriel Santos",
-   "raw": -0.03112269443929544
+   "raw": -0.02743160982827897
   },
   {
    "id": "v63",

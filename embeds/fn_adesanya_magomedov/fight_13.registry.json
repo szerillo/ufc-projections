@@ -13,8 +13,8 @@
  "file": "fight_13.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -97,51 +97,51 @@
   },
   {
    "id": "v8",
-   "text": "-155",
+   "text": "-148",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model ML Ian Machado Garry",
-   "raw": 0.6084480830039526
+   "raw": 0.5968701749389747
   },
   {
    "id": "v9",
-   "text": "60.8%",
+   "text": "59.7%",
    "fmt": "pct1",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model win % Ian Machado Garry",
-   "raw": 0.6084480830039526
+   "raw": 0.5968701749389747
   },
   {
    "id": "v10",
-   "text": "-170",
+   "text": "-150",
    "fmt": "ml",
    "rule": "pub_ml",
    "args": {
     "side": "a"
    },
    "desc": "Listed ML Ian Machado Garry",
-   "raw": -170
+   "raw": -150
   },
   {
    "id": "v11",
-   "text": "63.0%",
+   "text": "60.0%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
    "args": {
     "side": "a"
    },
    "desc": "Listed implied Ian Machado Garry",
-   "raw": 0.6296296296296297
+   "raw": 0.6
   },
   {
    "id": "v12",
-   "text": "-2.1%",
+   "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -151,29 +151,29 @@
     ]
    },
    "desc": "Edge ML Ian Machado Garry",
-   "raw": -0.02118154662567706
+   "raw": -0.0031298250610253264
   },
   {
    "id": "v13",
-   "text": "+155",
+   "text": "+148",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model ML Yaroslav Amosov",
-   "raw": 0.3915519169960474
+   "raw": 0.4031298250610253
   },
   {
    "id": "v14",
-   "text": "39.2%",
+   "text": "40.3%",
    "fmt": "pct1",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model win % Yaroslav Amosov",
-   "raw": 0.3915519169960474
+   "raw": 0.4031298250610253
   },
   {
    "id": "v15",
@@ -199,7 +199,7 @@
   },
   {
    "id": "v17",
-   "text": "-2.0%",
+   "text": "-0.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -209,57 +209,71 @@
     ]
    },
    "desc": "Edge ML Yaroslav Amosov",
-   "raw": -0.01997071674880857
+   "raw": -0.008392808683830688
   },
   {
    "id": "v18",
-   "text": "-140",
+   "text": "-139",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.5825610386929791
+   "raw": 0.5823118159519461
   },
   {
    "id": "v19",
-   "text": "58.3%",
+   "text": "58.2%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.5825610386929791
+   "raw": 0.5823118159519461
   },
   {
    "id": "v20",
-   "text": "-149",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "-163",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.5984967413580522
+   "desc": "Listed GTD book",
+   "raw": -163
   },
   {
    "id": "v21",
-   "text": "59.8%",
+   "text": "62.0%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.5984967413580522
+   "desc": "Listed GTD book implied",
+   "raw": 0.6197718631178707
   },
   {
    "id": "v22",
-   "text": "-1.6%",
+   "text": "-3.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -269,11 +283,11 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": -0.015935702665073048
+   "raw": -0.03746004716592455
   },
   {
    "id": "v23",
-   "text": "+140",
+   "text": "+139",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -281,11 +295,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.41743896130702085
+   "raw": 0.41768818404805386
   },
   {
    "id": "v24",
-   "text": "41.7%",
+   "text": "41.8%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -293,7 +307,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.41743896130702085
+   "raw": 0.41768818404805386
   },
   {
    "id": "v25",
@@ -345,11 +359,11 @@
     ]
    },
    "desc": "Edge ITD vs listed",
-   "raw": 0.010934896266370453
+   "raw": 0.011184119007403459
   },
   {
    "id": "v28",
-   "text": "+170",
+   "text": "+175",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -357,11 +371,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Ian Machado Garry",
-   "raw": 0.3704165141492563
+   "raw": 0.3636618715561805
   },
   {
    "id": "v29",
-   "text": "37.0%",
+   "text": "36.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -369,11 +383,11 @@
     "k": "dec"
    },
    "desc": "Model dec % Ian Machado Garry",
-   "raw": 0.3704165141492563
+   "raw": 0.3636618715561805
   },
   {
    "id": "v30",
-   "text": "+138",
+   "text": "+143",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -388,11 +402,11 @@
     "cell": "a-dec"
    },
    "desc": "Listed dec book Ian Machado Garry",
-   "raw": 138
+   "raw": 143
   },
   {
    "id": "v31",
-   "text": "42.0%",
+   "text": "41.2%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -407,11 +421,11 @@
     "cell": "a-dec"
    },
    "desc": "Listed dec book Ian Machado Garry implied",
-   "raw": 0.42016806722689076
+   "raw": 0.411522633744856
   },
   {
    "id": "v32",
-   "text": "-5.0%",
+   "text": "-4.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -421,11 +435,11 @@
     ]
    },
    "desc": "Edge dec Ian Machado Garry",
-   "raw": -0.04975155307763446
+   "raw": -0.047860762188675465
   },
   {
    "id": "v33",
-   "text": "+399",
+   "text": "+410",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -433,11 +447,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Ian Machado Garry",
-   "raw": 0.2002680869234015
+   "raw": 0.19608708902455102
   },
   {
    "id": "v34",
-   "text": "20.0%",
+   "text": "19.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -445,37 +459,49 @@
     "k": "ko"
    },
    "desc": "Model ko % Ian Machado Garry",
-   "raw": 0.2002680869234015
+   "raw": 0.19608708902455102
   },
   {
    "id": "v35",
-   "text": "+371",
+   "text": "+400",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "ko",
+    "fighter": "Ian Machado Garry",
+    "book": "FanDuel",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Ian Machado Garry",
-   "raw": 371
+   "desc": "Listed ko book Ian Machado Garry",
+   "raw": 400
   },
   {
    "id": "v36",
-   "text": "21.2%",
+   "text": "20.0%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "ko",
+    "fighter": "Ian Machado Garry",
+    "book": "FanDuel",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Ian Machado Garry",
-   "raw": 0.21231422505307856
+   "desc": "Listed ko book Ian Machado Garry implied",
+   "raw": 0.2
   },
   {
    "id": "v37",
-   "text": "-1.2%",
+   "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -485,11 +511,11 @@
     ]
    },
    "desc": "Edge ko Ian Machado Garry",
-   "raw": -0.012046138129677059
+   "raw": -0.003912910975448991
   },
   {
    "id": "v38",
-   "text": "+2548",
+   "text": "+2594",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -497,11 +523,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Ian Machado Garry",
-   "raw": 0.037763481931294765
+   "raw": 0.037121214358243095
   },
   {
    "id": "v39",
-   "text": "3.8%",
+   "text": "3.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -509,37 +535,49 @@
     "k": "sub"
    },
    "desc": "Model sub % Ian Machado Garry",
-   "raw": 0.037763481931294765
+   "raw": 0.037121214358243095
   },
   {
    "id": "v40",
-   "text": "+1789",
+   "text": "+2000",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "sub",
+    "fighter": "Ian Machado Garry",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Ian Machado Garry",
-   "raw": 1789
+   "desc": "Listed sub book Ian Machado Garry",
+   "raw": 2000
   },
   {
    "id": "v41",
-   "text": "5.3%",
+   "text": "4.8%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "sub",
+    "fighter": "Ian Machado Garry",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Ian Machado Garry",
-   "raw": 0.05293806246691371
+   "desc": "Listed sub book Ian Machado Garry implied",
+   "raw": 0.047619047619047616
   },
   {
    "id": "v42",
-   "text": "-1.5%",
+   "text": "-1.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -549,11 +587,11 @@
     ]
    },
    "desc": "Edge sub Ian Machado Garry",
-   "raw": -0.015174580535618945
+   "raw": -0.010497833260804522
   },
   {
    "id": "v43",
-   "text": "+320",
+   "text": "+329",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -561,11 +599,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Ian Machado Garry",
-   "raw": 0.23803156885469628
+   "raw": 0.2332083033827941
   },
   {
    "id": "v44",
-   "text": "23.8%",
+   "text": "23.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -573,11 +611,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Ian Machado Garry",
-   "raw": 0.23803156885469628
+   "raw": 0.2332083033827941
   },
   {
    "id": "v45",
-   "text": "+290",
+   "text": "+295",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -592,11 +630,11 @@
     "cell": "a-itd"
    },
    "desc": "Listed itd book Ian Machado Garry",
-   "raw": 290
+   "raw": 295
   },
   {
    "id": "v46",
-   "text": "25.6%",
+   "text": "25.3%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -611,11 +649,11 @@
     "cell": "a-itd"
    },
    "desc": "Listed itd book Ian Machado Garry implied",
-   "raw": 0.2564102564102564
+   "raw": 0.25316455696202533
   },
   {
    "id": "v47",
-   "text": "-1.8%",
+   "text": "-2.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -625,11 +663,11 @@
     ]
    },
    "desc": "Edge itd Ian Machado Garry",
-   "raw": -0.018378687555560103
+   "raw": -0.019956253579231226
   },
   {
    "id": "v48",
-   "text": "+371",
+   "text": "+357",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -637,11 +675,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Yaroslav Amosov",
-   "raw": 0.2121445245437229
+   "raw": 0.21864994439576563
   },
   {
    "id": "v49",
-   "text": "21.2%",
+   "text": "21.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -649,11 +687,11 @@
     "k": "dec"
    },
    "desc": "Model dec % Yaroslav Amosov",
-   "raw": 0.2121445245437229
+   "raw": 0.21864994439576563
   },
   {
    "id": "v50",
-   "text": "+330",
+   "text": "+320",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -668,11 +706,11 @@
     "cell": "b-dec"
    },
    "desc": "Listed dec book Yaroslav Amosov",
-   "raw": 330
+   "raw": 320
   },
   {
    "id": "v51",
-   "text": "23.3%",
+   "text": "23.8%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -687,11 +725,11 @@
     "cell": "b-dec"
    },
    "desc": "Listed dec book Yaroslav Amosov implied",
-   "raw": 0.23255813953488372
+   "raw": 0.23809523809523808
   },
   {
    "id": "v52",
-   "text": "-2.0%",
+   "text": "-1.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -701,11 +739,11 @@
     ]
    },
    "desc": "Edge dec Yaroslav Amosov",
-   "raw": -0.020413614991160817
+   "raw": -0.019445293699472455
   },
   {
    "id": "v53",
-   "text": "+1793",
+   "text": "+1740",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -713,11 +751,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Yaroslav Amosov",
-   "raw": 0.052835792692283313
+   "raw": 0.05433977845735331
   },
   {
    "id": "v54",
-   "text": "5.3%",
+   "text": "5.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -725,37 +763,49 @@
     "k": "ko"
    },
    "desc": "Model ko % Yaroslav Amosov",
-   "raw": 0.052835792692283313
+   "raw": 0.05433977845735331
   },
   {
    "id": "v55",
    "text": "+1300",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "ko",
+    "fighter": "Yaroslav Amosov",
+    "book": "FanDuel",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Yaroslav Amosov",
+   "desc": "Listed ko book Yaroslav Amosov",
    "raw": 1300
   },
   {
    "id": "v56",
    "text": "7.1%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "ko",
+    "fighter": "Yaroslav Amosov",
+    "book": "FanDuel",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Yaroslav Amosov",
+   "desc": "Listed ko book Yaroslav Amosov implied",
    "raw": 0.07142857142857142
   },
   {
    "id": "v57",
-   "text": "-1.9%",
+   "text": "-1.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -765,11 +815,11 @@
     ]
    },
    "desc": "Edge ko Yaroslav Amosov",
-   "raw": -0.01859277873628811
+   "raw": -0.01708879297121811
   },
   {
    "id": "v58",
-   "text": "+690",
+   "text": "+668",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -777,11 +827,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Yaroslav Amosov",
-   "raw": 0.1265715997600412
+   "raw": 0.13014010220790637
   },
   {
    "id": "v59",
-   "text": "12.7%",
+   "text": "13.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -789,37 +839,49 @@
     "k": "sub"
    },
    "desc": "Model sub % Yaroslav Amosov",
-   "raw": 0.1265715997600412
+   "raw": 0.13014010220790637
   },
   {
    "id": "v60",
-   "text": "+545",
+   "text": "+550",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "sub",
+    "fighter": "Yaroslav Amosov",
+    "book": "FanDuel",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Yaroslav Amosov",
-   "raw": 545
+   "desc": "Listed sub book Yaroslav Amosov",
+   "raw": 550
   },
   {
    "id": "v61",
-   "text": "15.5%",
+   "text": "15.4%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Ian Machado Garry",
+     "Yaroslav Amosov"
+    ],
+    "kind": "sub",
+    "fighter": "Yaroslav Amosov",
+    "book": "FanDuel",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Yaroslav Amosov",
-   "raw": 0.15503875968992248
+   "desc": "Listed sub book Yaroslav Amosov implied",
+   "raw": 0.15384615384615385
   },
   {
    "id": "v62",
-   "text": "-2.8%",
+   "text": "-2.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -829,11 +891,11 @@
     ]
    },
    "desc": "Edge sub Yaroslav Amosov",
-   "raw": -0.028467159929881275
+   "raw": -0.02370605163824749
   },
   {
    "id": "v63",
-   "text": "+457",
+   "text": "+442",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -841,11 +903,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Yaroslav Amosov",
-   "raw": 0.1794073924523245
+   "raw": 0.18447988066525967
   },
   {
    "id": "v64",
-   "text": "17.9%",
+   "text": "18.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -853,11 +915,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Yaroslav Amosov",
-   "raw": 0.1794073924523245
+   "raw": 0.18447988066525967
   },
   {
    "id": "v65",
-   "text": "+420",
+   "text": "+410",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -872,11 +934,11 @@
     "cell": "b-itd"
    },
    "desc": "Listed itd book Yaroslav Amosov",
-   "raw": 420
+   "raw": 410
   },
   {
    "id": "v66",
-   "text": "19.2%",
+   "text": "19.6%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -891,11 +953,11 @@
     "cell": "b-itd"
    },
    "desc": "Listed itd book Yaroslav Amosov implied",
-   "raw": 0.19230769230769232
+   "raw": 0.19607843137254902
   },
   {
    "id": "v67",
-   "text": "-1.3%",
+   "text": "-1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -905,7 +967,7 @@
     ]
    },
    "desc": "Edge itd Yaroslav Amosov",
-   "raw": -0.012900299855367808
+   "raw": -0.011598550707289351
   },
   {
    "id": "v68",

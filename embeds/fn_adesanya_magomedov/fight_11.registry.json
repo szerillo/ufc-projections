@@ -13,8 +13,8 @@
  "file": "fight_11.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -248,53 +248,67 @@
   },
   {
    "id": "v21",
-   "text": "+253",
+   "text": "+252",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.2833586814055562
+   "raw": 0.28440481837482734
   },
   {
    "id": "v22",
-   "text": "28.3%",
+   "text": "28.4%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.2833586814055562
+   "raw": 0.28440481837482734
   },
   {
    "id": "v23",
-   "text": "+359",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+400",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.21777129462554173
+   "desc": "Listed GTD book",
+   "raw": 400
   },
   {
    "id": "v24",
-   "text": "21.8%",
+   "text": "20.0%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.21777129462554173
+   "desc": "Listed GTD book implied",
+   "raw": 0.2
   },
   {
    "id": "v25",
-   "text": "+6.6%",
+   "text": "+8.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -304,11 +318,11 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.06558738678001447
+   "raw": 0.08440481837482733
   },
   {
    "id": "v26",
-   "text": "-253",
+   "text": "-252",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -316,11 +330,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.7166413185944438
+   "raw": 0.7155951816251727
   },
   {
    "id": "v27",
-   "text": "71.7%",
+   "text": "71.6%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -328,7 +342,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.7166413185944438
+   "raw": 0.7155951816251727
   },
   {
    "id": "v28",
@@ -370,7 +384,7 @@
   },
   {
    "id": "v30",
-   "text": "-10.2%",
+   "text": "-10.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -380,11 +394,11 @@
     ]
    },
    "desc": "Edge ITD vs listed",
-   "raw": -0.10154049958737443
+   "raw": -0.10258663655664557
   },
   {
    "id": "v31",
-   "text": "+737",
+   "text": "+734",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -392,11 +406,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Levan Chokheli",
-   "raw": 0.11945068466465947
+   "raw": 0.11987685420686195
   },
   {
    "id": "v32",
-   "text": "11.9%",
+   "text": "12.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -404,7 +418,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Levan Chokheli",
-   "raw": 0.11945068466465947
+   "raw": 0.11987685420686195
   },
   {
    "id": "v33",
@@ -446,7 +460,7 @@
   },
   {
    "id": "v35",
-   "text": "+1.9%",
+   "text": "+2.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -456,11 +470,11 @@
     ]
    },
    "desc": "Edge dec Levan Chokheli",
-   "raw": 0.019450684664659462
+   "raw": 0.019876854206861944
   },
   {
    "id": "v36",
-   "text": "+303",
+   "text": "+301",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -468,11 +482,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Levan Chokheli",
-   "raw": 0.24822330586791472
+   "raw": 0.24946260352713584
   },
   {
    "id": "v37",
-   "text": "24.8%",
+   "text": "24.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -480,37 +494,49 @@
     "k": "ko"
    },
    "desc": "Model ko % Levan Chokheli",
-   "raw": 0.24822330586791472
+   "raw": 0.24946260352713584
   },
   {
    "id": "v38",
-   "text": "+225",
+   "text": "+230",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "ko",
+    "fighter": "Levan Chokheli",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Levan Chokheli",
-   "raw": 225
+   "desc": "Listed ko book Levan Chokheli",
+   "raw": 230
   },
   {
    "id": "v39",
-   "text": "30.8%",
+   "text": "30.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "ko",
+    "fighter": "Levan Chokheli",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Levan Chokheli",
-   "raw": 0.3076923076923077
+   "desc": "Listed ko book Levan Chokheli implied",
+   "raw": 0.30303030303030304
   },
   {
    "id": "v40",
-   "text": "-5.9%",
+   "text": "-5.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -520,11 +546,11 @@
     ]
    },
    "desc": "Edge ko Levan Chokheli",
-   "raw": -0.05946900182439299
+   "raw": -0.0535676995031672
   },
   {
    "id": "v41",
-   "text": "+2187",
+   "text": "+2278",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -532,11 +558,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Levan Chokheli",
-   "raw": 0.04371810490311043
+   "raw": 0.04205263770168684
   },
   {
    "id": "v42",
-   "text": "4.4%",
+   "text": "4.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -544,37 +570,49 @@
     "k": "sub"
    },
    "desc": "Model sub % Levan Chokheli",
-   "raw": 0.04371810490311043
+   "raw": 0.04205263770168684
   },
   {
    "id": "v43",
-   "text": "+1849",
+   "text": "+2200",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "sub",
+    "fighter": "Levan Chokheli",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Levan Chokheli",
-   "raw": 1849
+   "desc": "Listed sub book Levan Chokheli",
+   "raw": 2200
   },
   {
    "id": "v44",
-   "text": "5.1%",
+   "text": "4.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "sub",
+    "fighter": "Levan Chokheli",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Levan Chokheli",
-   "raw": 0.051308363263211906
+   "desc": "Listed sub book Levan Chokheli implied",
+   "raw": 0.043478260869565216
   },
   {
    "id": "v45",
-   "text": "-0.8%",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -584,7 +622,7 @@
     ]
    },
    "desc": "Edge sub Levan Chokheli",
-   "raw": -0.007590258360101479
+   "raw": -0.0014256231678783787
   },
   {
    "id": "v46",
@@ -596,7 +634,7 @@
     "k": "itd"
    },
    "desc": "Model itd ML Levan Chokheli",
-   "raw": 0.29194141077102514
+   "raw": 0.29151524122882266
   },
   {
    "id": "v47",
@@ -608,7 +646,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Levan Chokheli",
-   "raw": 0.29194141077102514
+   "raw": 0.29151524122882266
   },
   {
    "id": "v48",
@@ -660,11 +698,11 @@
     ]
    },
    "desc": "Edge itd Levan Chokheli",
-   "raw": -0.03063923439026517
+   "raw": -0.03106540393246765
   },
   {
    "id": "v51",
-   "text": "+510",
+   "text": "+508",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -672,11 +710,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Islam Dulatov",
-   "raw": 0.1639079967408967
+   "raw": 0.1645279641679654
   },
   {
    "id": "v52",
-   "text": "16.4%",
+   "text": "16.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -684,7 +722,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Islam Dulatov",
-   "raw": 0.1639079967408967
+   "raw": 0.1645279641679654
   },
   {
    "id": "v53",
@@ -726,7 +764,7 @@
   },
   {
    "id": "v55",
-   "text": "+4.6%",
+   "text": "+4.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -736,7 +774,7 @@
     ]
    },
    "desc": "Edge dec Islam Dulatov",
-   "raw": 0.046260937917367295
+   "raw": 0.04688090534443598
   },
   {
    "id": "v56",
@@ -748,7 +786,7 @@
     "k": "ko"
    },
    "desc": "Model ko ML Islam Dulatov",
-   "raw": 0.3682460760859537
+   "raw": 0.3680890300715669
   },
   {
    "id": "v57",
@@ -760,37 +798,49 @@
     "k": "ko"
    },
    "desc": "Model ko % Islam Dulatov",
-   "raw": 0.3682460760859537
+   "raw": 0.3680890300715669
   },
   {
    "id": "v58",
-   "text": "+114",
+   "text": "+115",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "ko",
+    "fighter": "Islam Dulatov",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Islam Dulatov",
-   "raw": 114
+   "desc": "Listed ko book Islam Dulatov",
+   "raw": 115
   },
   {
    "id": "v59",
-   "text": "46.7%",
+   "text": "46.5%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "ko",
+    "fighter": "Islam Dulatov",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Islam Dulatov",
-   "raw": 0.4672897196261682
+   "desc": "Listed ko book Islam Dulatov implied",
+   "raw": 0.46511627906976744
   },
   {
    "id": "v60",
-   "text": "-9.9%",
+   "text": "-9.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -800,11 +850,11 @@
     ]
    },
    "desc": "Edge ko Islam Dulatov",
-   "raw": -0.0990436435402145
+   "raw": -0.09702724899820053
   },
   {
    "id": "v61",
-   "text": "+1671",
+   "text": "+1686",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -812,7 +862,7 @@
     "k": "sub"
    },
    "desc": "Model sub ML Islam Dulatov",
-   "raw": 0.05645383173746493
+   "raw": 0.05599091032478305
   },
   {
    "id": "v62",
@@ -824,37 +874,49 @@
     "k": "sub"
    },
    "desc": "Model sub % Islam Dulatov",
-   "raw": 0.05645383173746493
+   "raw": 0.05599091032478305
   },
   {
    "id": "v63",
-   "text": "+1011",
+   "text": "+1200",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "sub",
+    "fighter": "Islam Dulatov",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Islam Dulatov",
-   "raw": 1011
+   "desc": "Listed sub book Islam Dulatov",
+   "raw": 1200
   },
   {
    "id": "v64",
-   "text": "9.0%",
+   "text": "7.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Levan Chokheli",
+     "Islam Dulatov"
+    ],
+    "kind": "sub",
+    "fighter": "Islam Dulatov",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Islam Dulatov",
-   "raw": 0.09000900090009001
+   "desc": "Listed sub book Islam Dulatov implied",
+   "raw": 0.07692307692307693
   },
   {
    "id": "v65",
-   "text": "-3.4%",
+   "text": "-2.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -864,11 +926,11 @@
     ]
    },
    "desc": "Edge sub Islam Dulatov",
-   "raw": -0.033555169162625076
+   "raw": -0.020932166598293875
   },
   {
    "id": "v66",
-   "text": "+135",
+   "text": "+136",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -876,11 +938,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Islam Dulatov",
-   "raw": 0.42469990782341865
+   "raw": 0.42407994039634994
   },
   {
    "id": "v67",
-   "text": "42.5%",
+   "text": "42.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -888,7 +950,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Islam Dulatov",
-   "raw": 0.42469990782341865
+   "raw": 0.42407994039634994
   },
   {
    "id": "v68",
@@ -940,7 +1002,7 @@
     ]
    },
    "desc": "Edge itd Islam Dulatov",
-   "raw": -0.09453086140735062
+   "raw": -0.09515082883441933
   },
   {
    "id": "v71",

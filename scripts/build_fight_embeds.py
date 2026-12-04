@@ -130,10 +130,10 @@ def best_us(sel):
     got = [(sel["books"][b]["cost"], b) for b in US_BOOK if b in sel.get("books", {}) and sel["books"][b].get("cost") is not None]
     return max(got, key=lambda x: (dec(x[0]), -list(US_BOOK).index(x[1]))) if got else (None, None)
 
-# Dec 4 (Sean): prop lines. Listed = the sheet's own price where the export has one (gtd_listed, method_inputs ko_/sub_);
-# else the best US-regulated book price for that exact selection across the BettingPros feed (per book, not consensus) and the
-# BestFightOdds pull in data/props/<slug>_bfo.json. Same book in both feeds: the newer feed's price. Exchanges and offshore
-# books never count. No price anywhere = "no line yet". Bout match needs both fighters' names (a replaced opponent's prices never attach).
+# Dec 4 (Sean; order flipped 02:35 ET): prop lines. Listed = the best US-regulated book price for that exact selection across
+# the BettingPros feed (per book, not consensus) and the BestFightOdds pull in data/props/<slug>_bfo.json; else the sheet's own
+# price where the export has one (gtd_listed, method_inputs ko_/sub_), tagged "sheet". Same book in both feeds: the newer
+# feed's price. Ties: DK, FD, MGM, CZR, BR, BW, UNI, HR. Exchanges and offshore books never count. Neither = "no line yet". Bout match needs both fighters' names (a replaced opponent's prices never attach).
 PROPS_P = REPO / "data" / "props" / f"{SLUG}_bfo.json"
 PROPS = json.load(open(PROPS_P)) if PROPS_P.exists() else None
 PBOOK = {"DraftKings": "DK", "FanDuel": "FD", "BetMGM": "MGM", "Caesars": "CZR", "BetRivers": "BR", "BetWay": "BW", "Unibet": "UNI", "HardRockBet": "HR"}
@@ -491,14 +491,13 @@ def build(names, outname):
             return (p_html, i_html, PBOOK[b_]), lid()
         NOLINE = '<span class="dim nl">no line yet</span>'
         if PROPS:
-            # Dec 4 (Sean): GTD = the sheet's listed GTD, else best US book; ITD = best US book (the sheet has no ITD price)
-            if gl is not None:
+            # Dec 4 02:35 (Sean): GTD = best US book, else the sheet's listed GTD, else no line; ITD = best US book (the sheet has no ITD price)
+            bl_, l_id = bline("gtd", None, "Listed GTD book", "gtd", d_ok)
+            if bl_: lst = cell1(bl_[0], bl_[1])[:-5] + src_tag(bl_[2]) + "</td>"; ed = chip(m_id, l_id, "Edge GTD vs listed")
+            elif gl is not None:
                 lst = cell1(R(gl, "mlp", "pub", "Listed GTD price", key="gtd_listed", cell="gtd"), R(gl, "pct1", "pub", "Listed GTD %", key="gtd_listed", cell="gtd")); l_id = lid()
                 lst = lst[:-5] + src_tag("sheet") + "</td>"; ed = chip(m_id, l_id, "Edge GTD vs listed")
-            else:
-                bl_, l_id = bline("gtd", None, "Listed GTD book", "gtd", d_ok)
-                if bl_: lst = cell1(bl_[0], bl_[1])[:-5] + src_tag(bl_[2]) + "</td>"; ed = chip(m_id, l_id, "Edge GTD vs listed")
-                else: lst, ed = f'<td>{NOLINE}</td>', ""
+            else: lst, ed = f'<td>{NOLINE}</td>', ""
             body += f'<tr><td class="l nm">Goes the distance</td>{mdl}{lst.replace("<td", "<td data-cell=\"gtd\"", 1)}<td>{ed}</td></tr>'
             mdl = cell1(R(1 - g, "mlp", "pub", "Model ITD", key="gtd", inv=True), R(1 - g, "pct1", "pub", "Model ITD %", key="gtd", inv=True), "model"); m_id = lid()
             bl_, l_id = bline("itd_fight", None, "Listed ITD book", "itdf", d_ok)
@@ -534,18 +533,17 @@ def build(names, outname):
                 mp = R(v, "mlp", "pub_meth", f"Model {k} ML {F}", side=sd, k=k); mpc = R(v, "pct1", "pub_meth", f"Model {k} % {F}", side=sd, k=k); m_id = lid()
                 broken = bool(bf) and any(("draw" in w_ or "opening" in w_ or "margin" in w_ or "under 100" in w_) for w_ in bad_why)
                 own_ok = bf and not broken and all(bp_sel(bf, "method_of_victory", f"{bp_name(bf, F)} {MOVL[x]}") for x in ("dec", "ko", "sub"))
-                if PROPS:   # Dec 4 (Sean): KO/SUB = the sheet's listed price, else best US book; DEC and ITD = best US book
+                if PROPS:   # Dec 4 02:35 (Sean): every cell = best US book; else the sheet's listed price (KO/SUB only); else no line
                     ck_ = f"{sd}-{k}"; sp_ = pf.get("method_inputs", {}).get(f"{k}_{role(sd)}") if k in ("ko", "sub") else None
-                    if sp_ is not None:
+                    bl_, x_id = bline(k, F, f"Listed {k} book {F}", ck_, not broken)
+                    if bl_:
+                        live = f'<span class="odds">{bl_[0]}</span><span class="sr">{bl_[1]}</span>' + src_tag(bl_[2]); ed = chip(m_id, x_id, f"Edge {k} {F}")
+                    elif sp_ is not None:
                         key_ = f"method_inputs.{k}_{role(sd)}"
                         live = (f'<span class="odds">{R(sp_, "ml", "pub", f"Listed {k} {F}", key=key_, k=k, cell=ck_)}</span>'
                                 f'<span class="sr">{R(imp(sp_), "pct1", "pub_imp", f"Listed {k} implied {F}", key=key_, k=k, cell=ck_)}</span>' + src_tag("sheet"))
                         x_id = lid(); ed = chip(m_id, x_id, f"Edge {k} {F}")
-                    else:
-                        bl_, x_id = bline(k, F, f"Listed {k} book {F}", ck_, not broken)
-                        if bl_:
-                            live = f'<span class="odds">{bl_[0]}</span><span class="sr">{bl_[1]}</span>' + src_tag(bl_[2]); ed = chip(m_id, x_id, f"Edge {k} {F}")
-                        else: live, ed = NOLINE, ""
+                    else: live, ed = NOLINE, ""
                     tds += f'<td data-k="{k}"><span class="odds">{mp}</span><div class="pct sr">{mpc}</div></td>'
                     tdm += f'<td data-k="{k}" class="mkc" data-cell="{ck_}">{live}</td>'
                     tde += f'<td data-k="{k}" class="edc">{ed}</td>'
@@ -574,7 +572,7 @@ def build(names, outname):
         if not bf:   # Dec 4 (Kirk): a published bout the odds feed lacks (added, or replaced with the feed still on the old opponent)
             proj += '<div class="note">No odds feed price for this bout yet.</div>'
         if PROPS:   # Dec 4 (Sean): where the prop prices come from, in one line (book abbreviations only; no book names on the page)
-            proj += '<div class="note lsrc">Listed: the sheet&#x27;s price where it has one, else the best US-regulated book price (book shown). No line yet = no US book has posted it.</div>'
+            proj += '<div class="note lsrc">Listed: the best US-regulated book price (book shown); the sheet&#x27;s price only where no US book has the line. No line yet = neither has it.</div>'
         proj += "@@LIVE@@"   # Dec 4 (Sean): "What these numbers mean" removed from the embeds
     elif lp:   # Kirk round 34: the card page's "Line pending" state; market, line move and stats sections still build
         proj += (f'<div class="stk" data-part="ml"><div class="stk-h"><span class="bullet"></span>Line pending</div>'

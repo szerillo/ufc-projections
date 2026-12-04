@@ -13,8 +13,8 @@
  "file": "fight_05.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -235,31 +235,45 @@
   },
   {
    "id": "v20",
-   "text": "+381",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+350",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.20804616124378905
+   "desc": "Listed GTD book",
+   "raw": 350
   },
   {
    "id": "v21",
-   "text": "20.8%",
+   "text": "22.2%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.20804616124378905
+   "desc": "Listed GTD book implied",
+   "raw": 0.2222222222222222
   },
   {
    "id": "v22",
-   "text": "+3.8%",
+   "text": "+2.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -269,7 +283,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.03833021908490203
+   "raw": 0.02415415810646887
   },
   {
    "id": "v23",
@@ -297,7 +311,7 @@
   },
   {
    "id": "v25",
-   "text": "-500",
+   "text": "-549",
    "fmt": "ml",
    "rule": "book_best",
    "args": {
@@ -307,16 +321,16 @@
     ],
     "kind": "itd_fight",
     "fighter": null,
-    "book": "Caesars",
+    "book": "BetWay",
     "feed": "bfo",
     "cell": "itdf"
    },
    "desc": "Listed ITD book",
-   "raw": -500
+   "raw": -549
   },
   {
    "id": "v26",
-   "text": "83.3%",
+   "text": "84.6%",
    "fmt": "pct1",
    "rule": "book_best_imp",
    "args": {
@@ -326,16 +340,16 @@
     ],
     "kind": "itd_fight",
     "fighter": null,
-    "book": "Caesars",
+    "book": "BetWay",
     "feed": "bfo",
     "cell": "itdf"
    },
    "desc": "Listed ITD book implied",
-   "raw": 0.8333333333333334
+   "raw": 0.8459167950693375
   },
   {
    "id": "v27",
-   "text": "-8.0%",
+   "text": "-9.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -345,7 +359,7 @@
     ]
    },
    "desc": "Edge ITD vs listed",
-   "raw": -0.0797097136620245
+   "raw": -0.09229317539802862
   },
   {
    "id": "v28",
@@ -449,33 +463,45 @@
   },
   {
    "id": "v35",
-   "text": "+165",
+   "text": "+175",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "ko",
+    "fighter": "Modestino Rodrigues",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Modestino Rodrigues",
-   "raw": 165
+   "desc": "Listed ko book Modestino Rodrigues",
+   "raw": 175
   },
   {
    "id": "v36",
-   "text": "37.7%",
+   "text": "36.4%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "ko",
+    "fighter": "Modestino Rodrigues",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Modestino Rodrigues",
-   "raw": 0.37735849056603776
+   "desc": "Listed ko book Modestino Rodrigues implied",
+   "raw": 0.36363636363636365
   },
   {
    "id": "v37",
-   "text": "-7.4%",
+   "text": "-6.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -485,7 +511,7 @@
     ]
    },
    "desc": "Edge ko Modestino Rodrigues",
-   "raw": -0.07437228486837727
+   "raw": -0.06065015793870315
   },
   {
    "id": "v38",
@@ -513,33 +539,45 @@
   },
   {
    "id": "v40",
-   "text": "+1600",
+   "text": "+1800",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "sub",
+    "fighter": "Modestino Rodrigues",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Modestino Rodrigues",
-   "raw": 1600
+   "desc": "Listed sub book Modestino Rodrigues",
+   "raw": 1800
   },
   {
    "id": "v41",
-   "text": "5.9%",
+   "text": "5.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "sub",
+    "fighter": "Modestino Rodrigues",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Modestino Rodrigues",
-   "raw": 0.058823529411764705
+   "desc": "Listed sub book Modestino Rodrigues implied",
+   "raw": 0.05263157894736842
   },
   {
    "id": "v42",
-   "text": "-1.8%",
+   "text": "-1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -549,7 +587,7 @@
     ]
    },
    "desc": "Edge sub Modestino Rodrigues",
-   "raw": -0.01793859816544941
+   "raw": -0.011746647701053124
   },
   {
    "id": "v43",
@@ -731,26 +769,38 @@
    "id": "v55",
    "text": "+130",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "ko",
+    "fighter": "Matthieu Duclos",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Matthieu Duclos",
+   "desc": "Listed ko book Matthieu Duclos",
    "raw": 130
   },
   {
    "id": "v56",
    "text": "43.5%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "ko",
+    "fighter": "Matthieu Duclos",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Matthieu Duclos",
+   "desc": "Listed ko book Matthieu Duclos implied",
    "raw": 0.43478260869565216
   },
   {
@@ -795,26 +845,38 @@
    "id": "v60",
    "text": "+2000",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "sub",
+    "fighter": "Matthieu Duclos",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Matthieu Duclos",
+   "desc": "Listed sub book Matthieu Duclos",
    "raw": 2000
   },
   {
    "id": "v61",
    "text": "4.8%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Modestino Rodrigues",
+     "Matthieu Duclos"
+    ],
+    "kind": "sub",
+    "fighter": "Matthieu Duclos",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Matthieu Duclos",
+   "desc": "Listed sub book Matthieu Duclos implied",
    "raw": 0.047619047619047616
   },
   {

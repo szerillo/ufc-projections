@@ -1,17 +1,20 @@
 {
  "schema": "props_bfo_v1",
  "slug": "fn_adesanya_magomedov",
- "source": "BestFightOdds event page bestfightodds.com/events/ufc-saudi-arabia-4453 (curl), via research/ufc_team/fn_adesanya_magomedov/board/markets.json",
- "pulled_at": "2026-12-03T21:34:00Z",
- "pulled_at_note": "16:34 ET Dec 3 2026 (markets.json sources.bfo)",
- "source_sha256": "2aa8f3104d5a5db766f977313d064da4a737cc3b5f69c0c620c2442918aeb10a",
+ "source": "BestFightOdds event page bestfightodds.com/events/ufc-saudi-arabia-4453 (curl, normal UA), parsed with research board/bfo_parse.py; BFO books only (no PropFeed/Kalshi API merge)",
+ "pulled_at": "2026-12-04T07:38:03Z",
+ "pulled_at_note": "2026-12-04T07:38:03Z UTC curl (Dec 4 refresh)",
+ "source_sha256": "714ac915861cf062de948954fb086514b86fe4c4f16e46391351045fc223dcdd",
  "rows": [
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "GTD",
    "side": "Goes distance",
    "odds": {
-    "Kalshi": 144
+    "FanDuel": 122,
+    "BetRivers": 108,
+    "BetWay": 130,
+    "Unibet": 108
    }
   },
   {
@@ -19,47 +22,94 @@
    "market": "GTD",
    "side": "ITD",
    "odds": {
-    "Kalshi": -194
+    "FanDuel": -156,
+    "BetRivers": -143,
+    "BetWay": -175,
+    "Unibet": -143
    }
   },
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "Method",
    "side": "Roman Kopylov DEC",
-   "odds": {}
+   "odds": {
+    "FanDuel": 750,
+    "BetRivers": 700,
+    "BetWay": 700,
+    "Unibet": 700
+   }
   },
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "Method",
    "side": "Roman Kopylov KO",
-   "odds": {}
+   "odds": {
+    "FanDuel": 260,
+    "BetRivers": 255,
+    "BetWay": 210,
+    "Unibet": 255
+   }
   },
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "Method",
    "side": "Roman Kopylov SUB",
    "odds": {
-    "Kalshi": 2400
+    "FanDuel": 2200,
+    "BetRivers": 2200,
+    "BetWay": 2800,
+    "Unibet": 2200
    }
   },
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "Method",
    "side": "Israel Adesanya DEC",
-   "odds": {}
+   "odds": {
+    "FanDuel": 180,
+    "BetRivers": 170,
+    "BetWay": 175,
+    "Unibet": 170
+   }
   },
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "Method",
    "side": "Israel Adesanya KO",
-   "odds": {}
+   "odds": {
+    "FanDuel": 230,
+    "BetRivers": 245,
+    "BetWay": 210,
+    "Unibet": 245
+   }
   },
   {
    "fight": "Roman Kopylov v Israel Adesanya",
    "market": "Method",
    "side": "Israel Adesanya SUB",
    "odds": {
-    "Kalshi": 2400
+    "FanDuel": 2700,
+    "BetRivers": 2500,
+    "BetWay": 2000,
+    "Unibet": 2500
+   }
+  },
+  {
+   "fight": "Roman Kopylov v Israel Adesanya",
+   "market": "Inside distance",
+   "side": "Roman Kopylov ITD",
+   "odds": {
+    "BetWay": 200,
+    "Unibet": 235
+   }
+  },
+  {
+   "fight": "Roman Kopylov v Israel Adesanya",
+   "market": "Inside distance",
+   "side": "Israel Adesanya ITD",
+   "odds": {
+    "BetWay": 200,
+    "Unibet": 235
    }
   },
   {
@@ -69,8 +119,7 @@
    "odds": {
     "FanDuel": -188,
     "BetWay": -163,
-    "Unibet": -167,
-    "Kalshi": -156
+    "Unibet": -167
    }
   },
   {
@@ -80,8 +129,7 @@
    "odds": {
     "FanDuel": 146,
     "BetWay": 120,
-    "Unibet": 125,
-    "Kalshi": 144
+    "Unibet": 125
    }
   },
   {
@@ -90,10 +138,9 @@
    "side": "Yaroslav Amosov DEC",
    "odds": {
     "FanDuel": 300,
-    "BetRivers": 330,
+    "BetRivers": 320,
     "BetWay": 275,
-    "Unibet": 325,
-    "Kalshi": 355
+    "Unibet": 320
    }
   },
   {
@@ -104,8 +151,7 @@
     "FanDuel": 1300,
     "BetRivers": 1300,
     "BetWay": 1200,
-    "Unibet": 1300,
-    "Kalshi": 1900
+    "Unibet": 1300
    }
   },
   {
@@ -114,10 +160,9 @@
    "side": "Yaroslav Amosov SUB",
    "odds": {
     "FanDuel": 550,
-    "BetRivers": 550,
+    "BetRivers": 540,
     "BetWay": 450,
-    "Unibet": 550,
-    "Kalshi": 614
+    "Unibet": 540
    }
   },
   {
@@ -127,7 +172,7 @@
    "odds": {
     "FanDuel": 135,
     "BetWay": 130,
-    "Unibet": 138
+    "Unibet": 143
    }
   },
   {
@@ -137,7 +182,7 @@
    "odds": {
     "FanDuel": 400,
     "BetWay": 350,
-    "Unibet": 340
+    "Unibet": 350
    }
   },
   {
@@ -156,7 +201,7 @@
    "side": "Yaroslav Amosov ITD",
    "odds": {
     "BetWay": 300,
-    "Unibet": 420
+    "Unibet": 410
    }
   },
   {
@@ -165,7 +210,7 @@
    "side": "Ian Machado Garry ITD",
    "odds": {
     "BetWay": 275,
-    "Unibet": 290
+    "Unibet": 295
    }
   },
   {
@@ -176,8 +221,7 @@
     "FanDuel": 134,
     "BetRivers": 138,
     "BetWay": 130,
-    "Unibet": 138,
-    "Kalshi": 150
+    "Unibet": 138
    }
   },
   {
@@ -188,8 +232,7 @@
     "FanDuel": -172,
     "BetRivers": -186,
     "BetWay": -175,
-    "Unibet": -186,
-    "Kalshi": -170
+    "Unibet": -186
    }
   },
   {
@@ -200,8 +243,7 @@
     "FanDuel": 360,
     "BetRivers": 360,
     "BetWay": 300,
-    "Unibet": 350,
-    "Kalshi": 426
+    "Unibet": 350
    }
   },
   {
@@ -212,8 +254,7 @@
     "FanDuel": 500,
     "BetRivers": 540,
     "BetWay": 500,
-    "Unibet": 550,
-    "Kalshi": 669
+    "Unibet": 550
    }
   },
   {
@@ -224,8 +265,7 @@
     "FanDuel": 500,
     "BetRivers": 475,
     "BetWay": 450,
-    "Unibet": 480,
-    "Kalshi": 809
+    "Unibet": 480
    }
   },
   {
@@ -236,8 +276,7 @@
     "FanDuel": 330,
     "BetRivers": 360,
     "BetWay": 300,
-    "Unibet": 350,
-    "Kalshi": 400
+    "Unibet": 350
    }
   },
   {
@@ -248,8 +287,7 @@
     "FanDuel": 200,
     "BetRivers": 188,
     "BetWay": 175,
-    "Unibet": 188,
-    "Kalshi": 212
+    "Unibet": 188
    }
   },
   {
@@ -260,8 +298,7 @@
     "FanDuel": 2000,
     "BetRivers": 1900,
     "BetWay": 2200,
-    "Unibet": 2200,
-    "Kalshi": 4900
+    "Unibet": 2200
    }
   },
   {
@@ -287,11 +324,10 @@
    "market": "GTD",
    "side": "Goes distance",
    "odds": {
-    "FanDuel": 370,
+    "FanDuel": 360,
     "BetRivers": 300,
     "BetWay": 300,
-    "Unibet": 300,
-    "Kalshi": 376
+    "Unibet": 300
    }
   },
   {
@@ -302,8 +338,7 @@
     "FanDuel": -530,
     "BetRivers": -455,
     "BetWay": -450,
-    "Unibet": -455,
-    "Kalshi": -400
+    "Unibet": -455
    }
   },
   {
@@ -314,8 +349,7 @@
     "FanDuel": 850,
     "BetRivers": 750,
     "BetWay": 600,
-    "Unibet": 750,
-    "Kalshi": 1150
+    "Unibet": 750
    }
   },
   {
@@ -326,8 +360,7 @@
     "FanDuel": 220,
     "BetRivers": 230,
     "BetWay": 210,
-    "Unibet": 230,
-    "Kalshi": 257
+    "Unibet": 230
    }
   },
   {
@@ -335,11 +368,10 @@
    "market": "Method",
    "side": "Levan Chokheli SUB",
    "odds": {
-    "FanDuel": 1800,
+    "FanDuel": 2200,
     "BetRivers": 1900,
     "BetWay": 2000,
-    "Unibet": 1900,
-    "Kalshi": 3233
+    "Unibet": 1900
    }
   },
   {
@@ -350,8 +382,7 @@
     "FanDuel": 700,
     "BetRivers": 700,
     "BetWay": 450,
-    "Unibet": 700,
-    "Kalshi": 1011
+    "Unibet": 700
    }
   },
   {
@@ -359,11 +390,10 @@
    "market": "Method",
    "side": "Islam Dulatov KO",
    "odds": {
-    "FanDuel": 120,
+    "FanDuel": 115,
     "BetRivers": 108,
     "BetWay": 110,
-    "Unibet": 108,
-    "Kalshi": 122
+    "Unibet": 108
    }
   },
   {
@@ -374,8 +404,7 @@
     "FanDuel": 900,
     "BetRivers": 1100,
     "BetWay": 1200,
-    "Unibet": 1150,
-    "Kalshi": 3233
+    "Unibet": 1150
    }
   },
   {
@@ -401,11 +430,10 @@
    "market": "GTD",
    "side": "Goes distance",
    "odds": {
-    "FanDuel": 186,
+    "FanDuel": 176,
     "BetRivers": 155,
     "BetWay": 163,
-    "Unibet": 155,
-    "Kalshi": 178
+    "Unibet": 155
    }
   },
   {
@@ -413,11 +441,10 @@
    "market": "GTD",
    "side": "ITD",
    "odds": {
-    "FanDuel": -245,
+    "FanDuel": -230,
     "BetRivers": -215,
     "BetWay": -225,
-    "Unibet": -215,
-    "Kalshi": -212
+    "Unibet": -215
    }
   },
   {
@@ -428,8 +455,7 @@
     "FanDuel": 700,
     "BetRivers": 650,
     "BetWay": 500,
-    "Unibet": 650,
-    "Kalshi": 1011
+    "Unibet": 650
    }
   },
   {
@@ -440,8 +466,7 @@
     "FanDuel": 550,
     "BetRivers": 575,
     "BetWay": 500,
-    "Unibet": 575,
-    "Kalshi": 733
+    "Unibet": 575
    }
   },
   {
@@ -452,8 +477,7 @@
     "FanDuel": 2700,
     "BetRivers": 2000,
     "BetWay": 2000,
-    "Unibet": 2000,
-    "Kalshi": 4900
+    "Unibet": 2000
    }
   },
   {
@@ -461,11 +485,10 @@
    "market": "Method",
    "side": "Akbar Abdullaev DEC",
    "odds": {
-    "FanDuel": 310,
+    "FanDuel": 290,
     "BetRivers": 275,
     "BetWay": 275,
-    "Unibet": 275,
-    "Kalshi": 355
+    "Unibet": 275
    }
   },
   {
@@ -476,8 +499,7 @@
     "FanDuel": -105,
     "BetRivers": -106,
     "BetWay": -110,
-    "Unibet": -106,
-    "Kalshi": 108
+    "Unibet": -106
    }
   },
   {
@@ -485,11 +507,10 @@
    "market": "Method",
    "side": "Akbar Abdullaev SUB",
    "odds": {
-    "FanDuel": 1300,
+    "FanDuel": 1700,
     "BetRivers": 1500,
     "BetWay": 1400,
-    "Unibet": 1500,
-    "Kalshi": 2400
+    "Unibet": 1500
    }
   },
   {
@@ -540,8 +561,7 @@
     "FanDuel": 370,
     "BetRivers": 340,
     "BetWay": 240,
-    "Unibet": 340,
-    "Kalshi": 426
+    "Unibet": 340
    }
   },
   {
@@ -552,8 +572,7 @@
     "FanDuel": 500,
     "BetRivers": 480,
     "BetWay": 400,
-    "Unibet": 500,
-    "Kalshi": 614
+    "Unibet": 500
    }
   },
   {
@@ -564,8 +583,7 @@
     "FanDuel": 1700,
     "BetRivers": 1400,
     "BetWay": 1200,
-    "Unibet": 1600,
-    "Kalshi": 1900
+    "Unibet": 1600
    }
   },
   {
@@ -576,8 +594,7 @@
     "FanDuel": 480,
     "BetRivers": 460,
     "BetWay": 500,
-    "Unibet": 460,
-    "Kalshi": 525
+    "Unibet": 460
    }
   },
   {
@@ -588,8 +605,7 @@
     "FanDuel": 250,
     "BetRivers": 255,
     "BetWay": 275,
-    "Unibet": 255,
-    "Kalshi": 317
+    "Unibet": 255
    }
   },
   {
@@ -600,8 +616,7 @@
     "FanDuel": 300,
     "BetRivers": 320,
     "BetWay": 350,
-    "Unibet": 320,
-    "Kalshi": 400
+    "Unibet": 320
    }
   },
   {
@@ -627,11 +642,10 @@
    "market": "GTD",
    "side": "Goes distance",
    "odds": {
-    "FanDuel": 240,
+    "FanDuel": 230,
     "BetRivers": 220,
     "BetWay": 275,
-    "Unibet": 220,
-    "Kalshi": 257
+    "Unibet": 220
    }
   },
   {
@@ -639,11 +653,10 @@
    "market": "GTD",
    "side": "ITD",
    "odds": {
-    "FanDuel": -330,
+    "FanDuel": -310,
     "BetRivers": -315,
     "BetWay": -400,
-    "Unibet": -315,
-    "Kalshi": -335
+    "Unibet": -315
    }
   },
   {
@@ -654,8 +667,7 @@
     "FanDuel": 550,
     "BetRivers": 540,
     "BetWay": 450,
-    "Unibet": 540,
-    "Kalshi": 669
+    "Unibet": 540
    }
   },
   {
@@ -666,8 +678,7 @@
     "FanDuel": 260,
     "BetRivers": 255,
     "BetWay": 275,
-    "Unibet": 255,
-    "Kalshi": 300
+    "Unibet": 255
    }
   },
   {
@@ -675,11 +686,10 @@
    "market": "Method",
    "side": "Ivan Gnizditskiy SUB",
    "odds": {
-    "FanDuel": 1100,
+    "FanDuel": 1200,
     "BetRivers": 1200,
     "BetWay": 1200,
-    "Unibet": 1300,
-    "Kalshi": 1900
+    "Unibet": 1300
    }
   },
   {
@@ -687,11 +697,10 @@
    "market": "Method",
    "side": "Uran Satybaldiev DEC",
    "odds": {
-    "FanDuel": 500,
+    "FanDuel": 490,
     "BetRivers": 540,
     "BetWay": 450,
-    "Unibet": 525,
-    "Kalshi": 567
+    "Unibet": 525
    }
   },
   {
@@ -702,8 +711,7 @@
     "FanDuel": 260,
     "BetRivers": 270,
     "BetWay": 240,
-    "Unibet": 270,
-    "Kalshi": 317
+    "Unibet": 270
    }
   },
   {
@@ -711,11 +719,10 @@
    "market": "Method",
    "side": "Uran Satybaldiev SUB",
    "odds": {
-    "FanDuel": 400,
+    "FanDuel": 410,
     "BetRivers": 370,
     "BetWay": 300,
-    "Unibet": 370,
-    "Kalshi": 567
+    "Unibet": 370
    }
   },
   {
@@ -744,8 +751,7 @@
     "FanDuel": -115,
     "BetRivers": -120,
     "BetWay": -138,
-    "Unibet": -120,
-    "Kalshi": -127
+    "Unibet": -120
    }
   },
   {
@@ -756,8 +762,7 @@
     "FanDuel": -111,
     "BetRivers": -110,
     "BetWay": 105,
-    "Unibet": -110,
-    "Kalshi": -100
+    "Unibet": -110
    }
   },
   {
@@ -768,8 +773,7 @@
     "FanDuel": 330,
     "BetRivers": 330,
     "BetWay": 275,
-    "Unibet": 330,
-    "Kalshi": 335
+    "Unibet": 330
    }
   },
   {
@@ -780,8 +784,7 @@
     "FanDuel": 550,
     "BetRivers": 510,
     "BetWay": 500,
-    "Unibet": 525,
-    "Kalshi": 669
+    "Unibet": 525
    }
   },
   {
@@ -792,8 +795,7 @@
     "FanDuel": 1500,
     "BetRivers": 1500,
     "BetWay": 1200,
-    "Unibet": 1800,
-    "Kalshi": 4900
+    "Unibet": 1800
    }
   },
   {
@@ -804,8 +806,7 @@
     "FanDuel": 210,
     "BetRivers": 200,
     "BetWay": 200,
-    "Unibet": 195,
-    "Kalshi": 212
+    "Unibet": 195
    }
   },
   {
@@ -816,8 +817,7 @@
     "FanDuel": 500,
     "BetRivers": 600,
     "BetWay": 550,
-    "Unibet": 600,
-    "Kalshi": 614
+    "Unibet": 600
    }
   },
   {
@@ -828,8 +828,7 @@
     "FanDuel": 360,
     "BetRivers": 340,
     "BetWay": 300,
-    "Unibet": 340,
-    "Kalshi": 456
+    "Unibet": 340
    }
   },
   {
@@ -858,8 +857,7 @@
     "FanDuel": 110,
     "BetRivers": -106,
     "BetWay": -120,
-    "Unibet": -106,
-    "Kalshi": 117
+    "Unibet": -106
    }
   },
   {
@@ -870,8 +868,7 @@
     "FanDuel": -140,
     "BetRivers": -125,
     "BetWay": -110,
-    "Unibet": -125,
-    "Kalshi": -127
+    "Unibet": -125
    }
   },
   {
@@ -882,8 +879,7 @@
     "FanDuel": 370,
     "BetRivers": 290,
     "BetWay": 240,
-    "Unibet": 290,
-    "Kalshi": 335
+    "Unibet": 290
    }
   },
   {
@@ -894,8 +890,7 @@
     "FanDuel": 460,
     "BetRivers": 525,
     "BetWay": 450,
-    "Unibet": 550,
-    "Kalshi": 567
+    "Unibet": 550
    }
   },
   {
@@ -906,8 +901,7 @@
     "FanDuel": 650,
     "BetRivers": 750,
     "BetWay": 600,
-    "Unibet": 800,
-    "Kalshi": 1329
+    "Unibet": 800
    }
   },
   {
@@ -918,8 +912,7 @@
     "FanDuel": 250,
     "BetRivers": 260,
     "BetWay": 240,
-    "Unibet": 255,
-    "Kalshi": 270
+    "Unibet": 255
    }
   },
   {
@@ -930,8 +923,7 @@
     "FanDuel": 490,
     "BetRivers": 460,
     "BetWay": 450,
-    "Unibet": 475,
-    "Kalshi": 614
+    "Unibet": 475
    }
   },
   {
@@ -942,8 +934,7 @@
     "FanDuel": 490,
     "BetRivers": 460,
     "BetWay": 500,
-    "Unibet": 475,
-    "Kalshi": 733
+    "Unibet": 475
    }
   },
   {
@@ -969,14 +960,7 @@
    "market": "GTD",
    "side": "Goes distance",
    "odds": {
-    "BetWay": 350,
-    "DraftKings": 350,
-    "BetRivers": 310,
-    "HardRockBet": 300,
-    "BetMGM": 350,
-    "Caesars": 325,
-    "Polymarket": 104,
-    "Kalshi": 355
+    "BetWay": 350
    }
   },
   {
@@ -984,14 +968,7 @@
    "market": "GTD",
    "side": "ITD",
    "odds": {
-    "BetWay": -549,
-    "DraftKings": -550,
-    "BetRivers": -500,
-    "HardRockBet": -500,
-    "BetMGM": -600,
-    "Caesars": -500,
-    "Polymarket": -733,
-    "Kalshi": -376
+    "BetWay": -549
    }
   },
   {
@@ -1001,8 +978,7 @@
    "odds": {
     "BetRivers": 800,
     "BetWay": 600,
-    "Unibet": 800,
-    "Kalshi": 1329
+    "Unibet": 800
    }
   },
   {
@@ -1012,8 +988,7 @@
    "odds": {
     "BetRivers": 165,
     "BetWay": 175,
-    "Unibet": 165,
-    "Kalshi": 212
+    "Unibet": 165
    }
   },
   {
@@ -1023,8 +998,7 @@
    "odds": {
     "BetRivers": 1600,
     "BetWay": 1800,
-    "Unibet": 1600,
-    "Kalshi": 2400
+    "Unibet": 1600
    }
   },
   {
@@ -1032,8 +1006,7 @@
    "market": "Method",
    "side": "Matthieu Duclos DEC",
    "odds": {
-    "BetWay": 500,
-    "Kalshi": 809
+    "BetWay": 500
    }
   },
   {
@@ -1041,8 +1014,7 @@
    "market": "Method",
    "side": "Matthieu Duclos KO",
    "odds": {
-    "BetWay": 130,
-    "Kalshi": 138
+    "BetWay": 130
    }
   },
   {
@@ -1050,8 +1022,7 @@
    "market": "Method",
    "side": "Matthieu Duclos SUB",
    "odds": {
-    "BetWay": 2000,
-    "Kalshi": 3233
+    "BetWay": 2000
    }
   },
   {
@@ -1078,13 +1049,7 @@
    "odds": {
     "BetRivers": -103,
     "BetWay": -105,
-    "Unibet": -103,
-    "DraftKings": 100,
-    "HardRockBet": 100,
-    "BetMGM": 100,
-    "Caesars": 110,
-    "Polymarket": 100,
-    "Kalshi": 117
+    "Unibet": -103
    }
   },
   {
@@ -1094,13 +1059,7 @@
    "odds": {
     "BetRivers": -130,
     "BetWay": -125,
-    "Unibet": -130,
-    "DraftKings": -130,
-    "HardRockBet": -130,
-    "BetMGM": -135,
-    "Caesars": -140,
-    "Polymarket": -122,
-    "Kalshi": -127
+    "Unibet": -130
    }
   },
   {
@@ -1110,8 +1069,7 @@
    "odds": {
     "BetRivers": 310,
     "BetWay": 300,
-    "Unibet": 300,
-    "Kalshi": 376
+    "Unibet": 300
    }
   },
   {
@@ -1121,8 +1079,7 @@
    "odds": {
     "BetRivers": 480,
     "BetWay": 400,
-    "Unibet": 500,
-    "Kalshi": 567
+    "Unibet": 500
    }
   },
   {
@@ -1132,8 +1089,7 @@
    "odds": {
     "BetRivers": 750,
     "BetWay": 600,
-    "Unibet": 750,
-    "Kalshi": 1150
+    "Unibet": 750
    }
   },
   {
@@ -1143,8 +1099,7 @@
    "odds": {
     "BetRivers": 260,
     "BetWay": 240,
-    "Unibet": 260,
-    "Kalshi": 245
+    "Unibet": 260
    }
   },
   {
@@ -1154,8 +1109,7 @@
    "odds": {
     "BetRivers": 900,
     "BetWay": 900,
-    "Unibet": 950,
-    "Kalshi": 1567
+    "Unibet": 950
    }
   },
   {
@@ -1165,8 +1119,7 @@
    "odds": {
     "BetRivers": 300,
     "BetWay": 275,
-    "Unibet": 300,
-    "Kalshi": 355
+    "Unibet": 300
    }
   },
   {
@@ -1194,13 +1147,7 @@
    "odds": {
     "BetRivers": -125,
     "BetWay": -120,
-    "Unibet": -125,
-    "DraftKings": -125,
-    "HardRockBet": -125,
-    "BetMGM": -115,
-    "Caesars": -110,
-    "Polymarket": -170,
-    "Kalshi": -104
+    "Unibet": -125
    }
   },
   {
@@ -1210,13 +1157,7 @@
    "odds": {
     "BetRivers": -106,
     "BetWay": -110,
-    "Unibet": -106,
-    "DraftKings": -105,
-    "HardRockBet": -105,
-    "BetMGM": -115,
-    "Caesars": -120,
-    "Polymarket": -245,
-    "Kalshi": -108
+    "Unibet": -106
    }
   },
   {
@@ -1226,8 +1167,7 @@
    "odds": {
     "BetRivers": 310,
     "BetWay": 300,
-    "Unibet": 300,
-    "Kalshi": 300
+    "Unibet": 300
    }
   },
   {
@@ -1237,8 +1177,7 @@
    "odds": {
     "BetRivers": 750,
     "BetWay": 600,
-    "Unibet": 800,
-    "Kalshi": 809
+    "Unibet": 800
    }
   },
   {
@@ -1248,8 +1187,7 @@
    "odds": {
     "BetRivers": 510,
     "BetWay": 400,
-    "Unibet": 525,
-    "Kalshi": 669
+    "Unibet": 525
    }
   },
   {
@@ -1259,8 +1197,7 @@
    "odds": {
     "BetRivers": 205,
     "BetWay": 200,
-    "Unibet": 200,
-    "Kalshi": 212
+    "Unibet": 200
    }
   },
   {
@@ -1270,8 +1207,7 @@
    "odds": {
     "BetRivers": 295,
     "BetWay": 250,
-    "Unibet": 295,
-    "Kalshi": 426
+    "Unibet": 295
    }
   },
   {
@@ -1281,8 +1217,7 @@
    "odds": {
     "BetRivers": 1700,
     "BetWay": 2000,
-    "Unibet": 2200,
-    "Kalshi": 3233
+    "Unibet": 2200
    }
   },
   {
@@ -1310,12 +1245,7 @@
    "odds": {
     "BetRivers": -103,
     "BetWay": -120,
-    "Unibet": -103,
-    "DraftKings": 100,
-    "HardRockBet": 100,
-    "Caesars": 105,
-    "Polymarket": -104,
-    "Kalshi": 104
+    "Unibet": -103
    }
   },
   {
@@ -1325,12 +1255,7 @@
    "odds": {
     "BetRivers": -130,
     "BetWay": -110,
-    "Unibet": -130,
-    "DraftKings": -130,
-    "HardRockBet": -130,
-    "Caesars": -135,
-    "Polymarket": -122,
-    "Kalshi": -127
+    "Unibet": -130
    }
   },
   {
@@ -1340,8 +1265,7 @@
    "odds": {
     "BetRivers": 350,
     "BetWay": 275,
-    "Unibet": 350,
-    "Kalshi": 400
+    "Unibet": 350
    }
   },
   {
@@ -1351,8 +1275,7 @@
    "odds": {
     "BetRivers": 850,
     "BetWay": 1000,
-    "Unibet": 850,
-    "Kalshi": 1567
+    "Unibet": 850
    }
   },
   {
@@ -1362,8 +1285,7 @@
    "odds": {
     "BetRivers": 650,
     "BetWay": 600,
-    "Unibet": 650,
-    "Kalshi": 1011
+    "Unibet": 650
    }
   },
   {
@@ -1373,8 +1295,7 @@
    "odds": {
     "BetRivers": 230,
     "BetWay": 240,
-    "Unibet": 230,
-    "Kalshi": 285
+    "Unibet": 230
    }
   },
   {
@@ -1384,8 +1305,7 @@
    "odds": {
     "BetRivers": 175,
     "BetWay": 150,
-    "Unibet": 175,
-    "Kalshi": 194
+    "Unibet": 175
    }
   },
   {
@@ -1395,8 +1315,7 @@
    "odds": {
     "BetRivers": 1900,
     "BetWay": 2000,
-    "Unibet": 2000,
-    "Kalshi": 3233
+    "Unibet": 2000
    }
   },
   {
@@ -1422,9 +1341,7 @@
    "market": "GTD",
    "side": "Goes distance",
    "odds": {
-    "DraftKings": 165,
-    "Polymarket": -400,
-    "Kalshi": 163
+    "BetWay": 163
    }
   },
   {
@@ -1432,23 +1349,23 @@
    "market": "GTD",
    "side": "ITD",
    "odds": {
-    "DraftKings": -220,
-    "Polymarket": -1900,
-    "Kalshi": -317
+    "BetWay": -225
    }
   },
   {
    "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
    "market": "Method",
    "side": "Robert Bryczek DEC",
-   "odds": {}
+   "odds": {
+    "BetWay": 700
+   }
   },
   {
    "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
    "market": "Method",
    "side": "Robert Bryczek KO",
    "odds": {
-    "Kalshi": 733
+    "BetWay": 333
    }
   },
   {
@@ -1456,27 +1373,47 @@
    "market": "Method",
    "side": "Robert Bryczek SUB",
    "odds": {
-    "Kalshi": 4900
+    "BetWay": 2200
    }
   },
   {
    "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
    "market": "Method",
    "side": "Anvarbek Daniyalbekov DEC",
-   "odds": {}
+   "odds": {
+    "BetWay": 240
+   }
   },
   {
    "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
    "market": "Method",
    "side": "Anvarbek Daniyalbekov KO",
-   "odds": {}
+   "odds": {
+    "BetWay": 110
+   }
   },
   {
    "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
    "market": "Method",
    "side": "Anvarbek Daniyalbekov SUB",
    "odds": {
-    "Kalshi": 1900
+    "BetWay": 1400
+   }
+  },
+  {
+   "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
+   "market": "Inside distance",
+   "side": "Robert Bryczek ITD",
+   "odds": {
+    "BetWay": 300
+   }
+  },
+  {
+   "fight": "Robert Bryczek v Anvarbek Daniyalbekov",
+   "market": "Inside distance",
+   "side": "Anvarbek Daniyalbekov ITD",
+   "odds": {
+    "BetWay": 105
    }
   }
  ]

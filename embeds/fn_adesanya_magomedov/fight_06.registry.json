@@ -13,8 +13,8 @@
  "file": "fight_06.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -270,31 +270,45 @@
   },
   {
    "id": "v23",
-   "text": "+115",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.4651424882203697
+   "desc": "Listed GTD book",
+   "raw": 110
   },
   {
    "id": "v24",
-   "text": "46.5%",
+   "text": "47.6%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.4651424882203697
+   "desc": "Listed GTD book implied",
+   "raw": 0.47619047619047616
   },
   {
    "id": "v25",
-   "text": "-0.1%",
+   "text": "-1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -304,7 +318,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": -0.0014714334154534159
+   "raw": -0.012519421385559892
   },
   {
    "id": "v26",
@@ -484,33 +498,45 @@
   },
   {
    "id": "v38",
-   "text": "+475",
+   "text": "+490",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "ko",
+    "fighter": "Mateusz Rebecki",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Mateusz Rebecki",
-   "raw": 475
+   "desc": "Listed ko book Mateusz Rebecki",
+   "raw": 490
   },
   {
    "id": "v39",
-   "text": "17.4%",
+   "text": "16.9%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "ko",
+    "fighter": "Mateusz Rebecki",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Mateusz Rebecki",
-   "raw": 0.17391304347826086
+   "desc": "Listed ko book Mateusz Rebecki implied",
+   "raw": 0.1694915254237288
   },
   {
    "id": "v40",
-   "text": "+1.8%",
+   "text": "+2.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -520,7 +546,7 @@
     ]
    },
    "desc": "Edge ko Mateusz Rebecki",
-   "raw": 0.01769030557901491
+   "raw": 0.022111823633546968
   },
   {
    "id": "v41",
@@ -548,33 +574,45 @@
   },
   {
    "id": "v43",
-   "text": "+482",
+   "text": "+650",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "sub",
+    "fighter": "Mateusz Rebecki",
+    "book": "BetMGM",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Mateusz Rebecki",
-   "raw": 482
+   "desc": "Listed sub book Mateusz Rebecki",
+   "raw": 650
   },
   {
    "id": "v44",
-   "text": "17.2%",
+   "text": "13.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "sub",
+    "fighter": "Mateusz Rebecki",
+    "book": "BetMGM",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Mateusz Rebecki",
-   "raw": 0.1718213058419244
+   "desc": "Listed sub book Mateusz Rebecki implied",
+   "raw": 0.13333333333333333
   },
   {
    "id": "v45",
-   "text": "-7.1%",
+   "text": "-3.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -584,7 +622,7 @@
     ]
    },
    "desc": "Edge sub Mateusz Rebecki",
-   "raw": -0.07129188288487721
+   "raw": -0.03280391037628615
   },
   {
    "id": "v46",
@@ -764,33 +802,45 @@
   },
   {
    "id": "v58",
-   "text": "+491",
+   "text": "+550",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "ko",
+    "fighter": "Elves Brener",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Elves Brener",
-   "raw": 491
+   "desc": "Listed ko book Elves Brener",
+   "raw": 550
   },
   {
    "id": "v59",
-   "text": "16.9%",
+   "text": "15.4%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "ko",
+    "fighter": "Elves Brener",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Elves Brener",
-   "raw": 0.1692047377326565
+   "desc": "Listed ko book Elves Brener implied",
+   "raw": 0.15384615384615385
   },
   {
    "id": "v60",
-   "text": "-0.1%",
+   "text": "+1.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -800,7 +850,7 @@
     ]
    },
    "desc": "Edge ko Elves Brener",
-   "raw": -0.001022882954194726
+   "raw": 0.014335700932307932
   },
   {
    "id": "v61",
@@ -828,33 +878,45 @@
   },
   {
    "id": "v63",
-   "text": "+697",
+   "text": "+800",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "sub",
+    "fighter": "Elves Brener",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Elves Brener",
-   "raw": 697
+   "desc": "Listed sub book Elves Brener",
+   "raw": 800
   },
   {
    "id": "v64",
-   "text": "12.5%",
+   "text": "11.1%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Mateusz Rebecki",
+     "Elves Brener"
+    ],
+    "kind": "sub",
+    "fighter": "Elves Brener",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Elves Brener",
-   "raw": 0.12547051442910917
+   "desc": "Listed sub book Elves Brener implied",
+   "raw": 0.1111111111111111
   },
   {
    "id": "v65",
-   "text": "-4.9%",
+   "text": "-3.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -864,7 +926,7 @@
     ]
    },
    "desc": "Edge sub Elves Brener",
-   "raw": -0.049456196026810145
+   "raw": -0.03509679270881208
   },
   {
    "id": "v66",

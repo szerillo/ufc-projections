@@ -13,8 +13,8 @@
  "file": "fight_07.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -247,31 +247,45 @@
   },
   {
    "id": "v21",
-   "text": "-103",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "-115",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.5071384349572808
+   "desc": "Listed GTD book",
+   "raw": -115
   },
   {
    "id": "v22",
-   "text": "50.7%",
+   "text": "53.5%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.5071384349572808
+   "desc": "Listed GTD book implied",
+   "raw": 0.5348837209302325
   },
   {
    "id": "v23",
-   "text": "+1.7%",
+   "text": "-1.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -281,7 +295,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": 0.017094563655052464
+   "raw": -0.010650722317899208
   },
   {
    "id": "v24",
@@ -461,33 +475,45 @@
   },
   {
    "id": "v36",
-   "text": "+546",
+   "text": "+600",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "ko",
+    "fighter": "Abdul Hussein",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Abdul Hussein",
-   "raw": 546
+   "desc": "Listed ko book Abdul Hussein",
+   "raw": 600
   },
   {
    "id": "v37",
-   "text": "15.5%",
+   "text": "14.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "ko",
+    "fighter": "Abdul Hussein",
+    "book": "BetRivers",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Abdul Hussein",
-   "raw": 0.15479876160990713
+   "desc": "Listed ko book Abdul Hussein implied",
+   "raw": 0.14285714285714285
   },
   {
    "id": "v38",
-   "text": "-1.6%",
+   "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -497,7 +523,7 @@
     ]
    },
    "desc": "Edge ko Abdul Hussein",
-   "raw": -0.016387365766719952
+   "raw": -0.00444574701395567
   },
   {
    "id": "v39",
@@ -525,33 +551,45 @@
   },
   {
    "id": "v41",
-   "text": "+350",
+   "text": "+360",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "sub",
+    "fighter": "Abdul Hussein",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Abdul Hussein",
-   "raw": 350
+   "desc": "Listed sub book Abdul Hussein",
+   "raw": 360
   },
   {
    "id": "v42",
-   "text": "22.2%",
+   "text": "21.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "sub",
+    "fighter": "Abdul Hussein",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Abdul Hussein",
-   "raw": 0.2222222222222222
+   "desc": "Listed sub book Abdul Hussein implied",
+   "raw": 0.21739130434782608
   },
   {
    "id": "v43",
-   "text": "-0.8%",
+   "text": "-0.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -561,7 +599,7 @@
     ]
    },
    "desc": "Edge sub Abdul Hussein",
-   "raw": -0.008398227863925717
+   "raw": -0.003567309989529588
   },
   {
    "id": "v44",
@@ -741,33 +779,45 @@
   },
   {
    "id": "v56",
-   "text": "+529",
+   "text": "+600",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "ko",
+    "fighter": "Hecher Sosa",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Hecher Sosa",
-   "raw": 529
+   "desc": "Listed ko book Hecher Sosa",
+   "raw": 600
   },
   {
    "id": "v57",
-   "text": "15.9%",
+   "text": "14.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "ko",
+    "fighter": "Hecher Sosa",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Hecher Sosa",
-   "raw": 0.1589825119236884
+   "desc": "Listed ko book Hecher Sosa implied",
+   "raw": 0.14285714285714285
   },
   {
    "id": "v58",
-   "text": "-6.9%",
+   "text": "-5.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -777,7 +827,7 @@
     ]
    },
    "desc": "Edge ko Hecher Sosa",
-   "raw": -0.06870044676348365
+   "raw": -0.0525750776969381
   },
   {
    "id": "v59",
@@ -805,33 +855,45 @@
   },
   {
    "id": "v61",
-   "text": "+1500",
+   "text": "+1800",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "sub",
+    "fighter": "Hecher Sosa",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Hecher Sosa",
-   "raw": 1500
+   "desc": "Listed sub book Hecher Sosa",
+   "raw": 1800
   },
   {
    "id": "v62",
-   "text": "6.2%",
+   "text": "5.3%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Abdul Hussein",
+     "Hecher Sosa"
+    ],
+    "kind": "sub",
+    "fighter": "Hecher Sosa",
+    "book": "Unibet",
+    "feed": "bfo",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Hecher Sosa",
-   "raw": 0.0625
+   "desc": "Listed sub book Hecher Sosa implied",
+   "raw": 0.05263157894736842
   },
   {
    "id": "v63",
-   "text": "-2.9%",
+   "text": "-1.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -841,7 +903,7 @@
     ]
    },
    "desc": "Edge sub Hecher Sosa",
-   "raw": -0.029250453974021692
+   "raw": -0.01938203292139011
   },
   {
    "id": "v64",

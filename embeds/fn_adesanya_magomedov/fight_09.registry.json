@@ -13,8 +13,8 @@
  "file": "fight_09.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
  "proj_src": "publish",
- "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
- "published_at": "2026-12-04T06:47:34.764Z",
+ "proj_file": "data/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T07:39:40.336Z",
  "rows": [
   {
    "id": "v1",
@@ -235,31 +235,45 @@
   },
   {
    "id": "v20",
-   "text": "+181",
-   "fmt": "mlp",
-   "rule": "pub",
+   "text": "+172",
+   "fmt": "ml",
+   "rule": "book_best",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD price",
-   "raw": 0.3558758705482774
+   "desc": "Listed GTD book",
+   "raw": 172
   },
   {
    "id": "v21",
-   "text": "35.6%",
+   "text": "36.8%",
    "fmt": "pct1",
-   "rule": "pub",
+   "rule": "book_best_imp",
    "args": {
-    "key": "gtd_listed",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "gtd",
+    "fighter": null,
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "gtd"
    },
-   "desc": "Listed GTD %",
-   "raw": 0.3558758705482774
+   "desc": "Listed GTD book implied",
+   "raw": 0.36764705882352944
   },
   {
    "id": "v22",
-   "text": "-0.4%",
+   "text": "-1.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -269,7 +283,7 @@
     ]
    },
    "desc": "Edge GTD vs listed",
-   "raw": -0.003586516322246436
+   "raw": -0.015357704597498467
   },
   {
    "id": "v23",
@@ -449,33 +463,45 @@
   },
   {
    "id": "v35",
-   "text": "+252",
+   "text": "+275",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "ko",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko Magomed Tuchalov",
-   "raw": 252
+   "desc": "Listed ko book Magomed Tuchalov",
+   "raw": 275
   },
   {
    "id": "v36",
-   "text": "28.4%",
+   "text": "26.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_fav",
-    "k": "ko",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "ko",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-ko"
    },
-   "desc": "Listed ko implied Magomed Tuchalov",
-   "raw": 0.2840909090909091
+   "desc": "Listed ko book Magomed Tuchalov implied",
+   "raw": 0.26666666666666666
   },
   {
    "id": "v37",
-   "text": "+1.3%",
+   "text": "+3.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -485,7 +511,7 @@
     ]
    },
    "desc": "Edge ko Magomed Tuchalov",
-   "raw": 0.0133980226902225
+   "raw": 0.030822265114464953
   },
   {
    "id": "v38",
@@ -513,33 +539,45 @@
   },
   {
    "id": "v40",
-   "text": "+310",
+   "text": "+350",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "sub",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub Magomed Tuchalov",
-   "raw": 310
+   "desc": "Listed sub book Magomed Tuchalov",
+   "raw": 350
   },
   {
    "id": "v41",
-   "text": "24.4%",
+   "text": "22.2%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_fav",
-    "k": "sub",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "sub",
+    "fighter": "Magomed Tuchalov",
+    "book": "BetWay",
+    "feed": "bfo",
     "cell": "a-sub"
    },
-   "desc": "Listed sub implied Magomed Tuchalov",
-   "raw": 0.24390243902439024
+   "desc": "Listed sub book Magomed Tuchalov implied",
+   "raw": 0.2222222222222222
   },
   {
    "id": "v42",
-   "text": "-12.1%",
+   "text": "-9.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -549,7 +587,7 @@
     ]
    },
    "desc": "Edge sub Magomed Tuchalov",
-   "raw": -0.12104776263452746
+   "raw": -0.09936754583235943
   },
   {
    "id": "v43",
@@ -729,33 +767,45 @@
   },
   {
    "id": "v55",
-   "text": "+490",
+   "text": "+500",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "ko",
+    "fighter": "Ion Cutelaba",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko Ion Cutelaba",
-   "raw": 490
+   "desc": "Listed ko book Ion Cutelaba",
+   "raw": 500
   },
   {
    "id": "v56",
-   "text": "16.9%",
+   "text": "16.7%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.ko_dog",
-    "k": "ko",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "ko",
+    "fighter": "Ion Cutelaba",
+    "book": "DraftKings",
+    "feed": "bp",
     "cell": "b-ko"
    },
-   "desc": "Listed ko implied Ion Cutelaba",
-   "raw": 0.1694915254237288
+   "desc": "Listed ko book Ion Cutelaba implied",
+   "raw": 0.16666666666666666
   },
   {
    "id": "v57",
-   "text": "-2.8%",
+   "text": "-2.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -765,7 +815,7 @@
     ]
    },
    "desc": "Edge ko Ion Cutelaba",
-   "raw": -0.027824243418178463
+   "raw": -0.024999384661116314
   },
   {
    "id": "v58",
@@ -793,33 +843,45 @@
   },
   {
    "id": "v60",
-   "text": "+1536",
+   "text": "+1700",
    "fmt": "ml",
-   "rule": "pub",
+   "rule": "book_best",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "sub",
+    "fighter": "Ion Cutelaba",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub Ion Cutelaba",
-   "raw": 1536
+   "desc": "Listed sub book Ion Cutelaba",
+   "raw": 1700
   },
   {
    "id": "v61",
-   "text": "6.1%",
+   "text": "5.6%",
    "fmt": "pct1",
-   "rule": "pub_imp",
+   "rule": "book_best_imp",
    "args": {
-    "key": "method_inputs.sub_dog",
-    "k": "sub",
+    "pair": [
+     "Magomed Tuchalov",
+     "Ion Cutelaba"
+    ],
+    "kind": "sub",
+    "fighter": "Ion Cutelaba",
+    "book": "FanDuel",
+    "feed": "bp",
     "cell": "b-sub"
    },
-   "desc": "Listed sub implied Ion Cutelaba",
-   "raw": 0.061124694376528114
+   "desc": "Listed sub book Ion Cutelaba implied",
+   "raw": 0.05555555555555555
   },
   {
    "id": "v62",
-   "text": "+2.5%",
+   "text": "+3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -829,7 +891,7 @@
     ]
    },
    "desc": "Edge sub Ion Cutelaba",
-   "raw": 0.024575061220896165
+   "raw": 0.030144200041868727
   },
   {
    "id": "v63",
