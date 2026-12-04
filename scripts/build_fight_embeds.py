@@ -499,6 +499,8 @@ def build(names, outname):
                      f'<tr class="{side_cls[sd]} mkr"><td class="rl2">Listed</td>{tdm}</tr>'
                      f'<tr class="{side_cls[sd]} med"><td class="rl2">Edge</td>{tde}</tr>')
         proj += stack("Method of victory · projection vs listed", ["Fighter", "", "DEC", "KO", "SUB", "ITD"], body)
+        if not bf:   # Dec 4 (Kirk): a published bout the odds feed lacks (added, or replaced with the feed still on the old opponent)
+            proj += '<div class="note">No odds feed price for this bout yet.</div>'
         proj += "@@LIVE@@" + explain(XPL["proj"])   # Sean, Nov 13 13:00: the Listed / Edge footnote line removed
     elif lp:   # Kirk round 34: the card page's "Line pending" state; market, line move and stats sections still build
         proj += (f'<div class="stk" data-part="ml"><div class="stk-h"><span class="bullet"></span>Line pending</div>'

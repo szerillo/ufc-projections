@@ -49,6 +49,10 @@ jobs:
       - name: Self-test the manual-method rule
         run: python3 -I scripts/test_manual_method.py
 
+      # Dec 4 (Kirk): a card_overrides "replace" bout whose odds-feed row still has the old opponent passes OPP-2.
+      - name: Self-test the replaced-bout rule
+        run: python3 -I scripts/test_verify_replaced_bout.py
+
       - name: Verify and promote pending files
         id: verify
         run: |

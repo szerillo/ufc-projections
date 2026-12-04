@@ -12,9 +12,9 @@
  ],
  "file": "fight_03.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
- "proj_src": null,
- "proj_file": null,
- "published_at": null,
+ "proj_src": "publish",
+ "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T06:47:34.764Z",
  "rows": [
   {
    "id": "v1",
@@ -63,6 +63,50 @@
   },
   {
    "id": "v5",
+   "text": "-134",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Pavel Andrusca",
+   "raw": 0.5719599024274156
+  },
+  {
+   "id": "v6",
+   "text": "57.2%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Pavel Andrusca",
+   "raw": 0.5719599024274156
+  },
+  {
+   "id": "v7",
+   "text": "-135",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Pavel Andrusca",
+   "raw": -135
+  },
+  {
+   "id": "v8",
+   "text": "57.4%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Pavel Andrusca",
+   "raw": 0.574468085106383
+  },
+  {
+   "id": "v9",
    "text": "-136",
    "fmt": "ml",
    "rule": "bp",
@@ -75,7 +119,7 @@
    "raw": -136
   },
   {
-   "id": "v6",
+   "id": "v10",
    "text": "57.6%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -87,7 +131,7 @@
    "raw": 0.576271186440678
   },
   {
-   "id": "v7",
+   "id": "v11",
    "text": "-135",
    "fmt": "ml",
    "rule": "bp_best",
@@ -100,7 +144,65 @@
    "raw": -135
   },
   {
-   "id": "v8",
+   "id": "v12",
+   "text": "-0.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v6",
+     "v8"
+    ]
+   },
+   "desc": "Edge ML Pavel Andrusca",
+   "raw": -0.0025081826789674633
+  },
+  {
+   "id": "v13",
+   "text": "+134",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Mahammadali Osmanli",
+   "raw": 0.4280400975725845
+  },
+  {
+   "id": "v14",
+   "text": "42.8%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Mahammadali Osmanli",
+   "raw": 0.4280400975725845
+  },
+  {
+   "id": "v15",
+   "text": "+115",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Mahammadali Osmanli",
+   "raw": 115
+  },
+  {
+   "id": "v16",
+   "text": "46.5%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Mahammadali Osmanli",
+   "raw": 0.46511627906976744
+  },
+  {
+   "id": "v17",
    "text": "+112",
    "fmt": "ml",
    "rule": "bp",
@@ -113,7 +215,7 @@
    "raw": 112
   },
   {
-   "id": "v9",
+   "id": "v18",
    "text": "47.2%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -125,7 +227,7 @@
    "raw": 0.4716981132075472
   },
   {
-   "id": "v10",
+   "id": "v19",
    "text": "+114",
    "fmt": "ml",
    "rule": "bp_best",
@@ -138,7 +240,43 @@
    "raw": 114
   },
   {
-   "id": "v11",
+   "id": "v20",
+   "text": "-3.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v14",
+     "v16"
+    ]
+   },
+   "desc": "Edge ML Mahammadali Osmanli",
+   "raw": -0.03707618149718295
+  },
+  {
+   "id": "v21",
+   "text": "-106",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.5151436231542321
+  },
+  {
+   "id": "v22",
+   "text": "51.5%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.5151436231542321
+  },
+  {
+   "id": "v23",
    "text": "-125",
    "fmt": "ml",
    "rule": "bp",
@@ -151,7 +289,7 @@
    "raw": -125
   },
   {
-   "id": "v12",
+   "id": "v24",
    "text": "55.6%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -159,11 +297,49 @@
     "market": "fight_distance",
     "label": "Yes"
    },
-   "desc": "Market GTD yes implied",
+   "desc": "Market GTD implied",
    "raw": 0.5555555555555556
   },
   {
-   "id": "v13",
+   "id": "v25",
+   "text": "-4.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": -0.04041193240132346
+  },
+  {
+   "id": "v26",
+   "text": "+106",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.4848563768457679
+  },
+  {
+   "id": "v27",
+   "text": "48.5%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.4848563768457679
+  },
+  {
+   "id": "v28",
    "text": "-106",
    "fmt": "ml",
    "rule": "bp",
@@ -172,11 +348,11 @@
     "label": "No",
     "field": "cost"
    },
-   "desc": "Market GTD no",
+   "desc": "Market ITD no",
    "raw": -106
   },
   {
-   "id": "v14",
+   "id": "v29",
    "text": "51.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -184,11 +360,49 @@
     "market": "fight_distance",
     "label": "No"
    },
-   "desc": "Market GTD no implied",
+   "desc": "Market ITD implied",
    "raw": 0.5145631067961165
   },
   {
-   "id": "v15",
+   "id": "v30",
+   "text": "-3.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.02970672995034862
+  },
+  {
+   "id": "v31",
+   "text": "+232",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Pavel Andrusca",
+   "raw": 0.3010027772964239
+  },
+  {
+   "id": "v32",
+   "text": "30.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Pavel Andrusca",
+   "raw": 0.3010027772964239
+  },
+  {
+   "id": "v33",
    "text": "+200",
    "fmt": "ml",
    "rule": "bp",
@@ -201,7 +415,7 @@
    "raw": 200
   },
   {
-   "id": "v16",
+   "id": "v34",
    "text": "33.3%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -213,7 +427,45 @@
    "raw": 0.3333333333333333
   },
   {
-   "id": "v17",
+   "id": "v35",
+   "text": "-3.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge dec Pavel Andrusca",
+   "raw": -0.03233055603690943
+  },
+  {
+   "id": "v36",
+   "text": "+353",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Pavel Andrusca",
+   "raw": 0.22050929265680203
+  },
+  {
+   "id": "v37",
+   "text": "22.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Pavel Andrusca",
+   "raw": 0.22050929265680203
+  },
+  {
+   "id": "v38",
    "text": "+275",
    "fmt": "ml",
    "rule": "bp",
@@ -226,7 +478,7 @@
    "raw": 275
   },
   {
-   "id": "v18",
+   "id": "v39",
    "text": "26.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -238,7 +490,45 @@
    "raw": 0.26666666666666666
   },
   {
-   "id": "v19",
+   "id": "v40",
+   "text": "-4.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge ko Pavel Andrusca",
+   "raw": -0.04615737400986464
+  },
+  {
+   "id": "v41",
+   "text": "+1882",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Pavel Andrusca",
+   "raw": 0.05044783247418965
+  },
+  {
+   "id": "v42",
+   "text": "5.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Pavel Andrusca",
+   "raw": 0.05044783247418965
+  },
+  {
+   "id": "v43",
    "text": "+1800",
    "fmt": "ml",
    "rule": "bp",
@@ -251,7 +541,7 @@
    "raw": 1800
   },
   {
-   "id": "v20",
+   "id": "v44",
    "text": "5.3%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -263,7 +553,45 @@
    "raw": 0.05263157894736842
   },
   {
-   "id": "v21",
+   "id": "v45",
+   "text": "-0.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge sub Pavel Andrusca",
+   "raw": -0.0021837464731787673
+  },
+  {
+   "id": "v46",
+   "text": "+269",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Pavel Andrusca",
+   "raw": 0.2709571251309917
+  },
+  {
+   "id": "v47",
+   "text": "27.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Pavel Andrusca",
+   "raw": 0.2709571251309917
+  },
+  {
+   "id": "v48",
    "text": "+213",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -278,7 +606,7 @@
    "raw": 0.3192982456140351
   },
   {
-   "id": "v22",
+   "id": "v49",
    "text": "31.9%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -293,7 +621,45 @@
    "raw": 0.3192982456140351
   },
   {
-   "id": "v23",
+   "id": "v50",
+   "text": "-4.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge itd Pavel Andrusca",
+   "raw": -0.0483411204830434
+  },
+  {
+   "id": "v51",
+   "text": "+367",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Mahammadali Osmanli",
+   "raw": 0.21414084585780827
+  },
+  {
+   "id": "v52",
+   "text": "21.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Mahammadali Osmanli",
+   "raw": 0.21414084585780827
+  },
+  {
+   "id": "v53",
    "text": "+275",
    "fmt": "ml",
    "rule": "bp",
@@ -306,7 +672,7 @@
    "raw": 275
   },
   {
-   "id": "v24",
+   "id": "v54",
    "text": "26.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -318,7 +684,45 @@
    "raw": 0.26666666666666666
   },
   {
-   "id": "v25",
+   "id": "v55",
+   "text": "-5.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge dec Mahammadali Osmanli",
+   "raw": -0.0525258208088584
+  },
+  {
+   "id": "v56",
+   "text": "+826",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Mahammadali Osmanli",
+   "raw": 0.10800280355753597
+  },
+  {
+   "id": "v57",
+   "text": "10.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Mahammadali Osmanli",
+   "raw": 0.10800280355753597
+  },
+  {
+   "id": "v58",
    "text": "+750",
    "fmt": "ml",
    "rule": "bp",
@@ -331,7 +735,7 @@
    "raw": 750
   },
   {
-   "id": "v26",
+   "id": "v59",
    "text": "11.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -343,7 +747,45 @@
    "raw": 0.11764705882352941
   },
   {
-   "id": "v27",
+   "id": "v60",
+   "text": "-1.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge ko Mahammadali Osmanli",
+   "raw": -0.00964425526599344
+  },
+  {
+   "id": "v61",
+   "text": "+844",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Mahammadali Osmanli",
+   "raw": 0.10589644815724024
+  },
+  {
+   "id": "v62",
+   "text": "10.6%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Mahammadali Osmanli",
+   "raw": 0.10589644815724024
+  },
+  {
+   "id": "v63",
    "text": "+465",
    "fmt": "ml",
    "rule": "bp",
@@ -356,7 +798,7 @@
    "raw": 465
   },
   {
-   "id": "v28",
+   "id": "v64",
    "text": "17.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -368,7 +810,45 @@
    "raw": 0.17699115044247787
   },
   {
-   "id": "v29",
+   "id": "v65",
+   "text": "-7.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge sub Mahammadali Osmanli",
+   "raw": -0.07109470228523763
+  },
+  {
+   "id": "v66",
+   "text": "+368",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Mahammadali Osmanli",
+   "raw": 0.21389925171477622
+  },
+  {
+   "id": "v67",
+   "text": "21.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Mahammadali Osmanli",
+   "raw": 0.21389925171477622
+  },
+  {
+   "id": "v68",
    "text": "+239",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -383,7 +863,7 @@
    "raw": 0.29463820926600726
   },
   {
-   "id": "v30",
+   "id": "v69",
    "text": "29.5%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -398,7 +878,21 @@
    "raw": 0.29463820926600726
   },
   {
-   "id": "v31",
+   "id": "v70",
+   "text": "-8.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v67",
+     "v69"
+    ]
+   },
+   "desc": "Edge itd Mahammadali Osmanli",
+   "raw": -0.08073895755123103
+  },
+  {
+   "id": "v71",
    "text": "+117",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -414,7 +908,7 @@
    "raw": 117
   },
   {
-   "id": "v32",
+   "id": "v72",
    "text": "+112",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -431,7 +925,7 @@
    "raw": 112
   },
   {
-   "id": "v33",
+   "id": "v73",
    "text": "0.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -446,7 +940,7 @@
    "raw": 0.008000000000000007
   },
   {
-   "id": "v34",
+   "id": "v74",
    "text": "88%",
    "fmt": "pct0",
    "rule": "em",
@@ -458,7 +952,7 @@
    "raw": 0.88
   },
   {
-   "id": "v35",
+   "id": "v75",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -470,7 +964,7 @@
    "raw": 0.08
   },
   {
-   "id": "v36",
+   "id": "v76",
    "text": "4%",
    "fmt": "pct0",
    "rule": "em",
@@ -482,7 +976,7 @@
    "raw": 0.04
   },
   {
-   "id": "v37",
+   "id": "v77",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -494,7 +988,7 @@
    "raw": 0.5
   },
   {
-   "id": "v38",
+   "id": "v78",
    "text": "33%",
    "fmt": "pct0",
    "rule": "em",
@@ -506,7 +1000,7 @@
    "raw": 0.3333
   },
   {
-   "id": "v39",
+   "id": "v79",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -518,7 +1012,7 @@
    "raw": 0.1667
   },
   {
-   "id": "v40",
+   "id": "v80",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -530,7 +1024,7 @@
    "raw": 1
   },
   {
-   "id": "v41",
+   "id": "v81",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -542,7 +1036,7 @@
    "raw": 1
   },
   {
-   "id": "v42",
+   "id": "v82",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -554,7 +1048,7 @@
    "raw": 0.0
   },
   {
-   "id": "v43",
+   "id": "v83",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -566,7 +1060,7 @@
    "raw": 0
   },
   {
-   "id": "v44",
+   "id": "v84",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -578,7 +1072,7 @@
    "raw": 0
   },
   {
-   "id": "v45",
+   "id": "v85",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -590,7 +1084,7 @@
    "raw": 0.0
   },
   {
-   "id": "v46",
+   "id": "v86",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -602,7 +1096,7 @@
    "raw": 0
   },
   {
-   "id": "v47",
+   "id": "v87",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -614,7 +1108,7 @@
    "raw": 0
   },
   {
-   "id": "v48",
+   "id": "v88",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -626,7 +1120,7 @@
    "raw": 0.1973
   },
   {
-   "id": "v49",
+   "id": "v89",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -638,7 +1132,7 @@
    "raw": 1.0
   },
   {
-   "id": "v50",
+   "id": "v90",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -650,7 +1144,7 @@
    "raw": 1
   },
   {
-   "id": "v51",
+   "id": "v91",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -662,7 +1156,7 @@
    "raw": 1
   },
   {
-   "id": "v52",
+   "id": "v92",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -674,7 +1168,7 @@
    "raw": 0.0
   },
   {
-   "id": "v53",
+   "id": "v93",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -686,7 +1180,7 @@
    "raw": 0
   },
   {
-   "id": "v54",
+   "id": "v94",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -698,7 +1192,7 @@
    "raw": 0
   },
   {
-   "id": "v55",
+   "id": "v95",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -710,7 +1204,7 @@
    "raw": 0.2159
   },
   {
-   "id": "v56",
+   "id": "v96",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -722,7 +1216,7 @@
    "raw": 1
   },
   {
-   "id": "v57",
+   "id": "v97",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -734,7 +1228,7 @@
    "raw": 1.0
   },
   {
-   "id": "v58",
+   "id": "v98",
    "text": "+1.2",
    "fmt": "s1",
    "rule": "em",
@@ -746,7 +1240,7 @@
    "raw": 1.2
   },
   {
-   "id": "v59",
+   "id": "v99",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -758,7 +1252,7 @@
    "raw": 1
   },
   {
-   "id": "v60",
+   "id": "v100",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -770,7 +1264,7 @@
    "raw": 1.0
   },
   {
-   "id": "v61",
+   "id": "v101",
    "text": "+0.4",
    "fmt": "s1",
    "rule": "em",
@@ -782,7 +1276,7 @@
    "raw": 0.4
   },
   {
-   "id": "v62",
+   "id": "v102",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -794,7 +1288,7 @@
    "raw": 1
   },
   {
-   "id": "v63",
+   "id": "v103",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -806,7 +1300,7 @@
    "raw": 1.0
   },
   {
-   "id": "v64",
+   "id": "v104",
    "text": "+2.8",
    "fmt": "s1",
    "rule": "em",
@@ -818,7 +1312,7 @@
    "raw": 2.8
   },
   {
-   "id": "v65",
+   "id": "v105",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -830,7 +1324,7 @@
    "raw": 1
   },
   {
-   "id": "v66",
+   "id": "v106",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -842,7 +1336,7 @@
    "raw": 0.0
   },
   {
-   "id": "v67",
+   "id": "v107",
    "text": "+0.0",
    "fmt": "s1",
    "rule": "em",
@@ -854,7 +1348,7 @@
    "raw": 0.0
   },
   {
-   "id": "v68",
+   "id": "v108",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -866,7 +1360,7 @@
    "raw": 1
   },
   {
-   "id": "v69",
+   "id": "v109",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -878,7 +1372,7 @@
    "raw": 6
   },
   {
-   "id": "v70",
+   "id": "v110",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -890,7 +1384,7 @@
    "raw": 2
   },
   {
-   "id": "v71",
+   "id": "v111",
    "text": "+14",
    "fmt": "sint",
    "rule": "em",
@@ -902,7 +1396,7 @@
    "raw": 14
   },
   {
-   "id": "v72",
+   "id": "v112",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -914,7 +1408,7 @@
    "raw": 0
   },
   {
-   "id": "v73",
+   "id": "v113",
    "text": "4.00",
    "fmt": "n2",
    "rule": "em",
@@ -926,7 +1420,7 @@
    "raw": 4.0
   },
   {
-   "id": "v74",
+   "id": "v114",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -938,7 +1432,7 @@
    "raw": 0.0
   },
   {
-   "id": "v75",
+   "id": "v115",
    "text": "21%",
    "fmt": "pct0",
    "rule": "em",
@@ -950,7 +1444,7 @@
    "raw": 0.2105
   },
   {
-   "id": "v76",
+   "id": "v116",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -962,7 +1456,7 @@
    "raw": 0.5
   },
   {
-   "id": "v77",
+   "id": "v117",
    "text": "41%",
    "fmt": "pct0",
    "rule": "em",
@@ -974,7 +1468,7 @@
    "raw": 0.4067
   },
   {
-   "id": "v78",
+   "id": "v118",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -986,7 +1480,7 @@
    "raw": 0.0
   },
   {
-   "id": "v79",
+   "id": "v119",
    "text": "+43.2%",
    "fmt": "spp",
    "rule": "em",
@@ -998,7 +1492,7 @@
    "raw": 0.4321
   },
   {
-   "id": "v80",
+   "id": "v120",
    "text": "-40.9%",
    "fmt": "spp",
    "rule": "em",
@@ -1010,7 +1504,7 @@
    "raw": -0.4092
   },
   {
-   "id": "v81",
+   "id": "v121",
    "text": "1%",
    "fmt": "pct0",
    "rule": "em",
@@ -1022,7 +1516,7 @@
    "raw": 0.01
   },
   {
-   "id": "v82",
+   "id": "v122",
    "text": "40%",
    "fmt": "pct0",
    "rule": "em",
@@ -1034,7 +1528,7 @@
    "raw": 0.3957
   },
   {
-   "id": "v83",
+   "id": "v123",
    "text": "1.00",
    "fmt": "n2",
    "rule": "em",
@@ -1046,7 +1540,7 @@
    "raw": 1.0
   },
   {
-   "id": "v84",
+   "id": "v124",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -1058,7 +1552,7 @@
    "raw": 0.0
   },
   {
-   "id": "v85",
+   "id": "v125",
    "text": "+1.47",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1074,7 +1568,7 @@
    "raw": 1.467
   },
   {
-   "id": "v86",
+   "id": "v126",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1090,7 +1584,7 @@
    "raw": 0.0
   },
   {
-   "id": "v87",
+   "id": "v127",
    "text": "+1.76",
    "fmt": "s2",
    "rule": "em",
@@ -1102,7 +1596,7 @@
    "raw": 1.757
   },
   {
-   "id": "v88",
+   "id": "v128",
    "text": "+1.80",
    "fmt": "s2",
    "rule": "em",
@@ -1114,7 +1608,7 @@
    "raw": 1.8
   },
   {
-   "id": "v89",
+   "id": "v129",
    "text": "+0.43",
    "fmt": "s2",
    "rule": "em",
@@ -1126,7 +1620,7 @@
    "raw": 0.432
   },
   {
-   "id": "v90",
+   "id": "v130",
    "text": "-0.20",
    "fmt": "s2",
    "rule": "em",
@@ -1138,7 +1632,7 @@
    "raw": -0.2
   },
   {
-   "id": "v91",
+   "id": "v131",
    "text": "-0.43",
    "fmt": "s2",
    "rule": "em",
@@ -1150,7 +1644,7 @@
    "raw": -0.432
   },
   {
-   "id": "v92",
+   "id": "v132",
    "text": "-0.13",
    "fmt": "s2",
    "rule": "em",
@@ -1162,7 +1656,7 @@
    "raw": -0.133
   },
   {
-   "id": "v93",
+   "id": "v133",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -1174,7 +1668,7 @@
    "raw": 0.0
   },
   {
-   "id": "v94",
+   "id": "v134",
    "text": "73%",
    "fmt": "pct0",
    "rule": "em",
@@ -1186,7 +1680,7 @@
    "raw": 0.7302
   },
   {
-   "id": "v95",
+   "id": "v135",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -1198,7 +1692,7 @@
    "raw": 0.75
   },
   {
-   "id": "v96",
+   "id": "v136",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1210,7 +1704,7 @@
    "raw": 1
   },
   {
-   "id": "v97",
+   "id": "v137",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1222,7 +1716,7 @@
    "raw": 1
   },
   {
-   "id": "v98",
+   "id": "v138",
    "text": "15.0",
    "fmt": "n1",
    "rule": "em",
@@ -1234,7 +1728,7 @@
    "raw": 15.0
   },
   {
-   "id": "v99",
+   "id": "v139",
    "text": "2.3",
    "fmt": "n1",
    "rule": "em",
@@ -1246,7 +1740,7 @@
    "raw": 2.317
   },
   {
-   "id": "v100",
+   "id": "v140",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1258,7 +1752,7 @@
    "raw": 1
   },
   {
-   "id": "v101",
+   "id": "v141",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1270,7 +1764,7 @@
    "raw": 1
   },
   {
-   "id": "v102",
+   "id": "v142",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1282,7 +1776,7 @@
    "raw": 0.0
   },
   {
-   "id": "v103",
+   "id": "v143",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -1294,7 +1788,7 @@
    "raw": 1.0
   },
   {
-   "id": "v104",
+   "id": "v144",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1306,7 +1800,7 @@
    "raw": 1
   },
   {
-   "id": "v105",
+   "id": "v145",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1318,7 +1812,7 @@
    "raw": 1
   },
   {
-   "id": "v106",
+   "id": "v146",
    "text": "-312",
    "fmt": "ml",
    "rule": "fight",
@@ -1331,7 +1825,5 @@
    "raw": -312
   }
  ],
- "gaps": [
-  "Fight 3: no row in the Publish to site export; no model numbers shown."
- ]
+ "gaps": []
 }

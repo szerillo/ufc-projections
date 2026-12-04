@@ -12,9 +12,9 @@
  ],
  "file": "fight_04.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
- "proj_src": null,
- "proj_file": null,
- "published_at": null,
+ "proj_src": "publish",
+ "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T06:47:34.764Z",
  "rows": [
   {
    "id": "v1",
@@ -132,6 +132,50 @@
   },
   {
    "id": "v11",
+   "text": "+121",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Bruno Silva",
+   "raw": 0.45250269230769236
+  },
+  {
+   "id": "v12",
+   "text": "45.3%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Bruno Silva",
+   "raw": 0.45250269230769236
+  },
+  {
+   "id": "v13",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Bruno Silva",
+   "raw": 110
+  },
+  {
+   "id": "v14",
+   "text": "47.6%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Bruno Silva",
+   "raw": 0.47619047619047616
+  },
+  {
+   "id": "v15",
    "text": "+111",
    "fmt": "ml",
    "rule": "bp",
@@ -144,7 +188,7 @@
    "raw": 111
   },
   {
-   "id": "v12",
+   "id": "v16",
    "text": "47.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -156,7 +200,7 @@
    "raw": 0.47393364928909953
   },
   {
-   "id": "v13",
+   "id": "v17",
    "text": "+114",
    "fmt": "ml",
    "rule": "bp_best",
@@ -169,7 +213,65 @@
    "raw": 114
   },
   {
-   "id": "v14",
+   "id": "v18",
+   "text": "-2.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v12",
+     "v14"
+    ]
+   },
+   "desc": "Edge ML Bruno Silva",
+   "raw": -0.02368778388278381
+  },
+  {
+   "id": "v19",
+   "text": "-121",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Jafel Filho",
+   "raw": 0.5474973076923076
+  },
+  {
+   "id": "v20",
+   "text": "54.7%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Jafel Filho",
+   "raw": 0.5474973076923076
+  },
+  {
+   "id": "v21",
+   "text": "-125",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Jafel Filho",
+   "raw": -125
+  },
+  {
+   "id": "v22",
+   "text": "55.6%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Jafel Filho",
+   "raw": 0.5555555555555556
+  },
+  {
+   "id": "v23",
    "text": "-135",
    "fmt": "ml",
    "rule": "bp",
@@ -182,7 +284,7 @@
    "raw": -135
   },
   {
-   "id": "v15",
+   "id": "v24",
    "text": "57.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -194,7 +296,7 @@
    "raw": 0.574468085106383
   },
   {
-   "id": "v16",
+   "id": "v25",
    "text": "-135",
    "fmt": "ml",
    "rule": "bp_best",
@@ -207,7 +309,43 @@
    "raw": -135
   },
   {
-   "id": "v17",
+   "id": "v26",
+   "text": "-0.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v20",
+     "v22"
+    ]
+   },
+   "desc": "Edge ML Jafel Filho",
+   "raw": -0.008058247863247936
+  },
+  {
+   "id": "v27",
+   "text": "+118",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.45929957773490854
+  },
+  {
+   "id": "v28",
+   "text": "45.9%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.45929957773490854
+  },
+  {
+   "id": "v29",
    "text": "+100",
    "fmt": "ml",
    "rule": "bp",
@@ -220,7 +358,7 @@
    "raw": 100
   },
   {
-   "id": "v18",
+   "id": "v30",
    "text": "50.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -228,11 +366,49 @@
     "market": "fight_distance",
     "label": "Yes"
    },
-   "desc": "Market GTD yes implied",
+   "desc": "Market GTD implied",
    "raw": 0.5
   },
   {
-   "id": "v19",
+   "id": "v31",
+   "text": "-4.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v28",
+     "v30"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": -0.04070042226509146
+  },
+  {
+   "id": "v32",
+   "text": "-118",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.5407004222650915
+  },
+  {
+   "id": "v33",
+   "text": "54.1%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.5407004222650915
+  },
+  {
+   "id": "v34",
    "text": "-130",
    "fmt": "ml",
    "rule": "bp",
@@ -241,11 +417,11 @@
     "label": "No",
     "field": "cost"
    },
-   "desc": "Market GTD no",
+   "desc": "Market ITD no",
    "raw": -130
   },
   {
-   "id": "v20",
+   "id": "v35",
    "text": "56.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -253,11 +429,49 @@
     "market": "fight_distance",
     "label": "No"
    },
-   "desc": "Market GTD no implied",
+   "desc": "Market ITD implied",
    "raw": 0.5652173913043478
   },
   {
-   "id": "v21",
+   "id": "v36",
+   "text": "-2.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v33",
+     "v35"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.024516969039256264
+  },
+  {
+   "id": "v37",
+   "text": "+328",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Bruno Silva",
+   "raw": 0.23343157363167155
+  },
+  {
+   "id": "v38",
+   "text": "23.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Bruno Silva",
+   "raw": 0.23343157363167155
+  },
+  {
+   "id": "v39",
    "text": "+300",
    "fmt": "ml",
    "rule": "bp",
@@ -270,7 +484,7 @@
    "raw": 300
   },
   {
-   "id": "v22",
+   "id": "v40",
    "text": "25.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -282,7 +496,45 @@
    "raw": 0.25
   },
   {
-   "id": "v23",
+   "id": "v41",
+   "text": "-1.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v38",
+     "v40"
+    ]
+   },
+   "desc": "Edge dec Bruno Silva",
+   "raw": -0.01656842636832845
+  },
+  {
+   "id": "v42",
+   "text": "+639",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Bruno Silva",
+   "raw": 0.1352419937628233
+  },
+  {
+   "id": "v43",
+   "text": "13.5%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Bruno Silva",
+   "raw": 0.1352419937628233
+  },
+  {
+   "id": "v44",
    "text": "+450",
    "fmt": "ml",
    "rule": "bp",
@@ -295,7 +547,7 @@
    "raw": 450
   },
   {
-   "id": "v24",
+   "id": "v45",
    "text": "18.2%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -307,7 +559,45 @@
    "raw": 0.18181818181818182
   },
   {
-   "id": "v25",
+   "id": "v46",
+   "text": "-4.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v43",
+     "v45"
+    ]
+   },
+   "desc": "Edge ko Bruno Silva",
+   "raw": -0.046576188055358514
+  },
+  {
+   "id": "v47",
+   "text": "+1093",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Bruno Silva",
+   "raw": 0.0838291249131975
+  },
+  {
+   "id": "v48",
+   "text": "8.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Bruno Silva",
+   "raw": 0.0838291249131975
+  },
+  {
+   "id": "v49",
    "text": "+700",
    "fmt": "ml",
    "rule": "bp",
@@ -320,7 +610,7 @@
    "raw": 700
   },
   {
-   "id": "v26",
+   "id": "v50",
    "text": "12.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -332,7 +622,45 @@
    "raw": 0.125
   },
   {
-   "id": "v27",
+   "id": "v51",
+   "text": "-4.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v48",
+     "v50"
+    ]
+   },
+   "desc": "Edge sub Bruno Silva",
+   "raw": -0.041170875086802505
+  },
+  {
+   "id": "v52",
+   "text": "+356",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Bruno Silva",
+   "raw": 0.2190711186760208
+  },
+  {
+   "id": "v53",
+   "text": "21.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Bruno Silva",
+   "raw": 0.2190711186760208
+  },
+  {
+   "id": "v54",
    "text": "+226",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -347,7 +675,7 @@
    "raw": 0.3068181818181818
   },
   {
-   "id": "v28",
+   "id": "v55",
    "text": "30.7%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -362,7 +690,45 @@
    "raw": 0.3068181818181818
   },
   {
-   "id": "v29",
+   "id": "v56",
+   "text": "-8.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v53",
+     "v55"
+    ]
+   },
+   "desc": "Edge itd Bruno Silva",
+   "raw": -0.08774706314216102
+  },
+  {
+   "id": "v57",
+   "text": "+343",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Jafel Filho",
+   "raw": 0.22586800410323699
+  },
+  {
+   "id": "v58",
+   "text": "22.6%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Jafel Filho",
+   "raw": 0.22586800410323699
+  },
+  {
+   "id": "v59",
    "text": "+240",
    "fmt": "ml",
    "rule": "bp",
@@ -375,7 +741,7 @@
    "raw": 240
   },
   {
-   "id": "v30",
+   "id": "v60",
    "text": "29.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -387,7 +753,45 @@
    "raw": 0.29411764705882354
   },
   {
-   "id": "v31",
+   "id": "v61",
+   "text": "-6.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v58",
+     "v60"
+    ]
+   },
+   "desc": "Edge dec Jafel Filho",
+   "raw": -0.06824964295558655
+  },
+  {
+   "id": "v62",
+   "text": "+1248",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Jafel Filho",
+   "raw": 0.07416992748138475
+  },
+  {
+   "id": "v63",
+   "text": "7.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Jafel Filho",
+   "raw": 0.07416992748138475
+  },
+  {
+   "id": "v64",
    "text": "+900",
    "fmt": "ml",
    "rule": "bp",
@@ -400,7 +804,7 @@
    "raw": 900
   },
   {
-   "id": "v32",
+   "id": "v65",
    "text": "10.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -412,7 +816,45 @@
    "raw": 0.1
   },
   {
-   "id": "v33",
+   "id": "v66",
+   "text": "-2.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v63",
+     "v65"
+    ]
+   },
+   "desc": "Edge ko Jafel Filho",
+   "raw": -0.025830072518615257
+  },
+  {
+   "id": "v67",
+   "text": "+304",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Jafel Filho",
+   "raw": 0.24745937610768587
+  },
+  {
+   "id": "v68",
+   "text": "24.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Jafel Filho",
+   "raw": 0.24745937610768587
+  },
+  {
+   "id": "v69",
    "text": "+275",
    "fmt": "ml",
    "rule": "bp",
@@ -425,7 +867,7 @@
    "raw": 275
   },
   {
-   "id": "v34",
+   "id": "v70",
    "text": "26.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -437,7 +879,45 @@
    "raw": 0.26666666666666666
   },
   {
-   "id": "v35",
+   "id": "v71",
+   "text": "-1.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v68",
+     "v70"
+    ]
+   },
+   "desc": "Edge sub Jafel Filho",
+   "raw": -0.019207290558980794
+  },
+  {
+   "id": "v72",
+   "text": "+211",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Jafel Filho",
+   "raw": 0.32162930358907066
+  },
+  {
+   "id": "v73",
+   "text": "32.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Jafel Filho",
+   "raw": 0.32162930358907066
+  },
+  {
+   "id": "v74",
    "text": "+173",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -452,7 +932,7 @@
    "raw": 0.3666666666666667
   },
   {
-   "id": "v36",
+   "id": "v75",
    "text": "36.7%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -467,7 +947,21 @@
    "raw": 0.3666666666666667
   },
   {
-   "id": "v37",
+   "id": "v76",
+   "text": "-4.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v73",
+     "v75"
+    ]
+   },
+   "desc": "Edge itd Jafel Filho",
+   "raw": -0.04503736307759604
+  },
+  {
+   "id": "v77",
    "text": "+120",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -483,7 +977,7 @@
    "raw": 120
   },
   {
-   "id": "v38",
+   "id": "v78",
    "text": "+110",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -500,7 +994,7 @@
    "raw": 110
   },
   {
-   "id": "v39",
+   "id": "v79",
    "text": "2.5",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -515,7 +1009,7 @@
    "raw": 0.025000000000000022
   },
   {
-   "id": "v40",
+   "id": "v80",
    "text": "66%",
    "fmt": "pct0",
    "rule": "em",
@@ -527,7 +1021,7 @@
    "raw": 0.6624
   },
   {
-   "id": "v41",
+   "id": "v81",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em",
@@ -539,7 +1033,7 @@
    "raw": 0.1954
   },
   {
-   "id": "v42",
+   "id": "v82",
    "text": "14%",
    "fmt": "pct0",
    "rule": "em",
@@ -551,7 +1045,7 @@
    "raw": 0.1422
   },
   {
-   "id": "v43",
+   "id": "v83",
    "text": "52%",
    "fmt": "pct0",
    "rule": "em",
@@ -563,7 +1057,7 @@
    "raw": 0.5161
   },
   {
-   "id": "v44",
+   "id": "v84",
    "text": "28%",
    "fmt": "pct0",
    "rule": "em",
@@ -575,7 +1069,7 @@
    "raw": 0.2796
   },
   {
-   "id": "v45",
+   "id": "v85",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em",
@@ -587,7 +1081,7 @@
    "raw": 0.2043
   },
   {
-   "id": "v46",
+   "id": "v86",
    "text": "23",
    "fmt": "int",
    "rule": "em",
@@ -599,7 +1093,7 @@
    "raw": 23
   },
   {
-   "id": "v47",
+   "id": "v87",
    "text": "6",
    "fmt": "int",
    "rule": "em",
@@ -611,7 +1105,7 @@
    "raw": 6
   },
   {
-   "id": "v48",
+   "id": "v88",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -623,7 +1117,7 @@
    "raw": 0.2185
   },
   {
-   "id": "v49",
+   "id": "v89",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -635,7 +1129,7 @@
    "raw": 1
   },
   {
-   "id": "v50",
+   "id": "v90",
    "text": "8",
    "fmt": "int",
    "rule": "em",
@@ -647,7 +1141,7 @@
    "raw": 8
   },
   {
-   "id": "v51",
+   "id": "v91",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -659,7 +1153,7 @@
    "raw": 0.0
   },
   {
-   "id": "v52",
+   "id": "v92",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -671,7 +1165,7 @@
    "raw": 0
   },
   {
-   "id": "v53",
+   "id": "v93",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -683,7 +1177,7 @@
    "raw": 0
   },
   {
-   "id": "v54",
+   "id": "v94",
    "text": "19%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -695,7 +1189,7 @@
    "raw": 0.192
   },
   {
-   "id": "v55",
+   "id": "v95",
    "text": "52%",
    "fmt": "pct0",
    "rule": "em",
@@ -707,7 +1201,7 @@
    "raw": 0.5233
   },
   {
-   "id": "v56",
+   "id": "v96",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -719,7 +1213,7 @@
    "raw": 3
   },
   {
-   "id": "v57",
+   "id": "v97",
    "text": "8",
    "fmt": "int",
    "rule": "em",
@@ -731,7 +1225,7 @@
    "raw": 8
   },
   {
-   "id": "v58",
+   "id": "v98",
    "text": "11%",
    "fmt": "pct0",
    "rule": "em",
@@ -743,7 +1237,7 @@
    "raw": 0.1092
   },
   {
-   "id": "v59",
+   "id": "v99",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -755,7 +1249,7 @@
    "raw": 1
   },
   {
-   "id": "v60",
+   "id": "v100",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -767,7 +1261,7 @@
    "raw": 1
   },
   {
-   "id": "v61",
+   "id": "v101",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -779,7 +1273,7 @@
    "raw": 0.2025
   },
   {
-   "id": "v62",
+   "id": "v102",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -791,7 +1285,7 @@
    "raw": 7
   },
   {
-   "id": "v63",
+   "id": "v103",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -803,7 +1297,7 @@
    "raw": 2
   },
   {
-   "id": "v64",
+   "id": "v104",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -815,7 +1309,7 @@
    "raw": 7
   },
   {
-   "id": "v65",
+   "id": "v105",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -827,7 +1321,7 @@
    "raw": 3
   },
   {
-   "id": "v66",
+   "id": "v106",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -839,7 +1333,7 @@
    "raw": 3
   },
   {
-   "id": "v67",
+   "id": "v107",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -851,7 +1345,7 @@
    "raw": 3
   },
   {
-   "id": "v68",
+   "id": "v108",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -863,7 +1357,7 @@
    "raw": 2
   },
   {
-   "id": "v69",
+   "id": "v109",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -875,7 +1369,7 @@
    "raw": 1
   },
   {
-   "id": "v70",
+   "id": "v110",
    "text": "39%",
    "fmt": "pct0",
    "rule": "em",
@@ -887,7 +1381,7 @@
    "raw": 0.3913
   },
   {
-   "id": "v71",
+   "id": "v111",
    "text": "-0.3",
    "fmt": "s1",
    "rule": "em",
@@ -899,7 +1393,7 @@
    "raw": -0.297
   },
   {
-   "id": "v72",
+   "id": "v112",
    "text": "23",
    "fmt": "int",
    "rule": "em",
@@ -911,7 +1405,7 @@
    "raw": 23
   },
   {
-   "id": "v73",
+   "id": "v113",
    "text": "38%",
    "fmt": "pct0",
    "rule": "em",
@@ -923,7 +1417,7 @@
    "raw": 0.375
   },
   {
-   "id": "v74",
+   "id": "v114",
    "text": "-1.1",
    "fmt": "s1",
    "rule": "em",
@@ -935,7 +1429,7 @@
    "raw": -1.107
   },
   {
-   "id": "v75",
+   "id": "v115",
    "text": "16",
    "fmt": "int",
    "rule": "em",
@@ -947,7 +1441,7 @@
    "raw": 16
   },
   {
-   "id": "v76",
+   "id": "v116",
    "text": "38%",
    "fmt": "pct0",
    "rule": "em",
@@ -959,7 +1453,7 @@
    "raw": 0.3846
   },
   {
-   "id": "v77",
+   "id": "v117",
    "text": "-2.7",
    "fmt": "s1",
    "rule": "em",
@@ -971,7 +1465,7 @@
    "raw": -2.723
   },
   {
-   "id": "v78",
+   "id": "v118",
    "text": "13",
    "fmt": "int",
    "rule": "em",
@@ -983,7 +1477,7 @@
    "raw": 13
   },
   {
-   "id": "v79",
+   "id": "v119",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -995,7 +1489,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v80",
+   "id": "v120",
    "text": "+0.5",
    "fmt": "s1",
    "rule": "em",
@@ -1007,7 +1501,7 @@
    "raw": 0.508
   },
   {
-   "id": "v81",
+   "id": "v121",
    "text": "6",
    "fmt": "int",
    "rule": "em",
@@ -1019,7 +1513,7 @@
    "raw": 6
   },
   {
-   "id": "v82",
+   "id": "v122",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1031,7 +1525,7 @@
    "raw": 0.0
   },
   {
-   "id": "v83",
+   "id": "v123",
    "text": "-0.8",
    "fmt": "s1",
    "rule": "em",
@@ -1043,7 +1537,7 @@
    "raw": -0.8
   },
   {
-   "id": "v84",
+   "id": "v124",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1055,7 +1549,7 @@
    "raw": 3
   },
   {
-   "id": "v85",
+   "id": "v125",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1067,7 +1561,7 @@
    "raw": 0.0
   },
   {
-   "id": "v86",
+   "id": "v126",
    "text": "+0.3",
    "fmt": "s1",
    "rule": "em",
@@ -1079,7 +1573,7 @@
    "raw": 0.275
   },
   {
-   "id": "v87",
+   "id": "v127",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1091,7 +1585,7 @@
    "raw": 3
   },
   {
-   "id": "v88",
+   "id": "v128",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1103,7 +1597,7 @@
    "raw": -7
   },
   {
-   "id": "v89",
+   "id": "v129",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1115,7 +1609,7 @@
    "raw": -6
   },
   {
-   "id": "v90",
+   "id": "v130",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1127,7 +1621,7 @@
    "raw": 10
   },
   {
-   "id": "v91",
+   "id": "v131",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1139,7 +1633,7 @@
    "raw": -6
   },
   {
-   "id": "v92",
+   "id": "v132",
    "text": "-8",
    "fmt": "sint",
    "rule": "em",
@@ -1151,7 +1645,7 @@
    "raw": -8
   },
   {
-   "id": "v93",
+   "id": "v133",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -1163,7 +1657,7 @@
    "raw": -13
   },
   {
-   "id": "v94",
+   "id": "v134",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1175,7 +1669,7 @@
    "raw": -1
   },
   {
-   "id": "v95",
+   "id": "v135",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1187,7 +1681,7 @@
    "raw": -2
   },
   {
-   "id": "v96",
+   "id": "v136",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -1199,7 +1693,7 @@
    "raw": -16
   },
   {
-   "id": "v97",
+   "id": "v137",
    "text": "-18",
    "fmt": "sint",
    "rule": "em",
@@ -1211,7 +1705,7 @@
    "raw": -18
   },
   {
-   "id": "v98",
+   "id": "v138",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -1223,7 +1717,7 @@
    "raw": -10
   },
   {
-   "id": "v99",
+   "id": "v139",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1235,7 +1729,7 @@
    "raw": 8
   },
   {
-   "id": "v100",
+   "id": "v140",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1247,7 +1741,7 @@
    "raw": 7
   },
   {
-   "id": "v101",
+   "id": "v141",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1259,7 +1753,7 @@
    "raw": -2
   },
   {
-   "id": "v102",
+   "id": "v142",
    "text": "-11",
    "fmt": "sint",
    "rule": "em",
@@ -1271,7 +1765,7 @@
    "raw": -11
   },
   {
-   "id": "v103",
+   "id": "v143",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -1283,7 +1777,7 @@
    "raw": -1
   },
   {
-   "id": "v104",
+   "id": "v144",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1295,7 +1789,7 @@
    "raw": 4
   },
   {
-   "id": "v105",
+   "id": "v145",
    "text": "+18",
    "fmt": "sint",
    "rule": "em",
@@ -1307,7 +1801,7 @@
    "raw": 18
   },
   {
-   "id": "v106",
+   "id": "v146",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1319,7 +1813,7 @@
    "raw": 6
   },
   {
-   "id": "v107",
+   "id": "v147",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1331,7 +1825,7 @@
    "raw": 9
   },
   {
-   "id": "v108",
+   "id": "v148",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1343,7 +1837,7 @@
    "raw": 7
   },
   {
-   "id": "v109",
+   "id": "v149",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1355,7 +1849,7 @@
    "raw": 5
   },
   {
-   "id": "v110",
+   "id": "v150",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1367,7 +1861,7 @@
    "raw": -3
   },
   {
-   "id": "v111",
+   "id": "v151",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1379,7 +1873,7 @@
    "raw": -6
   },
   {
-   "id": "v112",
+   "id": "v152",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1391,7 +1885,7 @@
    "raw": 5
   },
   {
-   "id": "v113",
+   "id": "v153",
    "text": "-30",
    "fmt": "sint",
    "rule": "em",
@@ -1403,7 +1897,7 @@
    "raw": -30
   },
   {
-   "id": "v114",
+   "id": "v154",
    "text": "-12",
    "fmt": "sint",
    "rule": "em",
@@ -1415,7 +1909,7 @@
    "raw": -12
   },
   {
-   "id": "v115",
+   "id": "v155",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1427,7 +1921,7 @@
    "raw": -6
   },
   {
-   "id": "v116",
+   "id": "v156",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -1439,7 +1933,7 @@
    "raw": 16
   },
   {
-   "id": "v117",
+   "id": "v157",
    "text": "-26",
    "fmt": "sint",
    "rule": "em",
@@ -1451,7 +1945,7 @@
    "raw": -26
   },
   {
-   "id": "v118",
+   "id": "v158",
    "text": "-17",
    "fmt": "sint",
    "rule": "em",
@@ -1463,7 +1957,7 @@
    "raw": -17
   },
   {
-   "id": "v119",
+   "id": "v159",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1475,7 +1969,7 @@
    "raw": 4
   },
   {
-   "id": "v120",
+   "id": "v160",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1487,7 +1981,7 @@
    "raw": -7
   },
   {
-   "id": "v121",
+   "id": "v161",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1499,7 +1993,7 @@
    "raw": -2
   },
   {
-   "id": "v122",
+   "id": "v162",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1511,7 +2005,7 @@
    "raw": 0
   },
   {
-   "id": "v123",
+   "id": "v163",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1523,7 +2017,7 @@
    "raw": 11
   },
   {
-   "id": "v124",
+   "id": "v164",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1535,7 +2029,7 @@
    "raw": -4
   },
   {
-   "id": "v125",
+   "id": "v165",
    "text": "-9",
    "fmt": "sint",
    "rule": "em",
@@ -1547,7 +2041,7 @@
    "raw": -9
   },
   {
-   "id": "v126",
+   "id": "v166",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1559,7 +2053,7 @@
    "raw": 3
   },
   {
-   "id": "v127",
+   "id": "v167",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1571,7 +2065,7 @@
    "raw": 0
   },
   {
-   "id": "v128",
+   "id": "v168",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1583,7 +2077,7 @@
    "raw": 0
   },
   {
-   "id": "v129",
+   "id": "v169",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -1595,7 +2089,7 @@
    "raw": -13
   },
   {
-   "id": "v130",
+   "id": "v170",
    "text": "-29",
    "fmt": "sint",
    "rule": "em",
@@ -1607,7 +2101,7 @@
    "raw": -29
   },
   {
-   "id": "v131",
+   "id": "v171",
    "text": "-23",
    "fmt": "sint",
    "rule": "em",
@@ -1619,7 +2113,7 @@
    "raw": -23
   },
   {
-   "id": "v132",
+   "id": "v172",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1631,7 +2125,7 @@
    "raw": -3
   },
   {
-   "id": "v133",
+   "id": "v173",
    "text": "-13",
    "fmt": "sint",
    "rule": "em",
@@ -1643,7 +2137,7 @@
    "raw": -13
   },
   {
-   "id": "v134",
+   "id": "v174",
    "text": "-8",
    "fmt": "sint",
    "rule": "em",
@@ -1655,7 +2149,7 @@
    "raw": -8
   },
   {
-   "id": "v135",
+   "id": "v175",
    "text": "-36",
    "fmt": "sint",
    "rule": "em",
@@ -1667,7 +2161,7 @@
    "raw": -36
   },
   {
-   "id": "v136",
+   "id": "v176",
    "text": "+33",
    "fmt": "sint",
    "rule": "em",
@@ -1679,7 +2173,7 @@
    "raw": 33
   },
   {
-   "id": "v137",
+   "id": "v177",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1691,7 +2185,7 @@
    "raw": -2
   },
   {
-   "id": "v138",
+   "id": "v178",
    "text": "-18",
    "fmt": "sint",
    "rule": "em",
@@ -1703,7 +2197,7 @@
    "raw": -18
   },
   {
-   "id": "v139",
+   "id": "v179",
    "text": "-18",
    "fmt": "sint",
    "rule": "em",
@@ -1715,7 +2209,7 @@
    "raw": -18
   },
   {
-   "id": "v140",
+   "id": "v180",
    "text": "-8",
    "fmt": "sint",
    "rule": "em",
@@ -1727,7 +2221,7 @@
    "raw": -8
   },
   {
-   "id": "v141",
+   "id": "v181",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1739,7 +2233,7 @@
    "raw": -2
   },
   {
-   "id": "v142",
+   "id": "v182",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1751,7 +2245,7 @@
    "raw": 7
   },
   {
-   "id": "v143",
+   "id": "v183",
    "text": "+21",
    "fmt": "sint",
    "rule": "em",
@@ -1763,7 +2257,7 @@
    "raw": 21
   },
   {
-   "id": "v144",
+   "id": "v184",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1775,7 +2269,7 @@
    "raw": 3
   },
   {
-   "id": "v145",
+   "id": "v185",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1787,7 +2281,7 @@
    "raw": -7
   },
   {
-   "id": "v146",
+   "id": "v186",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1799,7 +2293,7 @@
    "raw": -7
   },
   {
-   "id": "v147",
+   "id": "v187",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1811,7 +2305,7 @@
    "raw": -5
   },
   {
-   "id": "v148",
+   "id": "v188",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1823,7 +2317,7 @@
    "raw": 0
   },
   {
-   "id": "v149",
+   "id": "v189",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1835,7 +2329,7 @@
    "raw": 4
   },
   {
-   "id": "v150",
+   "id": "v190",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1847,7 +2341,7 @@
    "raw": 0
   },
   {
-   "id": "v151",
+   "id": "v191",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1859,7 +2353,7 @@
    "raw": 0
   },
   {
-   "id": "v152",
+   "id": "v192",
    "text": "-0.3",
    "fmt": "s1",
    "rule": "em",
@@ -1871,7 +2365,7 @@
    "raw": -0.297
   },
   {
-   "id": "v153",
+   "id": "v193",
    "text": "-1.1",
    "fmt": "s1",
    "rule": "em",
@@ -1883,7 +2377,7 @@
    "raw": -1.107
   },
   {
-   "id": "v154",
+   "id": "v194",
    "text": "-2.7",
    "fmt": "s1",
    "rule": "em",
@@ -1895,7 +2389,7 @@
    "raw": -2.723
   },
   {
-   "id": "v155",
+   "id": "v195",
    "text": "+0.5",
    "fmt": "s1",
    "rule": "em",
@@ -1907,7 +2401,7 @@
    "raw": 0.508
   },
   {
-   "id": "v156",
+   "id": "v196",
    "text": "-0.8",
    "fmt": "s1",
    "rule": "em",
@@ -1919,7 +2413,7 @@
    "raw": -0.8
   },
   {
-   "id": "v157",
+   "id": "v197",
    "text": "+0.3",
    "fmt": "s1",
    "rule": "em",
@@ -1931,7 +2425,7 @@
    "raw": 0.275
   },
   {
-   "id": "v158",
+   "id": "v198",
    "text": "15",
    "fmt": "r0",
    "rule": "em",
@@ -1943,7 +2437,7 @@
    "raw": 14.53
   },
   {
-   "id": "v159",
+   "id": "v199",
    "text": "1.42",
    "fmt": "n2",
    "rule": "em",
@@ -1955,7 +2449,7 @@
    "raw": 1.424
   },
   {
-   "id": "v160",
+   "id": "v200",
    "text": "2.36",
    "fmt": "n2",
    "rule": "em",
@@ -1967,7 +2461,7 @@
    "raw": 2.364
   },
   {
-   "id": "v161",
+   "id": "v201",
    "text": "24%",
    "fmt": "pct0",
    "rule": "em",
@@ -1979,7 +2473,7 @@
    "raw": 0.2386
   },
   {
-   "id": "v162",
+   "id": "v202",
    "text": "56%",
    "fmt": "pct0",
    "rule": "em",
@@ -1991,7 +2485,7 @@
    "raw": 0.5625
   },
   {
-   "id": "v163",
+   "id": "v203",
    "text": "74%",
    "fmt": "pct0",
    "rule": "em",
@@ -2003,7 +2497,7 @@
    "raw": 0.7361
   },
   {
-   "id": "v164",
+   "id": "v204",
    "text": "47%",
    "fmt": "pct0",
    "rule": "em",
@@ -2015,7 +2509,7 @@
    "raw": 0.4737
   },
   {
-   "id": "v165",
+   "id": "v205",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -2027,7 +2521,7 @@
    "raw": 0.1666
   },
   {
-   "id": "v166",
+   "id": "v206",
    "text": "30%",
    "fmt": "pct0",
    "rule": "em",
@@ -2039,7 +2533,7 @@
    "raw": 0.2968
   },
   {
-   "id": "v167",
+   "id": "v207",
    "text": "-0.8%",
    "fmt": "spp",
    "rule": "em",
@@ -2051,7 +2545,7 @@
    "raw": -0.0083
   },
   {
-   "id": "v168",
+   "id": "v208",
    "text": "-9.3%",
    "fmt": "spp",
    "rule": "em",
@@ -2063,7 +2557,7 @@
    "raw": -0.0927
   },
   {
-   "id": "v169",
+   "id": "v209",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -2075,7 +2569,7 @@
    "raw": 0.1718
   },
   {
-   "id": "v170",
+   "id": "v210",
    "text": "38%",
    "fmt": "pct0",
    "rule": "em",
@@ -2087,7 +2581,7 @@
    "raw": 0.3828
   },
   {
-   "id": "v171",
+   "id": "v211",
    "text": "0.14",
    "fmt": "n2",
    "rule": "em",
@@ -2099,7 +2593,7 @@
    "raw": 0.136
   },
   {
-   "id": "v172",
+   "id": "v212",
    "text": "1.84",
    "fmt": "n2",
    "rule": "em",
@@ -2111,7 +2605,7 @@
    "raw": 1.838
   },
   {
-   "id": "v173",
+   "id": "v213",
    "text": "-1.09",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2127,7 +2621,7 @@
    "raw": -1.0859999999999999
   },
   {
-   "id": "v174",
+   "id": "v214",
    "text": "+0.10",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2143,7 +2637,7 @@
    "raw": 0.10499999999999998
   },
   {
-   "id": "v175",
+   "id": "v215",
    "text": "-1.11",
    "fmt": "s2",
    "rule": "em",
@@ -2155,7 +2649,7 @@
    "raw": -1.109
   },
   {
-   "id": "v176",
+   "id": "v216",
    "text": "+0.05",
    "fmt": "s2",
    "rule": "em",
@@ -2167,7 +2661,7 @@
    "raw": 0.05
   },
   {
-   "id": "v177",
+   "id": "v217",
    "text": "-0.61",
    "fmt": "s2",
    "rule": "em",
@@ -2179,7 +2673,7 @@
    "raw": -0.606
   },
   {
-   "id": "v178",
+   "id": "v218",
    "text": "+0.17",
    "fmt": "s2",
    "rule": "em",
@@ -2191,7 +2685,7 @@
    "raw": 0.175
   },
   {
-   "id": "v179",
+   "id": "v219",
    "text": "-0.34",
    "fmt": "s2",
    "rule": "em",
@@ -2203,7 +2697,7 @@
    "raw": -0.344
   },
   {
-   "id": "v180",
+   "id": "v220",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -2215,7 +2709,7 @@
    "raw": 0.0
   },
   {
-   "id": "v181",
+   "id": "v221",
    "text": "-0.14",
    "fmt": "s2",
    "rule": "em",
@@ -2227,7 +2721,7 @@
    "raw": -0.136
   },
   {
-   "id": "v182",
+   "id": "v222",
    "text": "-0.07",
    "fmt": "s2",
    "rule": "em",
@@ -2239,7 +2733,7 @@
    "raw": -0.07
   },
   {
-   "id": "v183",
+   "id": "v223",
    "text": "55%",
    "fmt": "pct0",
    "rule": "em",
@@ -2251,7 +2745,7 @@
    "raw": 0.5545
   },
   {
-   "id": "v184",
+   "id": "v224",
    "text": "66%",
    "fmt": "pct0",
    "rule": "em",
@@ -2263,7 +2757,7 @@
    "raw": 0.6577
   },
   {
-   "id": "v185",
+   "id": "v225",
    "text": "9.5",
    "fmt": "n1",
    "rule": "em",
@@ -2275,7 +2769,7 @@
    "raw": 9.461
   },
   {
-   "id": "v186",
+   "id": "v226",
    "text": "9.5",
    "fmt": "n1",
    "rule": "em",
@@ -2287,7 +2781,7 @@
    "raw": 9.519
   },
   {
-   "id": "v187",
+   "id": "v227",
    "text": "32%",
    "fmt": "pct0",
    "rule": "em",
@@ -2299,7 +2793,7 @@
    "raw": 0.3182
   },
   {
-   "id": "v188",
+   "id": "v228",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -2311,7 +2805,7 @@
    "raw": 0.5
   },
   {
-   "id": "v189",
+   "id": "v229",
    "text": "+0.3",
    "fmt": "s1",
    "rule": "em",
@@ -2323,7 +2817,7 @@
    "raw": 0.275
   },
   {
-   "id": "v190",
+   "id": "v230",
    "text": "-2.7",
    "fmt": "s1",
    "rule": "em",
@@ -2335,7 +2829,7 @@
    "raw": -2.723
   },
   {
-   "id": "v191",
+   "id": "v231",
    "text": "68.2%",
    "fmt": "pct1",
    "rule": "bt",
@@ -2347,7 +2841,7 @@
    "raw": 0.6816
   },
   {
-   "id": "v192",
+   "id": "v232",
    "text": "59.7%",
    "fmt": "pct1",
    "rule": "bt",
@@ -2359,7 +2853,7 @@
    "raw": 0.5974
   },
   {
-   "id": "v193",
+   "id": "v233",
    "text": "+13.1%",
    "fmt": "spp",
    "rule": "bt",
@@ -2371,7 +2865,7 @@
    "raw": 0.131
   },
   {
-   "id": "v194",
+   "id": "v234",
    "text": "179",
    "fmt": "int",
    "rule": "bt",
@@ -2383,7 +2877,7 @@
    "raw": 179
   },
   {
-   "id": "v195",
+   "id": "v235",
    "text": "-0.6%",
    "fmt": "spp",
    "rule": "bt",
@@ -2396,7 +2890,7 @@
    "raw": -0.0056
   },
   {
-   "id": "v196",
+   "id": "v236",
    "text": "+26.7%",
    "fmt": "spp",
    "rule": "bt",
@@ -2409,7 +2903,7 @@
    "raw": 0.2669
   },
   {
-   "id": "v197",
+   "id": "v237",
    "text": "-118",
    "fmt": "ml",
    "rule": "fight",
@@ -2422,7 +2916,7 @@
    "raw": -118
   },
   {
-   "id": "v198",
+   "id": "v238",
    "text": "+145",
    "fmt": "ml",
    "rule": "fight",
@@ -2435,7 +2929,7 @@
    "raw": 145
   },
   {
-   "id": "v199",
+   "id": "v239",
    "text": "+195",
    "fmt": "ml",
    "rule": "fight",
@@ -2448,7 +2942,7 @@
    "raw": 195
   },
   {
-   "id": "v200",
+   "id": "v240",
    "text": "+520",
    "fmt": "ml",
    "rule": "fight",
@@ -2461,7 +2955,7 @@
    "raw": 520
   },
   {
-   "id": "v201",
+   "id": "v241",
    "text": "+142",
    "fmt": "ml",
    "rule": "fight",
@@ -2474,7 +2968,7 @@
    "raw": 142
   },
   {
-   "id": "v202",
+   "id": "v242",
    "text": "+310",
    "fmt": "ml",
    "rule": "fight",
@@ -2487,7 +2981,7 @@
    "raw": 310
   },
   {
-   "id": "v203",
+   "id": "v243",
    "text": "+145",
    "fmt": "ml",
    "rule": "fight",
@@ -2500,7 +2994,7 @@
    "raw": 145
   },
   {
-   "id": "v204",
+   "id": "v244",
    "text": "-135",
    "fmt": "ml",
    "rule": "fight",
@@ -2513,7 +3007,7 @@
    "raw": -135
   },
   {
-   "id": "v205",
+   "id": "v245",
    "text": "-196",
    "fmt": "ml",
    "rule": "fight",
@@ -2526,7 +3020,7 @@
    "raw": -196
   },
   {
-   "id": "v206",
+   "id": "v246",
    "text": "+270",
    "fmt": "ml",
    "rule": "fight",
@@ -2539,7 +3033,7 @@
    "raw": 270
   },
   {
-   "id": "v207",
+   "id": "v247",
    "text": "+164",
    "fmt": "ml",
    "rule": "fight",
@@ -2552,7 +3046,7 @@
    "raw": 164
   },
   {
-   "id": "v208",
+   "id": "v248",
    "text": "+137",
    "fmt": "ml",
    "rule": "fight",
@@ -2565,7 +3059,7 @@
    "raw": 137
   },
   {
-   "id": "v209",
+   "id": "v249",
    "text": "-189",
    "fmt": "ml",
    "rule": "fight",
@@ -2578,7 +3072,7 @@
    "raw": -189
   },
   {
-   "id": "v210",
+   "id": "v250",
    "text": "-303",
    "fmt": "ml",
    "rule": "fight",
@@ -2591,7 +3085,7 @@
    "raw": -303
   },
   {
-   "id": "v211",
+   "id": "v251",
    "text": "+170",
    "fmt": "ml",
    "rule": "fight",
@@ -2604,7 +3098,7 @@
    "raw": 170
   },
   {
-   "id": "v212",
+   "id": "v252",
    "text": "-588",
    "fmt": "ml",
    "rule": "fight",
@@ -2617,7 +3111,7 @@
    "raw": -588
   },
   {
-   "id": "v213",
+   "id": "v253",
    "text": "-120",
    "fmt": "ml",
    "rule": "fight",
@@ -2630,7 +3124,7 @@
    "raw": -120
   },
   {
-   "id": "v214",
+   "id": "v254",
    "text": "+102",
    "fmt": "ml",
    "rule": "fight",
@@ -2643,7 +3137,7 @@
    "raw": 102
   },
   {
-   "id": "v215",
+   "id": "v255",
    "text": "-161",
    "fmt": "ml",
    "rule": "fight",
@@ -2656,7 +3150,7 @@
    "raw": -161
   },
   {
-   "id": "v216",
+   "id": "v256",
    "text": "-114",
    "fmt": "ml",
    "rule": "fight",
@@ -2669,7 +3163,7 @@
    "raw": -114
   },
   {
-   "id": "v217",
+   "id": "v257",
    "text": "+600",
    "fmt": "ml",
    "rule": "fight",
@@ -2682,7 +3176,5 @@
    "raw": 600
   }
  ],
- "gaps": [
-  "Fight 4: no row in the Publish to site export; no model numbers shown."
- ]
+ "gaps": []
 }

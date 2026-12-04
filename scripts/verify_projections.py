@@ -129,7 +129,23 @@ def _lead_price(s) -> int | None:
     return int(m.group(1)) if m else None
 
 
-def opponent_errs(doc: dict, fights: list, odds_doc: dict | None) -> list[str]:
+def replaced_in_feed(slug: str, dog: str, fav: str, bouts: list, ov: dict | None | str = "auto") -> bool:
+    """Dec 4 (Kirk): True when dog-fav is a data/card_overrides.json "replace" bout (in + opp) and the odds feed still carries
+    that slot with the old opponent (out + opp). The bout is real (sourced override); the feed just has not renamed it. OPP-2 only
+    asks that the bout exist; no feed price is read here, and OPP-1 still ties the export's prices to a Feed row with both new names."""
+    if ov == "auto":
+        try:
+            import card_overrides as CO
+            ov = CO.load(slug) or {}
+        except Exception:  # noqa: BLE001
+            ov = {}
+    for r in (ov or {}).get("replace", []):
+        if FN.bout_slots(dog, fav, r["in"], r["opp"]) and any(FN.bout_slots(r["out"], r["opp"], a, b) for a, b in bouts):
+            return True
+    return False
+
+
+def opponent_errs(doc: dict, fights: list, odds_doc: dict | None, ov: dict | None | str = "auto") -> list[str]:
     """Opponent-match guard, pre-registered Block 46 (OPP-1, OPP-2). A price is only trusted if it came from this bout."""
     errs = []
     bouts = None
@@ -161,7 +177,8 @@ def opponent_errs(doc: dict, fights: list, odds_doc: dict | None) -> list[str]:
                               f" and no US-regulated book showed it for this bout in the {MP_WINDOW_H} h before the export (MP-1)"
                         errs.append(f"{tag}: {side} price {got} is not the Feed row's price {want}{why} (OPP-1)")
         COMPARED["n"] += bouts is not None
-        if bouts is not None and not any(FN.bout_slots(str(f.get("dog") or ""), str(f.get("fav") or ""), a, b) for a, b in bouts):
+        if bouts is not None and not any(FN.bout_slots(str(f.get("dog") or ""), str(f.get("fav") or ""), a, b) for a, b in bouts) \
+                and not replaced_in_feed(str(doc.get("slug")), str(f.get("dog") or ""), str(f.get("fav") or ""), bouts, ov):
             errs.append(f"{tag}: no such bout in data/{doc.get('slug')}_odds.json (OPP-2)")
     return errs
 

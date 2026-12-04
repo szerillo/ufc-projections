@@ -12,9 +12,9 @@
  ],
  "file": "fight_05.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
- "proj_src": null,
- "proj_file": null,
- "published_at": null,
+ "proj_src": "publish",
+ "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T06:47:34.764Z",
  "rows": [
   {
    "id": "v1",
@@ -97,6 +97,50 @@
   },
   {
    "id": "v8",
+   "text": "+116",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Modestino Rodrigues",
+   "raw": 0.4619526923076923
+  },
+  {
+   "id": "v9",
+   "text": "46.2%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Modestino Rodrigues",
+   "raw": 0.4619526923076923
+  },
+  {
+   "id": "v10",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Modestino Rodrigues",
+   "raw": 110
+  },
+  {
+   "id": "v11",
+   "text": "47.6%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Modestino Rodrigues",
+   "raw": 0.47619047619047616
+  },
+  {
+   "id": "v12",
    "text": "+105",
    "fmt": "ml",
    "rule": "bp",
@@ -109,7 +153,7 @@
    "raw": 105
   },
   {
-   "id": "v9",
+   "id": "v13",
    "text": "48.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -121,7 +165,7 @@
    "raw": 0.4878048780487805
   },
   {
-   "id": "v10",
+   "id": "v14",
    "text": "+125",
    "fmt": "ml",
    "rule": "bp_best",
@@ -134,7 +178,65 @@
    "raw": 125
   },
   {
-   "id": "v11",
+   "id": "v15",
+   "text": "-1.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v9",
+     "v11"
+    ]
+   },
+   "desc": "Edge ML Modestino Rodrigues",
+   "raw": -0.01423778388278385
+  },
+  {
+   "id": "v16",
+   "text": "-116",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Matthieu Duclos",
+   "raw": 0.5380473076923077
+  },
+  {
+   "id": "v17",
+   "text": "53.8%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Matthieu Duclos",
+   "raw": 0.5380473076923077
+  },
+  {
+   "id": "v18",
+   "text": "-125",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Matthieu Duclos",
+   "raw": -125
+  },
+  {
+   "id": "v19",
+   "text": "55.6%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Matthieu Duclos",
+   "raw": 0.5555555555555556
+  },
+  {
+   "id": "v20",
    "text": "-127",
    "fmt": "ml",
    "rule": "bp",
@@ -147,7 +249,7 @@
    "raw": -127
   },
   {
-   "id": "v12",
+   "id": "v21",
    "text": "55.9%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -159,7 +261,7 @@
    "raw": 0.5594713656387665
   },
   {
-   "id": "v13",
+   "id": "v22",
    "text": "-125",
    "fmt": "ml",
    "rule": "bp_best",
@@ -172,7 +274,43 @@
    "raw": -125
   },
   {
-   "id": "v14",
+   "id": "v23",
+   "text": "-1.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge ML Matthieu Duclos",
+   "raw": -0.017508247863247894
+  },
+  {
+   "id": "v24",
+   "text": "+306",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.24637638032869108
+  },
+  {
+   "id": "v25",
+   "text": "24.6%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.24637638032869108
+  },
+  {
+   "id": "v26",
    "text": "+329",
    "fmt": "ml",
    "rule": "bp",
@@ -185,7 +323,7 @@
    "raw": 329
   },
   {
-   "id": "v15",
+   "id": "v27",
    "text": "23.3%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -193,11 +331,49 @@
     "market": "fight_distance",
     "label": "Yes"
    },
-   "desc": "Market GTD yes implied",
+   "desc": "Market GTD implied",
    "raw": 0.2331002331002331
   },
   {
-   "id": "v16",
+   "id": "v28",
+   "text": "+1.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v25",
+     "v27"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": 0.01327614722845799
+  },
+  {
+   "id": "v29",
+   "text": "-306",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.7536236196713089
+  },
+  {
+   "id": "v30",
+   "text": "75.4%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.7536236196713089
+  },
+  {
+   "id": "v31",
    "text": "-524",
    "fmt": "ml",
    "rule": "bp",
@@ -206,11 +382,11 @@
     "label": "No",
     "field": "cost"
    },
-   "desc": "Market GTD no",
+   "desc": "Market ITD no",
    "raw": -524
   },
   {
-   "id": "v17",
+   "id": "v32",
    "text": "84.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -218,11 +394,49 @@
     "market": "fight_distance",
     "label": "No"
    },
-   "desc": "Market GTD no implied",
+   "desc": "Market ITD implied",
    "raw": 0.8397435897435898
   },
   {
-   "id": "v18",
+   "id": "v33",
+   "text": "-8.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v30",
+     "v32"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.0861199700722809
+  },
+  {
+   "id": "v34",
+   "text": "+747",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Modestino Rodrigues",
+   "raw": 0.1180815553637165
+  },
+  {
+   "id": "v35",
+   "text": "11.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Modestino Rodrigues",
+   "raw": 0.1180815553637165
+  },
+  {
+   "id": "v36",
    "text": "+819",
    "fmt": "ml",
    "rule": "bp",
@@ -235,7 +449,7 @@
    "raw": 819
   },
   {
-   "id": "v19",
+   "id": "v37",
    "text": "10.9%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -247,7 +461,45 @@
    "raw": 0.1088139281828074
   },
   {
-   "id": "v20",
+   "id": "v38",
+   "text": "+0.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v35",
+     "v37"
+    ]
+   },
+   "desc": "Edge dec Modestino Rodrigues",
+   "raw": 0.009267627180909108
+  },
+  {
+   "id": "v39",
+   "text": "+230",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Modestino Rodrigues",
+   "raw": 0.3029862056976605
+  },
+  {
+   "id": "v40",
+   "text": "30.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Modestino Rodrigues",
+   "raw": 0.3029862056976605
+  },
+  {
+   "id": "v41",
    "text": "+157",
    "fmt": "ml",
    "rule": "bp",
@@ -260,7 +512,7 @@
    "raw": 157
   },
   {
-   "id": "v21",
+   "id": "v42",
    "text": "38.9%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -272,7 +524,45 @@
    "raw": 0.38910505836575876
   },
   {
-   "id": "v22",
+   "id": "v43",
+   "text": "-8.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v40",
+     "v42"
+    ]
+   },
+   "desc": "Edge ko Modestino Rodrigues",
+   "raw": -0.08611885266809827
+  },
+  {
+   "id": "v44",
+   "text": "+2346",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Modestino Rodrigues",
+   "raw": 0.040884931246315294
+  },
+  {
+   "id": "v45",
+   "text": "4.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Modestino Rodrigues",
+   "raw": 0.040884931246315294
+  },
+  {
+   "id": "v46",
    "text": "+1694",
    "fmt": "ml",
    "rule": "bp",
@@ -285,7 +575,7 @@
    "raw": 1694
   },
   {
-   "id": "v23",
+   "id": "v47",
    "text": "5.6%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -297,7 +587,45 @@
    "raw": 0.055741360089186176
   },
   {
-   "id": "v24",
+   "id": "v48",
+   "text": "-1.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v45",
+     "v47"
+    ]
+   },
+   "desc": "Edge sub Modestino Rodrigues",
+   "raw": -0.014856428842870882
+  },
+  {
+   "id": "v49",
+   "text": "+191",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Modestino Rodrigues",
+   "raw": 0.3438711369439758
+  },
+  {
+   "id": "v50",
+   "text": "34.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Modestino Rodrigues",
+   "raw": 0.3438711369439758
+  },
+  {
+   "id": "v51",
    "text": "+125",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -312,7 +640,7 @@
    "raw": 0.44484641845494494
   },
   {
-   "id": "v25",
+   "id": "v52",
    "text": "44.5%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -327,7 +655,45 @@
    "raw": 0.44484641845494494
   },
   {
-   "id": "v26",
+   "id": "v53",
+   "text": "-10.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v50",
+     "v52"
+    ]
+   },
+   "desc": "Edge itd Modestino Rodrigues",
+   "raw": -0.10097528151096913
+  },
+  {
+   "id": "v54",
+   "text": "+679",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Matthieu Duclos",
+   "raw": 0.12829482496497457
+  },
+  {
+   "id": "v55",
+   "text": "12.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Matthieu Duclos",
+   "raw": 0.12829482496497457
+  },
+  {
+   "id": "v56",
    "text": "+624",
    "fmt": "ml",
    "rule": "bp",
@@ -340,7 +706,7 @@
    "raw": 624
   },
   {
-   "id": "v27",
+   "id": "v57",
    "text": "13.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -352,7 +718,45 @@
    "raw": 0.13812154696132597
   },
   {
-   "id": "v28",
+   "id": "v58",
+   "text": "-1.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v55",
+     "v57"
+    ]
+   },
+   "desc": "Edge dec Matthieu Duclos",
+   "raw": -0.0098267219963514
+  },
+  {
+   "id": "v59",
+   "text": "+170",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Matthieu Duclos",
+   "raw": 0.37047232911590244
+  },
+  {
+   "id": "v60",
+   "text": "37.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Matthieu Duclos",
+   "raw": 0.37047232911590244
+  },
+  {
+   "id": "v61",
    "text": "+125",
    "fmt": "ml",
    "rule": "bp",
@@ -365,7 +769,7 @@
    "raw": 125
   },
   {
-   "id": "v29",
+   "id": "v62",
    "text": "44.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -377,7 +781,45 @@
    "raw": 0.4444444444444444
   },
   {
-   "id": "v30",
+   "id": "v63",
+   "text": "-7.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v60",
+     "v62"
+    ]
+   },
+   "desc": "Edge ko Matthieu Duclos",
+   "raw": -0.07397211532854198
+  },
+  {
+   "id": "v64",
+   "text": "+2446",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Matthieu Duclos",
+   "raw": 0.03928015361143069
+  },
+  {
+   "id": "v65",
+   "text": "3.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Matthieu Duclos",
+   "raw": 0.03928015361143069
+  },
+  {
+   "id": "v66",
    "text": "+1749",
    "fmt": "ml",
    "rule": "bp",
@@ -390,7 +832,7 @@
    "raw": 1749
   },
   {
-   "id": "v31",
+   "id": "v67",
    "text": "5.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -402,7 +844,45 @@
    "raw": 0.05408328826392644
   },
   {
-   "id": "v32",
+   "id": "v68",
+   "text": "-1.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v65",
+     "v67"
+    ]
+   },
+   "desc": "Edge sub Matthieu Duclos",
+   "raw": -0.014803134652495754
+  },
+  {
+   "id": "v69",
+   "text": "+144",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Matthieu Duclos",
+   "raw": 0.4097524827273331
+  },
+  {
+   "id": "v70",
+   "text": "41.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Matthieu Duclos",
+   "raw": 0.4097524827273331
+  },
+  {
+   "id": "v71",
    "text": "+101",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -417,7 +897,7 @@
    "raw": 0.49852773270837086
   },
   {
-   "id": "v33",
+   "id": "v72",
    "text": "49.9%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -432,7 +912,21 @@
    "raw": 0.49852773270837086
   },
   {
-   "id": "v34",
+   "id": "v73",
+   "text": "-8.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v70",
+     "v72"
+    ]
+   },
+   "desc": "Edge itd Matthieu Duclos",
+   "raw": -0.08877524998103775
+  },
+  {
+   "id": "v74",
    "text": "+125",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -448,7 +942,7 @@
    "raw": 125
   },
   {
-   "id": "v35",
+   "id": "v75",
    "text": "+110",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -465,7 +959,7 @@
    "raw": 110
   },
   {
-   "id": "v36",
+   "id": "v76",
    "text": "2.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -480,7 +974,7 @@
    "raw": 0.028000000000000025
   },
   {
-   "id": "v37",
+   "id": "v77",
    "text": "72%",
    "fmt": "pct0",
    "rule": "em",
@@ -492,7 +986,7 @@
    "raw": 0.7222
   },
   {
-   "id": "v38",
+   "id": "v78",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -504,7 +998,7 @@
    "raw": 0.2222
   },
   {
-   "id": "v39",
+   "id": "v79",
    "text": "6%",
    "fmt": "pct0",
    "rule": "em",
@@ -516,7 +1010,7 @@
    "raw": 0.0556
   },
   {
-   "id": "v40",
+   "id": "v80",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -528,7 +1022,7 @@
    "raw": 0
   },
   {
-   "id": "v41",
+   "id": "v81",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -540,7 +1034,7 @@
    "raw": 1
   },
   {
-   "id": "v42",
+   "id": "v82",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -552,7 +1046,7 @@
    "raw": 1.0
   },
   {
-   "id": "v43",
+   "id": "v83",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -564,7 +1058,7 @@
    "raw": 1
   },
   {
-   "id": "v44",
+   "id": "v84",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -576,7 +1070,7 @@
    "raw": 1
   },
   {
-   "id": "v45",
+   "id": "v85",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -588,7 +1082,7 @@
    "raw": 0.2178
   },
   {
-   "id": "v46",
+   "id": "v86",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -600,7 +1094,7 @@
    "raw": 0.0
   },
   {
-   "id": "v47",
+   "id": "v87",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -612,7 +1106,7 @@
    "raw": 0
   },
   {
-   "id": "v48",
+   "id": "v88",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -624,7 +1118,7 @@
    "raw": 0
   },
   {
-   "id": "v49",
+   "id": "v89",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -636,7 +1130,7 @@
    "raw": 0.2529
   },
   {
-   "id": "v50",
+   "id": "v90",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -648,7 +1142,7 @@
    "raw": 1
   },
   {
-   "id": "v51",
+   "id": "v91",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -660,7 +1154,7 @@
    "raw": 1.0
   },
   {
-   "id": "v52",
+   "id": "v92",
    "text": "-0.9",
    "fmt": "s1",
    "rule": "em",
@@ -672,7 +1166,7 @@
    "raw": -0.873
   },
   {
-   "id": "v53",
+   "id": "v93",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -684,7 +1178,7 @@
    "raw": 1
   },
   {
-   "id": "v54",
+   "id": "v94",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -696,7 +1190,7 @@
    "raw": -4
   },
   {
-   "id": "v55",
+   "id": "v95",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -708,7 +1202,7 @@
    "raw": 0.0
   },
   {
-   "id": "v56",
+   "id": "v96",
    "text": "2%",
    "fmt": "pct0",
    "rule": "em",
@@ -720,7 +1214,7 @@
    "raw": 0.0182
   },
   {
-   "id": "v57",
+   "id": "v97",
    "text": "-10.5%",
    "fmt": "spp",
    "rule": "em",
@@ -732,7 +1226,7 @@
    "raw": -0.1055
   },
   {
-   "id": "v58",
+   "id": "v98",
    "text": "12%",
    "fmt": "pct0",
    "rule": "em",
@@ -744,7 +1238,7 @@
    "raw": 0.12
   },
   {
-   "id": "v59",
+   "id": "v99",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -756,7 +1250,7 @@
    "raw": 0.0
   },
   {
-   "id": "v60",
+   "id": "v100",
    "text": "-0.87",
    "fmt": "s2",
    "rule": "em_sum",
@@ -772,7 +1266,7 @@
    "raw": -0.872
   },
   {
-   "id": "v61",
+   "id": "v101",
    "text": "-0.90",
    "fmt": "s2",
    "rule": "em",
@@ -784,7 +1278,7 @@
    "raw": -0.903
   },
   {
-   "id": "v62",
+   "id": "v102",
    "text": "-0.44",
    "fmt": "s2",
    "rule": "em",
@@ -796,7 +1290,7 @@
    "raw": -0.436
   },
   {
-   "id": "v63",
+   "id": "v103",
    "text": "+0.00",
    "fmt": "s2",
    "rule": "em",
@@ -808,7 +1302,7 @@
    "raw": 0.0
   },
   {
-   "id": "v64",
+   "id": "v104",
    "text": "-0.44",
    "fmt": "s2",
    "rule": "em",
@@ -820,7 +1314,7 @@
    "raw": -0.436
   },
   {
-   "id": "v65",
+   "id": "v105",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -832,7 +1326,7 @@
    "raw": 0.6053
   },
   {
-   "id": "v66",
+   "id": "v106",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -844,7 +1338,7 @@
    "raw": 1
   },
   {
-   "id": "v67",
+   "id": "v107",
    "text": "4.6",
    "fmt": "n1",
    "rule": "em",
@@ -856,7 +1350,7 @@
    "raw": 4.583
   },
   {
-   "id": "v68",
+   "id": "v108",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -868,7 +1362,7 @@
    "raw": 1
   },
   {
-   "id": "v69",
+   "id": "v109",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -880,7 +1374,7 @@
    "raw": 1.0
   },
   {
-   "id": "v70",
+   "id": "v110",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -892,7 +1386,7 @@
    "raw": 1
   },
   {
-   "id": "v71",
+   "id": "v111",
    "text": "-127",
    "fmt": "ml",
    "rule": "fight",
@@ -905,7 +1399,5 @@
    "raw": -127
   }
  ],
- "gaps": [
-  "Fight 5: no row in the Publish to site export; no model numbers shown."
- ]
+ "gaps": []
 }

@@ -12,9 +12,9 @@
  ],
  "file": "fight_13.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
- "proj_src": null,
- "proj_file": null,
- "published_at": null,
+ "proj_src": "publish",
+ "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T06:47:34.764Z",
  "rows": [
   {
    "id": "v1",
@@ -97,6 +97,50 @@
   },
   {
    "id": "v8",
+   "text": "-155",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Ian Machado Garry",
+   "raw": 0.6084480830039526
+  },
+  {
+   "id": "v9",
+   "text": "60.8%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Ian Machado Garry",
+   "raw": 0.6084480830039526
+  },
+  {
+   "id": "v10",
+   "text": "-170",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Ian Machado Garry",
+   "raw": -170
+  },
+  {
+   "id": "v11",
+   "text": "63.0%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Ian Machado Garry",
+   "raw": 0.6296296296296297
+  },
+  {
+   "id": "v12",
    "text": "-182",
    "fmt": "ml",
    "rule": "bp",
@@ -109,7 +153,7 @@
    "raw": -182
   },
   {
-   "id": "v9",
+   "id": "v13",
    "text": "64.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -121,7 +165,65 @@
    "raw": 0.6453900709219859
   },
   {
-   "id": "v10",
+   "id": "v14",
+   "text": "-2.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v9",
+     "v11"
+    ]
+   },
+   "desc": "Edge ML Ian Machado Garry",
+   "raw": -0.02118154662567706
+  },
+  {
+   "id": "v15",
+   "text": "+155",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Yaroslav Amosov",
+   "raw": 0.3915519169960474
+  },
+  {
+   "id": "v16",
+   "text": "39.2%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Yaroslav Amosov",
+   "raw": 0.3915519169960474
+  },
+  {
+   "id": "v17",
+   "text": "+143",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Yaroslav Amosov",
+   "raw": 143
+  },
+  {
+   "id": "v18",
+   "text": "41.2%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Yaroslav Amosov",
+   "raw": 0.411522633744856
+  },
+  {
+   "id": "v19",
    "text": "+145",
    "fmt": "ml",
    "rule": "bp",
@@ -134,7 +236,7 @@
    "raw": 145
   },
   {
-   "id": "v11",
+   "id": "v20",
    "text": "40.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -146,7 +248,43 @@
    "raw": 0.40816326530612246
   },
   {
-   "id": "v12",
+   "id": "v21",
+   "text": "-2.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v16",
+     "v18"
+    ]
+   },
+   "desc": "Edge ML Yaroslav Amosov",
+   "raw": -0.01997071674880857
+  },
+  {
+   "id": "v22",
+   "text": "-140",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.5825610386929791
+  },
+  {
+   "id": "v23",
+   "text": "58.3%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.5825610386929791
+  },
+  {
+   "id": "v24",
    "text": "-167",
    "fmt": "ml",
    "rule": "bp",
@@ -159,7 +297,7 @@
    "raw": -167
   },
   {
-   "id": "v13",
+   "id": "v25",
    "text": "62.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -167,11 +305,49 @@
     "market": "fight_distance",
     "label": "Yes"
    },
-   "desc": "Market GTD yes implied",
+   "desc": "Market GTD implied",
    "raw": 0.6254681647940075
   },
   {
-   "id": "v14",
+   "id": "v26",
+   "text": "-4.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v23",
+     "v25"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": -0.042907126101028314
+  },
+  {
+   "id": "v27",
+   "text": "+140",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.41743896130702085
+  },
+  {
+   "id": "v28",
+   "text": "41.7%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.41743896130702085
+  },
+  {
+   "id": "v29",
    "text": "+125",
    "fmt": "ml",
    "rule": "bp",
@@ -180,11 +356,11 @@
     "label": "No",
     "field": "cost"
    },
-   "desc": "Market GTD no",
+   "desc": "Market ITD no",
    "raw": 125
   },
   {
-   "id": "v15",
+   "id": "v30",
    "text": "44.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -192,11 +368,49 @@
     "market": "fight_distance",
     "label": "No"
    },
-   "desc": "Market GTD no implied",
+   "desc": "Market ITD implied",
    "raw": 0.4444444444444444
   },
   {
-   "id": "v16",
+   "id": "v31",
+   "text": "-2.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v28",
+     "v30"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.02700548313742357
+  },
+  {
+   "id": "v32",
+   "text": "+170",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Ian Machado Garry",
+   "raw": 0.3704165141492563
+  },
+  {
+   "id": "v33",
+   "text": "37.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Ian Machado Garry",
+   "raw": 0.3704165141492563
+  },
+  {
+   "id": "v34",
    "text": "+138",
    "fmt": "ml",
    "rule": "bp",
@@ -209,7 +423,7 @@
    "raw": 138
   },
   {
-   "id": "v17",
+   "id": "v35",
    "text": "42.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -221,7 +435,45 @@
    "raw": 0.42016806722689076
   },
   {
-   "id": "v18",
+   "id": "v36",
+   "text": "-5.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v33",
+     "v35"
+    ]
+   },
+   "desc": "Edge dec Ian Machado Garry",
+   "raw": -0.04975155307763446
+  },
+  {
+   "id": "v37",
+   "text": "+399",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Ian Machado Garry",
+   "raw": 0.2002680869234015
+  },
+  {
+   "id": "v38",
+   "text": "20.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Ian Machado Garry",
+   "raw": 0.2002680869234015
+  },
+  {
+   "id": "v39",
    "text": "+340",
    "fmt": "ml",
    "rule": "bp",
@@ -234,7 +486,7 @@
    "raw": 340
   },
   {
-   "id": "v19",
+   "id": "v40",
    "text": "22.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -246,7 +498,45 @@
    "raw": 0.22727272727272727
   },
   {
-   "id": "v20",
+   "id": "v41",
+   "text": "-2.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v38",
+     "v40"
+    ]
+   },
+   "desc": "Edge ko Ian Machado Garry",
+   "raw": -0.02700464034932576
+  },
+  {
+   "id": "v42",
+   "text": "+2548",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Ian Machado Garry",
+   "raw": 0.037763481931294765
+  },
+  {
+   "id": "v43",
+   "text": "3.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Ian Machado Garry",
+   "raw": 0.037763481931294765
+  },
+  {
+   "id": "v44",
    "text": "+1600",
    "fmt": "ml",
    "rule": "bp",
@@ -259,7 +549,7 @@
    "raw": 1600
   },
   {
-   "id": "v21",
+   "id": "v45",
    "text": "5.9%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -271,7 +561,45 @@
    "raw": 0.058823529411764705
   },
   {
-   "id": "v22",
+   "id": "v46",
+   "text": "-2.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v43",
+     "v45"
+    ]
+   },
+   "desc": "Edge sub Ian Machado Garry",
+   "raw": -0.02106004748046994
+  },
+  {
+   "id": "v47",
+   "text": "+320",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Ian Machado Garry",
+   "raw": 0.23803156885469628
+  },
+  {
+   "id": "v48",
+   "text": "23.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Ian Machado Garry",
+   "raw": 0.23803156885469628
+  },
+  {
+   "id": "v49",
    "text": "+250",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -286,7 +614,7 @@
    "raw": 0.28609625668449196
   },
   {
-   "id": "v23",
+   "id": "v50",
    "text": "28.6%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -301,7 +629,45 @@
    "raw": 0.28609625668449196
   },
   {
-   "id": "v24",
+   "id": "v51",
+   "text": "-4.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v48",
+     "v50"
+    ]
+   },
+   "desc": "Edge itd Ian Machado Garry",
+   "raw": -0.04806468782979567
+  },
+  {
+   "id": "v52",
+   "text": "+371",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Yaroslav Amosov",
+   "raw": 0.2121445245437229
+  },
+  {
+   "id": "v53",
+   "text": "21.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Yaroslav Amosov",
+   "raw": 0.2121445245437229
+  },
+  {
+   "id": "v54",
    "text": "+325",
    "fmt": "ml",
    "rule": "bp",
@@ -314,7 +680,7 @@
    "raw": 325
   },
   {
-   "id": "v25",
+   "id": "v55",
    "text": "23.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -326,7 +692,45 @@
    "raw": 0.23529411764705882
   },
   {
-   "id": "v26",
+   "id": "v56",
+   "text": "-2.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v53",
+     "v55"
+    ]
+   },
+   "desc": "Edge dec Yaroslav Amosov",
+   "raw": -0.02314959310333592
+  },
+  {
+   "id": "v57",
+   "text": "+1793",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Yaroslav Amosov",
+   "raw": 0.052835792692283313
+  },
+  {
+   "id": "v58",
+   "text": "5.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Yaroslav Amosov",
+   "raw": 0.052835792692283313
+  },
+  {
+   "id": "v59",
    "text": "+1300",
    "fmt": "ml",
    "rule": "bp",
@@ -339,7 +743,7 @@
    "raw": 1300
   },
   {
-   "id": "v27",
+   "id": "v60",
    "text": "7.1%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -351,7 +755,45 @@
    "raw": 0.07142857142857142
   },
   {
-   "id": "v28",
+   "id": "v61",
+   "text": "-1.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v58",
+     "v60"
+    ]
+   },
+   "desc": "Edge ko Yaroslav Amosov",
+   "raw": -0.01859277873628811
+  },
+  {
+   "id": "v62",
+   "text": "+690",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Yaroslav Amosov",
+   "raw": 0.1265715997600412
+  },
+  {
+   "id": "v63",
+   "text": "12.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Yaroslav Amosov",
+   "raw": 0.1265715997600412
+  },
+  {
+   "id": "v64",
    "text": "+550",
    "fmt": "ml",
    "rule": "bp",
@@ -364,7 +806,7 @@
    "raw": 550
   },
   {
-   "id": "v29",
+   "id": "v65",
    "text": "15.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -376,7 +818,45 @@
    "raw": 0.15384615384615385
   },
   {
-   "id": "v30",
+   "id": "v66",
+   "text": "-2.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v63",
+     "v65"
+    ]
+   },
+   "desc": "Edge sub Yaroslav Amosov",
+   "raw": -0.02727455408611265
+  },
+  {
+   "id": "v67",
+   "text": "+457",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Yaroslav Amosov",
+   "raw": 0.1794073924523245
+  },
+  {
+   "id": "v68",
+   "text": "17.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Yaroslav Amosov",
+   "raw": 0.1794073924523245
+  },
+  {
+   "id": "v69",
    "text": "+344",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -391,7 +871,7 @@
    "raw": 0.22527472527472528
   },
   {
-   "id": "v31",
+   "id": "v70",
    "text": "22.5%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -406,7 +886,21 @@
    "raw": 0.22527472527472528
   },
   {
-   "id": "v32",
+   "id": "v71",
+   "text": "-4.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v68",
+     "v70"
+    ]
+   },
+   "desc": "Edge itd Yaroslav Amosov",
+   "raw": -0.04586733282240077
+  },
+  {
+   "id": "v72",
    "text": "+142",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -422,7 +916,7 @@
    "raw": 142
   },
   {
-   "id": "v33",
+   "id": "v73",
    "text": "+143",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -439,7 +933,7 @@
    "raw": 143
   },
   {
-   "id": "v34",
+   "id": "v74",
    "text": "0.3",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -454,7 +948,7 @@
    "raw": 0.0030000000000000027
   },
   {
-   "id": "v35",
+   "id": "v75",
    "text": "55%",
    "fmt": "pct0",
    "rule": "em",
@@ -466,7 +960,7 @@
    "raw": 0.5522
   },
   {
-   "id": "v36",
+   "id": "v76",
    "text": "20%",
    "fmt": "pct0",
    "rule": "em",
@@ -478,7 +972,7 @@
    "raw": 0.204
   },
   {
-   "id": "v37",
+   "id": "v77",
    "text": "24%",
    "fmt": "pct0",
    "rule": "em",
@@ -490,7 +984,7 @@
    "raw": 0.2438
   },
   {
-   "id": "v38",
+   "id": "v78",
    "text": "56%",
    "fmt": "pct0",
    "rule": "em",
@@ -502,7 +996,7 @@
    "raw": 0.56
   },
   {
-   "id": "v39",
+   "id": "v79",
    "text": "4%",
    "fmt": "pct0",
    "rule": "em",
@@ -514,7 +1008,7 @@
    "raw": 0.04
   },
   {
-   "id": "v40",
+   "id": "v80",
    "text": "40%",
    "fmt": "pct0",
    "rule": "em",
@@ -526,7 +1020,7 @@
    "raw": 0.4
   },
   {
-   "id": "v41",
+   "id": "v81",
    "text": "12",
    "fmt": "int",
    "rule": "em",
@@ -538,7 +1032,7 @@
    "raw": 12
   },
   {
-   "id": "v42",
+   "id": "v82",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -550,7 +1044,7 @@
    "raw": 2
   },
   {
-   "id": "v43",
+   "id": "v83",
    "text": "12%",
    "fmt": "pct0",
    "rule": "em",
@@ -562,7 +1056,7 @@
    "raw": 0.1232
   },
   {
-   "id": "v44",
+   "id": "v84",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -574,7 +1068,7 @@
    "raw": 0
   },
   {
-   "id": "v45",
+   "id": "v85",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -586,7 +1080,7 @@
    "raw": 4
   },
   {
-   "id": "v46",
+   "id": "v86",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -598,7 +1092,7 @@
    "raw": 0.0
   },
   {
-   "id": "v47",
+   "id": "v87",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -610,7 +1104,7 @@
    "raw": 0
   },
   {
-   "id": "v48",
+   "id": "v88",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -622,7 +1116,7 @@
    "raw": 0
   },
   {
-   "id": "v49",
+   "id": "v89",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -634,7 +1128,7 @@
    "raw": 0.2155
   },
   {
-   "id": "v50",
+   "id": "v90",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -646,7 +1140,7 @@
    "raw": 0.2547
   },
   {
-   "id": "v51",
+   "id": "v91",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -658,7 +1152,7 @@
    "raw": 1
   },
   {
-   "id": "v52",
+   "id": "v92",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -670,7 +1164,7 @@
    "raw": 2
   },
   {
-   "id": "v53",
+   "id": "v93",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -682,7 +1176,7 @@
    "raw": 0.0
   },
   {
-   "id": "v54",
+   "id": "v94",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -694,7 +1188,7 @@
    "raw": 0
   },
   {
-   "id": "v55",
+   "id": "v95",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -706,7 +1200,7 @@
    "raw": 0
   },
   {
-   "id": "v56",
+   "id": "v96",
    "text": "23%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -718,7 +1212,7 @@
    "raw": 0.2337
   },
   {
-   "id": "v57",
+   "id": "v97",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -730,7 +1224,7 @@
    "raw": 3
   },
   {
-   "id": "v58",
+   "id": "v98",
    "text": "7",
    "fmt": "int",
    "rule": "em",
@@ -742,7 +1236,7 @@
    "raw": 7
   },
   {
-   "id": "v59",
+   "id": "v99",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -754,7 +1248,7 @@
    "raw": 2
   },
   {
-   "id": "v60",
+   "id": "v100",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -766,7 +1260,7 @@
    "raw": 2
   },
   {
-   "id": "v61",
+   "id": "v101",
    "text": "58%",
    "fmt": "pct0",
    "rule": "em",
@@ -778,7 +1272,7 @@
    "raw": 0.5833
   },
   {
-   "id": "v62",
+   "id": "v102",
    "text": "+0.8",
    "fmt": "s1",
    "rule": "em",
@@ -790,7 +1284,7 @@
    "raw": 0.829
   },
   {
-   "id": "v63",
+   "id": "v103",
    "text": "12",
    "fmt": "int",
    "rule": "em",
@@ -802,7 +1296,7 @@
    "raw": 12
   },
   {
-   "id": "v64",
+   "id": "v104",
    "text": "60%",
    "fmt": "pct0",
    "rule": "em",
@@ -814,7 +1308,7 @@
    "raw": 0.6
   },
   {
-   "id": "v65",
+   "id": "v105",
    "text": "+1.6",
    "fmt": "s1",
    "rule": "em",
@@ -826,7 +1320,7 @@
    "raw": 1.62
   },
   {
-   "id": "v66",
+   "id": "v106",
    "text": "10",
    "fmt": "int",
    "rule": "em",
@@ -838,7 +1332,7 @@
    "raw": 10
   },
   {
-   "id": "v67",
+   "id": "v107",
    "text": "80%",
    "fmt": "pct0",
    "rule": "em",
@@ -850,7 +1344,7 @@
    "raw": 0.8
   },
   {
-   "id": "v68",
+   "id": "v108",
    "text": "+3.3",
    "fmt": "s1",
    "rule": "em",
@@ -862,7 +1356,7 @@
    "raw": 3.261
   },
   {
-   "id": "v69",
+   "id": "v109",
    "text": "10",
    "fmt": "int",
    "rule": "em",
@@ -874,7 +1368,7 @@
    "raw": 10
   },
   {
-   "id": "v70",
+   "id": "v110",
    "text": "33%",
    "fmt": "pct0",
    "rule": "em",
@@ -886,7 +1380,7 @@
    "raw": 0.3333
   },
   {
-   "id": "v71",
+   "id": "v111",
    "text": "+0.8",
    "fmt": "s1",
    "rule": "em",
@@ -898,7 +1392,7 @@
    "raw": 0.8
   },
   {
-   "id": "v72",
+   "id": "v112",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -910,7 +1404,7 @@
    "raw": 3
   },
   {
-   "id": "v73",
+   "id": "v113",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -922,7 +1416,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v74",
+   "id": "v114",
    "text": "+1.1",
    "fmt": "s1",
    "rule": "em",
@@ -934,7 +1428,7 @@
    "raw": 1.067
   },
   {
-   "id": "v75",
+   "id": "v115",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -946,7 +1440,7 @@
    "raw": 3
   },
   {
-   "id": "v76",
+   "id": "v116",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -958,7 +1452,7 @@
    "raw": 1.0
   },
   {
-   "id": "v77",
+   "id": "v117",
    "text": "+1.5",
    "fmt": "s1",
    "rule": "em",
@@ -970,7 +1464,7 @@
    "raw": 1.457
   },
   {
-   "id": "v78",
+   "id": "v118",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -982,7 +1476,7 @@
    "raw": 2
   },
   {
-   "id": "v79",
+   "id": "v119",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -994,7 +1488,7 @@
    "raw": 1.0
   },
   {
-   "id": "v80",
+   "id": "v120",
    "text": "+0.0",
    "fmt": "s1",
    "rule": "em",
@@ -1006,7 +1500,7 @@
    "raw": 0.0
   },
   {
-   "id": "v81",
+   "id": "v121",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -1018,7 +1512,7 @@
    "raw": 1
   },
   {
-   "id": "v82",
+   "id": "v122",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1030,7 +1524,7 @@
    "raw": -3
   },
   {
-   "id": "v83",
+   "id": "v123",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1042,7 +1536,7 @@
    "raw": 3
   },
   {
-   "id": "v84",
+   "id": "v124",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1054,7 +1548,7 @@
    "raw": 8
   },
   {
-   "id": "v85",
+   "id": "v125",
    "text": "+1",
    "fmt": "sint",
    "rule": "em",
@@ -1066,7 +1560,7 @@
    "raw": 1
   },
   {
-   "id": "v86",
+   "id": "v126",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1078,7 +1572,7 @@
    "raw": 0
   },
   {
-   "id": "v87",
+   "id": "v127",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1090,7 +1584,7 @@
    "raw": 2
   },
   {
-   "id": "v88",
+   "id": "v128",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1102,7 +1596,7 @@
    "raw": 12
   },
   {
-   "id": "v89",
+   "id": "v129",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -1114,7 +1608,7 @@
    "raw": 16
   },
   {
-   "id": "v90",
+   "id": "v130",
    "text": "-7",
    "fmt": "sint",
    "rule": "em",
@@ -1126,7 +1620,7 @@
    "raw": -7
   },
   {
-   "id": "v91",
+   "id": "v131",
    "text": "+15",
    "fmt": "sint",
    "rule": "em",
@@ -1138,7 +1632,7 @@
    "raw": 15
   },
   {
-   "id": "v92",
+   "id": "v132",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1150,7 +1644,7 @@
    "raw": 5
   },
   {
-   "id": "v93",
+   "id": "v133",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1162,7 +1656,7 @@
    "raw": -4
   },
   {
-   "id": "v94",
+   "id": "v134",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1174,7 +1668,7 @@
    "raw": -5
   },
   {
-   "id": "v95",
+   "id": "v135",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1186,7 +1680,7 @@
    "raw": 9
   },
   {
-   "id": "v96",
+   "id": "v136",
    "text": "+22",
    "fmt": "sint",
    "rule": "em",
@@ -1198,7 +1692,7 @@
    "raw": 22
   },
   {
-   "id": "v97",
+   "id": "v137",
    "text": "+1",
    "fmt": "sint",
    "rule": "em",
@@ -1210,7 +1704,7 @@
    "raw": 1
   },
   {
-   "id": "v98",
+   "id": "v138",
    "text": "-5",
    "fmt": "sint",
    "rule": "em",
@@ -1222,7 +1716,7 @@
    "raw": -5
   },
   {
-   "id": "v99",
+   "id": "v139",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1234,7 +1728,7 @@
    "raw": 6
   },
   {
-   "id": "v100",
+   "id": "v140",
    "text": "+20",
    "fmt": "sint",
    "rule": "em",
@@ -1246,7 +1740,7 @@
    "raw": 20
   },
   {
-   "id": "v101",
+   "id": "v141",
    "text": "+25",
    "fmt": "sint",
    "rule": "em",
@@ -1258,7 +1752,7 @@
    "raw": 25
   },
   {
-   "id": "v102",
+   "id": "v142",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1270,7 +1764,7 @@
    "raw": -2
   },
   {
-   "id": "v103",
+   "id": "v143",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1282,7 +1776,7 @@
    "raw": 10
   },
   {
-   "id": "v104",
+   "id": "v144",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1294,7 +1788,7 @@
    "raw": 4
   },
   {
-   "id": "v105",
+   "id": "v145",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1306,7 +1800,7 @@
    "raw": 4
   },
   {
-   "id": "v106",
+   "id": "v146",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -1318,7 +1812,7 @@
    "raw": 16
   },
   {
-   "id": "v107",
+   "id": "v147",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1330,7 +1824,7 @@
    "raw": 3
   },
   {
-   "id": "v108",
+   "id": "v148",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1342,7 +1836,7 @@
    "raw": 3
   },
   {
-   "id": "v109",
+   "id": "v149",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1354,7 +1848,7 @@
    "raw": 13
   },
   {
-   "id": "v110",
+   "id": "v150",
    "text": "+32",
    "fmt": "sint",
    "rule": "em",
@@ -1366,7 +1860,7 @@
    "raw": 32
   },
   {
-   "id": "v111",
+   "id": "v151",
    "text": "+54",
    "fmt": "sint",
    "rule": "em",
@@ -1378,7 +1872,7 @@
    "raw": 54
   },
   {
-   "id": "v112",
+   "id": "v152",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1390,7 +1884,7 @@
    "raw": 13
   },
   {
-   "id": "v113",
+   "id": "v153",
    "text": "+19",
    "fmt": "sint",
    "rule": "em",
@@ -1402,7 +1896,7 @@
    "raw": 19
   },
   {
-   "id": "v114",
+   "id": "v154",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1414,7 +1908,7 @@
    "raw": 4
   },
   {
-   "id": "v115",
+   "id": "v155",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1426,7 +1920,7 @@
    "raw": 11
   },
   {
-   "id": "v116",
+   "id": "v156",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1438,7 +1932,7 @@
    "raw": -3
   },
   {
-   "id": "v117",
+   "id": "v157",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1450,7 +1944,7 @@
    "raw": 7
   },
   {
-   "id": "v118",
+   "id": "v158",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1462,7 +1956,7 @@
    "raw": 6
   },
   {
-   "id": "v119",
+   "id": "v159",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1474,7 +1968,7 @@
    "raw": 3
   },
   {
-   "id": "v120",
+   "id": "v160",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1486,7 +1980,7 @@
    "raw": 8
   },
   {
-   "id": "v121",
+   "id": "v161",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1498,7 +1992,7 @@
    "raw": 4
   },
   {
-   "id": "v122",
+   "id": "v162",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1510,7 +2004,7 @@
    "raw": 0
   },
   {
-   "id": "v123",
+   "id": "v163",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1522,7 +2016,7 @@
    "raw": 3
   },
   {
-   "id": "v124",
+   "id": "v164",
    "text": "4.6",
    "fmt": "n1",
    "rule": "em",
@@ -1534,7 +2028,7 @@
    "raw": 4.603
   },
   {
-   "id": "v125",
+   "id": "v165",
    "text": "2.7",
    "fmt": "n1",
    "rule": "em",
@@ -1546,7 +2040,7 @@
    "raw": 2.667
   },
   {
-   "id": "v126",
+   "id": "v166",
    "text": "+0.9",
    "fmt": "s1",
    "rule": "em",
@@ -1558,7 +2052,7 @@
    "raw": 0.933
   },
   {
-   "id": "v127",
+   "id": "v167",
    "text": "0.80",
    "fmt": "n2",
    "rule": "em",
@@ -1570,7 +2064,7 @@
    "raw": 0.801
   },
   {
-   "id": "v128",
+   "id": "v168",
    "text": "11.11",
    "fmt": "n2",
    "rule": "em",
@@ -1582,7 +2076,7 @@
    "raw": 11.111
   },
   {
-   "id": "v129",
+   "id": "v169",
    "text": "31%",
    "fmt": "pct0",
    "rule": "em",
@@ -1594,7 +2088,7 @@
    "raw": 0.3125
   },
   {
-   "id": "v130",
+   "id": "v170",
    "text": "54%",
    "fmt": "pct0",
    "rule": "em",
@@ -1606,7 +2100,7 @@
    "raw": 0.5385
   },
   {
-   "id": "v131",
+   "id": "v171",
    "text": "71%",
    "fmt": "pct0",
    "rule": "em",
@@ -1618,7 +2112,7 @@
    "raw": 0.7111
   },
   {
-   "id": "v132",
+   "id": "v172",
    "text": "10%",
    "fmt": "pct0",
    "rule": "em",
@@ -1630,7 +2124,7 @@
    "raw": 0.1036
   },
   {
-   "id": "v133",
+   "id": "v173",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -1642,7 +2136,7 @@
    "raw": 0.6138
   },
   {
-   "id": "v134",
+   "id": "v174",
    "text": "-9.5%",
    "fmt": "spp",
    "rule": "em",
@@ -1654,7 +2148,7 @@
    "raw": -0.0953
   },
   {
-   "id": "v135",
+   "id": "v175",
    "text": "+65.1%",
    "fmt": "spp",
    "rule": "em",
@@ -1666,7 +2160,7 @@
    "raw": 0.6509
   },
   {
-   "id": "v136",
+   "id": "v176",
    "text": "23%",
    "fmt": "pct0",
    "rule": "em",
@@ -1678,7 +2172,7 @@
    "raw": 0.2295
   },
   {
-   "id": "v137",
+   "id": "v177",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1690,7 +2184,7 @@
    "raw": 0.0
   },
   {
-   "id": "v138",
+   "id": "v178",
    "text": "0.32",
    "fmt": "n2",
    "rule": "em",
@@ -1702,7 +2196,7 @@
    "raw": 0.32
   },
   {
-   "id": "v139",
+   "id": "v179",
    "text": "3.17",
    "fmt": "n2",
    "rule": "em",
@@ -1714,7 +2208,7 @@
    "raw": 3.175
   },
   {
-   "id": "v140",
+   "id": "v180",
    "text": "+1.70",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1730,7 +2224,7 @@
    "raw": 1.698
   },
   {
-   "id": "v141",
+   "id": "v181",
    "text": "+1.27",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1746,7 +2240,7 @@
    "raw": 1.2690000000000001
   },
   {
-   "id": "v142",
+   "id": "v182",
    "text": "+1.95",
    "fmt": "s2",
    "rule": "em",
@@ -1758,7 +2252,7 @@
    "raw": 1.949
   },
   {
-   "id": "v143",
+   "id": "v183",
    "text": "+1.57",
    "fmt": "s2",
    "rule": "em",
@@ -1770,7 +2264,7 @@
    "raw": 1.575
   },
   {
-   "id": "v144",
+   "id": "v184",
    "text": "+1.01",
    "fmt": "s2",
    "rule": "em",
@@ -1782,7 +2276,7 @@
    "raw": 1.009
   },
   {
-   "id": "v145",
+   "id": "v185",
    "text": "+0.53",
    "fmt": "s2",
    "rule": "em",
@@ -1794,7 +2288,7 @@
    "raw": 0.529
   },
   {
-   "id": "v146",
+   "id": "v186",
    "text": "+0.35",
    "fmt": "s2",
    "rule": "em",
@@ -1806,7 +2300,7 @@
    "raw": 0.347
   },
   {
-   "id": "v147",
+   "id": "v187",
    "text": "-0.21",
    "fmt": "s2",
    "rule": "em",
@@ -1818,7 +2312,7 @@
    "raw": -0.212
   },
   {
-   "id": "v148",
+   "id": "v188",
    "text": "+0.34",
    "fmt": "s2",
    "rule": "em",
@@ -1830,7 +2324,7 @@
    "raw": 0.342
   },
   {
-   "id": "v149",
+   "id": "v189",
    "text": "+0.95",
    "fmt": "s2",
    "rule": "em",
@@ -1842,7 +2336,7 @@
    "raw": 0.952
   },
   {
-   "id": "v150",
+   "id": "v190",
    "text": "65%",
    "fmt": "pct0",
    "rule": "em",
@@ -1854,7 +2348,7 @@
    "raw": 0.6512
   },
   {
-   "id": "v151",
+   "id": "v191",
    "text": "68%",
    "fmt": "pct0",
    "rule": "em",
@@ -1866,7 +2360,7 @@
    "raw": 0.6786
   },
   {
-   "id": "v152",
+   "id": "v192",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1878,7 +2372,7 @@
    "raw": 2
   },
   {
-   "id": "v153",
+   "id": "v193",
    "text": "15.6",
    "fmt": "n1",
    "rule": "em",
@@ -1890,7 +2384,7 @@
    "raw": 15.608
   },
   {
-   "id": "v154",
+   "id": "v194",
    "text": "4.7",
    "fmt": "n1",
    "rule": "em",
@@ -1902,7 +2396,7 @@
    "raw": 4.725
   },
   {
-   "id": "v155",
+   "id": "v195",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1914,7 +2408,7 @@
    "raw": 2
   },
   {
-   "id": "v156",
+   "id": "v196",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -1926,7 +2420,7 @@
    "raw": 0.1667
   },
   {
-   "id": "v157",
+   "id": "v197",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -1938,7 +2432,7 @@
    "raw": 0.5
   },
   {
-   "id": "v158",
+   "id": "v198",
    "text": "2",
    "fmt": "int",
    "rule": "em",
@@ -1950,7 +2444,7 @@
    "raw": 2
   },
   {
-   "id": "v159",
+   "id": "v199",
    "text": "+276",
    "fmt": "ml",
    "rule": "fight",
@@ -1963,7 +2457,7 @@
    "raw": 276
   },
   {
-   "id": "v160",
+   "id": "v200",
    "text": "-274",
    "fmt": "ml",
    "rule": "fight",
@@ -1976,7 +2470,7 @@
    "raw": -274
   },
   {
-   "id": "v161",
+   "id": "v201",
    "text": "-164",
    "fmt": "ml",
    "rule": "fight",
@@ -1989,7 +2483,7 @@
    "raw": -164
   },
   {
-   "id": "v162",
+   "id": "v202",
    "text": "+295",
    "fmt": "ml",
    "rule": "fight",
@@ -2002,7 +2496,7 @@
    "raw": 295
   },
   {
-   "id": "v163",
+   "id": "v203",
    "text": "-189",
    "fmt": "ml",
    "rule": "fight",
@@ -2015,7 +2509,7 @@
    "raw": -189
   },
   {
-   "id": "v164",
+   "id": "v204",
    "text": "-250",
    "fmt": "ml",
    "rule": "fight",
@@ -2028,7 +2522,7 @@
    "raw": -250
   },
   {
-   "id": "v165",
+   "id": "v205",
    "text": "-500",
    "fmt": "ml",
    "rule": "fight",
@@ -2041,7 +2535,7 @@
    "raw": -500
   },
   {
-   "id": "v166",
+   "id": "v206",
    "text": "-303",
    "fmt": "ml",
    "rule": "fight",
@@ -2054,7 +2548,7 @@
    "raw": -303
   },
   {
-   "id": "v167",
+   "id": "v207",
    "text": "-769",
    "fmt": "ml",
    "rule": "fight",
@@ -2067,7 +2561,7 @@
    "raw": -769
   },
   {
-   "id": "v168",
+   "id": "v208",
    "text": "-189",
    "fmt": "ml",
    "rule": "fight",
@@ -2080,7 +2574,7 @@
    "raw": -189
   },
   {
-   "id": "v169",
+   "id": "v209",
    "text": "-385",
    "fmt": "ml",
    "rule": "fight",
@@ -2093,7 +2587,7 @@
    "raw": -385
   },
   {
-   "id": "v170",
+   "id": "v210",
    "text": "-187",
    "fmt": "ml",
    "rule": "fight",
@@ -2106,7 +2600,7 @@
    "raw": -187
   },
   {
-   "id": "v171",
+   "id": "v211",
    "text": "-513",
    "fmt": "ml",
    "rule": "fight",
@@ -2119,7 +2613,5 @@
    "raw": -513
   }
  ],
- "gaps": [
-  "Fight 13: no row in the Publish to site export; no model numbers shown."
- ]
+ "gaps": []
 }

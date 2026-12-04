@@ -12,9 +12,9 @@
  ],
  "file": "fight_01.html",
  "event": "form/data/events/2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json",
- "proj_src": null,
- "proj_file": null,
- "published_at": null,
+ "proj_src": "publish",
+ "proj_file": "data/pending/fn_adesanya_magomedov_projections.json",
+ "published_at": "2026-12-04T06:47:34.764Z",
  "rows": [
   {
    "id": "v1",
@@ -97,6 +97,50 @@
   },
   {
    "id": "v8",
+   "text": "-235",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Anvarbek Daniyalbekov",
+   "raw": 0.7011669883040936
+  },
+  {
+   "id": "v9",
+   "text": "70.1%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Anvarbek Daniyalbekov",
+   "raw": 0.7011669883040936
+  },
+  {
+   "id": "v10",
+   "text": "-275",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Anvarbek Daniyalbekov",
+   "raw": -275
+  },
+  {
+   "id": "v11",
+   "text": "73.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Anvarbek Daniyalbekov",
+   "raw": 0.7333333333333333
+  },
+  {
+   "id": "v12",
    "text": "-285",
    "fmt": "ml",
    "rule": "bp",
@@ -109,7 +153,7 @@
    "raw": -285
   },
   {
-   "id": "v9",
+   "id": "v13",
    "text": "74.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -121,7 +165,7 @@
    "raw": 0.7402597402597403
   },
   {
-   "id": "v10",
+   "id": "v14",
    "text": "-265",
    "fmt": "ml",
    "rule": "bp_best",
@@ -134,7 +178,65 @@
    "raw": -265
   },
   {
-   "id": "v11",
+   "id": "v15",
+   "text": "-3.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v9",
+     "v11"
+    ]
+   },
+   "desc": "Edge ML Anvarbek Daniyalbekov",
+   "raw": -0.03216634502923965
+  },
+  {
+   "id": "v16",
+   "text": "+235",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Robert Bryczek",
+   "raw": 0.2988330116959064
+  },
+  {
+   "id": "v17",
+   "text": "29.9%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Robert Bryczek",
+   "raw": 0.2988330116959064
+  },
+  {
+   "id": "v18",
+   "text": "+230",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Robert Bryczek",
+   "raw": 230
+  },
+  {
+   "id": "v19",
+   "text": "30.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Robert Bryczek",
+   "raw": 0.30303030303030304
+  },
+  {
+   "id": "v20",
    "text": "+227",
    "fmt": "ml",
    "rule": "bp",
@@ -147,7 +249,7 @@
    "raw": 227
   },
   {
-   "id": "v12",
+   "id": "v21",
    "text": "30.6%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -159,7 +261,7 @@
    "raw": 0.3058103975535168
   },
   {
-   "id": "v13",
+   "id": "v22",
    "text": "+230",
    "fmt": "ml",
    "rule": "bp_best",
@@ -172,7 +274,43 @@
    "raw": 230
   },
   {
-   "id": "v14",
+   "id": "v23",
+   "text": "-0.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge ML Robert Bryczek",
+   "raw": -0.004197291334396613
+  },
+  {
+   "id": "v24",
+   "text": "+153",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.3959140111963705
+  },
+  {
+   "id": "v25",
+   "text": "39.6%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.3959140111963705
+  },
+  {
+   "id": "v26",
    "text": "+165",
    "fmt": "ml",
    "rule": "bp",
@@ -185,7 +323,7 @@
    "raw": 165
   },
   {
-   "id": "v15",
+   "id": "v27",
    "text": "37.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -193,11 +331,49 @@
     "market": "fight_distance",
     "label": "Yes"
    },
-   "desc": "Market GTD yes implied",
+   "desc": "Market GTD implied",
    "raw": 0.37735849056603776
   },
   {
-   "id": "v16",
+   "id": "v28",
+   "text": "+1.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v25",
+     "v27"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": 0.018555520630332722
+  },
+  {
+   "id": "v29",
+   "text": "-153",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.6040859888036295
+  },
+  {
+   "id": "v30",
+   "text": "60.4%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.6040859888036295
+  },
+  {
+   "id": "v31",
    "text": "-222",
    "fmt": "ml",
    "rule": "bp",
@@ -206,11 +382,11 @@
     "label": "No",
     "field": "cost"
    },
-   "desc": "Market GTD no",
+   "desc": "Market ITD no",
    "raw": -222
   },
   {
-   "id": "v17",
+   "id": "v32",
    "text": "68.9%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -218,11 +394,49 @@
     "market": "fight_distance",
     "label": "No"
    },
-   "desc": "Market GTD no implied",
+   "desc": "Market ITD implied",
    "raw": 0.6894409937888198
   },
   {
-   "id": "v18",
+   "id": "v33",
+   "text": "-8.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v30",
+     "v32"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.08535500498519033
+  },
+  {
+   "id": "v34",
+   "text": "+236",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Anvarbek Daniyalbekov",
+   "raw": 0.298047059798153
+  },
+  {
+   "id": "v35",
+   "text": "29.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Anvarbek Daniyalbekov",
+   "raw": 0.298047059798153
+  },
+  {
+   "id": "v36",
    "text": "+232",
    "fmt": "ml",
    "rule": "bp",
@@ -235,7 +449,7 @@
    "raw": 232
   },
   {
-   "id": "v19",
+   "id": "v37",
    "text": "30.1%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -247,7 +461,45 @@
    "raw": 0.30120481927710846
   },
   {
-   "id": "v20",
+   "id": "v38",
+   "text": "-0.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v35",
+     "v37"
+    ]
+   },
+   "desc": "Edge dec Anvarbek Daniyalbekov",
+   "raw": -0.0031577594789554686
+  },
+  {
+   "id": "v39",
+   "text": "+200",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Anvarbek Daniyalbekov",
+   "raw": 0.33310801875472545
+  },
+  {
+   "id": "v40",
+   "text": "33.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Anvarbek Daniyalbekov",
+   "raw": 0.33310801875472545
+  },
+  {
+   "id": "v41",
    "text": "+105",
    "fmt": "ml",
    "rule": "bp",
@@ -260,7 +512,7 @@
    "raw": 105
   },
   {
-   "id": "v21",
+   "id": "v42",
    "text": "48.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -272,7 +524,45 @@
    "raw": 0.4878048780487805
   },
   {
-   "id": "v22",
+   "id": "v43",
+   "text": "-15.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v40",
+     "v42"
+    ]
+   },
+   "desc": "Edge ko Anvarbek Daniyalbekov",
+   "raw": -0.15469685929405502
+  },
+  {
+   "id": "v44",
+   "text": "+1328",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Anvarbek Daniyalbekov",
+   "raw": 0.07001190975121517
+  },
+  {
+   "id": "v45",
+   "text": "7.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Anvarbek Daniyalbekov",
+   "raw": 0.07001190975121517
+  },
+  {
+   "id": "v46",
    "text": "+1400",
    "fmt": "ml",
    "rule": "bp",
@@ -285,7 +575,7 @@
    "raw": 1400
   },
   {
-   "id": "v23",
+   "id": "v47",
    "text": "6.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -297,7 +587,45 @@
    "raw": 0.06666666666666667
   },
   {
-   "id": "v24",
+   "id": "v48",
+   "text": "+0.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v45",
+     "v47"
+    ]
+   },
+   "desc": "Edge sub Anvarbek Daniyalbekov",
+   "raw": 0.003345243084548505
+  },
+  {
+   "id": "v49",
+   "text": "+148",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Anvarbek Daniyalbekov",
+   "raw": 0.40311992850594064
+  },
+  {
+   "id": "v50",
+   "text": "40.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Anvarbek Daniyalbekov",
+   "raw": 0.40311992850594064
+  },
+  {
+   "id": "v51",
    "text": "-124",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -312,7 +640,7 @@
    "raw": 0.5544715447154471
   },
   {
-   "id": "v25",
+   "id": "v52",
    "text": "55.4%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -327,7 +655,45 @@
    "raw": 0.5544715447154471
   },
   {
-   "id": "v26",
+   "id": "v53",
+   "text": "-15.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v50",
+     "v52"
+    ]
+   },
+   "desc": "Edge itd Anvarbek Daniyalbekov",
+   "raw": -0.1513516162095065
+  },
+  {
+   "id": "v54",
+   "text": "+922",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Robert Bryczek",
+   "raw": 0.09786695139821752
+  },
+  {
+   "id": "v55",
+   "text": "9.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Robert Bryczek",
+   "raw": 0.09786695139821752
+  },
+  {
+   "id": "v56",
    "text": "+800",
    "fmt": "ml",
    "rule": "bp",
@@ -340,7 +706,7 @@
    "raw": 800
   },
   {
-   "id": "v27",
+   "id": "v57",
    "text": "11.1%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -352,7 +718,45 @@
    "raw": 0.1111111111111111
   },
   {
-   "id": "v28",
+   "id": "v58",
+   "text": "-1.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v55",
+     "v57"
+    ]
+   },
+   "desc": "Edge dec Robert Bryczek",
+   "raw": -0.013244159712893583
+  },
+  {
+   "id": "v59",
+   "text": "+472",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Robert Bryczek",
+   "raw": 0.1748341448850988
+  },
+  {
+   "id": "v60",
+   "text": "17.5%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Robert Bryczek",
+   "raw": 0.1748341448850988
+  },
+  {
+   "id": "v61",
    "text": "+351",
    "fmt": "ml",
    "rule": "bp",
@@ -365,7 +769,7 @@
    "raw": 351
   },
   {
-   "id": "v29",
+   "id": "v62",
    "text": "22.2%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -377,7 +781,45 @@
    "raw": 0.22172949002217296
   },
   {
-   "id": "v30",
+   "id": "v63",
+   "text": "-4.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v60",
+     "v62"
+    ]
+   },
+   "desc": "Edge ko Robert Bryczek",
+   "raw": -0.04689534513707416
+  },
+  {
+   "id": "v64",
+   "text": "+3727",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Robert Bryczek",
+   "raw": 0.02613191541259009
+  },
+  {
+   "id": "v65",
+   "text": "2.6%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Robert Bryczek",
+   "raw": 0.02613191541259009
+  },
+  {
+   "id": "v66",
    "text": "+3500",
    "fmt": "ml",
    "rule": "bp",
@@ -390,7 +832,7 @@
    "raw": 3500
   },
   {
-   "id": "v31",
+   "id": "v67",
    "text": "2.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
@@ -402,7 +844,45 @@
    "raw": 0.027777777777777776
   },
   {
-   "id": "v32",
+   "id": "v68",
+   "text": "-0.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v65",
+     "v67"
+    ]
+   },
+   "desc": "Edge sub Robert Bryczek",
+   "raw": -0.001645862365187687
+  },
+  {
+   "id": "v69",
+   "text": "+398",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Robert Bryczek",
+   "raw": 0.2009660602976889
+  },
+  {
+   "id": "v70",
+   "text": "20.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Robert Bryczek",
+   "raw": 0.2009660602976889
+  },
+  {
+   "id": "v71",
    "text": "+301",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
@@ -417,7 +897,7 @@
    "raw": 0.24950726779995075
   },
   {
-   "id": "v33",
+   "id": "v72",
    "text": "25.0%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
@@ -432,7 +912,21 @@
    "raw": 0.24950726779995075
   },
   {
-   "id": "v34",
+   "id": "v73",
+   "text": "-4.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v70",
+     "v72"
+    ]
+   },
+   "desc": "Edge itd Robert Bryczek",
+   "raw": -0.048541207502261846
+  },
+  {
+   "id": "v74",
    "text": "-233",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -448,7 +942,7 @@
    "raw": -233
   },
   {
-   "id": "v35",
+   "id": "v75",
    "text": "-286",
    "fmt": "ml",
    "rule": "lh_open_ml",
@@ -465,7 +959,7 @@
    "raw": -286
   },
   {
-   "id": "v36",
+   "id": "v76",
    "text": "3.8",
    "fmt": "pts",
    "rule": "lh_drift_abs",
@@ -480,7 +974,7 @@
    "raw": 0.03799999999999992
   },
   {
-   "id": "v37",
+   "id": "v77",
    "text": "66%",
    "fmt": "pct0",
    "rule": "em",
@@ -492,7 +986,7 @@
    "raw": 0.6623
   },
   {
-   "id": "v38",
+   "id": "v78",
    "text": "26%",
    "fmt": "pct0",
    "rule": "em",
@@ -504,7 +998,7 @@
    "raw": 0.2597
   },
   {
-   "id": "v39",
+   "id": "v79",
    "text": "8%",
    "fmt": "pct0",
    "rule": "em",
@@ -516,7 +1010,7 @@
    "raw": 0.0779
   },
   {
-   "id": "v40",
+   "id": "v80",
    "text": "0",
    "fmt": "int",
    "rule": "em",
@@ -528,7 +1022,7 @@
    "raw": 0
   },
   {
-   "id": "v41",
+   "id": "v81",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -540,7 +1034,7 @@
    "raw": 4
   },
   {
-   "id": "v42",
+   "id": "v82",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -552,7 +1046,7 @@
    "raw": 0.2155
   },
   {
-   "id": "v43",
+   "id": "v83",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -564,7 +1058,7 @@
    "raw": 1
   },
   {
-   "id": "v44",
+   "id": "v84",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -576,7 +1070,7 @@
    "raw": 1
   },
   {
-   "id": "v45",
+   "id": "v85",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -588,7 +1082,7 @@
    "raw": 0.2178
   },
   {
-   "id": "v46",
+   "id": "v86",
    "text": "17%",
    "fmt": "pct0",
    "rule": "em",
@@ -600,7 +1094,7 @@
    "raw": 0.171
   },
   {
-   "id": "v47",
+   "id": "v87",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -612,7 +1106,7 @@
    "raw": 1
   },
   {
-   "id": "v48",
+   "id": "v88",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -624,7 +1118,7 @@
    "raw": 1
   },
   {
-   "id": "v49",
+   "id": "v89",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em_div",
@@ -636,7 +1130,7 @@
    "raw": 0.2529
   },
   {
-   "id": "v50",
+   "id": "v90",
    "text": "1",
    "fmt": "int",
    "rule": "em",
@@ -648,7 +1142,7 @@
    "raw": 1
   },
   {
-   "id": "v51",
+   "id": "v91",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -660,7 +1154,7 @@
    "raw": 3
   },
   {
-   "id": "v52",
+   "id": "v92",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -672,7 +1166,7 @@
    "raw": 0.25
   },
   {
-   "id": "v53",
+   "id": "v93",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -684,7 +1178,7 @@
    "raw": 0.15
   },
   {
-   "id": "v54",
+   "id": "v94",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -696,7 +1190,7 @@
    "raw": 4
   },
   {
-   "id": "v55",
+   "id": "v95",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -708,7 +1202,7 @@
    "raw": 0.0
   },
   {
-   "id": "v56",
+   "id": "v96",
    "text": "-2.2",
    "fmt": "s1",
    "rule": "em",
@@ -720,7 +1214,7 @@
    "raw": -2.2
   },
   {
-   "id": "v57",
+   "id": "v97",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -732,7 +1226,7 @@
    "raw": 4
   },
   {
-   "id": "v58",
+   "id": "v98",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -744,7 +1238,7 @@
    "raw": 0.5
   },
   {
-   "id": "v59",
+   "id": "v99",
    "text": "-1.0",
    "fmt": "s1",
    "rule": "em",
@@ -756,7 +1250,7 @@
    "raw": -1.017
   },
   {
-   "id": "v60",
+   "id": "v100",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -768,7 +1262,7 @@
    "raw": 4
   },
   {
-   "id": "v61",
+   "id": "v101",
    "text": "-1",
    "fmt": "sint",
    "rule": "em",
@@ -780,7 +1274,7 @@
    "raw": -1
   },
   {
-   "id": "v62",
+   "id": "v102",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -792,7 +1286,7 @@
    "raw": -16
   },
   {
-   "id": "v63",
+   "id": "v103",
    "text": "+22",
    "fmt": "sint",
    "rule": "em",
@@ -804,7 +1298,7 @@
    "raw": 22
   },
   {
-   "id": "v64",
+   "id": "v104",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -816,7 +1310,7 @@
    "raw": -2
   },
   {
-   "id": "v65",
+   "id": "v105",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -828,7 +1322,7 @@
    "raw": 3
   },
   {
-   "id": "v66",
+   "id": "v106",
    "text": "-25",
    "fmt": "sint",
    "rule": "em",
@@ -840,7 +1334,7 @@
    "raw": -25
   },
   {
-   "id": "v67",
+   "id": "v107",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -852,7 +1346,7 @@
    "raw": -6
   },
   {
-   "id": "v68",
+   "id": "v108",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -864,7 +1358,7 @@
    "raw": -16
   },
   {
-   "id": "v69",
+   "id": "v109",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -876,7 +1370,7 @@
    "raw": 11
   },
   {
-   "id": "v70",
+   "id": "v110",
    "text": "-21",
    "fmt": "sint",
    "rule": "em",
@@ -888,7 +1382,7 @@
    "raw": -21
   },
   {
-   "id": "v71",
+   "id": "v111",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -900,7 +1394,7 @@
    "raw": 10
   },
   {
-   "id": "v72",
+   "id": "v112",
    "text": "-17",
    "fmt": "sint",
    "rule": "em",
@@ -912,7 +1406,7 @@
    "raw": -17
   },
   {
-   "id": "v73",
+   "id": "v113",
    "text": "0.26",
    "fmt": "n2",
    "rule": "em",
@@ -924,7 +1418,7 @@
    "raw": 0.264
   },
   {
-   "id": "v74",
+   "id": "v114",
    "text": "100%",
    "fmt": "pct0",
    "rule": "em",
@@ -936,7 +1430,7 @@
    "raw": 1.0
   },
   {
-   "id": "v75",
+   "id": "v115",
    "text": "79%",
    "fmt": "pct0",
    "rule": "em",
@@ -948,7 +1442,7 @@
    "raw": 0.7931
   },
   {
-   "id": "v76",
+   "id": "v116",
    "text": "3%",
    "fmt": "pct0",
    "rule": "em",
@@ -960,7 +1454,7 @@
    "raw": 0.0344
   },
   {
-   "id": "v77",
+   "id": "v117",
    "text": "-41.0%",
    "fmt": "spp",
    "rule": "em",
@@ -972,7 +1466,7 @@
    "raw": -0.4102
   },
   {
-   "id": "v78",
+   "id": "v118",
    "text": "44%",
    "fmt": "pct0",
    "rule": "em",
@@ -984,7 +1478,7 @@
    "raw": 0.4411
   },
   {
-   "id": "v79",
+   "id": "v119",
    "text": "0.26",
    "fmt": "n2",
    "rule": "em",
@@ -996,7 +1490,7 @@
    "raw": 0.264
   },
   {
-   "id": "v80",
+   "id": "v120",
    "text": "-1.02",
    "fmt": "s2",
    "rule": "em_sum",
@@ -1012,7 +1506,7 @@
    "raw": -1.022
   },
   {
-   "id": "v81",
+   "id": "v121",
    "text": "-1.05",
    "fmt": "s2",
    "rule": "em",
@@ -1024,7 +1518,7 @@
    "raw": -1.051
   },
   {
-   "id": "v82",
+   "id": "v122",
    "text": "-0.76",
    "fmt": "s2",
    "rule": "em",
@@ -1036,7 +1530,7 @@
    "raw": -0.758
   },
   {
-   "id": "v83",
+   "id": "v123",
    "text": "+0.35",
    "fmt": "s2",
    "rule": "em",
@@ -1048,7 +1542,7 @@
    "raw": 0.353
   },
   {
-   "id": "v84",
+   "id": "v124",
    "text": "-0.62",
    "fmt": "s2",
    "rule": "em",
@@ -1060,7 +1554,7 @@
    "raw": -0.617
   },
   {
-   "id": "v85",
+   "id": "v125",
    "text": "61%",
    "fmt": "pct0",
    "rule": "em",
@@ -1072,7 +1566,7 @@
    "raw": 0.6133
   },
   {
-   "id": "v86",
+   "id": "v126",
    "text": "4",
    "fmt": "int",
    "rule": "em",
@@ -1084,7 +1578,7 @@
    "raw": 4
   },
   {
-   "id": "v87",
+   "id": "v127",
    "text": "14.2",
    "fmt": "n1",
    "rule": "em",
@@ -1096,7 +1590,7 @@
    "raw": 14.179
   },
   {
-   "id": "v88",
+   "id": "v128",
    "text": "0%",
    "fmt": "pct0",
    "rule": "em",
@@ -1108,7 +1602,7 @@
    "raw": 0.0
   },
   {
-   "id": "v89",
+   "id": "v129",
    "text": "4",
    "fmt": "int",
    "rule": "ufc_n",
@@ -1120,7 +1614,7 @@
    "raw": 4
   },
   {
-   "id": "v90",
+   "id": "v130",
    "text": "49.8%",
    "fmt": "pct1",
    "rule": "rs_angle",
@@ -1132,7 +1626,7 @@
    "raw": 0.4979
   },
   {
-   "id": "v91",
+   "id": "v131",
    "text": "233",
    "fmt": "intc",
    "rule": "rs_angle",
@@ -1144,7 +1638,7 @@
    "raw": 233
   },
   {
-   "id": "v92",
+   "id": "v132",
    "text": "50.4%",
    "fmt": "pct1",
    "rule": "rs_angle",
@@ -1156,7 +1650,7 @@
    "raw": 0.5044
   },
   {
-   "id": "v93",
+   "id": "v133",
    "text": "43.4%",
    "fmt": "pct1",
    "rule": "dbstat",
@@ -1168,7 +1662,7 @@
    "raw": 0.4337
   },
   {
-   "id": "v94",
+   "id": "v134",
    "text": "56.2%",
    "fmt": "pct1",
    "rule": "dbstat",
@@ -1180,7 +1674,7 @@
    "raw": 0.5621
   },
   {
-   "id": "v95",
+   "id": "v135",
    "text": "233",
    "fmt": "intc",
    "rule": "rs_angle",
@@ -1192,7 +1686,7 @@
    "raw": 233
   },
   {
-   "id": "v96",
+   "id": "v136",
    "text": "-11.9%",
    "fmt": "spp",
    "rule": "rs_angle",
@@ -1204,7 +1698,7 @@
    "raw": -0.119
   },
   {
-   "id": "v97",
+   "id": "v137",
    "text": "-23.7%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1216,7 +1710,7 @@
    "raw": -0.2374
   },
   {
-   "id": "v98",
+   "id": "v138",
    "text": "+0.7%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1228,7 +1722,7 @@
    "raw": 0.0069
   },
   {
-   "id": "v99",
+   "id": "v139",
    "text": "-4.1%",
    "fmt": "spp",
    "rule": "dbstat",
@@ -1239,7 +1733,7 @@
    "raw": -0.0407
   },
   {
-   "id": "v100",
+   "id": "v140",
    "text": "+145",
    "fmt": "ml",
    "rule": "fight",
@@ -1252,7 +1746,7 @@
    "raw": 145
   },
   {
-   "id": "v101",
+   "id": "v141",
    "text": "+210",
    "fmt": "ml",
    "rule": "fight",
@@ -1265,7 +1759,7 @@
    "raw": 210
   },
   {
-   "id": "v102",
+   "id": "v142",
    "text": "+180",
    "fmt": "ml",
    "rule": "fight",
@@ -1278,7 +1772,7 @@
    "raw": 180
   },
   {
-   "id": "v103",
+   "id": "v143",
    "text": "-175",
    "fmt": "ml",
    "rule": "fight",
@@ -1291,7 +1785,5 @@
    "raw": -175
   }
  ],
- "gaps": [
-  "Fight 1: no row in the Publish to site export; no model numbers shown."
- ]
+ "gaps": []
 }
