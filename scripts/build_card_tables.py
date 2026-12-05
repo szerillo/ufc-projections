@@ -69,15 +69,17 @@ def sec(name, cols): return f'<tr class="sec"><td colspan="{cols}"><span class="
 
 
 def ml_table(F, which):
-    head = '<thead><tr><th class="n">#</th><th class=l>Fighter</th><th>Model</th><th>Listed</th><th>Market</th><th>Edge</th></tr></thead>'
+    # Sean, Dec 4: no Market column (it was an empty header that pushed Edge out of line); Edge = model % minus listed %,
+    # shown on the % line of the row so it reads as the difference of the two percentages to its left.
+    head = '<thead><tr><th class="n">#</th><th class=l>Fighter</th><th>Model</th><th>Listed</th><th>Edge</th></tr></thead>'
     body = []
     for s_ in SEGS:
         fs = [f for f in F if f["seg"] == s_]
         if not fs: continue
-        body.append(sec(s_, 6))
+        body.append(sec(s_, 5))
         for f in fs:
             if f["pending"] or which not in f["side"]:
-                body.append(f'<tr><td class="n">{f["n"]}</td><td class="l nm" colspan="5">{f["a"]} <span class="vs">vs</span> {f["b"]}'
+                body.append(f'<tr><td class="n">{f["n"]}</td><td class="l nm" colspan="4">{f["a"]} <span class="vs">vs</span> {f["b"]}'
                             + (f'<div class="cg-pend-row"><span class="cg-pend">Projection pending</span> market prices are on the fight preview</div></td></tr>' if f.get("nomodel") else
                             f'<div class="cg-pend-row"><span class="cg-pend">Line pending</span> no numbers until the sheet\'s price matches this bout</div></td></tr>'))
                 continue
@@ -88,6 +90,10 @@ def ml_table(F, which):
             (bar.insert_before(vs) if bar else td.append(vs))
             n_td = soup(f'<td class="n">{f["n"]}</td>').td
             tr.insert(0, n_td)
+            ed = tr.find_all("td", recursive=False)[-1]; ch = ed.select_one(".ech")
+            if ch is not None:   # blank odds line, then the chip on the % line (same chip, same number)
+                ch = ch.extract(); ed.clear(); ed["class"] = "edge"
+                ed.append(soup('<span class="odds">&nbsp;</span>').span); pl = soup('<div class="pct"></div>').div; pl.append(ch); ed.append(pl)
             body.append(str(tr))
     lab = "Favorites" if which == "fav" else "Underdogs"
     return (f'<div class="stk" data-part="ml"><div class="stk-h"><span class="bullet"></span>Moneyline · model vs market · {lab}</div>'
@@ -231,6 +237,9 @@ EXTRA_CSS = """
 .ct-len .l2 .pct{font-size:9.5px;display:inline}
 .ct-len td.lab{font-size:9px;font-weight:800;letter-spacing:.4px;color:var(--text-muted);padding-left:0;padding-right:0;width:24px}
 .ct-len .ech{margin-top:0}
+/* Dec 4: moneyline Edge chip sits on the % line (blank odds line above it) */
+.ct-ml td.edge .pct{line-height:inherit}
+.ct-ml td.edge .ech{margin-top:0;padding:0 4px;line-height:inherit;font-size:inherit;vertical-align:baseline}
 """
 
 JS = """<script>(function(){

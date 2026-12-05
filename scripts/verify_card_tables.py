@@ -37,6 +37,14 @@ def main():
         h = S.select_one(".ff-header").get_text(" ", strip=True)
         if re.sub(r"· (Fight Form|Moneylines|Props)", "", h) != re.sub(r"· Fight Form", "", hdr_me): fails.append(f"{fn}: header differs from the main event preview")
         if S.select_one(".ff-foot") or S.select_one("details.xpl") or "Every number here" in S.get_text(): fails.append(f"{fn}: footnote, explainer or footer is back (removed Nov 13)")
+        for st in S.select('div.stk[data-part="ml"]'):   # Sean, Dec 4: no Market column; Edge chip on the % line
+            hd = [th.get_text(strip=True) for th in st.select("thead th")]
+            if hd != ["#", "Fighter", "Model", "Listed", "Edge"]: fails.append(f"{fn} ml: header {hd} (want # | Fighter | Model | Listed | Edge)")
+            for tr in st.select("tbody > tr"):
+                if tr.select_one(".cg-pend") or "sec" in (tr.get("class") or []): continue
+                tds = tr.find_all("td", recursive=False)
+                if len(tds) != 5: fails.append(f"{fn} ml row {tr.get_text(' ', strip=True)[:40]}: {len(tds)} cells, want 5")
+                elif not tds[-1].select_one(".pct > .ech"): fails.append(f"{fn} ml row {tr.get_text(' ', strip=True)[:40]}: edge chip not on the % line")
         for st in S.select("div.stk[data-part]"):
             part = st["data-part"]; seen = set(); cur = None
             for tr in st.select("tbody > tr"):
