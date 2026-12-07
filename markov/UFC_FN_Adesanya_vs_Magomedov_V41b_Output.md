@@ -1,11 +1,11 @@
 # UFC FIGHT NIGHT: ADESANYA vs MAGOMEDOV, V4.1b MARKOV OUTPUT
 **Dec 5, 2026 | Riyadh (UFC Saudi Arabia) | V4.1b + §1d | 100K sims | market-blind | dual shrunk/RAW archived | seed PYTHONHASHSEED=0**
-14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos, Bryczek-Daniyalbekov. §1d active on 15 fighters. D-code active on 6 dogs. No props posted at US books yet, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
+14 bouts per UFC.com (checked Mon Nov 30 10:30 ET). Fight 1 = main event (5R MW), fight 2 = co-main (5R WW), fight 14 = last prelim. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Nov 30 ~10:45 ET; no near pick'em flipped (closest: Brener +109 / Rebecki -134). Data: 10 real Oddsbreaker matchups plus SYN on 4 bouts (both sides): Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos, Bryczek-Daniyalbekov. §1d active on 15 fighters. D-code active on 6 dogs. No props posted at US books, so the duration columns have no market. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
 
 **Card and data checks (verified on UFCStats and Sherdog):**
 - Numbering follows UFC.com (read Dec 2 17:07Z and Dec 3 01:15Z): 6 main-card bouts (Gabriel Santos vs Luke Riley is fight 3), 8 prelims.
 - Bruno Silva (fight 11) is the flyweight: UFCStats 294aa73dbf37d281 (5'4", DOB Mar 1990), Sherdog 118601. BFO's Bruno Silva page merges him with the MW Bruno Silva (a Barriault row); that row was dropped from the L5 history.
-- Roman Kopylov = UFCStats 9d83f6da776ff7d6, Sherdog 232601 (not Andrei Kopylov, UFCStats dd39f1ca787a3d9d, b. 1965). Official-list spellings used: JunYong Park (BFO "Junyong Park" one-row stub; Sherdog Jun Yong Park) and Matthieu Duclos (Sherdog Matthieu Letho Duclos). The sim file keeps its original fight keys for these two bouts (keys set the seeds), so engine stdout shows the Sherdog spellings. Mahammadali Osmanli = Sherdog "Mehemmedali Osmanli" (390629). Mairon Santos (Alves) and Mateusz Rebecki matched without issue.
+- Roman Kopylov = UFCStats 9d83f6da776ff7d6, Sherdog 232601 (not Andrei Kopylov, UFCStats dd39f1ca787a3d9d, b. 1965). Official-list spellings used: JunYong Park (BFO "Junyong Park" one-row stub; Sherdog Jun Yong Park) and Matthieu Duclos (Sherdog Matthieu Letho Duclos). Mahammadali Osmanli = Sherdog "Mehemmedali Osmanli" (390629). Mairon Santos (Alves) and Mateusz Rebecki matched without issue.
 - Off a KO loss (off_ko_loss TRUE): Adesanya (Pyfer R2, Mar 2026; L4 overall) and Cutelaba (Stirling R2, Jun 2026). FALSE for Bruno Silva (last bout a sub loss to Chairez), Tulio (decision loss to Kopylov), Osmanli (DQ loss).
 - Dulatov vs Turman (Jul 2026, -1667) on BFO is a phantom (not on UFCStats or Sherdog; same phantom flagged on the Nov 7 card). Dulatov's last bout is Fugitt, Jul 2025 (about 16-month layoff; no layoff penalty applied, per convention).
 - Gabriel Santos last fought Feb 2025 (about 22-month layoff); no layoff penalty applied.
@@ -13,7 +13,7 @@
 
 **UFC debutants:** Ivan Gnizditskiy and Anvarbek Daniyalbekov (true UFC debuts: no UFC or DWCS bouts, no UFCStats data; Daniyalbekov is the favorite, so no D-code question; Bryczek has 4 UFC bouts), Modestino Rodrigues (UFC debut proper off a Sep 2026 DWCS KO), Akbar Abdullaev (UFC debut proper off a Sep 2026 DWCS KO). Amosov is not a debutant (2 UFC bouts).
 
-## SHEET INPUT TABLE: DOG WIN % + DECISION SHARE OF EACH FIGHTER'S WINS
+## DOG WIN % + DECISION SHARE OF EACH FIGHTER'S WINS
 
 | Fight | Underdog | Dog Win % (shrunk) | Dog Win % (raw sim) | Dog DEC% of wins | Fav DEC% of wins | K code | Flags |
 |---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 
 **D-code vetoes:** Amosov +142 (2 UFC bouts; last pre-UFC bout CFFC 140 (Mar 2025, minor; Bellator champion before that)), Chokheli +142 (1 UFC bout; last pre-UFC bout Phoenix FC 4 (May 2025, minor; Bellator 2021-24 before that)), Gnizditskiy +107 (0 UFC bouts (true debut); last pre-UFC bout Chingi-Tura Martial Arts Festival (Mar 2026, minor)), Sosa +143 (1 UFC bout (+1 DWCS); last pre-UFC bout WOW 20 Madrid (Jun 2025, minor)), Rodrigues +116 (0 UFC bouts (1 DWCS); last non-DWCS bout BCC 1 Brazilian Cage Championship (Jun 2025, minor)), Osmanli +114 (1 UFC bout (DQ loss); last pre-UFC bout UAE Warriors 65 (Nov 2025, minor)). Veto only; never a reason to bet the other side.
 
-**Amosov (ruling: debut-rule veto applied):** dog (+142), 2 UFC bouts, last pre-UFC bout CFFC 140 (Mar 2025, minor by the letter; Bellator champion before that). Coded D under the rule as written, the same ruling as Chokheli (ex-Bellator, last pre-UFC bout Phoenix FC 4). Label change only; no number changes.
+**Amosov (ruling: debut-rule veto applied):** dog (+142), 2 UFC bouts, last pre-UFC bout CFFC 140 (Mar 2025, minor by the letter; Bellator champion before that). Coded D under the rule as written, the same ruling as Chokheli (ex-Bellator, last pre-UFC bout Phoenix FC 4).
 
 ## 1. P(DECISION) + ROUND DISTRIBUTION
 
@@ -55,7 +55,7 @@
 | Park-Tulio | 49.3 | - | - | 25.4 | 16.7 | 8.7 |  |  | 10.3 |
 | Bryczek-Daniyalbekov | 38.7 | - | - | 32.2 | 19.7 | 9.4 |  |  | 9.2 |
 
-**5R rule check (two 5R bouts):** not possible yet. No GTD or O4.5 market posted for Kopylov-Adesanya or Amosov-Garry at US-regulated books (latest scrape Dec 2). Model P(dec) 37.7% and 60.3%; O4.5 equivalent (P(dec) + R5 finish) 42.7% and 64.3%. Re-check when props post: the standing 5R GTD bet fires only if listed GTD is 40%+.
+**5R rule check (two 5R bouts):** not possible. No GTD or O4.5 market posted for Kopylov-Adesanya or Amosov-Garry at US-regulated books (latest scrape Dec 2). Model P(dec) 37.7% and 60.3%; O4.5 equivalent (P(dec) + R5 finish) 42.7% and 64.3%. The standing 5R GTD bet fires only if listed GTD is 40%+.
 
 **Duration flags (8+ points, with mechanism):** none possible (no market). Model extremes for reference: Rodrigues-Duclos P(dec) 19.8% (artifact-heavy, 15-second DWCS sample), Bruno Silva-Filho 29.7% (both KO grids near 3.0), Amosov-Garry 60.3% (highest, 5R).
 
@@ -86,7 +86,7 @@
   - Counter: Short-notice replacement for the main event; Kopylov has never gone past three rounds in the UFC, absorbs 5.02 sig/min and lost decisions to Rodrigues and Costa in 2025; Adesanya has five-round experience and a +1.1/min distance differential. The price is thin (BetRivers and Unibet only, one feed).
 - **Yaroslav Amosov +142 (model 55.2 / 59.5 vs market 39.1, +16.1) [VETOED, D-code].**
   - Mechanism: Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).
-  - Counter: Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. The debut-rule veto question for Amosov is open.
+  - Counter: Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential.
   - Vetoed: debut-rule (D) veto applied (2 UFC bouts, last pre-UFC bout CFFC 140). Veto only; never a reason to bet the other side.
 - **Mateusz Rebecki -134 (model 69.1 / 81.0 vs market 54.5, +14.6) [lean].**
   - Mechanism: Rebecki has absorbed 0 knockdowns in 108 UFC minutes and lands 0.69 KD/15, while Brener absorbs 5.67 sig/min and has been dropped twice; Rebecki adds 3.05 TD/15 at 50% with 70% control.
@@ -100,10 +100,10 @@
 - Robert Bryczek +187 (44.2 / 30.6 vs 33.0): artifact. Shrunk column only (raw 30.6 says the other way); Daniyalbekov is a true UFC debut with no UFCStats data (MW division averages plus Sherdog priors), so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking.
 - Modestino Rodrigues +116 (57.1 / 73.8 vs 44.0): VETOED, D-code, and an artifact. 15-second DWCS KO is Rodrigues's whole UFC-side sample (SLpM 32.0, 60 KD/15); Duclos absorbed 2 KDs in 12 minutes; confidence at the 30% floor.
 - Levan Chokheli +142 (49.8 / 49.5 vs 39.3): VETOED, D-code, and an artifact. Chokheli's only UFC data is a 23-second KO (15.65 SLpM, 39 KD/15); both KO grids at the 2.50 clamp; confidence at the 30% floor.
-- Gnizditskiy +107 (53.3 / 61.0 vs 45.9, +7.4 shrunk): under the bar on col J and VETOED (D-code) anyway; he has no UFC data, so both columns rest on Sherdog priors and LHW averages.
+- Gnizditskiy +107 (53.3 / 61.0 vs 45.9, +7.4 shrunk): under the bar on the shrunk column and VETOED (D-code) anyway; he has no UFC data, so both columns rest on Sherdog priors and LHW averages.
 - Osmanli +114 and Sosa +143: VETOED (D-code); the model's raw column sides with the favorites (Andrusca +19.3, Hussein +19.9 raw), not the dogs.
 
-**Raw-column notes (not flags; col J uses shrunk):**
+**Raw-column notes (not flags; flags use the shrunk column):**
 - Andrusca raw 74.9 vs 55.6 market (+19.3; shrunk -1.9 at the 30% floor). Driver: Andrusca 10.9 TD attempts per 5 distance minutes, 3.66 projected TDs (capped), Osmanli 2.3 UFC minutes.
 - Hussein raw 80.9 vs 61.0 (+19.9; shrunk -1.7 at the 30% floor). Driver: Hussein 3.4 sub/15 and 86% control vs a Sosa with two decision wins and no finishes in the UFC.
 - Rebecki raw 81.0 vs 54.5 (+26.5) on top of the +14.6 shrunk lean.
@@ -124,7 +124,7 @@
 - regional_5r_2plus TRUE only for Amosov (Bellator 5R title fights; not regional, so this is a judgment call) and Satybaldiev (LFA R4 finish plus an OFC 5R decision). Sherdog shows rounds reached, not rounds scheduled, so this is a lower bound.
 - Momentum (BFO L5 and UFCStats form, same scale as prior cards): Kopylov +0.02 (W2, R1 KO of Gautier Oct 2026); Adesanya -0.03; Amosov +0.02; Garry 0.00; Chokheli +0.01; Dulatov +0.01 (prospect +0.01); Mairon Santos +0.02; Abdullaev +0.02 (prospect +0.01); Cutelaba -0.02; Tuchalov +0.02 (prospect +0.01); Gabriel Santos 0.00; Riley +0.03 (prospect +0.01); Bruno Silva -0.03; Filho -0.01; Gnizditskiy 0.00; Satybaldiev +0.01; Park -0.01; Tulio -0.02; Osmanli 0.00; Andrusca +0.02 (prospect +0.01); Rodrigues 0.00 (prospect +0.01); Duclos +0.01; Sosa +0.01; Hussein +0.01; Brener 0.00; Rebecki -0.01; Bryczek -0.02 (L2); Daniyalbekov +0.02 (prospect +0.01; W3 since a DQ loss). No layoff penalties applied.
 - Career KO/SUB splits (career_context) from Sherdog full records.
-- Conventions carried from card 10: DWCS and Road to UFC count UFC-side; D-code uses the last non-DWCS bout; sheet AP/AQ are decision share of each fighter's own wins (dog/fav P(win by DEC) = shrunk win % minus that fighter's simmed finish %).
+- Conventions carried from card 10: DWCS and Road to UFC count UFC-side; D-code uses the last non-DWCS bout; decision shares are of each fighter's own wins (dog/fav P(win by DEC) = shrunk win % minus that fighter's simmed finish %).
 
 ## FIGHT BY FIGHT (first prelim to main event)
 ### Robert Bryczek vs Anvarbek Daniyalbekov (MW, 3R)

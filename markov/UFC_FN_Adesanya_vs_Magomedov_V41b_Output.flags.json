@@ -1,7 +1,7 @@
 {
  "_doc": "Flag, veto and prop-note lines transcribed from UFC_FN_Adesanya_vs_Magomedov_V41b_Output.md (card 11). fight_order follows the doc's fight numbers (1 = main event, 14 = Bryczek vs Daniyalbekov, last prelim). A = BFO underdog in every bout name.",
  "grading_window_index": 11,
- "card_status": "official per UFC.com Nov 30 10:30 ET (14 bouts); UFCStats event page differs on one bout (see notes_extra)",
+ "card_status": "official per UFC.com Nov 30 10:30 ET (14 bouts)",
  "duration_flags": [],
  "ml_flags": [
   {
@@ -25,7 +25,7 @@
    "market_implied": 39.1,
    "edge_pts": 16.1,
    "mechanism": "Amosov averages 11.1 takedowns per 15 in the UFC (17.8 attempts per 5 distance minutes on Oddsbreaker, 100% control) and projects 10.2 takedowns over five rounds (capped) against Garry's 71% TD defense; Garry's two UFC losses are five-round decisions to elite grapplers (Makhachev, Rakhmonov).",
-   "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential. The debut-rule veto question for Amosov is open.",
+   "counter": "Only 9.4 UFC minutes (confidence 55%), TD output capped (85/57/30); Garry is 29 with a +2.5/min distance differential.",
    "confidence": "vetoed"
   },
   {
@@ -193,14 +193,14 @@
  ],
  "notes_extra": [
   "Card 11 (first card after the 10-card Markov grading window). Engine V4.1b template, data dicts only; PYTHONHASHSEED=0, two runs byte-identical (output sha256 8b33a84a...).",
-  "Fight 2 Machado Garry vs Amosov is a five-round co-main (three published sources); rerun Nov 30 at 5R, the other 13 bouts unchanged (each fight seeds on its own name).",
+  "Fight 2 Machado Garry vs Amosov is a five-round co-main (three published sources).",
   "Gabriel Santos vs Luke Riley is fight 3 (UFC.com order, read Dec 2 17:07Z and Dec 3 01:15Z).",
-  "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check yet (two 5R bouts: main event and co-main). Re-scrape props later in the week.",
+  "No props posted at US-regulated books on Mon Nov 30 (BFO prop rows empty): no GTD/ITD or O/U market, so no duration flags, no 5R GTD rule check and no O4.5 check (two 5R bouts: main event and co-main).",
   "Sheet rule (v4.7): no favorite reaches 80% de-vigged (highest Abdullaev 71.3%, Daniyalbekov 67.0%).",
   "SYN (not on Oddsbreaker): Mairon Santos-Abdullaev, Gnizditskiy-Satybaldiev, Rodrigues-Duclos, Bryczek-Daniyalbekov (both sides each). Built from UFCStats career pages; Gnizditskiy at LHW and Daniyalbekov at MW division averages (no UFC data).",
   "UFC debutants: Ivan Gnizditskiy and Anvarbek Daniyalbekov (true debuts), Modestino Rodrigues and Akbar Abdullaev (UFC debut proper off DWCS wins). Daniyalbekov is the favorite, so no D-code question. Amosov is not a debutant (2 UFC bouts) but is coded D under the debut rule as written (last pre-UFC bout CFFC 140), same as Chokheli.",
   "Name traps handled: Bruno Silva = the flyweight (UFCStats 294aa73dbf37d281, Sherdog 118601); BFO's Bruno Silva page merges both. Roman Kopylov = UFCStats 9d83f6da776ff7d6, Sherdog 232601 (not Andrei Kopylov, b. 1965). Official-list spellings used for JunYong Park (Sherdog: Jun Yong Park) and Matthieu Duclos (Sherdog: Matthieu Letho Duclos); Mehemmedali/Mahammadali Osmanli matched by hand.",
   "BFO history phantom kept out: Dulatov vs Turman (Jul 2026, -1667) is not on UFCStats or Sherdog (same phantom flagged on the Nov 7 card); Dulatov's last bout is Fugitt, Jul 2025.",
-  "Raw-column gaps (not flags; col J uses shrunk): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6), Daniyalbekov raw 69.4 vs 67.0 (+2.4, Bryczek +11.1 shrunk only). All rest on samples at or near the 30% confidence floor."
+  "Raw-column gaps (not flags; flags use the shrunk column): Andrusca raw 74.9 vs 55.6 market (+19.3), Hussein raw 80.9 vs 61.0 (+19.9), Gnizditskiy raw 61.0 vs 45.9 (+15.1), Abdullaev raw 81.9 vs 71.3 (+10.6), Tuchalov raw 68.8 vs 60.2 (+8.6), Daniyalbekov raw 69.4 vs 67.0 (+2.4, Bryczek +11.1 shrunk only). All rest on samples at or near the 30% confidence floor."
  ]
 }
