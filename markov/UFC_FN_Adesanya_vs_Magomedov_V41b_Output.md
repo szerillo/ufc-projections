@@ -13,7 +13,7 @@
 
 **UFC debutants:** Ivan Gnizditskiy and Anvarbek Daniyalbekov (true UFC debuts: no UFC or DWCS bouts, no UFCStats data; Daniyalbekov is the favorite, so no D-code question; Bryczek has 4 UFC bouts), Modestino Rodrigues (UFC debut proper off a Sep 2026 DWCS KO), Akbar Abdullaev (UFC debut proper off a Sep 2026 DWCS KO). Amosov is not a debutant (2 UFC bouts).
 
-## DOG WIN % + DECISION SHARE OF EACH FIGHTER'S WINS
+## SHEET INPUT TABLE: DOG WIN % + DECISION SHARE OF EACH FIGHTER'S WINS
 
 | Fight | Underdog | Dog Win % (shrunk) | Dog Win % (raw sim) | Dog DEC% of wins | Fav DEC% of wins | K code | Flags |
 |---|---|---|---|---|---|---|---|
