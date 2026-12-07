@@ -1,0 +1,1236 @@
+{
+ "slug": "ufc-335-oliveira-vs-lopes",
+ "title": "UFC 335: Oliveira vs Lopes",
+ "date": "2026-12-12",
+ "venue": "T-Mobile Arena, Las Vegas",
+ "engine_version": "V4.1b",
+ "partial": true,
+ "notes": [
+  "11 bouts per UFC.com (checked Mon Dec 7 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 3R: UFC.com lists it as a Heavyweight Bout with no title), fights 6-7 = prelims, fights 8-11 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Data: 7 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 8 fighters. D-code active on 3 dogs. Props posted at US books for the main event only. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
+  "Card 12 (second card after the 10-card Markov grading window). Engine V4.1b template, data dicts only (template sha256 751015ab, engine code outside the data dicts byte-identical); PYTHONHASHSEED=0, two runs byte-identical (output sha256 dfbb1ed3...).",
+  "Card per UFC.com (checked Mon Dec 7 2026): 11 bouts, 5 main card, 2 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich listed on UFC.com as a Heavyweight Bout (no title), simmed at 3 rounds.",
+  "UFCStats event page lists 13 bouts and BFO lists two extra bouts (King Green vs Jared Gordon, Angela Hill vs Shanelle Dyer). Neither is on UFC.com on Dec 7, so neither was simmed.",
+  "Dog/fav set from the US 4-book median (FanDuel, Caesars, BetRivers, Unibet) on BFO, scraped Mon Dec 7 ~12:20 ET; BFO split the card across two event IDs (4393 and 4394). Every bout name lists the underdog first (A = dog). No near pick'em (closest: Lopes +123 / Oliveira -154).",
+  "After the vig is removed, Pinas is the only favorite at 80% or more (84.9%, -867 / +525). Next: Pasley 74.1%, Haddon 72.9%.",
+  "SYN (not on Oddsbreaker at all; DWCS-only fighters): Chris Ewert, Quentin Pasley, Roque Conceicao, built from UFCStats. Real Oddsbreaker from the Any UFC Matchup tab: Damian Pinas, Junior Tafa (not Justin Tafa), Malcolm Wellmaker, John Yannis, Nilson Rojas (ages from UFCStats DOB).",
+  "UFC debutants: Chris Ewert, Quentin Pasley and Roque Conceicao are UFC debuts proper (no UFC bouts, DWCS only; all three have UFCStats data). No true debutant without UFCStats data. Ewert is the only debut underdog.",
+  "Name traps handled: Charles Oliveira (UFCStats 07225ba28ae309b6, Sherdog 30300) vs Charles Johnson (UFCStats 814e5233e2acf2ee, Sherdog 254715); Chris Padilla (Sherdog 124527), Chris Gutierrez (59736), Chris Ewert (Sherdog 'Christopher Ewert' 419404); Roque Conceicao = Sherdog 'Roque Conceicao Moreira Junior' 239909 (12-3 and both DWCS bouts match); Junior Tafa, not Justin Tafa, on Oddsbreaker; Diego Lopes = Sherdog 112531 (not Diego Lopes de Araujo).",
+  "BFO history corrected against UFCStats: Charles Johnson's 'Eduardo Henrique Aug 16 2026' row is a phantom (his Aug 15 2026 bout was a R3 sub win over Jose Ochoa 'Chapolin'); Ethyn Ewing's Billy Brand / Santos Verdinez rows are regional bouts (A1 Combat Nov 2025, LFA 200), not UFC; Pereira's Jon Jones / Tom Aspinall rows are future-event props.",
+  "Off a KO loss (off_ko_loss TRUE): Alex Pereira (Gane R2, Jun 2026), Junior Tafa (Baraniewski R1, Jun 2026), Malcolm Wellmaker (Tanzilovi R2, Oct 2026), Nilson Rojas (Hasan R2, Aug 2026). FALSE for Hooper (KO losses in Aug 2025 and Mar 2026, then a sub win Jul 2026) and Ewert (LFA TKO loss Mar 2026, then two MFL wins).",
+  "UFCStats logs Lopes's 2021 DWCS decision loss to Brito with time 0:12; counted as 15:00.",
+  "Raw-column gaps (not flags; col J uses shrunk): Haddon raw 83.0 vs 72.9 market (+10.1; shrunk -4.8), Cavalcanti raw +24.7, Yannis raw +22.4 (vetoed), Rojas raw +20.7 (vetoed), Johnson raw +19.3, Lopes raw +12.4.",
+  "Per-fighter finish, SS median, TD ladder and P(KD) are in the source doc only; SS mean and TD projection come from the raw-stats CSV."
+ ],
+ "archive_tsv": "Diego Lopes vs Charles Oliveira\t54.5\t54.9\t28.4\t13.0\t27.4\t20.6\t12.4\t6.4\t4.8\nAlex Pereira vs Sergei Pavlovich\t42.8\t39.3\t21.6\t7.0\t47.0\t22.3\t9.1\t0.0\t0.0\nCharles Johnson vs Brandon Moreno\t52.5\t52.8\t61.7\t11.6\t17.9\t13.2\t7.2\t0.0\t0.0\nChris Ewert vs Damian Pinas\t38.6\t12.0\t30.7\t8.2\t38.8\t21.0\t9.5\t0.0\t0.0\nKyler Phillips vs Ethyn Ewing\t38.2\t28.6\t65.3\t11.9\t16.1\t12.0\t6.6\t0.0\t0.0\nChase Hooper vs Chris Padilla\t37.8\t30.3\t45.2\t9.9\t27.8\t18.1\t9.0\t0.0\t0.0\nChris Gutierrez vs Cody Haddon\t31.9\t17.0\t59.7\t11.4\t19.1\t13.7\t7.5\t0.0\t0.0\nJunior Tafa vs Quentin Pasley\t44.1\t30.4\t24.3\t7.4\t43.8\t22.5\t9.3\t0.0\t0.0\nJacqueline Cavalcanti vs Michelle Montague\t56.8\t67.0\t84.4\t13.6\t6.9\t5.5\t3.2\t0.0\t0.0\nJohn Yannis vs Malcolm Wellmaker\t53.2\t60.5\t30.7\t8.2\t38.3\t21.4\t9.6\t0.0\t0.0\nNilson Rojas vs Roque Conceicao\t51.4\t54.6\t32.7\t8.5\t36.9\t20.9\t9.5\t0.0\t0.0",
+ "fights": [
+  {
+   "order": 1,
+   "bout": "Diego Lopes vs Charles Oliveira",
+   "weight_class": "Lightweight",
+   "rounds": 5,
+   "is_main_event": true,
+   "fighters": [
+    {
+     "name": "Diego Lopes",
+     "side": "dog",
+     "market_odds": 123,
+     "model_win_shrunk": 54.5,
+     "model_win_raw": 54.9,
+     "dec_share_of_wins": 4.0,
+     "badges": [],
+     "ss_mean": 44.5,
+     "td_proj": 0.82,
+     "tape": {
+      "age": 32.0,
+      "height": "5' 11\"",
+      "reach": 72.0,
+      "stance": "Orthodox",
+      "record": "28-8-0",
+      "slpm": 3.79,
+      "sapm": 4.65,
+      "str_acc": 0.47,
+      "str_def": 0.46,
+      "td_avg": 0.82,
+      "td_acc": 0.46,
+      "td_def": 0.68,
+      "sub_avg": 1.3
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Charles Oliveira",
+     "side": "fav",
+     "market_odds": -154,
+     "model_win_shrunk": 45.5,
+     "model_win_raw": 45.1,
+     "dec_share_of_wins": 58.0,
+     "badges": [],
+     "ss_mean": 51.2,
+     "td_proj": 1.59,
+     "tape": {
+      "age": 37.2,
+      "height": "5' 10\"",
+      "reach": 74.0,
+      "stance": "Orthodox",
+      "record": "37-11-0 (1 NC)",
+      "slpm": 3.23,
+      "sapm": 3.05,
+      "str_acc": 0.55,
+      "str_def": 0.48,
+      "td_avg": 2.29,
+      "td_acc": 0.39,
+      "td_def": 0.54,
+      "sub_avg": 2.6
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 28.4,
+    "market_gtd_devig": 28.6,
+    "gap": -0.2,
+    "round_dist": [
+     27.4,
+     20.6,
+     12.4,
+     6.4,
+     4.8
+    ],
+    "exp_minutes": 13.0
+   },
+   "result": null
+  },
+  {
+   "order": 2,
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "weight_class": "Heavyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Alex Pereira",
+     "side": "dog",
+     "market_odds": 163,
+     "model_win_shrunk": 42.8,
+     "model_win_raw": 39.3,
+     "dec_share_of_wins": 39.0,
+     "badges": [],
+     "ss_mean": 30.2,
+     "td_proj": 0.03,
+     "tape": {
+      "age": 39.4,
+      "height": "6' 4\"",
+      "reach": 79.0,
+      "stance": "Orthodox",
+      "record": "13-4-0",
+      "slpm": 5.01,
+      "sapm": 3.72,
+      "str_acc": 0.61,
+      "str_def": 0.52,
+      "td_avg": 0.11,
+      "td_acc": 0.5,
+      "td_def": 0.8,
+      "sub_avg": 0.2
+     },
+     "data_quality": "OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Sergei Pavlovich",
+     "side": "fav",
+     "market_odds": -200,
+     "model_win_shrunk": 57.2,
+     "model_win_raw": 60.7,
+     "dec_share_of_wins": 9.0,
+     "badges": [],
+     "ss_mean": 28.9,
+     "td_proj": 0.11,
+     "tape": {
+      "age": 34.6,
+      "height": "6' 3\"",
+      "reach": 84.0,
+      "stance": "Southpaw",
+      "record": "21-3-0",
+      "slpm": 4.49,
+      "sapm": 3.58,
+      "str_acc": 0.44,
+      "str_def": 0.56,
+      "td_avg": 0.47,
+      "td_acc": 0.25,
+      "td_def": 0.75,
+      "sub_avg": 0.0
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 21.6,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     47.0,
+     22.3,
+     9.1
+    ],
+    "exp_minutes": 7.0
+   },
+   "result": null
+  },
+  {
+   "order": 3,
+   "bout": "Charles Johnson vs Brandon Moreno",
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Charles Johnson",
+     "side": "dog",
+     "market_odds": 183,
+     "model_win_shrunk": 52.5,
+     "model_win_raw": 52.8,
+     "dec_share_of_wins": 66.0,
+     "badges": [],
+     "ss_mean": 48.0,
+     "td_proj": 0.28,
+     "tape": {
+      "age": 35.9,
+      "height": "5' 9\"",
+      "reach": 70.0,
+      "stance": "Switch",
+      "record": "20-9-0",
+      "slpm": 4.6,
+      "sapm": 3.93,
+      "str_acc": 0.49,
+      "str_def": 0.55,
+      "td_avg": 0.44,
+      "td_acc": 0.14,
+      "td_def": 0.66,
+      "sub_avg": 0.4
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Brandon Moreno",
+     "side": "fav",
+     "market_odds": -235,
+     "model_win_shrunk": 47.5,
+     "model_win_raw": 47.2,
+     "dec_share_of_wins": 57.0,
+     "badges": [],
+     "ss_mean": 45.1,
+     "td_proj": 0.91,
+     "tape": {
+      "age": 33.0,
+      "height": "5' 7\"",
+      "reach": 70.0,
+      "stance": "Orthodox",
+      "record": "24-10-2",
+      "slpm": 3.86,
+      "sapm": 3.69,
+      "str_acc": 0.43,
+      "str_def": 0.59,
+      "td_avg": 1.39,
+      "td_acc": 0.41,
+      "td_def": 0.67,
+      "sub_avg": 0.4
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 61.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     17.9,
+     13.2,
+     7.2
+    ],
+    "exp_minutes": 11.6
+   },
+   "result": null
+  },
+  {
+   "order": 4,
+   "bout": "Chris Ewert vs Damian Pinas",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Chris Ewert",
+     "side": "dog",
+     "market_odds": 525,
+     "model_win_shrunk": 38.6,
+     "model_win_raw": 12.0,
+     "dec_share_of_wins": 15.0,
+     "badges": [
+      "D-CODE",
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 36.8,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 33.3,
+      "height": "6' 0\"",
+      "reach": 75.0,
+      "stance": "Orthodox",
+      "record": "9-2-0",
+      "slpm": 3.4,
+      "sapm": 4.33,
+      "str_acc": 0.37,
+      "str_def": 0.5,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.42,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (15.0 UFC-side min); SYN (not on Oddsbreaker); §1d; D-CODE; UFC debut proper (0 UFC bouts; 1 DWCS loss Aug 2025)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Damian Pinas",
+     "side": "fav",
+     "market_odds": -867,
+     "model_win_shrunk": 61.4,
+     "model_win_raw": 88.0,
+     "dec_share_of_wins": 41.0,
+     "badges": [
+      "SYN",
+      "THIN SAMPLE"
+     ],
+     "ss_mean": 42.6,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 24.8,
+      "height": "6' 1\"",
+      "reach": 79.0,
+      "stance": "Orthodox",
+      "record": "11-1-0",
+      "slpm": 6.05,
+      "sapm": 5.56,
+      "str_acc": 0.63,
+      "str_def": 0.41,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.85,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (10.2 UFC-side min)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 30.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     38.8,
+     21.0,
+     9.5
+    ],
+    "exp_minutes": 8.2
+   },
+   "result": null
+  },
+  {
+   "order": 5,
+   "bout": "Kyler Phillips vs Ethyn Ewing",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Kyler Phillips",
+     "side": "dog",
+     "market_odds": 215,
+     "model_win_shrunk": 38.2,
+     "model_win_raw": 28.6,
+     "dec_share_of_wins": 41.0,
+     "badges": [],
+     "ss_mean": 55.2,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 31.5,
+      "height": "5' 8\"",
+      "reach": 72.0,
+      "stance": "Orthodox",
+      "record": "12-5-0",
+      "slpm": 4.75,
+      "sapm": 3.83,
+      "str_acc": 0.43,
+      "str_def": 0.58,
+      "td_avg": 2.82,
+      "td_acc": 0.47,
+      "td_def": 0.75,
+      "sub_avg": 0.3
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Ethyn Ewing",
+     "side": "fav",
+     "market_odds": -279,
+     "model_win_shrunk": 61.8,
+     "model_win_raw": 71.4,
+     "dec_share_of_wins": 80.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 67.1,
+     "td_proj": 0.83,
+     "tape": {
+      "age": 30.8,
+      "height": "5' 6\"",
+      "reach": 69.0,
+      "stance": "Orthodox",
+      "record": "10-2-0",
+      "slpm": 7.44,
+      "sapm": 4.53,
+      "str_acc": 0.55,
+      "str_def": 0.63,
+      "td_avg": 1.68,
+      "td_acc": 0.6,
+      "td_def": 1.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (26.7 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 65.3,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     16.1,
+     12.0,
+     6.6
+    ],
+    "exp_minutes": 11.9
+   },
+   "result": null
+  },
+  {
+   "order": 6,
+   "bout": "Chase Hooper vs Chris Padilla",
+   "weight_class": "Lightweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Chase Hooper",
+     "side": "dog",
+     "market_odds": 184,
+     "model_win_shrunk": 37.8,
+     "model_win_raw": 30.3,
+     "dec_share_of_wins": 31.0,
+     "badges": [],
+     "ss_mean": 45.9,
+     "td_proj": 0.7,
+     "tape": {
+      "age": 27.2,
+      "height": "6' 1\"",
+      "reach": 74.0,
+      "stance": "Southpaw",
+      "record": "17-5-1",
+      "slpm": 4.44,
+      "sapm": 2.97,
+      "str_acc": 0.49,
+      "str_def": 0.39,
+      "td_avg": 2.5,
+      "td_acc": 0.32,
+      "td_def": 0.55,
+      "sub_avg": 2.2
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Chris Padilla",
+     "side": "fav",
+     "market_odds": -237,
+     "model_win_shrunk": 62.2,
+     "model_win_raw": 69.7,
+     "dec_share_of_wins": 54.0,
+     "badges": [],
+     "ss_mean": 47.7,
+     "td_proj": 0.82,
+     "tape": {
+      "age": 31.2,
+      "height": "5' 9\"",
+      "reach": 74.0,
+      "stance": "Orthodox",
+      "record": "18-6-1",
+      "slpm": 6.67,
+      "sapm": 4.85,
+      "str_acc": 0.54,
+      "str_def": 0.51,
+      "td_avg": 1.1,
+      "td_acc": 0.29,
+      "td_def": 0.83,
+      "sub_avg": 0.4
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 45.2,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     27.8,
+     18.1,
+     9.0
+    ],
+    "exp_minutes": 9.9
+   },
+   "result": null
+  },
+  {
+   "order": 7,
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Chris Gutierrez",
+     "side": "dog",
+     "market_odds": 250,
+     "model_win_shrunk": 31.9,
+     "model_win_raw": 17.0,
+     "dec_share_of_wins": 26.0,
+     "badges": [],
+     "ss_mean": 40.5,
+     "td_proj": 0.1,
+     "tape": {
+      "age": 35.6,
+      "height": "5' 9\"",
+      "reach": 67.0,
+      "stance": "Orthodox",
+      "record": "22-7-2",
+      "slpm": 4.4,
+      "sapm": 2.65,
+      "str_acc": 0.57,
+      "str_def": 0.63,
+      "td_avg": 0.3,
+      "td_acc": 0.3,
+      "td_def": 0.67,
+      "sub_avg": 0.1
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Cody Haddon",
+     "side": "fav",
+     "market_odds": -335,
+     "model_win_shrunk": 68.1,
+     "model_win_raw": 83.0,
+     "dec_share_of_wins": 75.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 65.4,
+     "td_proj": 1.85,
+     "tape": {
+      "age": 28.3,
+      "height": "5' 7\"",
+      "reach": 69.0,
+      "stance": "Orthodox",
+      "record": "9-1-0",
+      "slpm": 8.84,
+      "sapm": 2.72,
+      "str_acc": 0.56,
+      "str_def": 0.62,
+      "td_avg": 2.96,
+      "td_acc": 0.35,
+      "td_def": 0.83,
+      "sub_avg": 0.6
+     },
+     "data_quality": "THIN SAMPLE (25.3 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 59.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     19.1,
+     13.7,
+     7.5
+    ],
+    "exp_minutes": 11.4
+   },
+   "result": null
+  },
+  {
+   "order": 8,
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Junior Tafa",
+     "side": "dog",
+     "market_odds": 268,
+     "model_win_shrunk": 44.1,
+     "model_win_raw": 30.4,
+     "dec_share_of_wins": 12.0,
+     "badges": [],
+     "ss_mean": 24.3,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 30.2,
+      "height": "6' 3\"",
+      "reach": 75.0,
+      "stance": "Orthodox",
+      "record": "7-6-0",
+      "slpm": 3.53,
+      "sapm": 2.7,
+      "str_acc": 0.52,
+      "str_def": 0.52,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.72,
+      "sub_avg": 0.0
+     },
+     "data_quality": "OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Quentin Pasley",
+     "side": "fav",
+     "market_odds": -352,
+     "model_win_shrunk": 55.9,
+     "model_win_raw": 69.6,
+     "dec_share_of_wins": 34.0,
+     "badges": [
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 32.3,
+     "td_proj": 1.11,
+     "tape": {
+      "age": 25.2,
+      "height": "6' 4\"",
+      "reach": 78.0,
+      "stance": "Orthodox",
+      "record": "4-0-0",
+      "slpm": 5.98,
+      "sapm": 2.99,
+      "str_acc": 0.62,
+      "str_def": 0.39,
+      "td_avg": 3.2,
+      "td_acc": 1.0,
+      "td_def": 1.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (4.7 UFC-side min); SYN (not on Oddsbreaker); §1d; UFC debut proper (0 UFC bouts; 1 DWCS win Sep 2026)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 24.3,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     43.8,
+     22.5,
+     9.3
+    ],
+    "exp_minutes": 7.4
+   },
+   "result": null
+  },
+  {
+   "order": 9,
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "weight_class": "Women's Bantamweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Jacqueline Cavalcanti",
+     "side": "dog",
+     "market_odds": 124,
+     "model_win_shrunk": 56.8,
+     "model_win_raw": 67.0,
+     "dec_share_of_wins": 90.0,
+     "badges": [],
+     "ss_mean": 53.0,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 29.3,
+      "height": "5' 8\"",
+      "reach": 70.0,
+      "stance": "Orthodox",
+      "record": "10-2-0",
+      "slpm": 5.3,
+      "sapm": 2.98,
+      "str_acc": 0.46,
+      "str_def": 0.68,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.85,
+      "sub_avg": 0.0
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Michelle Montague",
+     "side": "fav",
+     "market_odds": -155,
+     "model_win_shrunk": 43.2,
+     "model_win_raw": 33.0,
+     "dec_share_of_wins": 76.0,
+     "badges": [
+      "§1d"
+     ],
+     "ss_mean": 39.2,
+     "td_proj": 1.19,
+     "tape": {
+      "age": 33.0,
+      "height": "5' 9\"",
+      "reach": 68.0,
+      "stance": "Southpaw",
+      "record": "8-0-0",
+      "slpm": 2.77,
+      "sapm": 2.47,
+      "str_acc": 0.48,
+      "str_def": 0.41,
+      "td_avg": 3.5,
+      "td_acc": 0.53,
+      "td_def": 0.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "§1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 84.4,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     6.9,
+     5.5,
+     3.2
+    ],
+    "exp_minutes": 13.6
+   },
+   "result": null
+  },
+  {
+   "order": 10,
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "weight_class": "Featherweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "John Yannis",
+     "side": "dog",
+     "market_odds": 150,
+     "model_win_shrunk": 53.2,
+     "model_win_raw": 60.5,
+     "dec_share_of_wins": 47.0,
+     "badges": [
+      "D-CODE",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 32.7,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 32.4,
+      "height": "5' 7\"",
+      "reach": 70.0,
+      "stance": "Southpaw",
+      "record": "10-5-0",
+      "slpm": 3.56,
+      "sapm": 4.07,
+      "str_acc": 0.49,
+      "str_def": 0.62,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.8,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (21.4 UFC-side min); §1d; D-CODE",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Malcolm Wellmaker",
+     "side": "fav",
+     "market_odds": -186,
+     "model_win_shrunk": 46.8,
+     "model_win_raw": 39.5,
+     "dec_share_of_wins": 13.0,
+     "badges": [],
+     "ss_mean": 33.8,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 32.5,
+      "height": "5' 10\"",
+      "reach": 71.0,
+      "stance": "Switch",
+      "record": "10-3-0",
+      "slpm": 4.12,
+      "sapm": 4.37,
+      "str_acc": 0.5,
+      "str_def": 0.5,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.47,
+      "sub_avg": 0.0
+     },
+     "data_quality": "OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 30.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     38.3,
+     21.4,
+     9.6
+    ],
+    "exp_minutes": 8.2
+   },
+   "result": null
+  },
+  {
+   "order": 11,
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Nilson Rojas",
+     "side": "dog",
+     "market_odds": 180,
+     "model_win_shrunk": 51.4,
+     "model_win_raw": 54.6,
+     "dec_share_of_wins": 37.0,
+     "badges": [
+      "D-CODE",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 42.8,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 27.6,
+      "height": "5' 6\"",
+      "reach": 63.0,
+      "stance": "Orthodox",
+      "record": "9-1-0",
+      "slpm": 4.42,
+      "sapm": 7.1,
+      "str_acc": 0.5,
+      "str_def": 0.58,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.0,
+      "sub_avg": 0.0
+     },
+     "data_quality": "THIN SAMPLE (7.5 UFC-side min); §1d; D-CODE; OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Roque Conceicao",
+     "side": "fav",
+     "market_odds": -230,
+     "model_win_shrunk": 48.6,
+     "model_win_raw": 45.4,
+     "dec_share_of_wins": 28.0,
+     "badges": [
+      "SYN",
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 50.5,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 27.1,
+      "height": "5' 5\"",
+      "reach": 68.0,
+      "stance": "Orthodox",
+      "record": "12-3-0",
+      "slpm": 4.81,
+      "sapm": 5.67,
+      "str_acc": 0.5,
+      "str_def": 0.42,
+      "td_avg": 0.0,
+      "td_acc": 0.0,
+      "td_def": 0.0,
+      "sub_avg": 5.2
+     },
+     "data_quality": "THIN SAMPLE (5.8 UFC-side min); SYN (not on Oddsbreaker); §1d; UFC debut proper (0 UFC bouts; DWCS 1-1, 2025-26)",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 32.7,
+    "market_gtd_devig": null,
+    "gap": null,
+    "round_dist": [
+     36.9,
+     20.9,
+     9.5
+    ],
+    "exp_minutes": 8.5
+   },
+   "result": null
+  }
+ ],
+ "duration_flags": [],
+ "ml_flags": [
+  {
+   "fight_order": 1,
+   "side": "Diego Lopes",
+   "market_odds": 123,
+   "model_shrunk": 54.5,
+   "model_raw": 54.9,
+   "market_implied": 42.5,
+   "edge_pts": 11.9,
+   "mechanism": "Oliveira is 37.2 and has been stopped in 9 of his 11 UFC losses (5 KO/TKO, 4 sub), including the R1 KO by Topuria in Jun 2025, with 6 knockdowns absorbed in 295 UFC minutes; Lopes has 6 knockdowns in 132 UFC-side minutes (0.68/15), has never been dropped in the UFC and has 5 of 7 UFC-side wins by stoppage, so the KO grid on Oliveira reads 2.35 (age multiplier included) and the sim gives Lopes 52.5% by stoppage (KO 41.1).",
+   "counter": "Lopes built his UFC run at featherweight (one short-notice 165 lb catchweight) and this bout is at lightweight; Oliveira has 21 UFC finishes with 2.6 sub attempts per 15 and is on a W2 (Gamrot sub, Holloway five-round decision Mar 2026); both of Lopes's UFC losses are five-round decisions to Volkanovski.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 3,
+   "side": "Charles Johnson",
+   "market_odds": 183,
+   "model_shrunk": 52.5,
+   "model_raw": 52.8,
+   "market_implied": 33.5,
+   "edge_pts": 19.0,
+   "mechanism": "Johnson out-lands Moreno at distance (5.7 vs 4.7 sig/min on Oddsbreaker, 4.60 vs 3.86 career on UFCStats) and has stopped 87 of 130 takedown attempts (67% TDD); with P(dec) 61.7% the round scoring decides it, and Moreno is 2-2 in his last four with a R2 KO loss to Taira (Dec 2025).",
+   "counter": "Volume and scoring mechanism, not durability (KO grids 1.15 / 1.11 are level). Moreno is a former champion with 59% striking defense and a 1.39 TD/15 wrestling layer; Johnson is 35.9 and 9-7 in the UFC. Market -235 on Moreno.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 9,
+   "side": "Jacqueline Cavalcanti",
+   "market_odds": 124,
+   "model_shrunk": 56.8,
+   "model_raw": 67.0,
+   "market_implied": 42.3,
+   "edge_pts": 14.5,
+   "mechanism": "Montague has 7 distance minutes in the UFC and absorbs 9.2 sig/min there (Oddsbreaker; 41% striking defense on UFCStats), while Cavalcanti lands 6.0 at distance (+2.7 differential), has stopped 18 of 21 takedowns and has never been finished; with P(dec) 84.4% the bout is decided on the cards and the engine projects Montague only 1.19 takedowns (70/34/12).",
+   "counter": "Montague is 8-0 with 6 rear-naked chokes and 93% control once she gets there, but has only 30 UFC minutes (confidence 40%); Cavalcanti is off a decision loss to Vieira and has 0 UFC takedowns. The structural women's-favorite lean points to Montague.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 10,
+   "side": "John Yannis",
+   "market_odds": 150,
+   "model_shrunk": 53.2,
+   "model_raw": 60.5,
+   "market_implied": 38.1,
+   "edge_pts": 15.1,
+   "mechanism": "Wellmaker is off a R2 KO loss to Tanzilovi (Oct 2026) on an L3 and has been stopped in 2 of 3 UFC-side losses; Yannis has 1 knockdown in 21 UFC minutes and the KO grid on Wellmaker reads 2.42; confidence sits at the 30% floor (Yannis 21 UFC minutes).",
+   "counter": "D-code (3 UFC bouts, last pre-UFC bout Fury FC 104). Wellmaker has 4 knockdowns in 39 UFC-side minutes (1.54/15) and the KO grid on Yannis reads 2.73; Yannis was submitted by Bashi in R1.",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 11,
+   "side": "Nilson Rojas",
+   "market_odds": 180,
+   "model_shrunk": 51.4,
+   "model_raw": 54.6,
+   "market_implied": 33.9,
+   "edge_pts": 17.5,
+   "mechanism": "Conceicao absorbed 3 knockdowns in 5.8 DWCS minutes (7.74/15) and was R1 TKO'd by Rodriguez in Oct 2025; Rojas has 7 UFC minutes. Both samples are tiny, so confidence sits at the 30% floor.",
+   "counter": "D-code (1 UFC bout, last pre-UFC bout Inka 59) and an artifact: Rojas is off a R2 KO loss in his UFC debut (Aug 2026) and Conceicao has 10 finishes in 11 pre-UFC wins plus a DWCS triangle win (Oct 2026).",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 4,
+   "side": "Chris Ewert",
+   "market_odds": 525,
+   "model_shrunk": 38.6,
+   "model_raw": 12.0,
+   "market_implied": 15.1,
+   "edge_pts": 23.5,
+   "mechanism": "Shrunk column only (raw 12.0 says the other way): Pinas has 10.2 UFC-side minutes with 5 knockdowns (7.32/15, P(KD) 40% clamped) and Ewert 15 DWCS minutes, so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking.",
+   "counter": "D-code (0 UFC bouts, last non-DWCS bout MFL 5). Artifact as well.",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 8,
+   "side": "Junior Tafa",
+   "market_odds": 268,
+   "model_shrunk": 44.1,
+   "model_raw": 30.4,
+   "market_implied": 25.9,
+   "edge_pts": 18.2,
+   "mechanism": "Shrunk column only (raw 30.4 is +4.5, under the bar): Pasley has one 4.7-minute DWCS bout, so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking.",
+   "counter": "Tafa is off a R1 KO loss to Baraniewski (Jun 2026) and has been stopped in 5 of 6 UFC losses.",
+   "confidence": "artifact"
+  },
+  {
+   "fight_order": 5,
+   "side": "Kyler Phillips",
+   "market_odds": 215,
+   "model_shrunk": 38.2,
+   "model_raw": 28.6,
+   "market_implied": 30.1,
+   "edge_pts": 8.1,
+   "mechanism": "Shrunk column only (raw 28.6 is -1.5 vs market): Ewing has 27 UFC minutes, so confidence is 55% and the 0.50 anchor supplies the gap.",
+   "counter": "Phillips is on an L3 (three decision losses); Ewing is 2-0 in the UFC with a +3.2/min distance differential.",
+   "confidence": "artifact"
+  }
+ ],
+ "prop_notes": [
+  {
+   "fight_order": 1,
+   "text": "Main event (5R): only bout with props posted. GTD +230 / ITD -310 de-vig GTD 28.6% vs model 28.4% (gap -0.2): no duration flag. 5R GTD rule does not fire (listed GTD under 40%). O2.5 -104 / U2.5 -116 de-vig over 48.7% vs model 45.5%. O4.5 not posted."
+  },
+  {
+   "fight_order": 1,
+   "text": "SS 5R: Oliveira 51.2 mean / 45.8 median and Lopes 44.5 / 39.1 over 13.0 expected minutes. Mean-set lines: lean the under. Lopes P(KD) 34%; Oliveira 1.59 projected TDs (80/47/21)."
+  },
+  {
+   "fight_order": 2,
+   "text": "Heavyweight, 3R: P(dec) 21.6%, ends in R1 47.0%. Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
+  },
+  {
+   "fight_order": 4,
+   "text": "Pinas P(KD) 40% clamped (5 KDs in 10.2 UFC-side minutes): treat it and the fav -3.5 (44.4%) as artifacts. Ewert SYN (DWCS only). Both TD projections 0.00 (no UFC TD data)."
+  },
+  {
+   "fight_order": 5,
+   "text": "Phillips TD 0.00 is an artifact: Ewing's 100% TDD is 11 of 11 over 27 UFC minutes, which zeroes Phillips's 2.82 TD/15. Ewing 0.83 TDs (57/20/5)."
+  },
+  {
+   "fight_order": 6,
+   "text": "Hooper-Padilla: no flag (Hooper +4.5 shrunk, Padilla +3.1 raw). Hooper's 16.6% sub share vs Padilla's 28.0% KO share; Hooper has been KO'd twice in his last three (Gibson Jr. Mar 2026, Hernandez Aug 2025) and Padilla has 27% P(KD). Padilla 0.82 TDs (56/20/5), Hooper 0.70 (50/16/3)."
+  },
+  {
+   "fight_order": 7,
+   "text": "Haddon 1.85 TDs (84/55/28) and SS 65.4 mean rest on 22 UFC minutes (8.84 SLpM, 2.96 TD/15). Gutierrez 0.10 TDs is real (0.30 TD/15)."
+  },
+  {
+   "fight_order": 8,
+   "text": "Tafa-Pasley ends in R1 43.8%; Pasley SYN (one 4.7-minute DWCS KO), so his SS 32.3 and TD 1.11 are thin. Tafa 0.00 TDs is real (no UFC takedowns)."
+  },
+  {
+   "fight_order": 9,
+   "text": "Cavalcanti-Montague P(dec) 84.4% (highest on the card); Montague 1.19 TDs (70/34/12). Cavalcanti 0.00 TDs is real. SS: Cavalcanti 53.0 / 47.6, Montague 39.2 / 33.8."
+  },
+  {
+   "fight_order": 10,
+   "text": "Yannis-Wellmaker: both TD projections 0.00 (neither has a UFC takedown); KO grids 2.42 and 2.73; R1 38.3%."
+  },
+  {
+   "fight_order": 11,
+   "text": "Rojas-Conceicao: Conceicao SYN (DWCS only); his 7.74 KD absorbed per 15 is a 5.8-minute sample. Both TD projections 0.00 (no UFC TD data)."
+  },
+  {
+   "fight_order": 2,
+   "text": "Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%."
+  }
+ ],
+ "vetoes": [
+  {
+   "fight_order": 4,
+   "side": "Chris Ewert",
+   "market_odds": 525,
+   "code": "D",
+   "reason": "D-code: underdog with 0 UFC bouts (1 DWCS loss, Aug 2025); last non-DWCS bout MFL 5 (Aug 2026, Mexico, minor; LFA 228 TKO loss before that). Automatic no-bet."
+  },
+  {
+   "fight_order": 10,
+   "side": "John Yannis",
+   "market_odds": 150,
+   "code": "D",
+   "reason": "D-code: underdog with 3 UFC bouts; last pre-UFC bout Fury FC 104 (May 2025, minor). Automatic no-bet."
+  },
+  {
+   "fight_order": 11,
+   "side": "Nilson Rojas",
+   "market_odds": 180,
+   "code": "D",
+   "reason": "D-code: underdog with 1 UFC bout (R2 KO loss); last pre-UFC bout Inka 59 (Jul 2026, Peru, minor). Automatic no-bet."
+  }
+ ],
+ "source_doc": "markov/UFC_335_Oliveira_vs_Lopes_V41b_Output.md",
+ "source_csv": "markov/UFC_335_Oliveira_vs_Lopes_Raw_Stats.csv"
+}
