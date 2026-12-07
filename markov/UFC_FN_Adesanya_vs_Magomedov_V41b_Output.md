@@ -5,7 +5,7 @@
 **Card and data checks (verified on UFCStats and Sherdog):**
 - MAIN-EVENT SWAP (Dec 2; agentmma.com, SI, MMA Sucka; UFC.com still showed the original main event at 19:30 ET): Roman Kopylov replaces the original opponent (withdrew, health) vs Israel Adesanya, MW, 5 rounds. Only that bout was simmed (same engine, seed scheme and settings); the other 13 bouts are byte-identical to the Dec 2 card-swap run. Kopylov is the underdog at +135 / Adesanya -167 (BetRivers and Unibet only, same Kambi feed; FanDuel and Caesars not posted at 00:27Z Dec 3). Kopylov is real Oddsbreaker data from the Any UFC Matchup tab (13 UFC bouts, so no §1d and no D code; short-notice replacement noted, no K code for it).
 - CARD SWAP (Dec 2, UFC.com and UFCStats): Anvarbek Daniyalbekov vs Robert Bryczek (MW, 3R) is on as the last prelim (fight 14). Only that bout was simmed (same engine, seed scheme and settings); the other 13 bouts are byte-identical to the Nov 30 run. Its price is the Dec 2 US median (Bryczek +187 / Daniyalbekov -240, scraped 23:21Z); the other 13 keep their Nov 30 run prices.
-- Numbering follows UFC.com (C1 Chrome reads Dec 2 17:07Z and Dec 3 01:15Z): 6 main-card bouts (Gabriel Santos vs Luke Riley is fight 3), 8 prelims. Reorder only on Dec 2 20:53 ET; no number changed.
+- Numbering follows UFC.com (read Dec 2 17:07Z and Dec 3 01:15Z): 6 main-card bouts (Gabriel Santos vs Luke Riley is fight 3), 8 prelims.
 - Bruno Silva (fight 11) is the flyweight: UFCStats 294aa73dbf37d281 (5'4", DOB Mar 1990), Sherdog 118601. BFO's Bruno Silva page merges him with the MW Bruno Silva (a Barriault row); that row was dropped from the L5 history.
 - Roman Kopylov = UFCStats 9d83f6da776ff7d6, Sherdog 232601 (not Andrei Kopylov, UFCStats dd39f1ca787a3d9d, b. 1965). Official-list spellings used: JunYong Park (BFO "Junyong Park" one-row stub; Sherdog Jun Yong Park) and Matthieu Duclos (Sherdog Matthieu Letho Duclos). The sim file keeps its original fight keys for these two bouts (keys set the seeds), so engine stdout shows the Sherdog spellings. Mahammadali Osmanli = Sherdog "Mehemmedali Osmanli" (390629). Mairon Santos (Alves) and Mateusz Rebecki matched without issue.
 - Off a KO loss (off_ko_loss TRUE): Adesanya (Pyfer R2, Mar 2026; L4 overall) and Cutelaba (Stirling R2, Jun 2026). FALSE for Bruno Silva (last bout a sub loss to Chairez), Tulio (decision loss to Kopylov), Osmanli (DQ loss).
@@ -123,7 +123,7 @@
 - Gnizditskiy: no UFCStats data at all. SYN at LHW division averages (50/50, control 50%, SLpM 4.0, SApM 3.8, TD 37%, 1.6 TD att per 5, TDD 60%); no ufc_stats entry; kd_stats carries only age, gender, ufc_fights 0, sub_loss_rate and pre_ufc, so division means and Sherdog §1d priors apply. finish_rate left out for Osmanli (0 UFC wins), per the engine note.
 - Tiny-sample KD rates kept raw, per the Nov 7 precedent (Lorenco 14.75): Rodrigues 60.0, Abdullaev 47.4, Chokheli 39.1, Dulatov 4.4 KD/15. The engine's K=5 regression and the 2.50 KO-grid clamp absorb them; the outputs are labelled artifacts.
 - sub_att_per15 = UFCStats Sub. Avg., capped at 3.0 (Amosov 3.2 and Hussein 3.4 capped). sub_loss_rate = (sub losses + 1)/(losses + 4): UFC-observed for fighters with 4+ UFC-side bouts, Sherdog career for the 3-or-fewer group.
-- regional_5r_2plus TRUE only for Amosov (Bellator 5R title fights; not regional, so this is a judgment call: listed for Kirk) and Satybaldiev (LFA R4 finish plus an OFC 5R decision). Sherdog shows rounds reached, not rounds scheduled, so this is a lower bound.
+- regional_5r_2plus TRUE only for Amosov (Bellator 5R title fights; not regional, so this is a judgment call) and Satybaldiev (LFA R4 finish plus an OFC 5R decision). Sherdog shows rounds reached, not rounds scheduled, so this is a lower bound.
 - Momentum (BFO L5 and UFCStats form, same scale as prior cards): Kopylov +0.02 (W2, R1 KO of Gautier Oct 2026); Adesanya -0.03; Amosov +0.02; Garry 0.00; Chokheli +0.01; Dulatov +0.01 (prospect +0.01); Mairon Santos +0.02; Abdullaev +0.02 (prospect +0.01); Cutelaba -0.02; Tuchalov +0.02 (prospect +0.01); Gabriel Santos 0.00; Riley +0.03 (prospect +0.01); Bruno Silva -0.03; Filho -0.01; Gnizditskiy 0.00; Satybaldiev +0.01; Park -0.01; Tulio -0.02; Osmanli 0.00; Andrusca +0.02 (prospect +0.01); Rodrigues 0.00 (prospect +0.01); Duclos +0.01; Sosa +0.01; Hussein +0.01; Brener 0.00; Rebecki -0.01; Bryczek -0.02 (L2); Daniyalbekov +0.02 (prospect +0.01; W3 since a DQ loss). No layoff penalties applied.
 - Career KO/SUB splits (career_context) from Sherdog full records.
 - Conventions carried from card 10: DWCS and Road to UFC count UFC-side; D-code uses the last non-DWCS bout; sheet AP/AQ are decision share of each fighter's own wins (dog/fav P(win by DEC) = shrunk win % minus that fighter's simmed finish %).
@@ -300,13 +300,5 @@ Mahammadali Osmanli vs Pavel Andrusca	42.5	25.1	56.0	11.0	21.5	14.8	7.8	0.0	0.0
 JunYong Park vs Marco Tulio	51.4	52.2	49.3	10.3	25.4	16.7	8.7	0.0	0.0
 Robert Bryczek vs Anvarbek Daniyalbekov	44.2	30.6	38.7	9.2	32.2	19.7	9.4	0.0	0.0
 ```
-
-## Open questions for Kirk
-- Amosov D-rule: left uncoded per your note. Chokheli has the same ex-Bellator shape and IS coded D by the rule as written (last pre-UFC bout Phoenix FC 4). I took the conservative option (veto stands). If Sean exempts Amosov, decide Chokheli the same way.
-- Card swap resolved Dec 2: Daniyalbekov vs Bryczek simmed (Sean approved, item D1).
-- Props: none posted at US books on Mon. The duration table, 5R GTD rule and O4.5 check need a props re-scrape later in the week. No engine re-run needed (the model is market-blind).
-- Bout 2 rerun at 5R per C1 (five-round co-main): only bout 2 changed; old 3R numbers are in the run log and the HANDOFF addendum.
-- Amosov regional_5r_2plus set TRUE on the strength of Bellator five-round title fights (Bellator isn't regional). This is the conservative read (slightly more durable, decides more). Flip to FALSE if you read the rule strictly.
-- grading_window_index set to 11 (first card after the 10-card window). Change it if C1 wants a different label.
 
 *Card 11 (first card after the 10-card grading window). A = BFO underdog on every row. Files: fnadm_sim_v41b.py + fnadm_* data files; run with PYTHONHASHSEED=0.*
