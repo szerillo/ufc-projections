@@ -110,3 +110,11 @@
   slug: "fn_adesanya_magomedov"
   first_fight_utc: "2026-12-05T15:00:00+00:00"
   main_event_utc: "2026-12-05T21:00:00+00:00"
+
+# Dec 12 2026, Las Vegas (C1, Dec 7): UFC.com times per Kirk's fight-week note: early prelims 22:00Z, prelims 00:00Z,
+# main card 02:00Z (Dec 13). main_event_utc is a polling stop, set 3 h after the main card start. The name must match the
+# start of BettingPros' card label: CONFIRM with odds_feed_guard once the feed lists the card.
+- name: "UFC 335: Oliveira vs. Lopes"
+  slug: "ufc_335"
+  first_fight_utc: "2026-12-12T22:00:00+00:00"
+  main_event_utc: "2026-12-13T05:00:00+00:00"
