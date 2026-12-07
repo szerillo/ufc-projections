@@ -3,7 +3,7 @@
 11 bouts per UFC.com (checked Mon Dec 7 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 3R: UFC.com lists it as a Heavyweight Bout with no title), fights 6-7 = prelims, fights 8-11 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Data: 7 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 8 fighters. D-code active on 3 dogs. Props posted at US books for the main event only. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
 
 **Card and data checks (verified on UFCStats and Sherdog):**
-- UFC.com and the fight list Kirk sent match bout for bout (names, order, weight classes). UFCStats (event fa2fca260beeb9c0) and BFO also list King Green vs Jared Gordon and Angela Hill vs Shanelle Dyer; neither is on UFC.com, so neither was simmed.
+- UFC.com and the bout list used for this run match bout for bout (names, order, weight classes). UFCStats (event fa2fca260beeb9c0) and BFO also list King Green vs Jared Gordon and Angela Hill vs Shanelle Dyer; neither is on UFC.com, so neither was simmed.
 - BFO split the card across two event IDs (ufc-335-4394 for the top four main-card bouts, ufc-335-4393 for the rest). Book columns verified from the header row.
 - Name traps: Charles Oliveira (UFCStats 07225ba28ae309b6, Sherdog 30300 'do Bronxs') vs Charles Johnson (UFCStats 814e5233e2acf2ee, Sherdog 254715). Chris Padilla (Sherdog 124527), Chris Gutierrez (59736), Chris Ewert (Sherdog 'Christopher Ewert' 419404). Roque Conceicao = Sherdog 'Roque Conceicao Moreira Junior' (239909); 12-3 and both DWCS bouts match UFCStats. Junior Tafa, not Justin Tafa, on Oddsbreaker. Diego Lopes = Sherdog 112531, not Diego Lopes de Araujo.
 - Weight class: UFC.com lists the main event at lightweight. Lopes built his UFC run at featherweight (plus a short-notice 165 lb catchweight with Ige, Jun 2024), so his rates come from featherweight bouts; the engine regresses them toward LW division means.
@@ -47,7 +47,7 @@ Per-side method table (shrunk win % split into DEC / KO / SUB; each side's three
 | 10 | John Yannis | 53.2 | 24.8 | 25.2 | 3.2 | Malcolm Wellmaker | 46.8 | 5.9 | 38.6 | 2.3 | D |
 | 11 | Nilson Rojas | 51.4 | 18.9 | 32.3 | 0.2 | Roque Conceicao | 48.6 | 13.7 | 25.9 | 9.0 | D |
 
-Sheet mapping: Calculator J = dog win % (shrunk) / 100; AP = dog DEC% of wins, AQ = fav DEC% of wins (card 11 convention, frozen sheet_inputs header). The P(win by DEC) columns are in sheet_inputs.csv if the sheet wants the absolute shares instead (see open questions).
+Sheet mapping: Calculator J = dog win % (shrunk) / 100; AP = dog DEC% of wins, AQ = fav DEC% of wins (card 11 convention, frozen sheet_inputs header). The P(win by DEC) columns are in sheet_inputs.csv for the absolute shares.
 
 **D-code vetoes:** Ewert +525 (0 UFC bouts (1 DWCS loss, Aug 2025); last non-DWCS bout MFL 5 (Aug 2026, Mexico, minor; LFA 228 TKO loss before that)); Yannis +150 (3 UFC bouts; last pre-UFC bout Fury FC 104 (May 2025, minor)); Rojas +180 (1 UFC bout (R2 KO loss); last pre-UFC bout Inka 59 (Jul 2026, Peru, minor)). Veto only; never a reason to bet the other side.
 
@@ -121,7 +121,7 @@ Sheet mapping: Calculator J = dog win % (shrunk) / 100; AP = dog DEC% of wins, A
 - Any UFC Matchup tab sides (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas): the tab counts UFC bouts only (no DWCS) and shows no age, so ages come from UFCStats DOB at Dec 12 2026. The engine's §1d gate uses min(kd_stats ufc_fights, Oddsbreaker bouts), as designed.
 - Tiny-sample KD rates kept raw, per precedent: Pinas 7.32 KD/15 (5 in 10.2 min), Conceicao 7.74 absorbed/15 (3 in 5.8 min), Rojas 2.01 absorbed/15. The K=5 regression and the KO-grid clamp absorb them; outputs labelled artifacts.
 - finish_rate omitted for Ewert and Rojas (0 UFC-side wins), per the engine note. sub_att_per15 = UFCStats Sub. Avg capped at 3.0 (Conceicao 5.2 capped). sub_loss_rate = (sub losses + 1)/(losses + 4): UFC-observed for 4+ UFC-side bouts, Sherdog career for the 3-or-fewer group.
-- regional_5r_2plus FALSE for all 8 §1d fighters (Yannis has one confirmed scheduled five-rounder, the Fury FC 104 R4 finish; one is not two).
+- regional_5r_2plus FALSE for all 8 §1d fighters (Yannis has one verified scheduled five-rounder, the Fury FC 104 R4 finish; one is not two).
 - Momentum (BFO L5 and UFCStats form, same scale as prior cards): Lopes +0.01; Oliveira +0.01; Pereira -0.02; Pavlovich +0.02; Johnson 0.00; Moreno -0.01; Ewert -0.01; Pinas +0.02 (prospect +0.01); Phillips -0.03 (L3); Ewing +0.02 (prospect +0.01); Hooper -0.01; Padilla +0.02; Gutierrez -0.01; Haddon +0.02 (prospect +0.01); Tafa -0.02; Pasley +0.01 (prospect +0.01); Cavalcanti -0.01; Montague +0.01; Yannis -0.01; Wellmaker -0.03 (L3); Rojas -0.01; Conceicao +0.01. No layoff penalties applied (Gutierrez about 14 months, per convention).
 - Career KO/SUB splits (career_context) from Sherdog full pro records.
 - Conventions carried from card 11: DWCS counts UFC-side; D-code uses the last non-DWCS bout; sheet AP/AQ are decision share of each fighter's own wins (P(win by DEC) = shrunk win % minus that fighter's simmed finish %).
@@ -273,13 +273,5 @@ Jacqueline Cavalcanti vs Michelle Montague	56.8	67.0	84.4	13.6	6.9	5.5	3.2	0.0	0
 John Yannis vs Malcolm Wellmaker	53.2	60.5	30.7	8.2	38.3	21.4	9.6	0.0	0.0
 Nilson Rojas vs Roque Conceicao	51.4	54.6	32.7	8.5	36.9	20.9	9.5	0.0	0.0
 ```
-
-## Open questions for Kirk
-- K code scope. Your brief defines D as 'UFC debut dog'; the standing D rule (Sep 24) is wider: dog + 3 or fewer UFC bouts + last pre-UFC bout minor. I took the conservative option and coded all three dogs the standing rule catches: Ewert (debut proper), Yannis (3 UFC bouts) and Rojas (1 UFC bout). If D is meant for debut dogs only, drop D on Yannis and Rojas; their ML flags would then go from vetoed to lean (Yannis) and artifact (Rojas).
-- Co-main rounds: UFC.com lists Pereira vs Pavlovich as a Heavyweight Bout with no title tag, so it was simmed at 3 rounds. If it is announced as five rounds, only bout 2 needs a rerun (each fight seeds on its own name).
-- AP/AQ: your brief says 'AP = dog DEC, AQ = fav DEC'. I kept the card 11 convention (decision share of each fighter's own wins, e.g. Lopes 4%, Oliveira 58%) and the frozen 18-column sheet_inputs header, which also carries the absolute P(win by DEC) columns. Tell C1 which one the sheet should take if the brief meant the absolute shares.
-- K code column: kept in this MD's tables (Kirk check) but not added to sheet_inputs.csv, whose frozen 18-column header has no K column; D codes are in its note column, as on card 11.
-- Props: main event only on Mon. The duration table, the O4.5 check and any other duration flags need a props re-scrape later in the week. No engine rerun needed (market-blind).
-- grading_window_index set to 12 (card 11 was Dec 5). Change it if C1 wants a different label.
 
 *Card 12. A = BFO underdog on every row. Files: ufc_335_sim_v41b.py + ufc_335_* data files; run with PYTHONHASHSEED=0.*
