@@ -47,7 +47,7 @@ Per-side method table (shrunk win % split into DEC / KO / SUB; each side's three
 | 10 | John Yannis | 53.2 | 24.8 | 25.2 | 3.2 | Malcolm Wellmaker | 46.8 | 5.9 | 38.6 | 2.3 | D |
 | 11 | Nilson Rojas | 51.4 | 18.9 | 32.3 | 0.2 | Roque Conceicao | 48.6 | 13.7 | 25.9 | 9.0 | D |
 
-Sheet mapping: Calculator J = dog win % (shrunk) / 100; AP = dog DEC% of wins, AQ = fav DEC% of wins (card 11 convention, frozen sheet_inputs header). The P(win by DEC) columns are in sheet_inputs.csv for the absolute shares.
+Reading the table: dog win % is the shrunk sim number (out of 100); Dog DEC% and Fav DEC% are each fighter's decision share of their own wins (card 11 convention). The per-side method table above gives the absolute P(win by DEC) shares.
 
 **D-code vetoes:** Ewert +525 (0 UFC bouts (1 DWCS loss, Aug 2025); last non-DWCS bout MFL 5 (Aug 2026, Mexico, minor; LFA 228 TKO loss before that)); Yannis +150 (3 UFC bouts; last pre-UFC bout Fury FC 104 (May 2025, minor)); Rojas +180 (1 UFC bout (R2 KO loss); last pre-UFC bout Inka 59 (Jul 2026, Peru, minor)). Veto only; never a reason to bet the other side.
 
@@ -107,7 +107,7 @@ Sheet mapping: Calculator J = dog win % (shrunk) / 100; AP = dog DEC% of wins, A
 - Junior Tafa +268 (44.1 / 30.4 vs 25.9): artifact. Shrunk column only (raw 30.4 is +4.5, under the bar): Pasley has one 4.7-minute DWCS bout, so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking. Tafa is off a R1 KO loss to Baraniewski (Jun 2026) and has been stopped in 5 of 6 UFC losses.
 - Kyler Phillips +215 (38.2 / 28.6 vs 30.1): artifact. Shrunk column only (raw 28.6 is -1.5 vs market): Ewing has 27 UFC minutes, so confidence is 55% and the 0.50 anchor supplies the gap. Phillips is on an L3 (three decision losses); Ewing is 2-0 in the UFC with a +3.2/min distance differential.
 
-**Raw-column notes (not flags; col J uses shrunk):**
+**Raw-column notes (not flags; flags use the shrunk column):**
 - Haddon raw 83.0 vs 72.9 market (+10.1; shrunk -4.8 at confidence 55%). Driver: Haddon 8.84 SLpM and 2.96 TD/15 over 22 UFC minutes vs Gutierrez's 0.30 TD/15; Gutierrez is 35.6 and off a decision loss (Oct 2025).
 - Cavalcanti raw +24.7 and Lopes raw +12.4 agree with their lean flags; Johnson raw +19.3 agrees with his.
 - Yannis raw +22.4 and Rojas raw +20.7: both D-vetoed, both at the 30% confidence floor.
@@ -124,7 +124,7 @@ Sheet mapping: Calculator J = dog win % (shrunk) / 100; AP = dog DEC% of wins, A
 - regional_5r_2plus FALSE for all 8 §1d fighters (Yannis has one verified scheduled five-rounder, the Fury FC 104 R4 finish; one is not two).
 - Momentum (BFO L5 and UFCStats form, same scale as prior cards): Lopes +0.01; Oliveira +0.01; Pereira -0.02; Pavlovich +0.02; Johnson 0.00; Moreno -0.01; Ewert -0.01; Pinas +0.02 (prospect +0.01); Phillips -0.03 (L3); Ewing +0.02 (prospect +0.01); Hooper -0.01; Padilla +0.02; Gutierrez -0.01; Haddon +0.02 (prospect +0.01); Tafa -0.02; Pasley +0.01 (prospect +0.01); Cavalcanti -0.01; Montague +0.01; Yannis -0.01; Wellmaker -0.03 (L3); Rojas -0.01; Conceicao +0.01. No layoff penalties applied (Gutierrez about 14 months, per convention).
 - Career KO/SUB splits (career_context) from Sherdog full pro records.
-- Conventions carried from card 11: DWCS counts UFC-side; D-code uses the last non-DWCS bout; sheet AP/AQ are decision share of each fighter's own wins (P(win by DEC) = shrunk win % minus that fighter's simmed finish %).
+- Conventions carried from card 11: DWCS counts UFC-side; D-code uses the last non-DWCS bout; decision shares are of each fighter's own wins (P(win by DEC) = shrunk win % minus that fighter's simmed finish %).
 
 ## FIGHT BY FIGHT (first early prelim to main event)
 ### Nilson Rojas vs Roque Conceicao (FLW, 3R)
