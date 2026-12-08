@@ -1,0 +1,191 @@
+{
+ "_doc": "Flag, veto and prop-note lines transcribed from UFC_335_Oliveira_vs_Lopes_V41b_Output.md (card 12). fight_order follows the doc's fight numbers (UFC.com order: 1 = main event, 11 = last early prelim). A = BFO underdog in every bout name.",
+ "grading_window_index": 12,
+ "card_status": "official per UFC.com Mon Dec 7 2026 (11 bouts); UFCStats event page and BFO list 2 extra bouts not on UFC.com (see notes_extra)",
+ "duration_flags": [],
+ "ml_flags": [
+  {
+   "fight_order": 1,
+   "side": "Diego Lopes",
+   "market_odds": 123,
+   "model_shrunk": 54.5,
+   "model_raw": 54.9,
+   "market_implied": 42.5,
+   "edge_pts": 11.9,
+   "mechanism": "Oliveira is 37.2 and has been stopped in 9 of his 11 UFC losses (5 KO/TKO, 4 sub), including the R1 KO by Topuria in Jun 2025, with 6 knockdowns absorbed in 295 UFC minutes; Lopes has 6 knockdowns in 132 UFC-side minutes (0.68/15), has never been dropped in the UFC and has 5 of 7 UFC-side wins by stoppage, so the KO grid on Oliveira reads 2.35 (age multiplier included) and the sim gives Lopes 52.5% by stoppage (KO 41.1).",
+   "counter": "Lopes built his UFC run at featherweight (one short-notice 165 lb catchweight) and this bout is at lightweight; Oliveira has 21 UFC finishes with 2.6 sub attempts per 15 and is on a W2 (Gamrot sub, Holloway five-round decision Mar 2026); both of Lopes's UFC losses are five-round decisions to Volkanovski.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 3,
+   "side": "Charles Johnson",
+   "market_odds": 183,
+   "model_shrunk": 52.5,
+   "model_raw": 52.8,
+   "market_implied": 33.5,
+   "edge_pts": 19.0,
+   "mechanism": "Johnson out-lands Moreno at distance (5.7 vs 4.7 sig/min on Oddsbreaker, 4.60 vs 3.86 career on UFCStats) and has stopped 87 of 130 takedown attempts (67% TDD); with P(dec) 61.7% the round scoring decides it, and Moreno is 2-2 in his last four with a R2 KO loss to Taira (Dec 2025).",
+   "counter": "Volume and scoring mechanism, not durability (KO grids 1.15 / 1.11 are level). Moreno is a former champion with 59% striking defense and a 1.39 TD/15 wrestling layer; Johnson is 35.9 and 9-7 in the UFC. Market -235 on Moreno.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 9,
+   "side": "Jacqueline Cavalcanti",
+   "market_odds": 124,
+   "model_shrunk": 56.8,
+   "model_raw": 67.0,
+   "market_implied": 42.3,
+   "edge_pts": 14.5,
+   "mechanism": "Montague has 7 distance minutes in the UFC and absorbs 9.2 sig/min there (Oddsbreaker; 41% striking defense on UFCStats), while Cavalcanti lands 6.0 at distance (+2.7 differential), has stopped 18 of 21 takedowns and has never been finished; with P(dec) 84.4% the bout is decided on the cards and the engine projects Montague only 1.19 takedowns (70/34/12).",
+   "counter": "Montague is 8-0 with 6 rear-naked chokes and 93% control once she gets there, but has only 30 UFC minutes (confidence 40%); Cavalcanti is off a decision loss to Vieira and has 0 UFC takedowns. The structural women's-favorite lean points to Montague.",
+   "confidence": "lean"
+  },
+  {
+   "fight_order": 10,
+   "side": "John Yannis",
+   "market_odds": 150,
+   "model_shrunk": 53.2,
+   "model_raw": 60.5,
+   "market_implied": 38.1,
+   "edge_pts": 15.1,
+   "mechanism": "Wellmaker is off a R2 KO loss to Tanzilovi (Oct 2026) on an L3 and has been stopped in 2 of 3 UFC-side losses; Yannis has 1 knockdown in 21 UFC minutes and the KO grid on Wellmaker reads 2.42; confidence sits at the 30% floor (Yannis 21 UFC minutes).",
+   "counter": "D-code (3 UFC bouts, last pre-UFC bout Fury FC 104). Wellmaker has 4 knockdowns in 39 UFC-side minutes (1.54/15) and the KO grid on Yannis reads 2.73; Yannis was submitted by Bashi in R1.",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 11,
+   "side": "Nilson Rojas",
+   "market_odds": 180,
+   "model_shrunk": 51.4,
+   "model_raw": 54.6,
+   "market_implied": 33.9,
+   "edge_pts": 17.5,
+   "mechanism": "Conceicao absorbed 3 knockdowns in 5.8 DWCS minutes (7.74/15) and was R1 TKO'd by Rodriguez in Oct 2025; Rojas has 7 UFC minutes. Both samples are tiny, so confidence sits at the 30% floor.",
+   "counter": "D-code (1 UFC bout, last pre-UFC bout Inka 59) and an artifact: Rojas is off a R2 KO loss in his UFC debut (Aug 2026) and Conceicao has 10 finishes in 11 pre-UFC wins plus a DWCS triangle win (Oct 2026).",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 4,
+   "side": "Chris Ewert",
+   "market_odds": 525,
+   "model_shrunk": 38.6,
+   "model_raw": 12.0,
+   "market_implied": 15.1,
+   "edge_pts": 23.5,
+   "mechanism": "Shrunk column only (raw 12.0 says the other way): Pinas has 10.2 UFC-side minutes with 5 knockdowns (7.32/15, P(KD) 40% clamped) and Ewert 15 DWCS minutes, so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking.",
+   "counter": "D-code (0 UFC bouts, last non-DWCS bout MFL 5). Artifact as well.",
+   "confidence": "vetoed"
+  },
+  {
+   "fight_order": 8,
+   "side": "Junior Tafa",
+   "market_odds": 268,
+   "model_shrunk": 44.1,
+   "model_raw": 30.4,
+   "market_implied": 25.9,
+   "edge_pts": 18.2,
+   "mechanism": "Shrunk column only (raw 30.4 is +4.5, under the bar): Pasley has one 4.7-minute DWCS bout, so confidence sits at the 30% floor and the shrunk number is the 0.50 anchor talking.",
+   "counter": "Tafa is off a R1 KO loss to Baraniewski (Jun 2026) and has been stopped in 5 of 6 UFC losses.",
+   "confidence": "artifact"
+  },
+  {
+   "fight_order": 5,
+   "side": "Kyler Phillips",
+   "market_odds": 215,
+   "model_shrunk": 38.2,
+   "model_raw": 28.6,
+   "market_implied": 30.1,
+   "edge_pts": 8.1,
+   "mechanism": "Shrunk column only (raw 28.6 is -1.5 vs market): Ewing has 27 UFC minutes, so confidence is 55% and the 0.50 anchor supplies the gap.",
+   "counter": "Phillips is on an L3 (three decision losses); Ewing is 2-0 in the UFC with a +3.2/min distance differential.",
+   "confidence": "artifact"
+  }
+ ],
+ "vetoes": [
+  {
+   "fight_order": 4,
+   "side": "Chris Ewert",
+   "market_odds": 525,
+   "code": "D",
+   "reason": "D-code: underdog with 0 UFC bouts (1 DWCS loss, Aug 2025); last non-DWCS bout MFL 5 (Aug 2026, Mexico, minor; LFA 228 TKO loss before that). Automatic no-bet."
+  },
+  {
+   "fight_order": 10,
+   "side": "John Yannis",
+   "market_odds": 150,
+   "code": "D",
+   "reason": "D-code: underdog with 3 UFC bouts; last pre-UFC bout Fury FC 104 (May 2025, minor). Automatic no-bet."
+  },
+  {
+   "fight_order": 11,
+   "side": "Nilson Rojas",
+   "market_odds": 180,
+   "code": "D",
+   "reason": "D-code: underdog with 1 UFC bout (R2 KO loss); last pre-UFC bout Inka 59 (Jul 2026, Peru, minor). Automatic no-bet."
+  }
+ ],
+ "prop_notes": [
+  {
+   "fight_order": 1,
+   "text": "Main event (5R): only bout with props posted. GTD +230 / ITD -310 de-vig GTD 28.6% vs model 28.4% (gap -0.2): no duration flag. 5R GTD rule does not fire (listed GTD under 40%). O2.5 -104 / U2.5 -116 de-vig over 48.7% vs model 45.5%. O4.5 not posted."
+  },
+  {
+   "fight_order": 1,
+   "text": "SS 5R: Oliveira 51.2 mean / 45.8 median and Lopes 44.5 / 39.1 over 13.0 expected minutes. Mean-set lines: lean the under. Lopes P(KD) 34%; Oliveira 1.59 projected TDs (80/47/21)."
+  },
+  {
+   "fight_order": 2,
+   "text": "Heavyweight, 3R: P(dec) 21.6%, ends in R1 47.0%. Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
+  },
+  {
+   "fight_order": 4,
+   "text": "Pinas P(KD) 40% clamped (5 KDs in 10.2 UFC-side minutes): treat it and the fav -3.5 (44.4%) as artifacts. Ewert SYN (DWCS only). Both TD projections 0.00 (no UFC TD data)."
+  },
+  {
+   "fight_order": 5,
+   "text": "Phillips TD 0.00 is an artifact: Ewing's 100% TDD is 11 of 11 over 27 UFC minutes, which zeroes Phillips's 2.82 TD/15. Ewing 0.83 TDs (57/20/5)."
+  },
+  {
+   "fight_order": 6,
+   "text": "Hooper-Padilla: no flag (Hooper +4.5 shrunk, Padilla +3.1 raw). Hooper's 16.6% sub share vs Padilla's 28.0% KO share; Hooper has been KO'd twice in his last three (Gibson Jr. Mar 2026, Hernandez Aug 2025) and Padilla has 27% P(KD). Padilla 0.82 TDs (56/20/5), Hooper 0.70 (50/16/3)."
+  },
+  {
+   "fight_order": 7,
+   "text": "Haddon 1.85 TDs (84/55/28) and SS 65.4 mean rest on 22 UFC minutes (8.84 SLpM, 2.96 TD/15). Gutierrez 0.10 TDs is real (0.30 TD/15)."
+  },
+  {
+   "fight_order": 8,
+   "text": "Tafa-Pasley ends in R1 43.8%; Pasley SYN (one 4.7-minute DWCS KO), so his SS 32.3 and TD 1.11 are thin. Tafa 0.00 TDs is real (no UFC takedowns)."
+  },
+  {
+   "fight_order": 9,
+   "text": "Cavalcanti-Montague P(dec) 84.4% (highest on the card); Montague 1.19 TDs (70/34/12). Cavalcanti 0.00 TDs is real. SS: Cavalcanti 53.0 / 47.6, Montague 39.2 / 33.8."
+  },
+  {
+   "fight_order": 10,
+   "text": "Yannis-Wellmaker: both TD projections 0.00 (neither has a UFC takedown); KO grids 2.42 and 2.73; R1 38.3%."
+  },
+  {
+   "fight_order": 11,
+   "text": "Rojas-Conceicao: Conceicao SYN (DWCS only); his 7.74 KD absorbed per 15 is a 5.8-minute sample. Both TD projections 0.00 (no UFC TD data)."
+  },
+  {
+   "fight_order": 2,
+   "text": "Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%."
+  }
+ ],
+ "notes_extra": [
+  "Card 12 (second card after the 10-card Markov grading window). Engine V4.1b template, data dicts only (template sha256 751015ab, engine code outside the data dicts byte-identical); PYTHONHASHSEED=0, two runs byte-identical (output sha256 dfbb1ed3...).",
+  "Card per UFC.com (checked Mon Dec 7 2026): 11 bouts, 5 main card, 2 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich listed on UFC.com as a Heavyweight Bout (no title), simmed at 3 rounds.",
+  "UFCStats event page lists 13 bouts and BFO lists two extra bouts (King Green vs Jared Gordon, Angela Hill vs Shanelle Dyer). Neither is on UFC.com on Dec 7, so neither was simmed.",
+  "Dog/fav set from the US 4-book median (FanDuel, Caesars, BetRivers, Unibet) on BFO, scraped Mon Dec 7 ~12:20 ET; BFO split the card across two event IDs (4393 and 4394). Every bout name lists the underdog first (A = dog). No near pick'em (closest: Lopes +123 / Oliveira -154).",
+  "Sheet rule (v4.7): Pinas de-vigs to 84.9% (-867 / +525), so the 80%+ favorite rule fires on fight 4 in the sheet. No other favorite reaches 80% (next: Pasley 74.1%, Haddon 72.9%).",
+  "SYN (not on Oddsbreaker at all; DWCS-only fighters): Chris Ewert, Quentin Pasley, Roque Conceicao, built from UFCStats. Real Oddsbreaker from the Any UFC Matchup tab: Damian Pinas, Junior Tafa (not Justin Tafa), Malcolm Wellmaker, John Yannis, Nilson Rojas (ages from UFCStats DOB).",
+  "UFC debutants: Chris Ewert, Quentin Pasley and Roque Conceicao are UFC debuts proper (no UFC bouts, DWCS only; all three have UFCStats data). No true debutant without UFCStats data. Ewert is the only debut underdog.",
+  "Name traps handled: Charles Oliveira (UFCStats 07225ba28ae309b6, Sherdog 30300) vs Charles Johnson (UFCStats 814e5233e2acf2ee, Sherdog 254715); Chris Padilla (Sherdog 124527), Chris Gutierrez (59736), Chris Ewert (Sherdog 'Christopher Ewert' 419404); Roque Conceicao = Sherdog 'Roque Conceicao Moreira Junior' 239909 (12-3 and both DWCS bouts match); Junior Tafa, not Justin Tafa, on Oddsbreaker; Diego Lopes = Sherdog 112531 (not Diego Lopes de Araujo).",
+  "BFO history corrected against UFCStats: Charles Johnson's 'Eduardo Henrique Aug 16 2026' row is a phantom (his Aug 15 2026 bout was a R3 sub win over Jose Ochoa 'Chapolin'); Ethyn Ewing's Billy Brand / Santos Verdinez rows are regional bouts (A1 Combat Nov 2025, LFA 200), not UFC; Pereira's Jon Jones / Tom Aspinall rows are future-event props.",
+  "Off a KO loss (off_ko_loss TRUE): Alex Pereira (Gane R2, Jun 2026), Junior Tafa (Baraniewski R1, Jun 2026), Malcolm Wellmaker (Tanzilovi R2, Oct 2026), Nilson Rojas (Hasan R2, Aug 2026). FALSE for Hooper (KO losses in Aug 2025 and Mar 2026, then a sub win Jul 2026) and Ewert (LFA TKO loss Mar 2026, then two MFL wins).",
+  "UFCStats logs Lopes's 2021 DWCS decision loss to Brito with time 0:12; counted as 15:00.",
+  "Raw-column gaps (not flags; flags use the shrunk column): Haddon raw 83.0 vs 72.9 market (+10.1; shrunk -4.8), Cavalcanti raw +24.7, Yannis raw +22.4 (vetoed), Rojas raw +20.7 (vetoed), Johnson raw +19.3, Lopes raw +12.4."
+ ]
+}
