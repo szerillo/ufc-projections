@@ -1,0 +1,55 @@
+/* Fight Form skin on the portal kit (shipped Dec 9). Loaded after form/style.css. Rollback = drop the 4 portal lines in index.html. */
+:root{--pk-team:#c8102e;--pk-team2:#16181d;
+  --paper:var(--pk-paper);--paper2:var(--pk-paper2);--ink:var(--pk-ink);--ink2:var(--pk-ink2);--rule:var(--pk-rule);--hair:#ddd6c3;--card:#fff;
+  --green:#1d6b2f;--red:#b5121b;--hl:var(--pk-hl);--header-bg:var(--pk-bar);--header-bg-2:var(--pk-bar);
+  --sans:var(--pk-body);--serif:var(--pk-serif);--mono:var(--pk-body)}
+html body{background:var(--pk-paper);font-family:var(--pk-body);font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;padding:0 0 60px}
+.wrap>*:not(.mast):not(.nav):not(.pk-mast):not(.pk-strip){padding-left:10px;padding-right:10px}
+/* old centered dark header -> kit masthead (old one hidden, kept in DOM for the app's own lookups) */
+.wrap>.mast{display:none!important}
+/* nav -> folder section tabs, one scrolling row on phones */
+.wrap>.nav{display:flex;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:0;background:var(--pk-paper);border:0;border-bottom:3px solid var(--pk-team);padding:6px 6px 0;margin:0 0 12px;max-width:100%}
+.wrap>.nav::-webkit-scrollbar{display:none}
+.wrap>.nav a{flex:0 0 auto;display:flex;align-items:center;min-height:44px;padding:0 12px;margin-right:2px;background:var(--pk-paper2);border:1px solid var(--pk-rule);border-bottom:0;
+  font:700 13px/1 var(--pk-head);letter-spacing:.05em;text-transform:uppercase;color:var(--pk-ink);border-radius:0;box-shadow:none}
+.wrap>.nav a.on,.wrap>.nav a.on:hover{background:var(--pk-team);border-color:var(--pk-team);color:#fff}
+.wrap>.nav a:hover{background:#fff;text-decoration:none}
+.search{max-width:none;margin:0 0 12px}
+.search input{border:2px solid var(--pk-ink);border-radius:0;min-height:44px;font:15px var(--pk-body);background:#fff}
+/* section heads -> black title-bar modules with a red block */
+h2{font:700 15px/1 var(--pk-head)!important;letter-spacing:.06em;text-transform:uppercase;background:var(--pk-bar);color:#fff;border:0!important;border-left:8px solid var(--pk-team)!important;padding:8px 9px!important;margin:18px 0 0!important}
+h3{font:700 12px/1 var(--pk-head);letter-spacing:.08em;color:var(--pk-team)}
+/* "Recent cards": uniform rounded tiles -> a dense fight-poster list with date stubs */
+.cards{display:block!important;border:1px solid var(--pk-bar);border-top:0;background:#fff}
+.cards a{display:grid!important;grid-template-columns:1fr;border:0!important;border-bottom:1px solid var(--pk-rule)!important;border-radius:0!important;background:#fff!important;padding:8px 10px 8px 14px!important;position:relative;min-height:44px}
+.cards a::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--pk-team)}
+.cards a:nth-child(even){background:#f7f4ea!important}
+.cards a:hover{background:var(--pk-hl)!important}
+.cards a b{font:700 16px/1.15 var(--pk-serif)!important}
+.cards a span{font:600 12px var(--pk-head);letter-spacing:.03em;text-transform:uppercase;color:var(--pk-ink2)}
+/* stat tiles -> arena scoreboard: black board, gold numbers, label under each number */
+.stats{background:var(--pk-bar)!important;border:3px solid var(--pk-bar)!important;border-radius:0!important;gap:3px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.stats div{background:#1e1e1e;border:0!important;padding:8px 10px!important}
+.stats div b{font:400 24px/1 var(--pk-display)!important;color:#f2d25a;letter-spacing:.01em}
+.stats div span{color:#d9d3c2!important;font:700 11px var(--pk-head)!important;letter-spacing:.06em}
+@media (min-width:760px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+/* boxes, banners, pills: square, printed, no tint chips */
+.box{border:1px solid var(--pk-bar)!important;border-radius:0!important;background:#fff!important}
+.banner{border:2px solid var(--pk-ink)!important;border-left:8px solid var(--pk-team)!important;border-radius:0!important;background:#fff!important;font:14px var(--pk-body)!important}
+.pill{border-radius:0!important;font:400 9px/1 var(--pk-pixel)!important;letter-spacing:.04em!important;padding:4px 5px 3px!important;border:2px solid currentColor!important;background:transparent!important}
+.pill.k{background:var(--pk-ink)!important;color:#fff!important;border-color:var(--pk-ink)!important}
+.pill.g{color:var(--pk-up)!important} .pill.r{color:var(--pk-down)!important}
+.pill.y{color:#8a6a12!important;transform:rotate(-3deg);display:inline-block}
+/* tables -> agate with navy heads */
+.tw{border:1px solid var(--pk-bar)!important;border-radius:0!important;overflow-x:auto;max-width:100%}
+th{background:var(--pk-team2)!important;color:#fff!important;font:700 11px var(--pk-head)!important;letter-spacing:.05em!important}
+tr.grp td{background:var(--pk-team)!important;color:#fff!important;font:400 10px var(--pk-pixel)!important;letter-spacing:.04em}
+tbody tr:nth-child(even) td{background:#f7f4ea}
+tbody tr:hover td{background:var(--pk-hl)!important}
+.btn,.links a{border:2px solid var(--pk-ink)!important;border-radius:0!important;background:var(--pk-hl)!important;color:var(--pk-ink)!important;font:700 12px/1 var(--pk-head)!important;letter-spacing:.05em;text-transform:uppercase;box-shadow:3px 3px 0 var(--pk-ink);padding:10px 12px!important;display:inline-block;margin:0 6px 8px 0}
+.crumbs{font:600 12px var(--pk-head);text-transform:uppercase;letter-spacing:.04em}
+footer{border-top:3px solid var(--pk-bar)!important;background:transparent!important;color:var(--pk-ink2)!important;font:11px/1.5 var(--pk-body)!important;padding:10px!important;border-radius:0!important}
+.loading{font:400 11px var(--pk-pixel);color:var(--pk-ink2);padding:20px 10px}
+/* strip gets the date+venue look */
+.pk-strip .pk-score{min-width:132px}

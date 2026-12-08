@@ -96,7 +96,7 @@ function ppTable(lines, opts = {}) {
       <td class="opp">${x.os ? `<a href="#/fighter/${x.os}">${esc(x.o)}</a>` : esc(x.o)} <small>${x.oe || ""}</small></td>
       <td class="c ${x.r}">${x.r}</td>
       <td class="b" title="Form Figure for this performance">${x.fg == null ? "—" : Math.round(x.fg)}</td>
-      <td class="mth">${esc(shortMethod(x.m))}${x.ti ? " 🏆" : ""}${x.dt ? ` <small class="dim">${esc(x.dt)}</small>` : ""}</td>
+      <td class="mth">${esc(shortMethod(x.m))}${x.ti ? ' <span class="pk-chip">Title</span>' : ""}${x.dt ? ` <small class="dim">${esc(x.dt)}</small>` : ""}</td>
       <td>${x.rd || "—"}${x.sc ? "/" + x.sc : ""} ${esc(x.t || "")}</td>
       <td class="l dim">${esc((x.wc || "").replace("Women's ", "W ").replace("weight", "").replace("Light Heavy", "LHW").replace("Catch ", "CW"))}</td>
       <td class="b">${ml(od.mc)}</td>
@@ -110,7 +110,7 @@ function ppTable(lines, opts = {}) {
       <td>${s ? mmss(s[10]) : "—"}</td>
       <td class="dim">${s ? mmss(s[11]) : "—"}</td>
       <td class="dim">${lay == null ? "debut" : lay + "d"}</td>
-      <td class="c"><a href="${yt(opts.name || "", x.o)}" target="_blank" rel="noopener" title="Search film">▶</a> <a href="${esc(x.u)}" target="_blank" rel="noopener" title="UFCStats fight detail">§</a></td>
+      <td class="c"><a href="${yt(opts.name || "", x.o)}" target="_blank" rel="noopener" title="Search film">Film</a> <a href="${esc(x.u)}" target="_blank" rel="noopener" title="UFCStats fight detail">§</a></td>
     </tr>`;
   }).join("");
   return `<div class="tw"><table class="pp"><thead><tr>
@@ -489,7 +489,7 @@ ${(() => { const M = methodRows(f); if (!M) return `<tr><td class="l b">Goes the
        C.j.map(c => `<tr><td class="l b"><a href="#/judge/${jslug(c[0])}">${esc(c[0])}</a></td>${c[1].split(" ").map(cell).join("")}<td class="c b">${c[2]}–${c[3]} ${c[2] > c[3] ? esc(last(f.a.name)) : c[3] > c[2] ? esc(last(f.b.name)) : "draw"}</td></tr>`).join("") +
        (C.p && C.p.some(v => v != null) ? `<tr style="background:var(--paper2)"><td class="l dim" title="Chance the round-by-round stat model gives ${esc(f.a.name)} the round">Stat model: ${esc(last(f.a.name))} wins round</td>${C.p.map(v => `<td class="c ${v == null ? "" : v >= 0.5 ? "" : "dim"}">${v == null ? "—" : pct(v, 0)}</td>`).join("")}<td></td></tr>` : "") + `</tbody></table></div>
        <div class="note">${C.mn ? `Media scorecards: ${C.med[0]} for ${esc(last(f.a.name))}, ${C.med[1]} for ${esc(last(f.b.name))}${C.mn - C.med[0] - C.med[1] > 0 ? `, ${C.mn - C.med[0] - C.med[1]} draw` : ""}. ` : ""}${C.born ? `Born: ${esc(last(f.a.name))} ${esc(C.born[0])} · ${esc(last(f.b.name))} ${esc(C.born[1])}. ` : ""}Highlighted rounds were scored 10-8 or wider. Scores via <a href="https://mmadecisions.com/decision/${C.id}/x" target="_blank" rel="noopener" style="text-decoration:underline">MMADecisions.com</a>.</div>`; }
-  html += `<h3>Film & references</h3><div class="links"><a href="${yt(f.a.name, f.b.name)}" target="_blank" rel="noopener">▶ YouTube: this fight</a><a href="${fp(f.a.name, f.b.name)}" target="_blank" rel="noopener">UFC Fight Pass search</a>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">UFCStats fight detail</a>` : ""}${ev.widget && m ? `<a href="${ev.widget.file}?embed=fight&n=${m.widget_n}" target="_blank" rel="noopener">Projection widget</a>` : ""}</div>`;
+  html += `<h3>Film & references</h3><div class="links"><a href="${yt(f.a.name, f.b.name)}" target="_blank" rel="noopener">YouTube: this fight</a><a href="${fp(f.a.name, f.b.name)}" target="_blank" rel="noopener">UFC Fight Pass search</a>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">UFCStats fight detail</a>` : ""}${ev.widget && m ? `<a href="${ev.widget.file}?embed=fight&n=${m.widget_n}" target="_blank" rel="noopener">Projection widget</a>` : ""}</div>`;
 
   // past performances
   for (const [F, P, fx] of [[A, pa, f.a], [B, pb, f.b]]) {
@@ -530,7 +530,7 @@ async function vFighter(slug) {
     <div class="box noprint" style="margin-top:12px"><span class="sub">Compare with another fighter: </span><input id="cmpq" placeholder="type a name…" style="padding:5px 8px;border:1px solid var(--rule);background:#ffffff;width:220px"> <span id="cmpdd"></span></div>
     <div class="pp-head"><div class="n">Past performances</div><div class="sub">${F.fights.length} UFC fights · closing lines from 2022 on</div></div>
     ${ppTable(F.fights, { name: F.name })}
-    <div class="links" style="margin-top:10px"><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(F.name + " UFC full fight")}" target="_blank" rel="noopener">▶ YouTube: full fights</a><a href="https://ufcfightpass.com/search?q=${encodeURIComponent(F.name)}" target="_blank" rel="noopener">UFC Fight Pass search</a>${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">UFCStats profile</a>` : ""}</div>`;
+    <div class="links" style="margin-top:10px"><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(F.name + " UFC full fight")}" target="_blank" rel="noopener">YouTube: full fights</a><a href="https://ufcfightpass.com/search?q=${encodeURIComponent(F.name)}" target="_blank" rel="noopener">UFC Fight Pass search</a>${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">UFCStats profile</a>` : ""}</div>`;
   const cq = document.getElementById("cmpq"), cd = document.getElementById("cmpdd");
   if (cq) cq.addEventListener("input", async () => { const q = cq.value.trim().toLowerCase(); if (q.length < 2) { cd.innerHTML = ""; return; }
     const S = await getJSON("search.json"); cd.innerHTML = S.filter(x => x[0].toLowerCase().includes(q) && x[1] !== F.slug).slice(0, 6).map(x => `<a class="btn" style="margin:2px" href="#/compare/${F.slug}/${x[1]}">${esc(x[0])}</a>`).join(""); });
