@@ -89,12 +89,13 @@ jobs:
           left=$(python scripts/odds_live_window.py)
           echo "live window minutes left: $left"
           if [ "$left" = "0" ] && [ "$FORCE" != "true" ]; then echo "No card in its live window; exit."; exit 0; fi
-          ticks=0; pushes=0
+          ticks=0; pushes=0; fails=0; oks=0
           while :; do
             git fetch -q origin main && git reset -q --hard origin/main
             python scripts/odds_tick.py; rc=$?
             ticks=$((ticks+1)); echo "tick $ticks rc=$rc at $(date -u +%H:%MZ)"
-            if [ $rc -ge 2 ]; then echo "::warning::odds_tick error rc=$rc"; fi
+            if [ $rc -ge 2 ]; then echo "::warning::odds_tick error rc=$rc"; fails=$((fails+1)); fi
+            if [ $rc -eq 0 ]; then oks=$((oks+1)); fi
             if [ $rc -eq 0 ]; then
               git add data/
               if ! git diff --cached --quiet; then
@@ -112,3 +113,8 @@ jobs:
             sleep $((STEP_MIN * 60))
           done
           echo "done: $ticks ticks, $pushes pushes, $(( ($(date +%s) - start) / 60 )) min" | tee -a "$GITHUB_STEP_SUMMARY"
+          # Dec 5 2026: 34 ticks, 28 ingest failures, 0 pushes, and the run still showed success. A card-night loop that
+          # never lands a price is a failure, so GitHub sends its failure email.
+          if [ "$fails" -ge 2 ] && [ "$oks" -eq 0 ]; then
+            echo "::error::card-night loop: $fails ingest errors and no successful pull in $ticks ticks (check the cards.yml name against the feed)"; exit 1
+          fi

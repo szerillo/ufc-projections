@@ -1,0 +1,37 @@
+name: Pipeline guards
+# Dec 8 2026 review: Markov doc parsing (heading anchor + row count), served-text lint on changed markov/ files,
+# odds-feed fighter fallback, card preflight. Self-contained: no network, no card secrets.
+on:
+  push:
+    paths:
+      - 'markov/**'
+      - 'cards.yml'
+      - 'scripts/markov_md_to_json.py'
+      - 'scripts/markov_card_build.py'
+      - 'scripts/fetch_odds.py'
+      - 'scripts/served_text_lint.py'
+      - 'scripts/card_preflight.py'
+      - 'scripts/test_pipeline_guards.py'
+      - '.github/workflows/pipeline_guards.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pyyaml
+      - name: Guard tests (parser, lint, feed fallback, preflight)
+        run: python3 -I scripts/test_pipeline_guards.py
+      - name: Reader-facing lint on the served Markov files this push changed
+        # Older cards (UFC 334, Prochazka-Stirling and earlier) still hold 16 known hits; a push that touches one must clean it.
+        run: |
+          base="${{ github.event.before }}"
+          if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then base=HEAD~1; fi
+          python3 -I scripts/served_text_lint.py --changed "$base"

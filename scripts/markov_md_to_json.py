@@ -43,6 +43,21 @@ def table(txt, start_pat):
     return rows
 
 
+# The dog/fav table heading. Dec 7 2026: a reader-facing rename of this heading ("SHEET INPUT TABLE:" dropped) made the
+# parser return 0 rows without an error, and a rebuilt card lost every side and decision share. Both spellings are accepted,
+# and a doc whose table row count differs from its ARCHIVE line count now stops the build (sheet_rows).
+SHEET_HEAD = r"## (?:SHEET INPUT TABLE:?\s*)?DOG WIN %[^\n]*\n|## SHEET INPUT TABLE[^\n]*\n"
+
+
+def sheet_rows(txt, n_archive=None, name="doc"):
+    rows = [r for r in table(txt, SHEET_HEAD) if r and r[0].isdigit()]
+    if n_archive is not None and len(rows) != n_archive:
+        raise ValueError(f"{name}: dog/fav table has {len(rows)} rows but ARCHIVE has {n_archive} lines. "
+                         f"The table is found by its heading ('## SHEET INPUT TABLE: DOG WIN % ...' or '## DOG WIN % ...'); "
+                         f"a renamed heading or a dropped row breaks every side and decision share on the card page.")
+    return rows
+
+
 def convert(fp: Path):
     txt = fp.read_text(encoding="utf-8")
     title = re.sub(r"\s+—.*", "", txt.splitlines()[0].lstrip("# ").strip()).title().replace("Ufc", "UFC").replace(" Vs ", " vs ")
@@ -53,7 +68,7 @@ def convert(fp: Path):
     eng = "V4.1b" if "V4.1b" in head else ""
     arch = re.search(r"## ARCHIVE.*?```\n(.*?)```", txt, re.S)
     arch_lines = [l for l in arch.group(1).strip().splitlines() if "\t" in l] if arch else []
-    sheet = [r for r in table(txt, r"## SHEET INPUT TABLE[^\n]*\n") if r and r[0].isdigit()]
+    sheet = sheet_rows(txt, len(arch_lines), fp.name)
     dur = [r for r in table(txt, r"## 1\. P\(DECISION\)[^\n]*\n") if r and r[0] != "Fight"]
     fights = []
     for i, line in enumerate(arch_lines):

@@ -199,10 +199,54 @@ def _market_populated_count(fight: dict) -> int:
     return total
 
 
-def build_card(card_name: str, location: str = "NY") -> dict:
+def _norm(n: str) -> str:
+    return " ".join((n or "").lower().replace(".", "").replace("-", " ").split())
+
+
+def match_by_fighters(events: list[dict], known: set[str], min_share: float = 0.5) -> tuple[str | None, list[dict]]:
+    """Fallback when no comp_name starts with the cards.yml name (Dec 5 2026: BettingPros renamed the event after a
+    main-event swap and all 28 card-night ticks failed). Pick the comp_name whose events carry the most fighters from the
+    last good odds file; accept it only if it covers at least min_share of those bouts. Returns (comp_name, events)."""
+    if not known:
+        return None, []
+    by_comp: dict[str, list[dict]] = {}
+    for e in events:
+        names = {_norm(p.get("name")) for p in (e.get("participants") or [])}
+        if names & known:
+            by_comp.setdefault((e.get("comp_name") or "").strip(), []).append(e)
+    if not by_comp:
+        return None, []
+    comp, evs = max(by_comp.items(), key=lambda kv: len(kv[1]))
+    n_bouts = max(1, len(known) // 2)
+    if len(evs) < min_share * n_bouts:
+        return None, []
+    return comp, sorted(evs, key=lambda e: e.get("scheduled") or "")
+
+
+def known_fighters(prev_path) -> set[str]:
+    try:
+        d = json.loads(Path(prev_path).read_text())
+    except Exception:   # noqa: BLE001  (no previous file = no fallback)
+        return set()
+    out = set()
+    for f in d.get("fights", []):
+        for k in ("fighter_a", "fighter_b"):
+            n = _norm((f.get(k) or {}).get("name"))
+            if n:
+                out.add(n)
+    return out
+
+
+def build_card(card_name: str, location: str = "NY", prev_path=None) -> dict:
     events = find_card_events(card_name, location)
+    if not events and prev_path:
+        allev = _request("/events", {"sport": "UFC", "location": location}).get("events", [])
+        comp, events = match_by_fighters(allev, known_fighters(prev_path))
+        if events:
+            print(f"WARNING: no event name starts with {card_name!r}; matched {len(events)} events by fighters under "
+                  f"{comp!r}. Update the cards.yml name to that label.", file=sys.stderr)
     if not events:
-        raise SystemExit(f"No events matched card name {card_name!r}")
+        raise SystemExit(f"No events matched card name {card_name!r} (and no fighter match against {prev_path})")
     print(f"Matched {len(events)} events for {card_name}", file=sys.stderr)
 
     # Assemble all events first so we can dedupe based on which one BP actually
@@ -247,9 +291,9 @@ def main() -> None:
     ap.add_argument("--location", default="NY", help="BettingPros location code")
     args = ap.parse_args()
 
-    payload = build_card(args.card, args.location)
-
     out_path = Path(args.out)
+    payload = build_card(args.card, args.location, prev_path=out_path if out_path.exists() else None)
+
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, indent=2))
     print(f"Wrote {out_path} ({out_path.stat().st_size:,} bytes)", file=sys.stderr)
