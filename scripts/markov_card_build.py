@@ -57,7 +57,7 @@ def build(md, slug, title, csv_path=None, flags_path=None):
     rows = list(csv.DictReader(open(csv_path))) if csv_path and csv_path.exists() else []
     # sheet-input rows with no dog (no line yet) name the fighter in each DEC% cell: "Alat 69%"
     txt = md.read_text(encoding="utf-8")
-    srows = [r for r in m2j.table(txt, r"## SHEET INPUT TABLE[^\n]*\n") if r and r[0].isdigit()]
+    srows = m2j.sheet_rows(txt, len(card["fights"]), md.name)
     for f, sr in zip(card["fights"], srows):
         if f["fighters"][0]["side"] is None and len(sr) > 5:
             for cell in sr[4:6]:

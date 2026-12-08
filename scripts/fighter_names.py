@@ -41,7 +41,9 @@ SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
 # Confirmed spellings of the same fighter that the rule cannot join (sheet/UFC.com name, odds-feed name). Strict tier.
 SAME_PERSON = [("Ian Machado Garry", "Ian Garry"),                      # feed drops the middle name (Dec 5 card)
                ("Mahammadali Osmanli", "Mehemmedeli Osmanli"),         # transliteration (Dec 5 card)
-               ("Matthieu Duclos", "Matthieu Letho Duclos")]           # feed adds the middle name (Dec 5 card)
+               ("Matthieu Duclos", "Matthieu Letho Duclos"),           # feed adds the middle name (Dec 5 card)
+               ("Sergei Pavlovich", "Sergey Pavlovich"),               # transliteration (UFC 335 feed, Dec 8)
+               ("Roque Conceicao", "Roque Conceicao Moreira Junior")]  # feed uses the full name (UFC 335; Sherdog 239909)
 # Different UFCStats fighters whose names still match loosely (pairwise run over all 4,628 fighters, Block 41/42).
 # Loose matching never joins these, so one of them replacing the other against the same opponent, or a stats file that
 # only has the other one, gives no match instead of the wrong fighter. Strict matches are unaffected.
