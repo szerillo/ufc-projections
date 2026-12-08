@@ -7,6 +7,7 @@ on:
       - 'scripts/build_fight_embeds.py'
       - 'scripts/build_line_history.py'
       - 'scripts/test_embed_replaced_bout.py'
+      - 'scripts/test_embed_books.py'
       - '.github/workflows/embed_tests.yml'
   workflow_dispatch:
 permissions:
@@ -22,3 +23,5 @@ jobs:
       - run: pip install numpy   # build_line_history imports build_form -> form_model (numpy), as in price_freshness.yml
       - name: Replaced bout the odds feed does not carry yet (Kopylov for Magomedov)
         run: python3 -I scripts/test_embed_replaced_bout.py
+      - name: Embed book lines are US-regulated books only
+        run: python3 -I scripts/test_embed_books.py

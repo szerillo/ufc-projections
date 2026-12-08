@@ -67,7 +67,8 @@ def load_sources(slug):
 # Dec 4 (Sean): prop lines. Own recompute of the best US-regulated book price for one selection, from the two book feeds
 # (BettingPros per book, BestFightOdds pull), written apart from the builder: books by display name, the newer feed wins a
 # book both carry, exchanges/offshore never count, both fighters' names must match the bout.
-USB = [("DraftKings", "DK"), ("FanDuel", "FD"), ("BetMGM", "MGM"), ("Caesars", "CZR"), ("BetRivers", "BR"), ("BetWay", "BW"), ("Unibet", "UNI"), ("HardRockBet", "HR")]
+# Dec 4 (C1): US-regulated books only (the loader's BETTABLE_BOOKS); BFO's BetWay / Unibet columns are not US books.
+USB = [("DraftKings", "DK"), ("FanDuel", "FD"), ("BetMGM", "MGM"), ("Caesars", "CZR"), ("BetRivers", "BR"), ("HardRockBet", "HR")]
 BP_BK = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars"}
 def best_book(G, A, B, bpf, kind, fighter, bp_bad):
     us_ = dict(USB); quotes = {}
@@ -1141,7 +1142,7 @@ def negative(D, G, slug):
         def props_new_line(T, G_):   # a no-line Method row gets a DK price; if every row has a book, a 9th book posts the best price
             rows_ = (G_.get("PROPS") or {}).get("rows") or []
             r = next((r for r in rows_ if r["market"] == "Method" and not any(b_ in dict(USB) for b_ in r["odds"])), None)
-            if r: r["odds"]["DraftKings"] = 450; return
+            if r: r["odds"]["HardRockBet"] = 5000; return   # Dec 4 (C1): a book BettingPros lacks, so the newer BP feed cannot shadow it; priced to beat every book
             r = next((r for r in rows_ if r["market"] == "Method" and r["odds"]), None)
             if not r: raise AssertionError("plant applied to no fight page")
             top_ = max(r["odds"].values(), key=lambda m: 1 + m / 100 if m > 0 else 1 + 100 / -m)
