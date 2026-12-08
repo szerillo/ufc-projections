@@ -42,6 +42,12 @@ def same(a, b):
         return False
     if na == nb:
         return True
+    # Dec 8: one rule for confirmed spellings. A SAME_PERSON pair in fighter_names.py (a feed's full name or a different
+    # transliteration) is the same fighter here too; before this the odds-feed guard failed UFC 335 on
+    # "Roque Conceicao Moreira Junior" while the page matched it.
+    from fighter_names import strict_match
+    if strict_match(a, b):
+        return True
     ta, tb = na.split(), nb.split()
     if len(ta) == 1 or len(tb) == 1:  # mononyms (Alatengheili)
         return ta[-1] == tb[-1] or difflib.SequenceMatcher(None, na.replace(" ", ""), nb.replace(" ", "")).ratio() >= 0.9

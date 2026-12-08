@@ -6,6 +6,7 @@
      the parser-anchor heading is not.
   4. fetch_odds.match_by_fighters: a renamed event is found by its fighters; an unrelated card is not.
   5. card_preflight: an empty repo reports every step MISSING with step 1 first; a complete fake repo is all OK.
+  6. UFC 335 feed spellings join their card fighters; two different Santoses do not.
   python3 -I scripts/test_pipeline_guards.py     -> exit 0 when all pass
 """
 import glob, json, re, sys, tempfile
@@ -61,4 +62,8 @@ with tempfile.TemporaryDirectory() as t:
     (T / "data" / "card_overrides.json").write_text(json.dumps({"ufc_999": {}}))
     (T / "data" / "pending" / "ufc_999_projections.json").write_text("{}")
     check("5 complete fake repo: all OK", all(x[0] for x in pf.check(T, "ufc_999")))
+import card_overrides as co, fighter_names as fn
+check("6 feed full name = card name (Roque Conceicao Moreira Junior)", co.same("Roque Conceicao Moreira Junior", "Roque Conceicao"))
+check("6 transliteration joins the bout (Sergey/Sergei Pavlovich)", fn.bout_slots("Alex Pereira", "Sergey Pavlovich", "Alex Pereira", "Sergei Pavlovich") == "same")
+check("6 different fighters stay apart (Gabriel/Mairon Santos)", not co.same("Gabriel Santos", "Mairon Santos"))
 print(f"{len(fails)} failed"); sys.exit(1 if fails else 0)
