@@ -133,10 +133,12 @@ def best_us(sel):
 # Dec 4 (Sean; order flipped 02:35 ET): prop lines. Listed = the best US-regulated book price for that exact selection across
 # the BettingPros feed (per book, not consensus) and the BestFightOdds pull in data/props/<slug>_bfo.json; else the sheet's own
 # price where the export has one (gtd_listed, method_inputs ko_/sub_), tagged "sheet". Same book in both feeds: the newer
-# feed's price. Ties: DK, FD, MGM, CZR, BR, BW, UNI, HR. Exchanges and offshore books never count. Neither = "no line yet". Bout match needs both fighters' names (a replaced opponent's prices never attach).
+# feed's price. Ties: DK, FD, MGM, CZR, BR, HR (BFO's BetWay and Unibet columns are not US books and never count). Exchanges and offshore books never count. Neither = "no line yet". Bout match needs both fighters' names (a replaced opponent's prices never attach).
 PROPS_P = REPO / "data" / "props" / f"{SLUG}_bfo.json"
 PROPS = json.load(open(PROPS_P)) if PROPS_P.exists() else None
-PBOOK = {"DraftKings": "DK", "FanDuel": "FD", "BetMGM": "MGM", "Caesars": "CZR", "BetRivers": "BR", "BetWay": "BW", "Unibet": "UNI", "HardRockBet": "HR"}
+# Dec 4 (C1): the loader's BETTABLE_BOOKS only. BFO's BetWay and Unibet columns are not US-regulated books (Betway left US sports
+# betting in July 2024, Unibet left North America in 2024), so their prices never show.
+PBOOK = {"DraftKings": "DK", "FanDuel": "FD", "BetMGM": "MGM", "Caesars": "CZR", "BetRivers": "BR", "HardRockBet": "HR"}
 BP2BOOK = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars"}
 BFO_SIDE = {"dec": "DEC", "ko": "KO", "sub": "SUB"}
 BP_SIDE = {"dec": "Points", "ko": "KO/TKO/DQ", "sub": "Submission", "itd": "KO/TKO/DQ/SUBMISSION"}
