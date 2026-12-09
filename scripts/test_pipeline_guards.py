@@ -65,5 +65,7 @@ with tempfile.TemporaryDirectory() as t:
 import card_overrides as co, fighter_names as fn
 check("6 feed full name = card name (Roque Conceicao Moreira Junior)", co.same("Roque Conceicao Moreira Junior", "Roque Conceicao"))
 check("6 transliteration joins the bout (Sergey/Sergei Pavlovich)", fn.bout_slots("Alex Pereira", "Sergey Pavlovich", "Alex Pereira", "Sergei Pavlovich") == "same")
+check("6 feed first name = card name (Bobby/King Green)", co.same("Bobby Green", "King Green") and fn.bout_slots("Bobby Green", "Jared Gordon", "King Green", "Jared Gordon") == "same")
+check("6 Green pair does not join other Greens (Gabe Green)", not co.same("Gabe Green", "King Green"))
 check("6 different fighters stay apart (Gabriel/Mairon Santos)", not co.same("Gabriel Santos", "Mairon Santos"))
 print(f"{len(fails)} failed"); sys.exit(1 if fails else 0)

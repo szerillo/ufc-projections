@@ -43,7 +43,8 @@ SAME_PERSON = [("Ian Machado Garry", "Ian Garry"),                      # feed d
                ("Mahammadali Osmanli", "Mehemmedeli Osmanli"),         # transliteration (Dec 5 card)
                ("Matthieu Duclos", "Matthieu Letho Duclos"),           # feed adds the middle name (Dec 5 card)
                ("Sergei Pavlovich", "Sergey Pavlovich"),               # transliteration (UFC 335 feed, Dec 8)
-               ("Roque Conceicao", "Roque Conceicao Moreira Junior")]  # feed uses the full name (UFC 335; Sherdog 239909)
+               ("Roque Conceicao", "Roque Conceicao Moreira Junior"),  # feed uses the full name (UFC 335; Sherdog 239909)
+               ("King Green", "Bobby Green")]                          # UFC.com and UFCStats list King Green; the feed keeps Bobby (UFC 335)
 # Different UFCStats fighters whose names still match loosely (pairwise run over all 4,628 fighters, Block 41/42).
 # Loose matching never joins these, so one of them replacing the other against the same opponent, or a stats file that
 # only has the other one, gives no match instead of the wrong fighter. Strict matches are unaffected.

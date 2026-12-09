@@ -94,5 +94,48 @@
       "Anvarbek Daniyalbekov|Robert Bryczek"
     ],
     "segments": {"main": 6, "prelims": 8, "early": 0}
+  },
+  "ufc_335": {
+    "source": "Bout order and split: UFC.com event page ufc-335, read (page text) by C1 on 2026-12-09 15:50 UTC: 13 bouts, 5 main card (02:00 UTC Dec 13) / 4 prelims (00:00 UTC) / 4 early prelims (22:00 UTC Dec 12), main event first; UFCStats spellings. Same list as data/official/2026-12-12.txt; change both together. King Green vs Jared Gordon is main card bout 4 (Catchweight Bout); Angela Hill vs Shanelle Dyer is early prelim 3 (Women's Strawweight Bout). The feed already carries all 13 bouts, so nothing is added, cancelled or replaced.",
+    "add": [],
+    "cancel": [],
+    "replace": [],
+    "five_rounds": [],
+    "five_rounds_sources": {
+      "_doc": "Five-round bouts each source shows, any reason (title or not). check_rounds.py: all sources must agree, else UNVERIFIED (fails); the non-title, non-main ones must equal five_rounds.",
+      "UFC.com event page ufc-335, 2026-12-09 15:50 UTC (no bout is labelled a title bout or five rounds; the main event is five rounds as the main event)": [
+        [
+          "Charles Oliveira",
+          "Diego Lopes"
+        ]
+      ],
+      "UFC.com event page ufc-335, read in Chrome 2026-12-07 17:15 UTC for the Markov run (main event five rounds; co-main listed as a Heavyweight Bout, three rounds)": [
+        [
+          "Charles Oliveira",
+          "Diego Lopes"
+        ]
+      ]
+    },
+    "title": [],
+    "order": [
+      "Charles Oliveira|Diego Lopes",
+      "Alex Pereira|Sergei Pavlovich",
+      "Brandon Moreno|Charles Johnson",
+      "King Green|Jared Gordon",
+      "Damian Pinas|Chris Ewert",
+      "Kyler Phillips|Ethyn Ewing",
+      "Chase Hooper|Chris Padilla",
+      "Chris Gutierrez|Cody Haddon",
+      "Quentin Pasley|Junior Tafa",
+      "Jacqueline Cavalcanti|Michelle Montague",
+      "Malcolm Wellmaker|John Yannis",
+      "Angela Hill|Shanelle Dyer",
+      "Roque Conceicao|Nilson Rojas"
+    ],
+    "segments": {
+      "main": 5,
+      "prelims": 4,
+      "early": 4
+    }
   }
 }
