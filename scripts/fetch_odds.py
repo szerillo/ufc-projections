@@ -61,7 +61,15 @@ def _load_bp_key():
     return k
 
 
-API_KEY = _load_bp_key()
+_API_KEY = None
+
+
+def _api_key() -> str:
+    """Load the key on first request, not at import, so tests can import this module without a key."""
+    global _API_KEY
+    if _API_KEY is None:
+        _API_KEY = _load_bp_key()
+    return _API_KEY
 
 MARKETS = {
     237: "moneyline",
@@ -86,7 +94,7 @@ def _request(path: str, params: dict) -> dict:
     req = urllib.request.Request(
         url,
         headers={
-            "x-api-key": API_KEY,
+            "x-api-key": _api_key(),
             "User-Agent": "ufc-projections-odds-ingest/1.0",
             "Accept": "application/json",
         },
