@@ -6,11 +6,11 @@
  "engine_version": "V4.1b",
  "partial": true,
  "notes": [
-  "11 bouts per UFC.com (checked Mon Dec 7 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 3R: UFC.com lists it as a Heavyweight Bout with no title), fights 6-7 = prelims, fights 8-11 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Data: 7 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 8 fighters. D-code active on 3 dogs. Props posted at US books for the main event only. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
+  "13 bouts per UFC.com (checked Thu Dec 10 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 3R: UFC.com lists it as a Heavyweight Bout with no title), fights 6-9 = prelims, fights 10-13 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Bouts 4 and 12 use the same median scraped Thu Dec 10 ~00:35 ET. Data: 9 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 9 fighters. D-code active on 3 dogs. Props posted at US books for bouts 1, 4 and 12. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
   "Card 12 (second card after the 10-card Markov grading window). Engine V4.1b template, data dicts only (template sha256 751015ab, engine code outside the data dicts byte-identical); PYTHONHASHSEED=0, two runs byte-identical (output sha256 dfbb1ed3...).",
-  "Card per UFC.com (checked Mon Dec 7 2026): 11 bouts, 5 main card, 2 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich listed on UFC.com as a Heavyweight Bout (no title), simmed at 3 rounds.",
-  "UFCStats event page lists 13 bouts and BFO lists two extra bouts (King Green vs Jared Gordon, Angela Hill vs Shanelle Dyer). Neither is on UFC.com on Dec 7, so neither was simmed.",
-  "Dog/fav set from the US 4-book median (FanDuel, Caesars, BetRivers, Unibet) on BFO, scraped Mon Dec 7 ~12:20 ET; BFO split the card across two event IDs (4393 and 4394). Every bout name lists the underdog first (A = dog). No near pick'em (closest: Lopes +123 / Oliveira -154).",
+  "Card per UFC.com (checked Thu Dec 10 2026): 13 bouts, 5 main card, 4 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich listed on UFC.com as a Heavyweight Bout (no title), simmed at 3 rounds.",
+  "UFC.com, UFCStats and BFO list the same 13 bouts.",
+  "Dog/fav set from the US 4-book median (FanDuel, Caesars, BetRivers, Unibet) on BFO, scraped Mon Dec 7 ~12:20 ET (bouts 4 and 12: Thu Dec 10 ~00:35 ET, Gordon +194 / Green -240, Hill +205 / Dyer -265); BFO split the card across two event IDs (4393 and 4394). Every bout name lists the underdog first (A = dog). No near pick'em (closest: Lopes +123 / Oliveira -154).",
   "After the vig is removed, Pinas is the only favorite at 80% or more (84.9%, -867 / +525). Next: Pasley 74.1%, Haddon 72.9%.",
   "SYN (not on Oddsbreaker at all; DWCS-only fighters): Chris Ewert, Quentin Pasley, Roque Conceicao, built from UFCStats. Real Oddsbreaker from the Any UFC Matchup tab: Damian Pinas, Junior Tafa (not Justin Tafa), Malcolm Wellmaker, John Yannis, Nilson Rojas (ages from UFCStats DOB).",
   "UFC debutants: Chris Ewert, Quentin Pasley and Roque Conceicao are UFC debuts proper (no UFC bouts, DWCS only; all three have UFCStats data). No true debutant without UFCStats data. Ewert is the only debut underdog.",
@@ -18,10 +18,14 @@
   "BFO history corrected against UFCStats: Charles Johnson's 'Eduardo Henrique Aug 16 2026' row is a phantom (his Aug 15 2026 bout was a R3 sub win over Jose Ochoa 'Chapolin'); Ethyn Ewing's Billy Brand / Santos Verdinez rows are regional bouts (A1 Combat Nov 2025, LFA 200), not UFC; Pereira's Jon Jones / Tom Aspinall rows are future-event props.",
   "Off a KO loss (off_ko_loss TRUE): Alex Pereira (Gane R2, Jun 2026), Junior Tafa (Baraniewski R1, Jun 2026), Malcolm Wellmaker (Tanzilovi R2, Oct 2026), Nilson Rojas (Hasan R2, Aug 2026). FALSE for Hooper (KO losses in Aug 2025 and Mar 2026, then a sub win Jul 2026) and Ewert (LFA TKO loss Mar 2026, then two MFL wins).",
   "UFCStats logs Lopes's 2021 DWCS decision loss to Brito with time 0:12; counted as 15:00.",
-  "Raw-column gaps (not flags; flags use the shrunk column): Haddon raw 83.0 vs 72.9 market (+10.1; shrunk -4.8), Cavalcanti raw +24.7, Yannis raw +22.4 (vetoed), Rojas raw +20.7 (vetoed), Johnson raw +19.3, Lopes raw +12.4.",
+  "Raw-column gaps (not flags; flags use the shrunk column): Dyer raw 82.4 vs 68.9 market (+13.5; shrunk -1.1), Haddon raw 83.0 vs 72.9 market (+10.1; shrunk -4.8), Cavalcanti raw +24.7, Yannis raw +22.4 (vetoed), Rojas raw +20.7 (vetoed), Johnson raw +19.3, Lopes raw +12.4.",
+  "Bouts 4 and 12 use the same engine and settings (template sha256 751015ab, 100K sims, PYTHONHASHSEED=0); each fight seeds on its own name. Seed check (PYTHONHASHSEED=1): Gordon shrunk 35.8 to 36.0, Hill 32.2 to 32.2; no bout on the card moves more than 0.4 point.",
+  "Bouts 4 and 12: no D-codes (Gordon 19 UFC bouts, Hill 30); no debutants. Dyer has 3 UFC-side bouts (DWCS loss Sep 2025, then 2 UFC TKO wins), so §1d is active on her (Sherdog pre-UFC 6-0, last pre-UFC promotion PFL Europe, major).",
+  "Name: Bobby Green is listed as King Green on UFC.com, UFCStats (887961364be5ceb3), BFO and Sherdog (27953). Five 2009-2012 pre-UFC UFCStats rows show '--' for KD and are left out of his KD tally.",
+  "Real Oddsbreaker data for bouts 4 and 12 (UFC 335 event tab). No SYN.",
   "Per-fighter finish, SS median, TD ladder and P(KD) are in the source doc only; SS mean and TD projection come from the raw-stats CSV."
  ],
- "archive_tsv": "Diego Lopes vs Charles Oliveira\t54.5\t54.9\t28.4\t13.0\t27.4\t20.6\t12.4\t6.4\t4.8\nAlex Pereira vs Sergei Pavlovich\t42.8\t39.3\t21.6\t7.0\t47.0\t22.3\t9.1\t0.0\t0.0\nCharles Johnson vs Brandon Moreno\t52.5\t52.8\t61.7\t11.6\t17.9\t13.2\t7.2\t0.0\t0.0\nChris Ewert vs Damian Pinas\t38.6\t12.0\t30.7\t8.2\t38.8\t21.0\t9.5\t0.0\t0.0\nKyler Phillips vs Ethyn Ewing\t38.2\t28.6\t65.3\t11.9\t16.1\t12.0\t6.6\t0.0\t0.0\nChase Hooper vs Chris Padilla\t37.8\t30.3\t45.2\t9.9\t27.8\t18.1\t9.0\t0.0\t0.0\nChris Gutierrez vs Cody Haddon\t31.9\t17.0\t59.7\t11.4\t19.1\t13.7\t7.5\t0.0\t0.0\nJunior Tafa vs Quentin Pasley\t44.1\t30.4\t24.3\t7.4\t43.8\t22.5\t9.3\t0.0\t0.0\nJacqueline Cavalcanti vs Michelle Montague\t56.8\t67.0\t84.4\t13.6\t6.9\t5.5\t3.2\t0.0\t0.0\nJohn Yannis vs Malcolm Wellmaker\t53.2\t60.5\t30.7\t8.2\t38.3\t21.4\t9.6\t0.0\t0.0\nNilson Rojas vs Roque Conceicao\t51.4\t54.6\t32.7\t8.5\t36.9\t20.9\t9.5\t0.0\t0.0",
+ "archive_tsv": "Diego Lopes vs Charles Oliveira\t54.5\t54.9\t28.4\t13.0\t27.4\t20.6\t12.4\t6.4\t4.8\nAlex Pereira vs Sergei Pavlovich\t42.8\t39.3\t21.6\t7.0\t47.0\t22.3\t9.1\t0.0\t0.0\nCharles Johnson vs Brandon Moreno\t52.5\t52.8\t61.7\t11.6\t17.9\t13.2\t7.2\t0.0\t0.0\nJared Gordon vs King Green\t35.8\t34.2\t46.4\t10.0\t27.1\t17.6\t8.9\t0.0\t0.0\nChris Ewert vs Damian Pinas\t38.6\t12.0\t30.7\t8.2\t38.8\t21.0\t9.5\t0.0\t0.0\nKyler Phillips vs Ethyn Ewing\t38.2\t28.6\t65.3\t11.9\t16.1\t12.0\t6.6\t0.0\t0.0\nChase Hooper vs Chris Padilla\t37.8\t30.3\t45.2\t9.9\t27.8\t18.1\t9.0\t0.0\t0.0\nChris Gutierrez vs Cody Haddon\t31.9\t17.0\t59.7\t11.4\t19.1\t13.7\t7.5\t0.0\t0.0\nJunior Tafa vs Quentin Pasley\t44.1\t30.4\t24.3\t7.4\t43.8\t22.5\t9.3\t0.0\t0.0\nJacqueline Cavalcanti vs Michelle Montague\t56.8\t67.0\t84.4\t13.6\t6.9\t5.5\t3.2\t0.0\t0.0\nJohn Yannis vs Malcolm Wellmaker\t53.2\t60.5\t30.7\t8.2\t38.3\t21.4\t9.6\t0.0\t0.0\nAngela Hill vs Shanelle Dyer\t32.2\t17.6\t78.5\t13.1\t9.4\t7.6\t4.5\t0.0\t0.0\nNilson Rojas vs Roque Conceicao\t51.4\t54.6\t32.7\t8.5\t36.9\t20.9\t9.5\t0.0\t0.0",
  "fights": [
   {
    "order": 1,
@@ -300,6 +304,97 @@
   },
   {
    "order": 4,
+   "bout": "Jared Gordon vs King Green",
+   "weight_class": "Catchweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Jared Gordon",
+     "side": "dog",
+     "market_odds": 194,
+     "model_win_shrunk": 35.8,
+     "model_win_raw": 34.2,
+     "dec_share_of_wins": 30.0,
+     "badges": [],
+     "ss_mean": 44.8,
+     "td_proj": 1.0,
+     "tape": {
+      "age": 38.3,
+      "height": "",
+      "reach": null,
+      "stance": "",
+      "record": "",
+      "slpm": null,
+      "sapm": null,
+      "str_acc": null,
+      "str_def": null,
+      "td_avg": null,
+      "td_acc": null,
+      "td_def": null,
+      "sub_avg": null
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "King Green",
+     "side": "fav",
+     "market_odds": -240,
+     "model_win_shrunk": 64.2,
+     "model_win_raw": 65.8,
+     "dec_share_of_wins": 55.0,
+     "badges": [],
+     "ss_mean": 52.9,
+     "td_proj": 0.87,
+     "tape": {
+      "age": 40.3,
+      "height": "",
+      "reach": null,
+      "stance": "",
+      "record": "",
+      "slpm": null,
+      "sapm": null,
+      "str_acc": null,
+      "str_def": null,
+      "td_avg": null,
+      "td_acc": null,
+      "td_def": null,
+      "sub_avg": null
+     },
+     "data_quality": "OFF-KO-LOSS",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 46.4,
+    "market_gtd_devig": 39.2,
+    "gap": 7.2,
+    "round_dist": [
+     27.1,
+     17.6,
+     8.9
+    ],
+    "exp_minutes": 10.0
+   },
+   "result": null
+  },
+  {
+   "order": 5,
    "bout": "Chris Ewert vs Damian Pinas",
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -398,7 +493,7 @@
    "result": null
   },
   {
-   "order": 5,
+   "order": 6,
    "bout": "Kyler Phillips vs Ethyn Ewing",
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -492,7 +587,7 @@
    "result": null
   },
   {
-   "order": 6,
+   "order": 7,
    "bout": "Chase Hooper vs Chris Padilla",
    "weight_class": "Lightweight",
    "rounds": 3,
@@ -583,7 +678,7 @@
    "result": null
   },
   {
-   "order": 7,
+   "order": 8,
    "bout": "Chris Gutierrez vs Cody Haddon",
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -677,7 +772,7 @@
    "result": null
   },
   {
-   "order": 8,
+   "order": 9,
    "bout": "Junior Tafa vs Quentin Pasley",
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -772,7 +867,7 @@
    "result": null
   },
   {
-   "order": 9,
+   "order": 10,
    "bout": "Jacqueline Cavalcanti vs Michelle Montague",
    "weight_class": "Women's Bantamweight",
    "rounds": 3,
@@ -865,7 +960,7 @@
    "result": null
   },
   {
-   "order": 10,
+   "order": 11,
    "bout": "John Yannis vs Malcolm Wellmaker",
    "weight_class": "Featherweight",
    "rounds": 3,
@@ -960,7 +1055,101 @@
    "result": null
   },
   {
-   "order": 11,
+   "order": 12,
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "weight_class": "Women's Strawweight",
+   "rounds": 3,
+   "is_main_event": false,
+   "fighters": [
+    {
+     "name": "Angela Hill",
+     "side": "dog",
+     "market_odds": 205,
+     "model_win_shrunk": 32.2,
+     "model_win_raw": 17.6,
+     "dec_share_of_wins": 44.0,
+     "badges": [],
+     "ss_mean": 74.1,
+     "td_proj": 0.0,
+     "tape": {
+      "age": 41.9,
+      "height": "",
+      "reach": null,
+      "stance": "",
+      "record": "",
+      "slpm": null,
+      "sapm": null,
+      "str_acc": null,
+      "str_def": null,
+      "td_avg": null,
+      "td_acc": null,
+      "td_def": null,
+      "sub_avg": null
+     },
+     "data_quality": "GOOD",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    },
+    {
+     "name": "Shanelle Dyer",
+     "side": "fav",
+     "market_odds": -265,
+     "model_win_shrunk": 67.8,
+     "model_win_raw": 82.4,
+     "dec_share_of_wins": 95.0,
+     "badges": [
+      "THIN SAMPLE",
+      "§1d"
+     ],
+     "ss_mean": 92.6,
+     "td_proj": 0.56,
+     "tape": {
+      "age": null,
+      "height": "",
+      "reach": null,
+      "stance": "",
+      "record": "",
+      "slpm": null,
+      "sapm": null,
+      "str_acc": null,
+      "str_def": null,
+      "td_avg": null,
+      "td_acc": null,
+      "td_def": null,
+      "sub_avg": null
+     },
+     "data_quality": "THIN SAMPLE (33 UFC-side min); §1d",
+     "finish_pct": null,
+     "finish_ko": null,
+     "finish_sub": null,
+     "ss_median": null,
+     "td_p1": null,
+     "td_p2": null,
+     "td_p3": null,
+     "p_kd": null
+    }
+   ],
+   "duration": {
+    "p_dec": 78.5,
+    "market_gtd_devig": 69.0,
+    "gap": 9.5,
+    "round_dist": [
+     9.4,
+     7.6,
+     4.5
+    ],
+    "exp_minutes": 13.1
+   },
+   "result": null
+  },
+  {
+   "order": 13,
    "bout": "Nilson Rojas vs Roque Conceicao",
    "weight_class": "Flyweight",
    "rounds": 3,
@@ -1059,7 +1248,19 @@
    "result": null
   }
  ],
- "duration_flags": [],
+ "duration_flags": [
+  {
+   "fight_order": 12,
+   "side": "Fight goes to decision",
+   "market_odds": -286,
+   "model": 78.5,
+   "market_implied": 69.0,
+   "edge_pts": 9.5,
+   "mechanism": "Hill has been finished twice in 30 UFC bouts (both subs, never KO'd) with 2 knockdowns absorbed in 433 UFC minutes, and 25 of her 30 UFC bouts went the distance; Dyer has no scored knockdown on UFCStats (both UFC wins were TKOs without one) against Hill's 0.07 KD absorbed per 15, so the KO grid on Hill reads 0.74 and the sim keeps the decision at 78.5%.",
+   "counter": "Dyer lands 9.10 sig/min with two straight UFC TKO wins, and Hill is 41.9; Dyer has only 33 UFC-side minutes (confidence 55%). The market already has GTD at -286, so this is a price lean, not a structural rule (no women's GTD rule in v4.7).",
+   "confidence": "lean"
+  }
+ ],
  "ml_flags": [
   {
    "fight_order": 1,
@@ -1086,7 +1287,7 @@
    "confidence": "lean"
   },
   {
-   "fight_order": 9,
+   "fight_order": 10,
    "side": "Jacqueline Cavalcanti",
    "market_odds": 124,
    "model_shrunk": 56.8,
@@ -1098,7 +1299,7 @@
    "confidence": "lean"
   },
   {
-   "fight_order": 10,
+   "fight_order": 11,
    "side": "John Yannis",
    "market_odds": 150,
    "model_shrunk": 53.2,
@@ -1110,7 +1311,7 @@
    "confidence": "vetoed"
   },
   {
-   "fight_order": 11,
+   "fight_order": 13,
    "side": "Nilson Rojas",
    "market_odds": 180,
    "model_shrunk": 51.4,
@@ -1122,7 +1323,7 @@
    "confidence": "vetoed"
   },
   {
-   "fight_order": 4,
+   "fight_order": 5,
    "side": "Chris Ewert",
    "market_odds": 525,
    "model_shrunk": 38.6,
@@ -1134,7 +1335,7 @@
    "confidence": "vetoed"
   },
   {
-   "fight_order": 8,
+   "fight_order": 9,
    "side": "Junior Tafa",
    "market_odds": 268,
    "model_shrunk": 44.1,
@@ -1146,7 +1347,7 @@
    "confidence": "artifact"
   },
   {
-   "fight_order": 5,
+   "fight_order": 6,
    "side": "Kyler Phillips",
    "market_odds": 215,
    "model_shrunk": 38.2,
@@ -1161,7 +1362,7 @@
  "prop_notes": [
   {
    "fight_order": 1,
-   "text": "Main event (5R): only bout with props posted. GTD +230 / ITD -310 de-vig GTD 28.6% vs model 28.4% (gap -0.2): no duration flag. 5R GTD rule does not fire (listed GTD under 40%). O2.5 -104 / U2.5 -116 de-vig over 48.7% vs model 45.5%. O4.5 not posted."
+   "text": "Main event (5R): GTD +230 / ITD -310 de-vig GTD 28.6% vs model 28.4% (gap -0.2): no duration flag. 5R GTD rule does not fire (listed GTD under 40%). O2.5 -104 / U2.5 -116 de-vig over 48.7% vs model 45.5%. O4.5 not posted."
   },
   {
    "fight_order": 1,
@@ -1172,59 +1373,75 @@
    "text": "Heavyweight, 3R: P(dec) 21.6%, ends in R1 47.0%. Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
   },
   {
+   "fight_order": 2,
+   "text": "Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%."
+  },
+  {
    "fight_order": 4,
-   "text": "Pinas P(KD) 40% clamped (5 KDs in 10.2 UFC-side minutes): treat it and the fav -3.5 (44.4%) as artifacts. Ewert SYN (DWCS only). Both TD projections 0.00 (no UFC TD data)."
+   "text": "Green-Gordon: no ML flag (Gordon 35.8 shrunk / 34.2 raw vs 32.5 market, +3.3) and no duration flag (P(dec) 46.4 vs GTD +138 de-vig 39.2, +7.2, under the 8-point bar). O2.5 +102 / -137 de-vig over 46.1 vs model 50.7. Green is off a R1 KO loss (Ribovics, Oct 2026) and 40.3; Gordon is on an L3 and 38.3. Catchweight simmed with LW division means."
+  },
+  {
+   "fight_order": 4,
+   "text": "SS: Green 52.9 mean / 47.5 median, Gordon 44.8 / 39.4 over 10.0 expected minutes. TDs: Gordon 1.00 (63/26/8), Green 0.87 (58/22/6). P(KD): Green 13%, Gordon 11%."
   },
   {
    "fight_order": 5,
-   "text": "Phillips TD 0.00 is an artifact: Ewing's 100% TDD is 11 of 11 over 27 UFC minutes, which zeroes Phillips's 2.82 TD/15. Ewing 0.83 TDs (57/20/5)."
+   "text": "Pinas P(KD) 40% clamped (5 KDs in 10.2 UFC-side minutes): treat it and the fav -3.5 (44.4%) as artifacts. Ewert SYN (DWCS only). Both TD projections 0.00 (no UFC TD data)."
   },
   {
    "fight_order": 6,
-   "text": "Hooper-Padilla: no flag (Hooper +4.5 shrunk, Padilla +3.1 raw). Hooper's 16.6% sub share vs Padilla's 28.0% KO share; Hooper has been KO'd twice in his last three (Gibson Jr. Mar 2026, Hernandez Aug 2025) and Padilla has 27% P(KD). Padilla 0.82 TDs (56/20/5), Hooper 0.70 (50/16/3)."
+   "text": "Phillips TD 0.00 is an artifact: Ewing's 100% TDD is 11 of 11 over 27 UFC minutes, which zeroes Phillips's 2.82 TD/15. Ewing 0.83 TDs (57/20/5)."
   },
   {
    "fight_order": 7,
-   "text": "Haddon 1.85 TDs (84/55/28) and SS 65.4 mean rest on 22 UFC minutes (8.84 SLpM, 2.96 TD/15). Gutierrez 0.10 TDs is real (0.30 TD/15)."
+   "text": "Hooper-Padilla: no flag (Hooper +4.5 shrunk, Padilla +3.1 raw). Hooper's 16.6% sub share vs Padilla's 28.0% KO share; Hooper has been KO'd twice in his last three (Gibson Jr. Mar 2026, Hernandez Aug 2025) and Padilla has 27% P(KD). Padilla 0.82 TDs (56/20/5), Hooper 0.70 (50/16/3)."
   },
   {
    "fight_order": 8,
-   "text": "Tafa-Pasley ends in R1 43.8%; Pasley SYN (one 4.7-minute DWCS KO), so his SS 32.3 and TD 1.11 are thin. Tafa 0.00 TDs is real (no UFC takedowns)."
+   "text": "Haddon 1.85 TDs (84/55/28) and SS 65.4 mean rest on 22 UFC minutes (8.84 SLpM, 2.96 TD/15). Gutierrez 0.10 TDs is real (0.30 TD/15)."
   },
   {
    "fight_order": 9,
-   "text": "Cavalcanti-Montague P(dec) 84.4% (highest on the card); Montague 1.19 TDs (70/34/12). Cavalcanti 0.00 TDs is real. SS: Cavalcanti 53.0 / 47.6, Montague 39.2 / 33.8."
+   "text": "Tafa-Pasley ends in R1 43.8%; Pasley SYN (one 4.7-minute DWCS KO), so his SS 32.3 and TD 1.11 are thin. Tafa 0.00 TDs is real (no UFC takedowns)."
   },
   {
    "fight_order": 10,
-   "text": "Yannis-Wellmaker: both TD projections 0.00 (neither has a UFC takedown); KO grids 2.42 and 2.73; R1 38.3%."
+   "text": "Cavalcanti-Montague P(dec) 84.4% (highest on the card); Montague 1.19 TDs (70/34/12). Cavalcanti 0.00 TDs is real. SS: Cavalcanti 53.0 / 47.6, Montague 39.2 / 33.8."
   },
   {
    "fight_order": 11,
-   "text": "Rojas-Conceicao: Conceicao SYN (DWCS only); his 7.74 KD absorbed per 15 is a 5.8-minute sample. Both TD projections 0.00 (no UFC TD data)."
+   "text": "Yannis-Wellmaker: both TD projections 0.00 (neither has a UFC takedown); KO grids 2.42 and 2.73; R1 38.3%."
   },
   {
-   "fight_order": 2,
-   "text": "Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%."
+   "fight_order": 12,
+   "text": "Hill P(KD) 40% clamped and Hill KO share 16.2% are artifacts of Dyer's 3 knockdowns absorbed in one DWCS decision (1.36/15 over 33 UFC-side minutes); Hill has 3 KDs in 433 UFC minutes. SS: Dyer 92.6 / 87.2 and Hill 74.1 / 68.7 over 13.1 minutes (mean-set lines: lean the under). O2.5 -400 / +265 de-vig over 74.5 vs model 80.7."
+  },
+  {
+   "fight_order": 12,
+   "text": "Raw column: Dyer raw 82.4 vs 68.9 market (+13.5), shrunk Dyer 67.8 (confidence 55%, Dyer 33 UFC-side minutes). Not a flag (flags use the shrunk column)."
+  },
+  {
+   "fight_order": 13,
+   "text": "Rojas-Conceicao: Conceicao SYN (DWCS only); his 7.74 KD absorbed per 15 is a 5.8-minute sample. Both TD projections 0.00 (no UFC TD data)."
   }
  ],
  "vetoes": [
   {
-   "fight_order": 4,
+   "fight_order": 5,
    "side": "Chris Ewert",
    "market_odds": 525,
    "code": "D",
    "reason": "D-code: underdog with 0 UFC bouts (1 DWCS loss, Aug 2025); last non-DWCS bout MFL 5 (Aug 2026, Mexico, minor; LFA 228 TKO loss before that). Automatic no-bet."
   },
   {
-   "fight_order": 10,
+   "fight_order": 11,
    "side": "John Yannis",
    "market_odds": 150,
    "code": "D",
    "reason": "D-code: underdog with 3 UFC bouts; last pre-UFC bout Fury FC 104 (May 2025, minor). Automatic no-bet."
   },
   {
-   "fight_order": 11,
+   "fight_order": 13,
    "side": "Nilson Rojas",
    "market_odds": 180,
    "code": "D",
