@@ -1,0 +1,1519 @@
+{
+ "markov_card": null,
+ "fight": 9,
+ "of": 13,
+ "site_pair": [
+  "Damian Pinas",
+  "Chris Ewert"
+ ],
+ "pair": [
+  "Damian Pinas",
+  "Chris Ewert"
+ ],
+ "file": "fight_09.html",
+ "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+ "proj_src": "publish",
+ "proj_file": "data/ufc_335_projections.json",
+ "published_at": "2026-12-11T00:52:16.103Z",
+ "rows": [
+  {
+   "id": "v1",
+   "text": "3-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Damian Pinas UFC record",
+   "raw": "3-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Chris Ewert UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "24.8",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 24.752908966461327
+  },
+  {
+   "id": "v4",
+   "text": "33.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 33.26488706365503
+  },
+  {
+   "id": "v5",
+   "text": "6'1\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "6'1\""
+  },
+  {
+   "id": "v6",
+   "text": "6'0\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "6'0\""
+  },
+  {
+   "id": "v7",
+   "text": "79\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 79
+  },
+  {
+   "id": "v8",
+   "text": "75\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 75
+  },
+  {
+   "id": "v9",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v10",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v11",
+   "text": "-625",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Damian Pinas",
+   "raw": 0.8620180434782609
+  },
+  {
+   "id": "v12",
+   "text": "86.2%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Damian Pinas",
+   "raw": 0.8620180434782609
+  },
+  {
+   "id": "v13",
+   "text": "-1200",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Damian Pinas",
+   "raw": -1200
+  },
+  {
+   "id": "v14",
+   "text": "92.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Damian Pinas",
+   "raw": 0.9230769230769231
+  },
+  {
+   "id": "v15",
+   "text": "-6.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v12",
+     "v14"
+    ]
+   },
+   "desc": "Edge ML Damian Pinas",
+   "raw": -0.061058879598662186
+  },
+  {
+   "id": "v16",
+   "text": "+625",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Chris Ewert",
+   "raw": 0.1379819565217391
+  },
+  {
+   "id": "v17",
+   "text": "13.8%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Chris Ewert",
+   "raw": 0.1379819565217391
+  },
+  {
+   "id": "v18",
+   "text": "+750",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Chris Ewert",
+   "raw": 750
+  },
+  {
+   "id": "v19",
+   "text": "11.8%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Chris Ewert",
+   "raw": 0.11764705882352941
+  },
+  {
+   "id": "v20",
+   "text": "+2.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge ML Chris Ewert",
+   "raw": 0.020334897698209703
+  },
+  {
+   "id": "v21",
+   "text": "+395",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.20209205824583937
+  },
+  {
+   "id": "v22",
+   "text": "20.2%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.20209205824583937
+  },
+  {
+   "id": "v23",
+   "text": "+700",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 700
+  },
+  {
+   "id": "v24",
+   "text": "12.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD implied",
+   "raw": 0.125
+  },
+  {
+   "id": "v25",
+   "text": "+7.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": 0.07709205824583937
+  },
+  {
+   "id": "v26",
+   "text": "-395",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.7979079417541606
+  },
+  {
+   "id": "v27",
+   "text": "79.8%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.7979079417541606
+  },
+  {
+   "id": "v28",
+   "text": "-1450",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market ITD no",
+   "raw": -1450
+  },
+  {
+   "id": "v29",
+   "text": "93.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market ITD implied",
+   "raw": 0.9354838709677419
+  },
+  {
+   "id": "v30",
+   "text": "-13.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.1375759292135813
+  },
+  {
+   "id": "v31",
+   "text": "+479",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Damian Pinas",
+   "raw": 0.17270858557862934
+  },
+  {
+   "id": "v32",
+   "text": "17.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Damian Pinas",
+   "raw": 0.17270858557862934
+  },
+  {
+   "id": "v33",
+   "text": "+1100",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Damian Pinas Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Damian Pinas",
+   "raw": 1100
+  },
+  {
+   "id": "v34",
+   "text": "8.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Damian Pinas Points"
+   },
+   "desc": "Market dec implied Damian Pinas",
+   "raw": 0.08333333333333333
+  },
+  {
+   "id": "v35",
+   "text": "+8.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge dec Damian Pinas",
+   "raw": 0.08937525224529601
+  },
+  {
+   "id": "v36",
+   "text": "-165",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Damian Pinas",
+   "raw": 0.622542337626478
+  },
+  {
+   "id": "v37",
+   "text": "62.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Damian Pinas",
+   "raw": 0.622542337626478
+  },
+  {
+   "id": "v38",
+   "text": "-475",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Damian Pinas KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Damian Pinas",
+   "raw": -475
+  },
+  {
+   "id": "v39",
+   "text": "82.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Damian Pinas KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Damian Pinas",
+   "raw": 0.8260869565217391
+  },
+  {
+   "id": "v40",
+   "text": "-20.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge ko Damian Pinas",
+   "raw": -0.2035446188952611
+  },
+  {
+   "id": "v41",
+   "text": "+1398",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Damian Pinas",
+   "raw": 0.0667671202731536
+  },
+  {
+   "id": "v42",
+   "text": "6.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Damian Pinas",
+   "raw": 0.0667671202731536
+  },
+  {
+   "id": "v43",
+   "text": "+750",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Damian Pinas Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Damian Pinas",
+   "raw": 750
+  },
+  {
+   "id": "v44",
+   "text": "11.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Damian Pinas Submission"
+   },
+   "desc": "Market sub implied Damian Pinas",
+   "raw": 0.11764705882352941
+  },
+  {
+   "id": "v45",
+   "text": "-5.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge sub Damian Pinas",
+   "raw": -0.050879938550375814
+  },
+  {
+   "id": "v46",
+   "text": "-222",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Damian Pinas",
+   "raw": 0.6893094578996316
+  },
+  {
+   "id": "v47",
+   "text": "68.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Damian Pinas",
+   "raw": 0.6893094578996316
+  },
+  {
+   "id": "v48",
+   "text": "-1677",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Damian Pinas KO/TKO/DQ",
+     "Damian Pinas Submission"
+    ]
+   },
+   "desc": "Market ITD price Damian Pinas",
+   "raw": 0.9437340153452686
+  },
+  {
+   "id": "v49",
+   "text": "94.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Damian Pinas KO/TKO/DQ",
+     "Damian Pinas Submission"
+    ]
+   },
+   "desc": "Market ITD implied Damian Pinas",
+   "raw": 0.9437340153452686
+  },
+  {
+   "id": "v50",
+   "text": "-25.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge itd Damian Pinas",
+   "raw": -0.25442455744563697
+  },
+  {
+   "id": "v51",
+   "text": "+3303",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Chris Ewert",
+   "raw": 0.029383472667210024
+  },
+  {
+   "id": "v52",
+   "text": "2.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Chris Ewert",
+   "raw": 0.029383472667210024
+  },
+  {
+   "id": "v53",
+   "text": "+2000",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Christopher Ewert Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Chris Ewert",
+   "raw": 2000
+  },
+  {
+   "id": "v54",
+   "text": "4.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Christopher Ewert Points"
+   },
+   "desc": "Market dec implied Chris Ewert",
+   "raw": 0.047619047619047616
+  },
+  {
+   "id": "v55",
+   "text": "-1.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge dec Chris Ewert",
+   "raw": -0.018235574951837592
+  },
+  {
+   "id": "v56",
+   "text": "+1100",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Chris Ewert",
+   "raw": 0.08336264090281567
+  },
+  {
+   "id": "v57",
+   "text": "8.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Chris Ewert",
+   "raw": 0.08336264090281567
+  },
+  {
+   "id": "v58",
+   "text": "+1200",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Christopher Ewert KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Chris Ewert",
+   "raw": 1200
+  },
+  {
+   "id": "v59",
+   "text": "7.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Christopher Ewert KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Chris Ewert",
+   "raw": 0.07692307692307693
+  },
+  {
+   "id": "v60",
+   "text": "+0.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge ko Chris Ewert",
+   "raw": 0.006439563979738744
+  },
+  {
+   "id": "v61",
+   "text": "+3863",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Chris Ewert",
+   "raw": 0.02523584295171342
+  },
+  {
+   "id": "v62",
+   "text": "2.5%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Chris Ewert",
+   "raw": 0.02523584295171342
+  },
+  {
+   "id": "v63",
+   "text": "+3000",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Christopher Ewert Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Chris Ewert",
+   "raw": 3000
+  },
+  {
+   "id": "v64",
+   "text": "3.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Christopher Ewert Submission"
+   },
+   "desc": "Market sub implied Chris Ewert",
+   "raw": 0.03225806451612903
+  },
+  {
+   "id": "v65",
+   "text": "-0.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge sub Chris Ewert",
+   "raw": -0.00702222156441561
+  },
+  {
+   "id": "v66",
+   "text": "+821",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Chris Ewert",
+   "raw": 0.10859848385452908
+  },
+  {
+   "id": "v67",
+   "text": "10.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Chris Ewert",
+   "raw": 0.10859848385452908
+  },
+  {
+   "id": "v68",
+   "text": "+816",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Christopher Ewert KO/TKO/DQ",
+     "Christopher Ewert Submission"
+    ]
+   },
+   "desc": "Market ITD price Chris Ewert",
+   "raw": 0.10918114143920596
+  },
+  {
+   "id": "v69",
+   "text": "10.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Christopher Ewert KO/TKO/DQ",
+     "Christopher Ewert Submission"
+    ]
+   },
+   "desc": "Market ITD implied Chris Ewert",
+   "raw": 0.10918114143920596
+  },
+  {
+   "id": "v70",
+   "text": "-0.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v67",
+     "v69"
+    ]
+   },
+   "desc": "Edge itd Chris Ewert",
+   "raw": -0.0005826575846768767
+  },
+  {
+   "id": "v71",
+   "text": "-909",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Damian Pinas",
+     "Chris Ewert"
+    ],
+    "side": "a"
+   },
+   "desc": "LH open ML Damian Pinas",
+   "raw": -909
+  },
+  {
+   "id": "v72",
+   "text": "-1250",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Damian Pinas",
+     "Chris Ewert"
+    ],
+    "side": "a",
+    "at": "current"
+   },
+   "desc": "LH current ML Damian Pinas",
+   "raw": -1250
+  },
+  {
+   "id": "v73",
+   "text": "3.2",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Damian Pinas",
+     "Chris Ewert"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.03200000000000003
+  },
+  {
+   "id": "v74",
+   "text": "53%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "target.head"
+   },
+   "desc": "Target head Damian Pinas",
+   "raw": 0.5333
+  },
+  {
+   "id": "v75",
+   "text": "16%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "target.body"
+   },
+   "desc": "Target body Damian Pinas",
+   "raw": 0.1556
+  },
+  {
+   "id": "v76",
+   "text": "31%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Damian Pinas",
+   "raw": 0.3111
+  },
+  {
+   "id": "v77",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 3
+  },
+  {
+   "id": "v78",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Ewert",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 0
+  },
+  {
+   "id": "v79",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 1.0
+  },
+  {
+   "id": "v80",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 3
+  },
+  {
+   "id": "v81",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 3
+  },
+  {
+   "id": "v82",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0
+  },
+  {
+   "id": "v83",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v84",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 0
+  },
+  {
+   "id": "v85",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Damian Pinas",
+   "raw": 3
+  },
+  {
+   "id": "v86",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Damian Pinas",
+   "raw": 1.0
+  },
+  {
+   "id": "v87",
+   "text": "+0.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Damian Pinas",
+   "raw": 0.118
+  },
+  {
+   "id": "v88",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Damian Pinas",
+   "raw": 3
+  },
+  {
+   "id": "v89",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Damian Pinas 0",
+   "raw": 1
+  },
+  {
+   "id": "v90",
+   "text": "-12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Damian Pinas 1",
+   "raw": -12
+  },
+  {
+   "id": "v91",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Damian Pinas 2",
+   "raw": 12
+  },
+  {
+   "id": "v92",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v93",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.0
+  },
+  {
+   "id": "v94",
+   "text": "86%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.8571
+  },
+  {
+   "id": "v95",
+   "text": "11%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.1081
+  },
+  {
+   "id": "v96",
+   "text": "-2.1%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.0214
+  },
+  {
+   "id": "v97",
+   "text": "12%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.1198
+  },
+  {
+   "id": "v98",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v99",
+   "text": "+0.12",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Damian Pinas",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Damian Pinas",
+   "raw": 0.11699999999999999
+  },
+  {
+   "id": "v100",
+   "text": "+0.10",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 0.098
+  },
+  {
+   "id": "v101",
+   "text": "+1.77",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 1.768
+  },
+  {
+   "id": "v102",
+   "text": "-1.42",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": -1.415
+  },
+  {
+   "id": "v103",
+   "text": "-0.24",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": -0.236
+  },
+  {
+   "id": "v104",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.6897
+  },
+  {
+   "id": "v105",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Damian Pinas",
+   "raw": 3
+  },
+  {
+   "id": "v106",
+   "text": "2.8",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 2.828
+  },
+  {
+   "id": "v107",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Damian Pinas",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 1.0
+  },
+  {
+   "id": "v108",
+   "text": "3",
+   "fmt": "int",
+   "rule": "ufc_n",
+   "args": {
+    "fighter": "Damian Pinas",
+    "date": "2026-12-12"
+   },
+   "desc": "Debut vet UFC fights",
+   "raw": 3
+  },
+  {
+   "id": "v109",
+   "text": "49.8%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "act"
+   },
+   "desc": "Debut angle won",
+   "raw": 0.4979
+  },
+  {
+   "id": "v110",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n",
+   "raw": 233
+  },
+  {
+   "id": "v111",
+   "text": "50.4%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "exp"
+   },
+   "desc": "Debut angle expected",
+   "raw": 0.5044
+  },
+  {
+   "id": "v112",
+   "text": "43.4%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 0
+   },
+   "desc": "Debut angle win CI lo",
+   "raw": 0.4337
+  },
+  {
+   "id": "v113",
+   "text": "56.2%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 1
+   },
+   "desc": "Debut angle win CI hi",
+   "raw": 0.5621
+  },
+  {
+   "id": "v114",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n 2",
+   "raw": 233
+  },
+  {
+   "id": "v115",
+   "text": "-11.9%",
+   "fmt": "spp",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "roi_c"
+   },
+   "desc": "Debut angle ROI close",
+   "raw": -0.119
+  },
+  {
+   "id": "v116",
+   "text": "-23.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 0
+   },
+   "desc": "Debut angle ROI CI lo",
+   "raw": -0.2374
+  },
+  {
+   "id": "v117",
+   "text": "+0.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 1
+   },
+   "desc": "Debut angle ROI CI hi",
+   "raw": 0.0069
+  },
+  {
+   "id": "v118",
+   "text": "-4.1%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "margin_roi"
+   },
+   "desc": "Debut angle margin",
+   "raw": -0.0407
+  },
+  {
+   "id": "v119",
+   "text": "-588",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Damian Pinas Andrey Pulyaev",
+   "raw": -588
+  },
+  {
+   "id": "v120",
+   "text": "-260",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Damian Pinas Cesar Almeida",
+   "raw": -260
+  },
+  {
+   "id": "v121",
+   "text": "-238",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Damian Pinas Wes Schultz",
+   "raw": -238
+  }
+ ],
+ "gaps": []
+}

@@ -1,0 +1,2237 @@
+{
+ "markov_card": null,
+ "fight": 4,
+ "of": 13,
+ "site_pair": [
+  "Jacqueline Cavalcanti",
+  "Michelle Montague"
+ ],
+ "pair": [
+  "Jacqueline Cavalcanti",
+  "Michelle Montague"
+ ],
+ "file": "fight_04.html",
+ "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+ "proj_src": "publish",
+ "proj_file": "data/ufc_335_projections.json",
+ "published_at": "2026-12-11T00:52:16.103Z",
+ "rows": [
+  {
+   "id": "v1",
+   "text": "5-1-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Jacqueline Cavalcanti UFC record",
+   "raw": "5-1-0"
+  },
+  {
+   "id": "v2",
+   "text": "2-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Michelle Montague UFC record",
+   "raw": "2-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "29.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 29.286789869952088
+  },
+  {
+   "id": "v4",
+   "text": "33.0",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 33.045859000684466
+  },
+  {
+   "id": "v5",
+   "text": "5'8\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "5'8\""
+  },
+  {
+   "id": "v6",
+   "text": "5'9\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "5'9\""
+  },
+  {
+   "id": "v7",
+   "text": "70\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 70
+  },
+  {
+   "id": "v8",
+   "text": "68\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 68
+  },
+  {
+   "id": "v9",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v10",
+   "text": "Southpaw",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Southpaw"
+  },
+  {
+   "id": "v11",
+   "text": "+164",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Jacqueline Cavalcanti",
+   "raw": 0.3781845359054238
+  },
+  {
+   "id": "v12",
+   "text": "37.8%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Jacqueline Cavalcanti",
+   "raw": 0.3781845359054238
+  },
+  {
+   "id": "v13",
+   "text": "+135",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Jacqueline Cavalcanti",
+   "raw": 135
+  },
+  {
+   "id": "v14",
+   "text": "42.6%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Jacqueline Cavalcanti",
+   "raw": 0.425531914893617
+  },
+  {
+   "id": "v15",
+   "text": "-4.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v12",
+     "v14"
+    ]
+   },
+   "desc": "Edge ML Jacqueline Cavalcanti",
+   "raw": -0.047347378988193245
+  },
+  {
+   "id": "v16",
+   "text": "-164",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Michelle Montague",
+   "raw": 0.6218154640945762
+  },
+  {
+   "id": "v17",
+   "text": "62.2%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Michelle Montague",
+   "raw": 0.6218154640945762
+  },
+  {
+   "id": "v18",
+   "text": "-157",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Michelle Montague",
+   "raw": -157
+  },
+  {
+   "id": "v19",
+   "text": "61.1%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Michelle Montague",
+   "raw": 0.6108949416342413
+  },
+  {
+   "id": "v20",
+   "text": "+1.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge ML Michelle Montague",
+   "raw": 0.010920522460334925
+  },
+  {
+   "id": "v21",
+   "text": "-185",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.6488460886214134
+  },
+  {
+   "id": "v22",
+   "text": "64.9%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.6488460886214134
+  },
+  {
+   "id": "v23",
+   "text": "-195",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": -195
+  },
+  {
+   "id": "v24",
+   "text": "66.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD implied",
+   "raw": 0.6610169491525424
+  },
+  {
+   "id": "v25",
+   "text": "-1.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": -0.012170860531129035
+  },
+  {
+   "id": "v26",
+   "text": "+185",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.35115391137858665
+  },
+  {
+   "id": "v27",
+   "text": "35.1%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.35115391137858665
+  },
+  {
+   "id": "v28",
+   "text": "+145",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market ITD no",
+   "raw": 145
+  },
+  {
+   "id": "v29",
+   "text": "40.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market ITD implied",
+   "raw": 0.40816326530612246
+  },
+  {
+   "id": "v30",
+   "text": "-5.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.05700935392753581
+  },
+  {
+   "id": "v31",
+   "text": "+281",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Jacqueline Cavalcanti",
+   "raw": 0.2623142019807347
+  },
+  {
+   "id": "v32",
+   "text": "26.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Jacqueline Cavalcanti",
+   "raw": 0.2623142019807347
+  },
+  {
+   "id": "v33",
+   "text": "+185",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jacqueline Cavalcanti Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Jacqueline Cavalcanti",
+   "raw": 185
+  },
+  {
+   "id": "v34",
+   "text": "35.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jacqueline Cavalcanti Points"
+   },
+   "desc": "Market dec implied Jacqueline Cavalcanti",
+   "raw": 0.3508771929824561
+  },
+  {
+   "id": "v35",
+   "text": "-8.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge dec Jacqueline Cavalcanti",
+   "raw": -0.08856299100172144
+  },
+  {
+   "id": "v36",
+   "text": "+1124",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Jacqueline Cavalcanti",
+   "raw": 0.08170045914958589
+  },
+  {
+   "id": "v37",
+   "text": "8.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Jacqueline Cavalcanti",
+   "raw": 0.08170045914958589
+  },
+  {
+   "id": "v38",
+   "text": "+950",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jacqueline Cavalcanti KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Jacqueline Cavalcanti",
+   "raw": 950
+  },
+  {
+   "id": "v39",
+   "text": "9.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jacqueline Cavalcanti KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Jacqueline Cavalcanti",
+   "raw": 0.09523809523809523
+  },
+  {
+   "id": "v40",
+   "text": "-1.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge ko Jacqueline Cavalcanti",
+   "raw": -0.013537636088509344
+  },
+  {
+   "id": "v41",
+   "text": "+2827",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Jacqueline Cavalcanti",
+   "raw": 0.03416987477510322
+  },
+  {
+   "id": "v42",
+   "text": "3.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Jacqueline Cavalcanti",
+   "raw": 0.03416987477510322
+  },
+  {
+   "id": "v43",
+   "text": "+2500",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jacqueline Cavalcanti Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Jacqueline Cavalcanti",
+   "raw": 2500
+  },
+  {
+   "id": "v44",
+   "text": "3.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jacqueline Cavalcanti Submission"
+   },
+   "desc": "Market sub implied Jacqueline Cavalcanti",
+   "raw": 0.038461538461538464
+  },
+  {
+   "id": "v45",
+   "text": "-0.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge sub Jacqueline Cavalcanti",
+   "raw": -0.004291663686435243
+  },
+  {
+   "id": "v46",
+   "text": "+763",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Jacqueline Cavalcanti",
+   "raw": 0.11587033392468911
+  },
+  {
+   "id": "v47",
+   "text": "11.6%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Jacqueline Cavalcanti",
+   "raw": 0.11587033392468911
+  },
+  {
+   "id": "v48",
+   "text": "+648",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Jacqueline Cavalcanti KO/TKO/DQ",
+     "Jacqueline Cavalcanti Submission"
+    ]
+   },
+   "desc": "Market ITD price Jacqueline Cavalcanti",
+   "raw": 0.1336996336996337
+  },
+  {
+   "id": "v49",
+   "text": "13.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Jacqueline Cavalcanti KO/TKO/DQ",
+     "Jacqueline Cavalcanti Submission"
+    ]
+   },
+   "desc": "Market ITD implied Jacqueline Cavalcanti",
+   "raw": 0.1336996336996337
+  },
+  {
+   "id": "v50",
+   "text": "-1.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge itd Jacqueline Cavalcanti",
+   "raw": -0.017829299774944588
+  },
+  {
+   "id": "v51",
+   "text": "+159",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Michelle Montague",
+   "raw": 0.38653188664067867
+  },
+  {
+   "id": "v52",
+   "text": "38.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Michelle Montague",
+   "raw": 0.38653188664067867
+  },
+  {
+   "id": "v53",
+   "text": "+175",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Michelle Montague Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Michelle Montague",
+   "raw": 175
+  },
+  {
+   "id": "v54",
+   "text": "36.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Michelle Montague Points"
+   },
+   "desc": "Market dec implied Michelle Montague",
+   "raw": 0.36363636363636365
+  },
+  {
+   "id": "v55",
+   "text": "+2.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge dec Michelle Montague",
+   "raw": 0.02289552300431502
+  },
+  {
+   "id": "v56",
+   "text": "+1800",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Michelle Montague",
+   "raw": 0.052628970102004055
+  },
+  {
+   "id": "v57",
+   "text": "5.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Michelle Montague",
+   "raw": 0.052628970102004055
+  },
+  {
+   "id": "v58",
+   "text": "+1800",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Michelle Montague KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Michelle Montague",
+   "raw": 1800
+  },
+  {
+   "id": "v59",
+   "text": "5.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Michelle Montague KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Michelle Montague",
+   "raw": 0.05263157894736842
+  },
+  {
+   "id": "v60",
+   "text": "-0.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge ko Michelle Montague",
+   "raw": -2.6088453643630105e-06
+  },
+  {
+   "id": "v61",
+   "text": "+447",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Michelle Montague",
+   "raw": 0.1826546073518935
+  },
+  {
+   "id": "v62",
+   "text": "18.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Michelle Montague",
+   "raw": 0.1826546073518935
+  },
+  {
+   "id": "v63",
+   "text": "+225",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Michelle Montague Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Michelle Montague",
+   "raw": 225
+  },
+  {
+   "id": "v64",
+   "text": "30.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Michelle Montague Submission"
+   },
+   "desc": "Market sub implied Michelle Montague",
+   "raw": 0.3076923076923077
+  },
+  {
+   "id": "v65",
+   "text": "-12.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge sub Michelle Montague",
+   "raw": -0.1250377003404142
+  },
+  {
+   "id": "v66",
+   "text": "+325",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Michelle Montague",
+   "raw": 0.23528357745389755
+  },
+  {
+   "id": "v67",
+   "text": "23.5%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Michelle Montague",
+   "raw": 0.23528357745389755
+  },
+  {
+   "id": "v68",
+   "text": "+178",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Michelle Montague KO/TKO/DQ",
+     "Michelle Montague Submission"
+    ]
+   },
+   "desc": "Market ITD price Michelle Montague",
+   "raw": 0.3603238866396761
+  },
+  {
+   "id": "v69",
+   "text": "36.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Michelle Montague KO/TKO/DQ",
+     "Michelle Montague Submission"
+    ]
+   },
+   "desc": "Market ITD implied Michelle Montague",
+   "raw": 0.3603238866396761
+  },
+  {
+   "id": "v70",
+   "text": "-12.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v67",
+     "v69"
+    ]
+   },
+   "desc": "Edge itd Michelle Montague",
+   "raw": -0.12504030918577858
+  },
+  {
+   "id": "v71",
+   "text": "-141",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Jacqueline Cavalcanti",
+     "Michelle Montague"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Michelle Montague",
+   "raw": -141
+  },
+  {
+   "id": "v72",
+   "text": "-161",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Jacqueline Cavalcanti",
+     "Michelle Montague"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Michelle Montague",
+   "raw": -161
+  },
+  {
+   "id": "v73",
+   "text": "2.9",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Jacqueline Cavalcanti",
+     "Michelle Montague"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.029000000000000026
+  },
+  {
+   "id": "v74",
+   "text": "49%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "target.head"
+   },
+   "desc": "Target head Jacqueline Cavalcanti",
+   "raw": 0.4906
+  },
+  {
+   "id": "v75",
+   "text": "19%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "target.body"
+   },
+   "desc": "Target body Jacqueline Cavalcanti",
+   "raw": 0.1887
+  },
+  {
+   "id": "v76",
+   "text": "32%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Jacqueline Cavalcanti",
+   "raw": 0.3208
+  },
+  {
+   "id": "v77",
+   "text": "90%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "target.head"
+   },
+   "desc": "Target head Michelle Montague",
+   "raw": 0.9036
+  },
+  {
+   "id": "v78",
+   "text": "8%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "target.body"
+   },
+   "desc": "Target body Michelle Montague",
+   "raw": 0.0843
+  },
+  {
+   "id": "v79",
+   "text": "1%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Michelle Montague",
+   "raw": 0.012
+  },
+  {
+   "id": "v80",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 6
+  },
+  {
+   "id": "v81",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 2
+  },
+  {
+   "id": "v82",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.0
+  },
+  {
+   "id": "v83",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v84",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 0
+  },
+  {
+   "id": "v85",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.0
+  },
+  {
+   "id": "v86",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v87",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 0
+  },
+  {
+   "id": "v88",
+   "text": "9%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Women's Bantamweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.0871
+  },
+  {
+   "id": "v89",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0
+  },
+  {
+   "id": "v90",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v91",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 0
+  },
+  {
+   "id": "v92",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.0
+  },
+  {
+   "id": "v93",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v94",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 0
+  },
+  {
+   "id": "v95",
+   "text": "11%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Women's Bantamweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.1136
+  },
+  {
+   "id": "v96",
+   "text": "5",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Jacqueline Cavalcanti",
+   "raw": 5
+  },
+  {
+   "id": "v97",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Jacqueline Cavalcanti",
+   "raw": 1
+  },
+  {
+   "id": "v98",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v99",
+   "text": "83%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Jacqueline Cavalcanti",
+   "raw": 0.8333
+  },
+  {
+   "id": "v100",
+   "text": "+2.4",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Jacqueline Cavalcanti",
+   "raw": 2.433
+  },
+  {
+   "id": "v101",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Jacqueline Cavalcanti",
+   "raw": 6
+  },
+  {
+   "id": "v102",
+   "text": "67%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Jacqueline Cavalcanti",
+   "raw": 0.6667
+  },
+  {
+   "id": "v103",
+   "text": "+1.9",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Jacqueline Cavalcanti",
+   "raw": 1.867
+  },
+  {
+   "id": "v104",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Jacqueline Cavalcanti",
+   "raw": 6
+  },
+  {
+   "id": "v105",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Jacqueline Cavalcanti",
+   "raw": 1.0
+  },
+  {
+   "id": "v106",
+   "text": "+2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Jacqueline Cavalcanti",
+   "raw": 2.667
+  },
+  {
+   "id": "v107",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Jacqueline Cavalcanti",
+   "raw": 6
+  },
+  {
+   "id": "v108",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Michelle Montague",
+   "raw": 0.5
+  },
+  {
+   "id": "v109",
+   "text": "+0.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Michelle Montague",
+   "raw": 0.2
+  },
+  {
+   "id": "v110",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v111",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Michelle Montague",
+   "raw": 1.0
+  },
+  {
+   "id": "v112",
+   "text": "+0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Michelle Montague",
+   "raw": 0.0
+  },
+  {
+   "id": "v113",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v114",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Michelle Montague",
+   "raw": 1.0
+  },
+  {
+   "id": "v115",
+   "text": "+0.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Michelle Montague",
+   "raw": 0.7
+  },
+  {
+   "id": "v116",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v117",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Jacqueline Cavalcanti 0",
+   "raw": 13
+  },
+  {
+   "id": "v118",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Jacqueline Cavalcanti 1",
+   "raw": 12
+  },
+  {
+   "id": "v119",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Jacqueline Cavalcanti 2",
+   "raw": 8
+  },
+  {
+   "id": "v120",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Jacqueline Cavalcanti 3",
+   "raw": -5
+  },
+  {
+   "id": "v121",
+   "text": "+14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Jacqueline Cavalcanti 4",
+   "raw": 14
+  },
+  {
+   "id": "v122",
+   "text": "+31",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Jacqueline Cavalcanti 5",
+   "raw": 31
+  },
+  {
+   "id": "v123",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Jacqueline Cavalcanti 0",
+   "raw": -1
+  },
+  {
+   "id": "v124",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Jacqueline Cavalcanti 1",
+   "raw": 7
+  },
+  {
+   "id": "v125",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Jacqueline Cavalcanti 2",
+   "raw": 5
+  },
+  {
+   "id": "v126",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Jacqueline Cavalcanti 3",
+   "raw": -4
+  },
+  {
+   "id": "v127",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff Jacqueline Cavalcanti 4",
+   "raw": 13
+  },
+  {
+   "id": "v128",
+   "text": "+36",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.5.rw.1.2"
+   },
+   "desc": "R2 fight diff Jacqueline Cavalcanti 5",
+   "raw": 36
+  },
+  {
+   "id": "v129",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Jacqueline Cavalcanti 0",
+   "raw": 11
+  },
+  {
+   "id": "v130",
+   "text": "+22",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Jacqueline Cavalcanti 1",
+   "raw": 22
+  },
+  {
+   "id": "v131",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Jacqueline Cavalcanti 2",
+   "raw": 6
+  },
+  {
+   "id": "v132",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Jacqueline Cavalcanti 3",
+   "raw": 9
+  },
+  {
+   "id": "v133",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.4.rw.2.2"
+   },
+   "desc": "R3 fight diff Jacqueline Cavalcanti 4",
+   "raw": 12
+  },
+  {
+   "id": "v134",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "fights.5.rw.2.2"
+   },
+   "desc": "R3 fight diff Jacqueline Cavalcanti 5",
+   "raw": 20
+  },
+  {
+   "id": "v135",
+   "text": "+16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Michelle Montague 0",
+   "raw": 16
+  },
+  {
+   "id": "v136",
+   "text": "-14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Michelle Montague 1",
+   "raw": -14
+  },
+  {
+   "id": "v137",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Michelle Montague 0",
+   "raw": -2
+  },
+  {
+   "id": "v138",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Michelle Montague 1",
+   "raw": 2
+  },
+  {
+   "id": "v139",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Michelle Montague 0",
+   "raw": 2
+  },
+  {
+   "id": "v140",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Michelle Montague 1",
+   "raw": 5
+  },
+  {
+   "id": "v141",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v142",
+   "text": "3.50",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 3.5
+  },
+  {
+   "id": "v143",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.0
+  },
+  {
+   "id": "v144",
+   "text": "54%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 0.5385
+  },
+  {
+   "id": "v145",
+   "text": "86%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.8571
+  },
+  {
+   "id": "v146",
+   "text": "2%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.0244
+  },
+  {
+   "id": "v147",
+   "text": "70%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.6983
+  },
+  {
+   "id": "v148",
+   "text": "-11.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.1101
+  },
+  {
+   "id": "v149",
+   "text": "+63.9%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": 0.6395
+  },
+  {
+   "id": "v150",
+   "text": "13%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.1298
+  },
+  {
+   "id": "v151",
+   "text": "6%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.055
+  },
+  {
+   "id": "v152",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v153",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v154",
+   "text": "+2.32",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Jacqueline Cavalcanti",
+   "raw": 2.322
+  },
+  {
+   "id": "v155",
+   "text": "+0.30",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Michelle Montague",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Michelle Montague",
+   "raw": 0.30000000000000004
+  },
+  {
+   "id": "v156",
+   "text": "+2.28",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 2.283
+  },
+  {
+   "id": "v157",
+   "text": "+0.27",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 0.268
+  },
+  {
+   "id": "v158",
+   "text": "+1.13",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 1.133
+  },
+  {
+   "id": "v159",
+   "text": "+1.10",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 1.1
+  },
+  {
+   "id": "v160",
+   "text": "+0.39",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 0.389
+  },
+  {
+   "id": "v161",
+   "text": "-0.27",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": -0.267
+  },
+  {
+   "id": "v162",
+   "text": "+0.80",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 0.8
+  },
+  {
+   "id": "v163",
+   "text": "-0.53",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.533
+  },
+  {
+   "id": "v164",
+   "text": "80%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.8018
+  },
+  {
+   "id": "v165",
+   "text": "52%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.5172
+  },
+  {
+   "id": "v166",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v167",
+   "text": "15.0",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 15.0
+  },
+  {
+   "id": "v168",
+   "text": "15.0",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 15.0
+  },
+  {
+   "id": "v169",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v170",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jacqueline Cavalcanti",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.0
+  },
+  {
+   "id": "v171",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v172",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Michelle Montague",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Michelle Montague",
+   "raw": 2
+  },
+  {
+   "id": "v173",
+   "text": "-147",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Jacqueline Cavalcanti Ketlen Vieira",
+   "raw": -147
+  },
+  {
+   "id": "v174",
+   "text": "-220",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Jacqueline Cavalcanti Mayra Bueno Silva",
+   "raw": -220
+  },
+  {
+   "id": "v175",
+   "text": "-392",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Jacqueline Cavalcanti Julia Avila",
+   "raw": -392
+  },
+  {
+   "id": "v176",
+   "text": "-208",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Jacqueline Cavalcanti Nora Cornolle",
+   "raw": -208
+  },
+  {
+   "id": "v177",
+   "text": "-250",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Jacqueline Cavalcanti Josiane Nunes",
+   "raw": -250
+  },
+  {
+   "id": "v178",
+   "text": "-385",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Jacqueline Cavalcanti Zarah Fairn",
+   "raw": -385
+  },
+  {
+   "id": "v179",
+   "text": "-435",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Michelle Montague Mayra Bueno Silva",
+   "raw": -435
+  },
+  {
+   "id": "v180",
+   "text": "-208",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Michelle Montague Luana Carolina",
+   "raw": -208
+  }
+ ],
+ "gaps": []
+}

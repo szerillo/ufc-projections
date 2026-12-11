@@ -1,0 +1,1779 @@
+{
+ "markov_card": null,
+ "fight": 5,
+ "of": 13,
+ "site_pair": [
+  "Quentin Pasley",
+  "Junior Tafa"
+ ],
+ "pair": [
+  "Quentin Pasley",
+  "Junior Tafa"
+ ],
+ "file": "fight_05.html",
+ "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+ "proj_src": "publish",
+ "proj_file": "data/ufc_335_projections.json",
+ "published_at": "2026-12-11T00:52:16.103Z",
+ "rows": [
+  {
+   "id": "v1",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Quentin Pasley UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "3-6-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Junior Tafa UFC record",
+   "raw": "3-6-0"
+  },
+  {
+   "id": "v3",
+   "text": "30.2",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 30.223134839151268
+  },
+  {
+   "id": "v4",
+   "text": "6'3\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "6'3\""
+  },
+  {
+   "id": "v5",
+   "text": "75\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 75
+  },
+  {
+   "id": "v6",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v7",
+   "text": "-275",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Quentin Pasley",
+   "raw": 0.7331510433349034
+  },
+  {
+   "id": "v8",
+   "text": "73.3%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Quentin Pasley",
+   "raw": 0.7331510433349034
+  },
+  {
+   "id": "v9",
+   "text": "-333",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Quentin Pasley",
+   "raw": -333
+  },
+  {
+   "id": "v10",
+   "text": "76.9%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Quentin Pasley",
+   "raw": 0.76905311778291
+  },
+  {
+   "id": "v11",
+   "text": "-3.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v8",
+     "v10"
+    ]
+   },
+   "desc": "Edge ML Quentin Pasley",
+   "raw": -0.03590207444800653
+  },
+  {
+   "id": "v12",
+   "text": "+275",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Junior Tafa",
+   "raw": 0.26684895666509656
+  },
+  {
+   "id": "v13",
+   "text": "26.7%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Junior Tafa",
+   "raw": 0.26684895666509656
+  },
+  {
+   "id": "v14",
+   "text": "+280",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Junior Tafa",
+   "raw": 280
+  },
+  {
+   "id": "v15",
+   "text": "26.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Junior Tafa",
+   "raw": 0.2631578947368421
+  },
+  {
+   "id": "v16",
+   "text": "+0.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v13",
+     "v15"
+    ]
+   },
+   "desc": "Edge ML Junior Tafa",
+   "raw": 0.0036910619282544688
+  },
+  {
+   "id": "v17",
+   "text": "+459",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.17880066062807043
+  },
+  {
+   "id": "v18",
+   "text": "17.9%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.17880066062807043
+  },
+  {
+   "id": "v19",
+   "text": "+700",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 700
+  },
+  {
+   "id": "v20",
+   "text": "12.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD implied",
+   "raw": 0.125
+  },
+  {
+   "id": "v21",
+   "text": "+5.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v18",
+     "v20"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": 0.05380066062807043
+  },
+  {
+   "id": "v22",
+   "text": "-459",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.8211993393719296
+  },
+  {
+   "id": "v23",
+   "text": "82.1%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.8211993393719296
+  },
+  {
+   "id": "v24",
+   "text": "-1400",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market ITD no",
+   "raw": -1400
+  },
+  {
+   "id": "v25",
+   "text": "93.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market ITD implied",
+   "raw": 0.9333333333333333
+  },
+  {
+   "id": "v26",
+   "text": "-11.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v23",
+     "v25"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.11213399396140378
+  },
+  {
+   "id": "v27",
+   "text": "+641",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Quentin Pasley",
+   "raw": 0.134972577265986
+  },
+  {
+   "id": "v28",
+   "text": "13.5%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Quentin Pasley",
+   "raw": 0.134972577265986
+  },
+  {
+   "id": "v29",
+   "text": "+900",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Quentin Pasley Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Quentin Pasley",
+   "raw": 900
+  },
+  {
+   "id": "v30",
+   "text": "10.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Quentin Pasley Points"
+   },
+   "desc": "Market dec implied Quentin Pasley",
+   "raw": 0.1
+  },
+  {
+   "id": "v31",
+   "text": "+3.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v28",
+     "v30"
+    ]
+   },
+   "desc": "Edge dec Quentin Pasley",
+   "raw": 0.03497257726598599
+  },
+  {
+   "id": "v32",
+   "text": "+126",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Quentin Pasley",
+   "raw": 0.4428825998024871
+  },
+  {
+   "id": "v33",
+   "text": "44.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Quentin Pasley",
+   "raw": 0.4428825998024871
+  },
+  {
+   "id": "v34",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Quentin Pasley KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Quentin Pasley",
+   "raw": 110
+  },
+  {
+   "id": "v35",
+   "text": "47.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Quentin Pasley KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Quentin Pasley",
+   "raw": 0.47619047619047616
+  },
+  {
+   "id": "v36",
+   "text": "-3.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v33",
+     "v35"
+    ]
+   },
+   "desc": "Edge ko Quentin Pasley",
+   "raw": -0.033307876387989044
+  },
+  {
+   "id": "v37",
+   "text": "+544",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Quentin Pasley",
+   "raw": 0.1552958662664303
+  },
+  {
+   "id": "v38",
+   "text": "15.5%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Quentin Pasley",
+   "raw": 0.1552958662664303
+  },
+  {
+   "id": "v39",
+   "text": "+225",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Quentin Pasley Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Quentin Pasley",
+   "raw": 225
+  },
+  {
+   "id": "v40",
+   "text": "30.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Quentin Pasley Submission"
+   },
+   "desc": "Market sub implied Quentin Pasley",
+   "raw": 0.3076923076923077
+  },
+  {
+   "id": "v41",
+   "text": "-15.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v38",
+     "v40"
+    ]
+   },
+   "desc": "Edge sub Quentin Pasley",
+   "raw": -0.1523964414258774
+  },
+  {
+   "id": "v42",
+   "text": "-149",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Quentin Pasley",
+   "raw": 0.5981784660689174
+  },
+  {
+   "id": "v43",
+   "text": "59.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Quentin Pasley",
+   "raw": 0.5981784660689174
+  },
+  {
+   "id": "v44",
+   "text": "-363",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Quentin Pasley KO/TKO/DQ",
+     "Quentin Pasley Submission"
+    ]
+   },
+   "desc": "Market ITD price Quentin Pasley",
+   "raw": 0.7838827838827839
+  },
+  {
+   "id": "v45",
+   "text": "78.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Quentin Pasley KO/TKO/DQ",
+     "Quentin Pasley Submission"
+    ]
+   },
+   "desc": "Market ITD implied Quentin Pasley",
+   "raw": 0.7838827838827839
+  },
+  {
+   "id": "v46",
+   "text": "-18.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v43",
+     "v45"
+    ]
+   },
+   "desc": "Edge itd Quentin Pasley",
+   "raw": -0.18570431781386643
+  },
+  {
+   "id": "v47",
+   "text": "+2182",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Junior Tafa",
+   "raw": 0.04382808336208444
+  },
+  {
+   "id": "v48",
+   "text": "4.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Junior Tafa",
+   "raw": 0.04382808336208444
+  },
+  {
+   "id": "v49",
+   "text": "+2596",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Junior Tafa Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Junior Tafa",
+   "raw": 2596
+  },
+  {
+   "id": "v50",
+   "text": "3.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Junior Tafa Points"
+   },
+   "desc": "Market dec implied Junior Tafa",
+   "raw": 0.037091988130563795
+  },
+  {
+   "id": "v51",
+   "text": "+0.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v48",
+     "v50"
+    ]
+   },
+   "desc": "Edge dec Junior Tafa",
+   "raw": 0.006736095231520647
+  },
+  {
+   "id": "v52",
+   "text": "+394",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Junior Tafa",
+   "raw": 0.20255713032998102
+  },
+  {
+   "id": "v53",
+   "text": "20.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Junior Tafa",
+   "raw": 0.20255713032998102
+  },
+  {
+   "id": "v54",
+   "text": "+320",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Junior Tafa KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Junior Tafa",
+   "raw": 320
+  },
+  {
+   "id": "v55",
+   "text": "23.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Junior Tafa KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Junior Tafa",
+   "raw": 0.23809523809523808
+  },
+  {
+   "id": "v56",
+   "text": "-3.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v53",
+     "v55"
+    ]
+   },
+   "desc": "Edge ko Junior Tafa",
+   "raw": -0.035538107765257065
+  },
+  {
+   "id": "v57",
+   "text": "+4787",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Junior Tafa",
+   "raw": 0.020463742973031104
+  },
+  {
+   "id": "v58",
+   "text": "2.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Junior Tafa",
+   "raw": 0.020463742973031104
+  },
+  {
+   "id": "v59",
+   "text": "+3500",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Junior Tafa Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Junior Tafa",
+   "raw": 3500
+  },
+  {
+   "id": "v60",
+   "text": "2.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Junior Tafa Submission"
+   },
+   "desc": "Market sub implied Junior Tafa",
+   "raw": 0.027777777777777776
+  },
+  {
+   "id": "v61",
+   "text": "-0.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v58",
+     "v60"
+    ]
+   },
+   "desc": "Edge sub Junior Tafa",
+   "raw": -0.007314034804746673
+  },
+  {
+   "id": "v62",
+   "text": "+348",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Junior Tafa",
+   "raw": 0.22302087330301212
+  },
+  {
+   "id": "v63",
+   "text": "22.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Junior Tafa",
+   "raw": 0.22302087330301212
+  },
+  {
+   "id": "v64",
+   "text": "+276",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Junior Tafa KO/TKO/DQ",
+     "Junior Tafa Submission"
+    ]
+   },
+   "desc": "Market ITD price Junior Tafa",
+   "raw": 0.26587301587301587
+  },
+  {
+   "id": "v65",
+   "text": "26.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Junior Tafa KO/TKO/DQ",
+     "Junior Tafa Submission"
+    ]
+   },
+   "desc": "Market ITD implied Junior Tafa",
+   "raw": 0.26587301587301587
+  },
+  {
+   "id": "v66",
+   "text": "-4.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v63",
+     "v65"
+    ]
+   },
+   "desc": "Edge itd Junior Tafa",
+   "raw": -0.04285214257000375
+  },
+  {
+   "id": "v67",
+   "text": "+284",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Quentin Pasley",
+     "Junior Tafa"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Junior Tafa",
+   "raw": 284
+  },
+  {
+   "id": "v68",
+   "text": "+275",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Quentin Pasley",
+     "Junior Tafa"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Junior Tafa",
+   "raw": 275
+  },
+  {
+   "id": "v69",
+   "text": "0.6",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Quentin Pasley",
+     "Junior Tafa"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.006000000000000005
+  },
+  {
+   "id": "v70",
+   "text": "80%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "target.head"
+   },
+   "desc": "Target head Junior Tafa",
+   "raw": 0.8
+  },
+  {
+   "id": "v71",
+   "text": "18%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "target.body"
+   },
+   "desc": "Target body Junior Tafa",
+   "raw": 0.175
+  },
+  {
+   "id": "v72",
+   "text": "2%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Junior Tafa",
+   "raw": 0.025
+  },
+  {
+   "id": "v73",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Quentin Pasley",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 0
+  },
+  {
+   "id": "v74",
+   "text": "9",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 9
+  },
+  {
+   "id": "v75",
+   "text": "29%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.2889
+  },
+  {
+   "id": "v76",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 2
+  },
+  {
+   "id": "v77",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 3
+  },
+  {
+   "id": "v78",
+   "text": "29%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.2947
+  },
+  {
+   "id": "v79",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v80",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 2
+  },
+  {
+   "id": "v81",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Junior Tafa",
+   "raw": 3
+  },
+  {
+   "id": "v82",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Junior Tafa",
+   "raw": 1
+  },
+  {
+   "id": "v83",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "outcomes.l.sub"
+   },
+   "desc": "Outcome lsub Junior Tafa",
+   "raw": 3
+  },
+  {
+   "id": "v84",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko Junior Tafa",
+   "raw": 2
+  },
+  {
+   "id": "v85",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Junior Tafa",
+   "raw": 0.3333
+  },
+  {
+   "id": "v86",
+   "text": "+0.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Junior Tafa",
+   "raw": 0.339
+  },
+  {
+   "id": "v87",
+   "text": "9",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Junior Tafa",
+   "raw": 9
+  },
+  {
+   "id": "v88",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Junior Tafa",
+   "raw": 0.2
+  },
+  {
+   "id": "v89",
+   "text": "+1.8",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Junior Tafa",
+   "raw": 1.79
+  },
+  {
+   "id": "v90",
+   "text": "5",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Junior Tafa",
+   "raw": 5
+  },
+  {
+   "id": "v91",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Junior Tafa",
+   "raw": 0.0
+  },
+  {
+   "id": "v92",
+   "text": "+1.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Junior Tafa",
+   "raw": 1.2
+  },
+  {
+   "id": "v93",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Junior Tafa",
+   "raw": 1
+  },
+  {
+   "id": "v94",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 0",
+   "raw": -6
+  },
+  {
+   "id": "v95",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 1",
+   "raw": 8
+  },
+  {
+   "id": "v96",
+   "text": "+17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 2",
+   "raw": 17
+  },
+  {
+   "id": "v97",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 3",
+   "raw": 10
+  },
+  {
+   "id": "v98",
+   "text": "-10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 4",
+   "raw": -10
+  },
+  {
+   "id": "v99",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 5",
+   "raw": 1
+  },
+  {
+   "id": "v100",
+   "text": "-21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 6",
+   "raw": -21
+  },
+  {
+   "id": "v101",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 7",
+   "raw": 6
+  },
+  {
+   "id": "v102",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff Junior Tafa 8",
+   "raw": 7
+  },
+  {
+   "id": "v103",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Junior Tafa 2",
+   "raw": -3
+  },
+  {
+   "id": "v104",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Junior Tafa 3",
+   "raw": 3
+  },
+  {
+   "id": "v105",
+   "text": "+28",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff Junior Tafa 4",
+   "raw": 28
+  },
+  {
+   "id": "v106",
+   "text": "-1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.6.rw.1.2"
+   },
+   "desc": "R2 fight diff Junior Tafa 6",
+   "raw": -1
+  },
+  {
+   "id": "v107",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.8.rw.1.2"
+   },
+   "desc": "R2 fight diff Junior Tafa 8",
+   "raw": 2
+  },
+  {
+   "id": "v108",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "fights.8.rw.2.2"
+   },
+   "desc": "R3 fight diff Junior Tafa 8",
+   "raw": 6
+  },
+  {
+   "id": "v109",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v110",
+   "text": "73%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.7273
+  },
+  {
+   "id": "v111",
+   "text": "1%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0144
+  },
+  {
+   "id": "v112",
+   "text": "-53.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.5298
+  },
+  {
+   "id": "v113",
+   "text": "53%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.5337
+  },
+  {
+   "id": "v114",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v115",
+   "text": "+0.83",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Junior Tafa",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Junior Tafa",
+   "raw": 0.8290000000000001
+  },
+  {
+   "id": "v116",
+   "text": "+0.74",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 0.743
+  },
+  {
+   "id": "v117",
+   "text": "+1.09",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 1.094
+  },
+  {
+   "id": "v118",
+   "text": "+0.34",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.335
+  },
+  {
+   "id": "v119",
+   "text": "-0.60",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.6
+  },
+  {
+   "id": "v120",
+   "text": "62%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6187
+  },
+  {
+   "id": "v121",
+   "text": "6.3",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 6.294
+  },
+  {
+   "id": "v122",
+   "text": "44%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Junior Tafa",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.4444
+  },
+  {
+   "id": "v123",
+   "text": "9",
+   "fmt": "int",
+   "rule": "ufc_n",
+   "args": {
+    "fighter": "Junior Tafa",
+    "date": "2026-12-12"
+   },
+   "desc": "Debut vet UFC fights",
+   "raw": 9
+  },
+  {
+   "id": "v124",
+   "text": "49.8%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "act"
+   },
+   "desc": "Debut angle won",
+   "raw": 0.4979
+  },
+  {
+   "id": "v125",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n",
+   "raw": 233
+  },
+  {
+   "id": "v126",
+   "text": "50.4%",
+   "fmt": "pct1",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "exp"
+   },
+   "desc": "Debut angle expected",
+   "raw": 0.5044
+  },
+  {
+   "id": "v127",
+   "text": "43.4%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 0
+   },
+   "desc": "Debut angle win CI lo",
+   "raw": 0.4337
+  },
+  {
+   "id": "v128",
+   "text": "56.2%",
+   "fmt": "pct1",
+   "rule": "dbstat",
+   "args": {
+    "key": "win_ci",
+    "i": 1
+   },
+   "desc": "Debut angle win CI hi",
+   "raw": 0.5621
+  },
+  {
+   "id": "v129",
+   "text": "233",
+   "fmt": "intc",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "n"
+   },
+   "desc": "Debut angle n 2",
+   "raw": 233
+  },
+  {
+   "id": "v130",
+   "text": "-11.9%",
+   "fmt": "spp",
+   "rule": "rs_angle",
+   "args": {
+    "id": "debut_vs_vet",
+    "key": "roi_c"
+   },
+   "desc": "Debut angle ROI close",
+   "raw": -0.119
+  },
+  {
+   "id": "v131",
+   "text": "-23.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 0
+   },
+   "desc": "Debut angle ROI CI lo",
+   "raw": -0.2374
+  },
+  {
+   "id": "v132",
+   "text": "+0.7%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "roi_ci_boot_cards",
+    "i": 1
+   },
+   "desc": "Debut angle ROI CI hi",
+   "raw": 0.0069
+  },
+  {
+   "id": "v133",
+   "text": "-4.1%",
+   "fmt": "spp",
+   "rule": "dbstat",
+   "args": {
+    "key": "margin_roi"
+   },
+   "desc": "Debut angle margin",
+   "raw": -0.0407
+  },
+  {
+   "id": "v134",
+   "text": "+330",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Iwo Baraniewski",
+   "raw": 330
+  },
+  {
+   "id": "v135",
+   "text": "-179",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Kevin Christian",
+   "raw": -179
+  },
+  {
+   "id": "v136",
+   "text": "+220",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Billy Elekana",
+   "raw": 220
+  },
+  {
+   "id": "v137",
+   "text": "-196",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Tuco Tokkos",
+   "raw": -196
+  },
+  {
+   "id": "v138",
+   "text": "-312",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Sean Sharaf",
+   "raw": -312
+  },
+  {
+   "id": "v139",
+   "text": "-112",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Valter Walker",
+   "raw": -112
+  },
+  {
+   "id": "v140",
+   "text": "+195",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Marcos Rogerio de Lima",
+   "raw": 195
+  },
+  {
+   "id": "v141",
+   "text": "-145",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Parker Porter",
+   "raw": -145
+  },
+  {
+   "id": "v142",
+   "text": "-118",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 8,
+    "key": "od.mc"
+   },
+   "desc": "Close Junior Tafa Mohammed Usman",
+   "raw": -118
+  }
+ ],
+ "gaps": []
+}

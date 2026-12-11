@@ -1,0 +1,3660 @@
+{
+ "markov_card": null,
+ "fight": 10,
+ "of": 13,
+ "site_pair": [
+  "King Green",
+  "Jared Gordon"
+ ],
+ "pair": [
+  "King Green",
+  "Jared Gordon"
+ ],
+ "file": "fight_10.html",
+ "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+ "proj_src": "publish",
+ "proj_file": "data/ufc_335_projections.json",
+ "published_at": "2026-12-11T00:52:16.103Z",
+ "rows": [
+  {
+   "id": "v1",
+   "text": "17-13-1 (1 NC)",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "King Green UFC record",
+   "raw": "17-13-1 (1 NC)"
+  },
+  {
+   "id": "v2",
+   "text": "9-9-0 (1 NC)",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Jared Gordon UFC record",
+   "raw": "9-9-0 (1 NC)"
+  },
+  {
+   "id": "v3",
+   "text": "40.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 40.257357973990416
+  },
+  {
+   "id": "v4",
+   "text": "38.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 38.26420260095825
+  },
+  {
+   "id": "v5",
+   "text": "5'10\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "5'10\""
+  },
+  {
+   "id": "v6",
+   "text": "5'9\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "5'9\""
+  },
+  {
+   "id": "v7",
+   "text": "71\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 71
+  },
+  {
+   "id": "v8",
+   "text": "68\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 68
+  },
+  {
+   "id": "v9",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v10",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v11",
+   "text": "-222",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML King Green",
+   "raw": 0.6896634905660377
+  },
+  {
+   "id": "v12",
+   "text": "69.0%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % King Green",
+   "raw": 0.6896634905660377
+  },
+  {
+   "id": "v13",
+   "text": "-240",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML King Green",
+   "raw": -240
+  },
+  {
+   "id": "v14",
+   "text": "70.6%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied King Green",
+   "raw": 0.7058823529411765
+  },
+  {
+   "id": "v15",
+   "text": "-1.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v12",
+     "v14"
+    ]
+   },
+   "desc": "Edge ML King Green",
+   "raw": -0.01621886237513881
+  },
+  {
+   "id": "v16",
+   "text": "+222",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Jared Gordon",
+   "raw": 0.31033650943396224
+  },
+  {
+   "id": "v17",
+   "text": "31.0%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Jared Gordon",
+   "raw": 0.31033650943396224
+  },
+  {
+   "id": "v18",
+   "text": "+200",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Jared Gordon",
+   "raw": 200
+  },
+  {
+   "id": "v19",
+   "text": "33.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Jared Gordon",
+   "raw": 0.3333333333333333
+  },
+  {
+   "id": "v20",
+   "text": "-2.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge ML Jared Gordon",
+   "raw": -0.022996823899371077
+  },
+  {
+   "id": "v21",
+   "text": "+133",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.4286497429910797
+  },
+  {
+   "id": "v22",
+   "text": "42.9%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.4286497429910797
+  },
+  {
+   "id": "v23",
+   "text": "+125",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 125
+  },
+  {
+   "id": "v24",
+   "text": "44.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD implied",
+   "raw": 0.4444444444444444
+  },
+  {
+   "id": "v25",
+   "text": "-1.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": -0.0157947014533647
+  },
+  {
+   "id": "v26",
+   "text": "-133",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.5713502570089203
+  },
+  {
+   "id": "v27",
+   "text": "57.1%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.5713502570089203
+  },
+  {
+   "id": "v28",
+   "text": "-167",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market ITD no",
+   "raw": -167
+  },
+  {
+   "id": "v29",
+   "text": "62.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market ITD implied",
+   "raw": 0.6254681647940075
+  },
+  {
+   "id": "v30",
+   "text": "-5.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.05411790778508718
+  },
+  {
+   "id": "v31",
+   "text": "+288",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML King Green",
+   "raw": 0.2578710755830547
+  },
+  {
+   "id": "v32",
+   "text": "25.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % King Green",
+   "raw": 0.2578710755830547
+  },
+  {
+   "id": "v33",
+   "text": "+240",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bobby Green Points",
+    "field": "cost"
+   },
+   "desc": "Market dec King Green",
+   "raw": 240
+  },
+  {
+   "id": "v34",
+   "text": "29.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bobby Green Points"
+   },
+   "desc": "Market dec implied King Green",
+   "raw": 0.29411764705882354
+  },
+  {
+   "id": "v35",
+   "text": "-3.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge dec King Green",
+   "raw": -0.03624657147576882
+  },
+  {
+   "id": "v36",
+   "text": "+194",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML King Green",
+   "raw": 0.34031581531743427
+  },
+  {
+   "id": "v37",
+   "text": "34.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % King Green",
+   "raw": 0.34031581531743427
+  },
+  {
+   "id": "v38",
+   "text": "+175",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bobby Green KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko King Green",
+   "raw": 175
+  },
+  {
+   "id": "v39",
+   "text": "36.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bobby Green KO/TKO/DQ"
+   },
+   "desc": "Market ko implied King Green",
+   "raw": 0.36363636363636365
+  },
+  {
+   "id": "v40",
+   "text": "-2.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge ko King Green",
+   "raw": -0.02332054831892938
+  },
+  {
+   "id": "v41",
+   "text": "+993",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML King Green",
+   "raw": 0.09147659966554869
+  },
+  {
+   "id": "v42",
+   "text": "9.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % King Green",
+   "raw": 0.09147659966554869
+  },
+  {
+   "id": "v43",
+   "text": "+674",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bobby Green Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub King Green",
+   "raw": 674
+  },
+  {
+   "id": "v44",
+   "text": "12.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Bobby Green Submission"
+   },
+   "desc": "Market sub implied King Green",
+   "raw": 0.12919896640826872
+  },
+  {
+   "id": "v45",
+   "text": "-3.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge sub King Green",
+   "raw": -0.03772236674272003
+  },
+  {
+   "id": "v46",
+   "text": "+132",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML King Green",
+   "raw": 0.431792414982983
+  },
+  {
+   "id": "v47",
+   "text": "43.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % King Green",
+   "raw": 0.431792414982983
+  },
+  {
+   "id": "v48",
+   "text": "+103",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Bobby Green KO/TKO/DQ",
+     "Bobby Green Submission"
+    ]
+   },
+   "desc": "Market ITD price King Green",
+   "raw": 0.49283533004463237
+  },
+  {
+   "id": "v49",
+   "text": "49.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Bobby Green KO/TKO/DQ",
+     "Bobby Green Submission"
+    ]
+   },
+   "desc": "Market ITD implied King Green",
+   "raw": 0.49283533004463237
+  },
+  {
+   "id": "v50",
+   "text": "-6.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge itd King Green",
+   "raw": -0.06104291506164938
+  },
+  {
+   "id": "v51",
+   "text": "+486",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Jared Gordon",
+   "raw": 0.17077866740802503
+  },
+  {
+   "id": "v52",
+   "text": "17.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Jared Gordon",
+   "raw": 0.17077866740802503
+  },
+  {
+   "id": "v53",
+   "text": "+460",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jared Gordon Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Jared Gordon",
+   "raw": 460
+  },
+  {
+   "id": "v54",
+   "text": "17.9%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jared Gordon Points"
+   },
+   "desc": "Market dec implied Jared Gordon",
+   "raw": 0.17857142857142858
+  },
+  {
+   "id": "v55",
+   "text": "-0.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge dec Jared Gordon",
+   "raw": -0.00779276116340355
+  },
+  {
+   "id": "v56",
+   "text": "+791",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Jared Gordon",
+   "raw": 0.11217530777056141
+  },
+  {
+   "id": "v57",
+   "text": "11.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Jared Gordon",
+   "raw": 0.11217530777056141
+  },
+  {
+   "id": "v58",
+   "text": "+475",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jared Gordon KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Jared Gordon",
+   "raw": 475
+  },
+  {
+   "id": "v59",
+   "text": "17.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jared Gordon KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Jared Gordon",
+   "raw": 0.17391304347826086
+  },
+  {
+   "id": "v60",
+   "text": "-6.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge ko Jared Gordon",
+   "raw": -0.061737735707699457
+  },
+  {
+   "id": "v61",
+   "text": "+3552",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Jared Gordon",
+   "raw": 0.02738253425537581
+  },
+  {
+   "id": "v62",
+   "text": "2.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Jared Gordon",
+   "raw": 0.02738253425537581
+  },
+  {
+   "id": "v63",
+   "text": "+2200",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jared Gordon Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Jared Gordon",
+   "raw": 2200
+  },
+  {
+   "id": "v64",
+   "text": "4.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Jared Gordon Submission"
+   },
+   "desc": "Market sub implied Jared Gordon",
+   "raw": 0.043478260869565216
+  },
+  {
+   "id": "v65",
+   "text": "-1.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge sub Jared Gordon",
+   "raw": -0.016095726614189405
+  },
+  {
+   "id": "v66",
+   "text": "+617",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Jared Gordon",
+   "raw": 0.1395578420259372
+  },
+  {
+   "id": "v67",
+   "text": "14.0%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Jared Gordon",
+   "raw": 0.1395578420259372
+  },
+  {
+   "id": "v68",
+   "text": "+360",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Jared Gordon KO/TKO/DQ",
+     "Jared Gordon Submission"
+    ]
+   },
+   "desc": "Market ITD price Jared Gordon",
+   "raw": 0.21739130434782608
+  },
+  {
+   "id": "v69",
+   "text": "21.7%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Jared Gordon KO/TKO/DQ",
+     "Jared Gordon Submission"
+    ]
+   },
+   "desc": "Market ITD implied Jared Gordon",
+   "raw": 0.21739130434782608
+  },
+  {
+   "id": "v70",
+   "text": "-7.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v67",
+     "v69"
+    ]
+   },
+   "desc": "Edge itd Jared Gordon",
+   "raw": -0.07783346232188887
+  },
+  {
+   "id": "v71",
+   "text": "+205",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "King Green",
+     "Jared Gordon"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Jared Gordon",
+   "raw": 205
+  },
+  {
+   "id": "v72",
+   "text": "+200",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "King Green",
+     "Jared Gordon"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Jared Gordon",
+   "raw": 200
+  },
+  {
+   "id": "v73",
+   "text": "0.9",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "King Green",
+     "Jared Gordon"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.008999999999999897
+  },
+  {
+   "id": "v74",
+   "text": "58%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "target.head"
+   },
+   "desc": "Target head King Green",
+   "raw": 0.5821
+  },
+  {
+   "id": "v75",
+   "text": "25%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "target.body"
+   },
+   "desc": "Target body King Green",
+   "raw": 0.2515
+  },
+  {
+   "id": "v76",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "target.leg"
+   },
+   "desc": "Target leg King Green",
+   "raw": 0.1664
+  },
+  {
+   "id": "v77",
+   "text": "74%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "target.head"
+   },
+   "desc": "Target head Jared Gordon",
+   "raw": 0.7402
+  },
+  {
+   "id": "v78",
+   "text": "16%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "target.body"
+   },
+   "desc": "Target body Jared Gordon",
+   "raw": 0.1645
+  },
+  {
+   "id": "v79",
+   "text": "10%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Jared Gordon",
+   "raw": 0.0953
+  },
+  {
+   "id": "v80",
+   "text": "32",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 32
+  },
+  {
+   "id": "v81",
+   "text": "19",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 19
+  },
+  {
+   "id": "v82",
+   "text": "34%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.343
+  },
+  {
+   "id": "v83",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 2
+  },
+  {
+   "id": "v84",
+   "text": "7",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 7
+  },
+  {
+   "id": "v85",
+   "text": "17%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.1702
+  },
+  {
+   "id": "v86",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v87",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 2
+  },
+  {
+   "id": "v88",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.3284
+  },
+  {
+   "id": "v89",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v90",
+   "text": "7",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 7
+  },
+  {
+   "id": "v91",
+   "text": "15%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.1537
+  },
+  {
+   "id": "v92",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v93",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 4
+  },
+  {
+   "id": "v94",
+   "text": "5",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko King Green",
+   "raw": 5
+  },
+  {
+   "id": "v95",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "outcomes.w.sub"
+   },
+   "desc": "Outcome wsub King Green",
+   "raw": 3
+  },
+  {
+   "id": "v96",
+   "text": "9",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec King Green",
+   "raw": 9
+  },
+  {
+   "id": "v97",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec King Green",
+   "raw": 6
+  },
+  {
+   "id": "v98",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko King Green",
+   "raw": 6
+  },
+  {
+   "id": "v99",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Jared Gordon",
+   "raw": 3
+  },
+  {
+   "id": "v100",
+   "text": "6",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Jared Gordon",
+   "raw": 6
+  },
+  {
+   "id": "v101",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Jared Gordon",
+   "raw": 3
+  },
+  {
+   "id": "v102",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "outcomes.l.sub"
+   },
+   "desc": "Outcome lsub Jared Gordon",
+   "raw": 2
+  },
+  {
+   "id": "v103",
+   "text": "4",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko Jared Gordon",
+   "raw": 4
+  },
+  {
+   "id": "v104",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won King Green",
+   "raw": 0.6875
+  },
+  {
+   "id": "v105",
+   "text": "+1.9",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff King Green",
+   "raw": 1.879
+  },
+  {
+   "id": "v106",
+   "text": "32",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights King Green",
+   "raw": 32
+  },
+  {
+   "id": "v107",
+   "text": "85%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won King Green",
+   "raw": 0.85
+  },
+  {
+   "id": "v108",
+   "text": "+3.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff King Green",
+   "raw": 3.164
+  },
+  {
+   "id": "v109",
+   "text": "20",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights King Green",
+   "raw": 20
+  },
+  {
+   "id": "v110",
+   "text": "89%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won King Green",
+   "raw": 0.8889
+  },
+  {
+   "id": "v111",
+   "text": "+4.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff King Green",
+   "raw": 3.952
+  },
+  {
+   "id": "v112",
+   "text": "18",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights King Green",
+   "raw": 18
+  },
+  {
+   "id": "v113",
+   "text": "47%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Jared Gordon",
+   "raw": 0.4737
+  },
+  {
+   "id": "v114",
+   "text": "-0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Jared Gordon",
+   "raw": -0.024
+  },
+  {
+   "id": "v115",
+   "text": "19",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Jared Gordon",
+   "raw": 19
+  },
+  {
+   "id": "v116",
+   "text": "85%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Jared Gordon",
+   "raw": 0.8462
+  },
+  {
+   "id": "v117",
+   "text": "+2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Jared Gordon",
+   "raw": 2.717
+  },
+  {
+   "id": "v118",
+   "text": "13",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Jared Gordon",
+   "raw": 13
+  },
+  {
+   "id": "v119",
+   "text": "58%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Jared Gordon",
+   "raw": 0.5833
+  },
+  {
+   "id": "v120",
+   "text": "+1.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Jared Gordon",
+   "raw": 1.253
+  },
+  {
+   "id": "v121",
+   "text": "12",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Jared Gordon",
+   "raw": 12
+  },
+  {
+   "id": "v122",
+   "text": "-8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 0",
+   "raw": -8
+  },
+  {
+   "id": "v123",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 1",
+   "raw": -2
+  },
+  {
+   "id": "v124",
+   "text": "+52",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 2",
+   "raw": 52
+  },
+  {
+   "id": "v125",
+   "text": "+30",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 3",
+   "raw": 30
+  },
+  {
+   "id": "v126",
+   "text": "+10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 4",
+   "raw": 10
+  },
+  {
+   "id": "v127",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 5",
+   "raw": 0
+  },
+  {
+   "id": "v128",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 6",
+   "raw": 7
+  },
+  {
+   "id": "v129",
+   "text": "+26",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 7",
+   "raw": 26
+  },
+  {
+   "id": "v130",
+   "text": "-18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 8",
+   "raw": -18
+  },
+  {
+   "id": "v131",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.9.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 9",
+   "raw": 7
+  },
+  {
+   "id": "v132",
+   "text": "+26",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.10.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 10",
+   "raw": 26
+  },
+  {
+   "id": "v133",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.11.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 11",
+   "raw": 6
+  },
+  {
+   "id": "v134",
+   "text": "+22",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.12.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 12",
+   "raw": 22
+  },
+  {
+   "id": "v135",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.13.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 13",
+   "raw": -5
+  },
+  {
+   "id": "v136",
+   "text": "+21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.14.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 14",
+   "raw": 21
+  },
+  {
+   "id": "v137",
+   "text": "+18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.15.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 15",
+   "raw": 18
+  },
+  {
+   "id": "v138",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.16.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 16",
+   "raw": 7
+  },
+  {
+   "id": "v139",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.17.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 17",
+   "raw": 13
+  },
+  {
+   "id": "v140",
+   "text": "+14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.18.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 18",
+   "raw": 14
+  },
+  {
+   "id": "v141",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.19.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 19",
+   "raw": 6
+  },
+  {
+   "id": "v142",
+   "text": "+17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.20.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 20",
+   "raw": 17
+  },
+  {
+   "id": "v143",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.21.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 21",
+   "raw": 5
+  },
+  {
+   "id": "v144",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.22.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 22",
+   "raw": 12
+  },
+  {
+   "id": "v145",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.23.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 23",
+   "raw": 5
+  },
+  {
+   "id": "v146",
+   "text": "-8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.24.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 24",
+   "raw": -8
+  },
+  {
+   "id": "v147",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.25.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 25",
+   "raw": 9
+  },
+  {
+   "id": "v148",
+   "text": "-20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.26.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 26",
+   "raw": -20
+  },
+  {
+   "id": "v149",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.27.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 27",
+   "raw": -7
+  },
+  {
+   "id": "v150",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.28.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 28",
+   "raw": 6
+  },
+  {
+   "id": "v151",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.29.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 29",
+   "raw": 13
+  },
+  {
+   "id": "v152",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.30.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 30",
+   "raw": -2
+  },
+  {
+   "id": "v153",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.31.rw.0.2"
+   },
+   "desc": "R1 fight diff King Green 31",
+   "raw": 0
+  },
+  {
+   "id": "v154",
+   "text": "+39",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 3",
+   "raw": 39
+  },
+  {
+   "id": "v155",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 4",
+   "raw": 2
+  },
+  {
+   "id": "v156",
+   "text": "+41",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.7.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 7",
+   "raw": 41
+  },
+  {
+   "id": "v157",
+   "text": "+33",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.10.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 10",
+   "raw": 33
+  },
+  {
+   "id": "v158",
+   "text": "+17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.12.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 12",
+   "raw": 17
+  },
+  {
+   "id": "v159",
+   "text": "+33",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.14.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 14",
+   "raw": 33
+  },
+  {
+   "id": "v160",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.16.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 16",
+   "raw": 9
+  },
+  {
+   "id": "v161",
+   "text": "+15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.17.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 17",
+   "raw": 15
+  },
+  {
+   "id": "v162",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.18.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 18",
+   "raw": 7
+  },
+  {
+   "id": "v163",
+   "text": "+22",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.19.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 19",
+   "raw": 22
+  },
+  {
+   "id": "v164",
+   "text": "+25",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.20.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 20",
+   "raw": 25
+  },
+  {
+   "id": "v165",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.21.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 21",
+   "raw": 9
+  },
+  {
+   "id": "v166",
+   "text": "+15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.22.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 22",
+   "raw": 15
+  },
+  {
+   "id": "v167",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.23.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 23",
+   "raw": 9
+  },
+  {
+   "id": "v168",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.24.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 24",
+   "raw": 3
+  },
+  {
+   "id": "v169",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.25.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 25",
+   "raw": -2
+  },
+  {
+   "id": "v170",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.27.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 27",
+   "raw": 1
+  },
+  {
+   "id": "v171",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.28.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 28",
+   "raw": 5
+  },
+  {
+   "id": "v172",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.29.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 29",
+   "raw": 7
+  },
+  {
+   "id": "v173",
+   "text": "+19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.31.rw.1.2"
+   },
+   "desc": "R2 fight diff King Green 31",
+   "raw": 19
+  },
+  {
+   "id": "v174",
+   "text": "+23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.4.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 4",
+   "raw": 23
+  },
+  {
+   "id": "v175",
+   "text": "+62",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.7.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 7",
+   "raw": 62
+  },
+  {
+   "id": "v176",
+   "text": "+24",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.10.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 10",
+   "raw": 24
+  },
+  {
+   "id": "v177",
+   "text": "+58",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.14.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 14",
+   "raw": 58
+  },
+  {
+   "id": "v178",
+   "text": "+23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.16.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 16",
+   "raw": 23
+  },
+  {
+   "id": "v179",
+   "text": "+15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.17.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 17",
+   "raw": 15
+  },
+  {
+   "id": "v180",
+   "text": "+21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.18.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 18",
+   "raw": 21
+  },
+  {
+   "id": "v181",
+   "text": "+33",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.19.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 19",
+   "raw": 33
+  },
+  {
+   "id": "v182",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.20.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 20",
+   "raw": 20
+  },
+  {
+   "id": "v183",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.21.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 21",
+   "raw": 5
+  },
+  {
+   "id": "v184",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.22.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 22",
+   "raw": 7
+  },
+  {
+   "id": "v185",
+   "text": "+40",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.23.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 23",
+   "raw": 40
+  },
+  {
+   "id": "v186",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.24.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 24",
+   "raw": -6
+  },
+  {
+   "id": "v187",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.25.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 25",
+   "raw": -7
+  },
+  {
+   "id": "v188",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.27.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 27",
+   "raw": 2
+  },
+  {
+   "id": "v189",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.28.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 28",
+   "raw": 3
+  },
+  {
+   "id": "v190",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.29.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 29",
+   "raw": 1
+  },
+  {
+   "id": "v191",
+   "text": "+29",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "fights.31.rw.2.2"
+   },
+   "desc": "R3 fight diff King Green 31",
+   "raw": 29
+  },
+  {
+   "id": "v192",
+   "text": "-13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 0",
+   "raw": -13
+  },
+  {
+   "id": "v193",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 1",
+   "raw": -2
+  },
+  {
+   "id": "v194",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 2",
+   "raw": 1
+  },
+  {
+   "id": "v195",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 3",
+   "raw": 2
+  },
+  {
+   "id": "v196",
+   "text": "-19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 4",
+   "raw": -19
+  },
+  {
+   "id": "v197",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 5",
+   "raw": 1
+  },
+  {
+   "id": "v198",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 6",
+   "raw": -6
+  },
+  {
+   "id": "v199",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 7",
+   "raw": 3
+  },
+  {
+   "id": "v200",
+   "text": "+27",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 8",
+   "raw": 27
+  },
+  {
+   "id": "v201",
+   "text": "+5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.9.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 9",
+   "raw": 5
+  },
+  {
+   "id": "v202",
+   "text": "-9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.10.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 10",
+   "raw": -9
+  },
+  {
+   "id": "v203",
+   "text": "+16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.11.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 11",
+   "raw": 16
+  },
+  {
+   "id": "v204",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.12.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 12",
+   "raw": 1
+  },
+  {
+   "id": "v205",
+   "text": "-3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.13.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 13",
+   "raw": -3
+  },
+  {
+   "id": "v206",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.14.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 14",
+   "raw": -5
+  },
+  {
+   "id": "v207",
+   "text": "+18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.15.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 15",
+   "raw": 18
+  },
+  {
+   "id": "v208",
+   "text": "-21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.16.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 16",
+   "raw": -21
+  },
+  {
+   "id": "v209",
+   "text": "-7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.17.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 17",
+   "raw": -7
+  },
+  {
+   "id": "v210",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.18.rw.0.2"
+   },
+   "desc": "R1 fight diff Jared Gordon 18",
+   "raw": 9
+  },
+  {
+   "id": "v211",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 0",
+   "raw": -6
+  },
+  {
+   "id": "v212",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 2",
+   "raw": -2
+  },
+  {
+   "id": "v213",
+   "text": "+18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 4",
+   "raw": 18
+  },
+  {
+   "id": "v214",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.7.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 7",
+   "raw": -4
+  },
+  {
+   "id": "v215",
+   "text": "+16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.8.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 8",
+   "raw": 16
+  },
+  {
+   "id": "v216",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.9.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 9",
+   "raw": 4
+  },
+  {
+   "id": "v217",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.10.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 10",
+   "raw": 13
+  },
+  {
+   "id": "v218",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.11.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 11",
+   "raw": 11
+  },
+  {
+   "id": "v219",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.12.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 12",
+   "raw": 0
+  },
+  {
+   "id": "v220",
+   "text": "+18",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.14.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 14",
+   "raw": 18
+  },
+  {
+   "id": "v221",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.15.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 15",
+   "raw": 12
+  },
+  {
+   "id": "v222",
+   "text": "+53",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.17.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 17",
+   "raw": 53
+  },
+  {
+   "id": "v223",
+   "text": "+42",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.18.rw.1.2"
+   },
+   "desc": "R2 fight diff Jared Gordon 18",
+   "raw": 42
+  },
+  {
+   "id": "v224",
+   "text": "-15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 0",
+   "raw": -15
+  },
+  {
+   "id": "v225",
+   "text": "-25",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 2",
+   "raw": -25
+  },
+  {
+   "id": "v226",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.4.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 4",
+   "raw": -4
+  },
+  {
+   "id": "v227",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.7.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 7",
+   "raw": -2
+  },
+  {
+   "id": "v228",
+   "text": "+37",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.8.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 8",
+   "raw": 37
+  },
+  {
+   "id": "v229",
+   "text": "+14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.9.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 9",
+   "raw": 14
+  },
+  {
+   "id": "v230",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.10.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 10",
+   "raw": 9
+  },
+  {
+   "id": "v231",
+   "text": "+16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.11.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 11",
+   "raw": 16
+  },
+  {
+   "id": "v232",
+   "text": "+23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.12.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 12",
+   "raw": 23
+  },
+  {
+   "id": "v233",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.14.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 14",
+   "raw": 1
+  },
+  {
+   "id": "v234",
+   "text": "-9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.15.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 15",
+   "raw": -9
+  },
+  {
+   "id": "v235",
+   "text": "+23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "fights.17.rw.2.2"
+   },
+   "desc": "R3 fight diff Jared Gordon 17",
+   "raw": 23
+  },
+  {
+   "id": "v236",
+   "text": "+1.9",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "Trend R1 King Green",
+   "raw": 1.879
+  },
+  {
+   "id": "v237",
+   "text": "+3.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "Trend R2 King Green",
+   "raw": 3.164
+  },
+  {
+   "id": "v238",
+   "text": "+4.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Trend R3 King Green",
+   "raw": 3.952
+  },
+  {
+   "id": "v239",
+   "text": "-0.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "Trend R1 Jared Gordon",
+   "raw": -0.024
+  },
+  {
+   "id": "v240",
+   "text": "+2.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "Trend R2 Jared Gordon",
+   "raw": 2.717
+  },
+  {
+   "id": "v241",
+   "text": "+1.3",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "Trend R3 Jared Gordon",
+   "raw": 1.253
+  },
+  {
+   "id": "v242",
+   "text": "1.24",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 1.241
+  },
+  {
+   "id": "v243",
+   "text": "2.06",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 2.064
+  },
+  {
+   "id": "v244",
+   "text": "45%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.45
+  },
+  {
+   "id": "v245",
+   "text": "35%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 0.3457
+  },
+  {
+   "id": "v246",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.6933
+  },
+  {
+   "id": "v247",
+   "text": "60%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.6047
+  },
+  {
+   "id": "v248",
+   "text": "14%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.1417
+  },
+  {
+   "id": "v249",
+   "text": "35%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.3495
+  },
+  {
+   "id": "v250",
+   "text": "+5.7%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": 0.0567
+  },
+  {
+   "id": "v251",
+   "text": "+24.1%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": 0.2414
+  },
+  {
+   "id": "v252",
+   "text": "9%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.0908
+  },
+  {
+   "id": "v253",
+   "text": "11%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.1123
+  },
+  {
+   "id": "v254",
+   "text": "0.28",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.276
+  },
+  {
+   "id": "v255",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v256",
+   "text": "+2.83",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "King Green",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff King Green",
+   "raw": 2.8310000000000004
+  },
+  {
+   "id": "v257",
+   "text": "+1.18",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Jared Gordon",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Jared Gordon",
+   "raw": 1.184
+  },
+  {
+   "id": "v258",
+   "text": "+2.87",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 2.874
+  },
+  {
+   "id": "v259",
+   "text": "+1.22",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 1.217
+  },
+  {
+   "id": "v260",
+   "text": "+1.57",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 1.566
+  },
+  {
+   "id": "v261",
+   "text": "+1.15",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 1.145
+  },
+  {
+   "id": "v262",
+   "text": "+0.92",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": 0.916
+  },
+  {
+   "id": "v263",
+   "text": "+0.00",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 0.0
+  },
+  {
+   "id": "v264",
+   "text": "+0.35",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 0.349
+  },
+  {
+   "id": "v265",
+   "text": "+0.04",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": 0.039
+  },
+  {
+   "id": "v266",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.6915
+  },
+  {
+   "id": "v267",
+   "text": "63%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.632
+  },
+  {
+   "id": "v268",
+   "text": "130%",
+   "fmt": "pct0",
+   "rule": "labs",
+   "args": {
+    "side": "b",
+    "section": "cardio.upcoming",
+    "key": "out",
+    "slug": "jared-gordon"
+   },
+   "desc": "Output kept, R3 vs R1 b",
+   "raw": 1.298
+  },
+  {
+   "id": "v269",
+   "text": "10.2",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 10.227
+  },
+  {
+   "id": "v270",
+   "text": "11.0",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 11.049
+  },
+  {
+   "id": "v271",
+   "text": "37%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "King Green",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.3667
+  },
+  {
+   "id": "v272",
+   "text": "28%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Jared Gordon",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.2778
+  },
+  {
+   "id": "v273",
+   "text": "+163",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Esteban Ribovics",
+   "raw": 163
+  },
+  {
+   "id": "v274",
+   "text": "-109",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Terrance McKinney",
+   "raw": -109
+  },
+  {
+   "id": "v275",
+   "text": "-426",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Jeremy Stephens",
+   "raw": -426
+  },
+  {
+   "id": "v276",
+   "text": "+300",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Daniel Zellhuber",
+   "raw": 300
+  },
+  {
+   "id": "v277",
+   "text": "-189",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Lance Gibson Jr.",
+   "raw": -189
+  },
+  {
+   "id": "v278",
+   "text": "+400",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Mauricio Ruffy",
+   "raw": 400
+  },
+  {
+   "id": "v279",
+   "text": "-105",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Paddy Pimblett",
+   "raw": -105
+  },
+  {
+   "id": "v280",
+   "text": "-185",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Jim Miller",
+   "raw": -185
+  },
+  {
+   "id": "v281",
+   "text": "+145",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 8,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Jalin Turner",
+   "raw": 145
+  },
+  {
+   "id": "v282",
+   "text": "+390",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 9,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Grant Dawson",
+   "raw": 390
+  },
+  {
+   "id": "v283",
+   "text": "-370",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 10,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Tony Ferguson",
+   "raw": -370
+  },
+  {
+   "id": "v284",
+   "text": "-270",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 11,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Jared Gordon",
+   "raw": -270
+  },
+  {
+   "id": "v285",
+   "text": "+135",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 12,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Drew Dober",
+   "raw": 135
+  },
+  {
+   "id": "v286",
+   "text": "+575",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 13,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Islam Makhachev",
+   "raw": 575
+  },
+  {
+   "id": "v287",
+   "text": "-149",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 14,
+    "key": "od.mc"
+   },
+   "desc": "Close King Green Nasrat Haqparast",
+   "raw": -149
+  },
+  {
+   "id": "v288",
+   "text": "+310",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Melquizael Costa",
+   "raw": 310
+  },
+  {
+   "id": "v289",
+   "text": "-260",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Jim Miller",
+   "raw": -260
+  },
+  {
+   "id": "v290",
+   "text": "-179",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Rafa Garcia",
+   "raw": -179
+  },
+  {
+   "id": "v291",
+   "text": "-122",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Thiago Moises",
+   "raw": -122
+  },
+  {
+   "id": "v292",
+   "text": "+195",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 4,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Nasrat Haqparast",
+   "raw": 195
+  },
+  {
+   "id": "v293",
+   "text": "-204",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Mark Madsen",
+   "raw": -204
+  },
+  {
+   "id": "v294",
+   "text": "+220",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon King Green",
+   "raw": 220
+  },
+  {
+   "id": "v295",
+   "text": "+219",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Paddy Pimblett",
+   "raw": 219
+  },
+  {
+   "id": "v296",
+   "text": "-263",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 8,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Leonardo Santos",
+   "raw": -263
+  },
+  {
+   "id": "v297",
+   "text": "+163",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 9,
+    "key": "od.mc"
+   },
+   "desc": "Close Jared Gordon Grant Dawson",
+   "raw": 163
+  }
+ ],
+ "gaps": []
+}

@@ -31,6 +31,7 @@ def by_name(ev, a):
 
 def is_(x, y):
     """same fighter: squashed names equal (Alateng Heili = Alatengheili), or close surname with a matching first initial (Charlie Radke = Charles Radtke)"""
+    x, y = ALIAS.get(sq(x), x), ALIAS.get(sq(y), y)   # Kirk Dec 10: feed spellings via name_aliases.json first (UFC 335 "Bobby Green" = King Green)
     if sq(x) == sq(y): return True
     tx, ty = x.split(), y.split()
     if len(tx) < 2 or len(ty) < 2: return False

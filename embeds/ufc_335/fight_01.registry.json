@@ -1,0 +1,1364 @@
+{
+ "markov_card": null,
+ "fight": 1,
+ "of": 13,
+ "site_pair": [
+  "Roque Conceicao",
+  "Nilson Rojas"
+ ],
+ "pair": [
+  "Roque Conceicao",
+  "Nilson Rojas"
+ ],
+ "file": "fight_01.html",
+ "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+ "proj_src": "publish",
+ "proj_file": "data/ufc_335_projections.json",
+ "published_at": "2026-12-11T00:52:16.103Z",
+ "rows": [
+  {
+   "id": "v1",
+   "text": "0-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Roque Conceicao UFC record",
+   "raw": "0-0-0"
+  },
+  {
+   "id": "v2",
+   "text": "0-1-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Nilson Rojas UFC record",
+   "raw": "0-1-0"
+  },
+  {
+   "id": "v3",
+   "text": "27.1",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 27.12662559890486
+  },
+  {
+   "id": "v4",
+   "text": "27.6",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 27.644079397672826
+  },
+  {
+   "id": "v5",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v6",
+   "text": "-189",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Roque Conceicao",
+   "raw": 0.65360931539691
+  },
+  {
+   "id": "v7",
+   "text": "65.4%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Roque Conceicao",
+   "raw": 0.65360931539691
+  },
+  {
+   "id": "v8",
+   "text": "-215",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Roque Conceicao",
+   "raw": -215
+  },
+  {
+   "id": "v9",
+   "text": "68.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Roque Conceicao",
+   "raw": 0.6825396825396826
+  },
+  {
+   "id": "v10",
+   "text": "-2.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v7",
+     "v9"
+    ]
+   },
+   "desc": "Edge ML Roque Conceicao",
+   "raw": -0.02893036714277253
+  },
+  {
+   "id": "v11",
+   "text": "+189",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Nilson Rojas",
+   "raw": 0.34639068460309
+  },
+  {
+   "id": "v12",
+   "text": "34.6%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Nilson Rojas",
+   "raw": 0.34639068460309
+  },
+  {
+   "id": "v13",
+   "text": "+190",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Nilson Rojas",
+   "raw": 190
+  },
+  {
+   "id": "v14",
+   "text": "34.5%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Nilson Rojas",
+   "raw": 0.3448275862068966
+  },
+  {
+   "id": "v15",
+   "text": "+0.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v12",
+     "v14"
+    ]
+   },
+   "desc": "Edge ML Nilson Rojas",
+   "raw": 0.001563098396193452
+  },
+  {
+   "id": "v16",
+   "text": "+157",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.3895877417400611
+  },
+  {
+   "id": "v17",
+   "text": "39.0%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.3895877417400611
+  },
+  {
+   "id": "v18",
+   "text": "+158",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": 158
+  },
+  {
+   "id": "v19",
+   "text": "38.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD implied",
+   "raw": 0.3875968992248062
+  },
+  {
+   "id": "v20",
+   "text": "+0.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": 0.001990842515254887
+  },
+  {
+   "id": "v21",
+   "text": "-157",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.610412258259939
+  },
+  {
+   "id": "v22",
+   "text": "61.0%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.610412258259939
+  },
+  {
+   "id": "v23",
+   "text": "-205",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market ITD no",
+   "raw": -205
+  },
+  {
+   "id": "v24",
+   "text": "67.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market ITD implied",
+   "raw": 0.6721311475409836
+  },
+  {
+   "id": "v25",
+   "text": "-6.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.06171888928104463
+  },
+  {
+   "id": "v26",
+   "text": "+374",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Roque Conceicao",
+   "raw": 0.2110363080001847
+  },
+  {
+   "id": "v27",
+   "text": "21.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Roque Conceicao",
+   "raw": 0.2110363080001847
+  },
+  {
+   "id": "v28",
+   "text": "+285",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Roque Conceicao Moreira Junior Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Roque Conceicao",
+   "raw": 285
+  },
+  {
+   "id": "v29",
+   "text": "26.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Roque Conceicao Moreira Junior Points"
+   },
+   "desc": "Market dec implied Roque Conceicao",
+   "raw": 0.2597402597402597
+  },
+  {
+   "id": "v30",
+   "text": "-4.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge dec Roque Conceicao",
+   "raw": -0.048703951740075024
+  },
+  {
+   "id": "v31",
+   "text": "+294",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Roque Conceicao",
+   "raw": 0.253909887092974
+  },
+  {
+   "id": "v32",
+   "text": "25.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Roque Conceicao",
+   "raw": 0.253909887092974
+  },
+  {
+   "id": "v33",
+   "text": "+254",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Roque Conceicao Moreira Junior KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Roque Conceicao",
+   "raw": 254
+  },
+  {
+   "id": "v34",
+   "text": "28.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Roque Conceicao Moreira Junior KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Roque Conceicao",
+   "raw": 0.2824858757062147
+  },
+  {
+   "id": "v35",
+   "text": "-2.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge ko Roque Conceicao",
+   "raw": -0.028575988613240677
+  },
+  {
+   "id": "v36",
+   "text": "+430",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Roque Conceicao",
+   "raw": 0.18866312030375132
+  },
+  {
+   "id": "v37",
+   "text": "18.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Roque Conceicao",
+   "raw": 0.18866312030375132
+  },
+  {
+   "id": "v38",
+   "text": "+375",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Roque Conceicao Moreira Junior Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Roque Conceicao",
+   "raw": 375
+  },
+  {
+   "id": "v39",
+   "text": "21.1%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Roque Conceicao Moreira Junior Submission"
+   },
+   "desc": "Market sub implied Roque Conceicao",
+   "raw": 0.21052631578947367
+  },
+  {
+   "id": "v40",
+   "text": "-2.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge sub Roque Conceicao",
+   "raw": -0.021863195485722353
+  },
+  {
+   "id": "v41",
+   "text": "+126",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Roque Conceicao",
+   "raw": 0.44257300739672534
+  },
+  {
+   "id": "v42",
+   "text": "44.3%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Roque Conceicao",
+   "raw": 0.44257300739672534
+  },
+  {
+   "id": "v43",
+   "text": "+103",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Roque Conceicao Moreira Junior KO/TKO/DQ",
+     "Roque Conceicao Moreira Junior Submission"
+    ]
+   },
+   "desc": "Market ITD price Roque Conceicao",
+   "raw": 0.49301219149568837
+  },
+  {
+   "id": "v44",
+   "text": "49.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Roque Conceicao Moreira Junior KO/TKO/DQ",
+     "Roque Conceicao Moreira Junior Submission"
+    ]
+   },
+   "desc": "Market ITD implied Roque Conceicao",
+   "raw": 0.49301219149568837
+  },
+  {
+   "id": "v45",
+   "text": "-5.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge itd Roque Conceicao",
+   "raw": -0.05043918409896303
+  },
+  {
+   "id": "v46",
+   "text": "+460",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Nilson Rojas",
+   "raw": 0.17855143373987642
+  },
+  {
+   "id": "v47",
+   "text": "17.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Nilson Rojas",
+   "raw": 0.17855143373987642
+  },
+  {
+   "id": "v48",
+   "text": "+550",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Nilson Rojas Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Nilson Rojas",
+   "raw": 550
+  },
+  {
+   "id": "v49",
+   "text": "15.4%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Nilson Rojas Points"
+   },
+   "desc": "Market dec implied Nilson Rojas",
+   "raw": 0.15384615384615385
+  },
+  {
+   "id": "v50",
+   "text": "+2.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge dec Nilson Rojas",
+   "raw": 0.024705279893722565
+  },
+  {
+   "id": "v51",
+   "text": "+632",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Nilson Rojas",
+   "raw": 0.13665581831786625
+  },
+  {
+   "id": "v52",
+   "text": "13.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Nilson Rojas",
+   "raw": 0.13665581831786625
+  },
+  {
+   "id": "v53",
+   "text": "+350",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Nilson Rojas KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Nilson Rojas",
+   "raw": 350
+  },
+  {
+   "id": "v54",
+   "text": "22.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Nilson Rojas KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Nilson Rojas",
+   "raw": 0.2222222222222222
+  },
+  {
+   "id": "v55",
+   "text": "-8.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge ko Nilson Rojas",
+   "raw": -0.08556640390435596
+  },
+  {
+   "id": "v56",
+   "text": "+3107",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Nilson Rojas",
+   "raw": 0.031183432545347355
+  },
+  {
+   "id": "v57",
+   "text": "3.1%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Nilson Rojas",
+   "raw": 0.031183432545347355
+  },
+  {
+   "id": "v58",
+   "text": "+2000",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Nilson Rojas Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Nilson Rojas",
+   "raw": 2000
+  },
+  {
+   "id": "v59",
+   "text": "4.8%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Nilson Rojas Submission"
+   },
+   "desc": "Market sub implied Nilson Rojas",
+   "raw": 0.047619047619047616
+  },
+  {
+   "id": "v60",
+   "text": "-1.6%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge sub Nilson Rojas",
+   "raw": -0.016435615073700262
+  },
+  {
+   "id": "v61",
+   "text": "+496",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Nilson Rojas",
+   "raw": 0.1678392508632136
+  },
+  {
+   "id": "v62",
+   "text": "16.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Nilson Rojas",
+   "raw": 0.1678392508632136
+  },
+  {
+   "id": "v63",
+   "text": "+271",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Nilson Rojas KO/TKO/DQ",
+     "Nilson Rojas Submission"
+    ]
+   },
+   "desc": "Market ITD price Nilson Rojas",
+   "raw": 0.2698412698412698
+  },
+  {
+   "id": "v64",
+   "text": "27.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Nilson Rojas KO/TKO/DQ",
+     "Nilson Rojas Submission"
+    ]
+   },
+   "desc": "Market ITD implied Nilson Rojas",
+   "raw": 0.2698412698412698
+  },
+  {
+   "id": "v65",
+   "text": "-10.2%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge itd Nilson Rojas",
+   "raw": -0.10200201897805622
+  },
+  {
+   "id": "v66",
+   "text": "+200",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Roque Conceicao",
+     "Nilson Rojas"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Nilson Rojas",
+   "raw": 200
+  },
+  {
+   "id": "v67",
+   "text": "+180",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Roque Conceicao",
+     "Nilson Rojas"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Nilson Rojas",
+   "raw": 180
+  },
+  {
+   "id": "v68",
+   "text": "2.3",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Roque Conceicao",
+     "Nilson Rojas"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.02300000000000002
+  },
+  {
+   "id": "v69",
+   "text": "52%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "target.head"
+   },
+   "desc": "Target head Nilson Rojas",
+   "raw": 0.5152
+  },
+  {
+   "id": "v70",
+   "text": "39%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "target.body"
+   },
+   "desc": "Target body Nilson Rojas",
+   "raw": 0.3939
+  },
+  {
+   "id": "v71",
+   "text": "9%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Nilson Rojas",
+   "raw": 0.0909
+  },
+  {
+   "id": "v72",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Roque Conceicao",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 0
+  },
+  {
+   "id": "v73",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 1
+  },
+  {
+   "id": "v74",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.0
+  },
+  {
+   "id": "v75",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v76",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 0
+  },
+  {
+   "id": "v77",
+   "text": "19%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Flyweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.1912
+  },
+  {
+   "id": "v78",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 1.0
+  },
+  {
+   "id": "v79",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v80",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 1
+  },
+  {
+   "id": "v81",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Flyweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.2017
+  },
+  {
+   "id": "v82",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "outcomes.l.ko"
+   },
+   "desc": "Outcome lko Nilson Rojas",
+   "raw": 1
+  },
+  {
+   "id": "v83",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Nilson Rojas",
+   "raw": 0.0
+  },
+  {
+   "id": "v84",
+   "text": "-4.2",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Nilson Rojas",
+   "raw": -4.2
+  },
+  {
+   "id": "v85",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Nilson Rojas",
+   "raw": 1
+  },
+  {
+   "id": "v86",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Nilson Rojas",
+   "raw": 0.0
+  },
+  {
+   "id": "v87",
+   "text": "+0.4",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Nilson Rojas",
+   "raw": 0.405
+  },
+  {
+   "id": "v88",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Nilson Rojas",
+   "raw": 1
+  },
+  {
+   "id": "v89",
+   "text": "-21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Nilson Rojas 0",
+   "raw": -21
+  },
+  {
+   "id": "v90",
+   "text": "+1",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Nilson Rojas 0",
+   "raw": 1
+  },
+  {
+   "id": "v91",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v92",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.0
+  },
+  {
+   "id": "v93",
+   "text": "1%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.0067
+  },
+  {
+   "id": "v94",
+   "text": "-14.8%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": -0.1475
+  },
+  {
+   "id": "v95",
+   "text": "14%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.1406
+  },
+  {
+   "id": "v96",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v97",
+   "text": "-2.68",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Nilson Rojas",
+   "raw": -2.6790000000000003
+  },
+  {
+   "id": "v98",
+   "text": "-2.79",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": -2.79
+  },
+  {
+   "id": "v99",
+   "text": "-1.47",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": -1.473
+  },
+  {
+   "id": "v100",
+   "text": "-0.94",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": -0.938
+  },
+  {
+   "id": "v101",
+   "text": "-0.27",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.268
+  },
+  {
+   "id": "v102",
+   "text": "65%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6543
+  },
+  {
+   "id": "v103",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Nilson Rojas",
+   "raw": 1
+  },
+  {
+   "id": "v104",
+   "text": "7.5",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 7.467
+  },
+  {
+   "id": "v105",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Nilson Rojas",
+   "raw": 1
+  },
+  {
+   "id": "v106",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v107",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Nilson Rojas",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Nilson Rojas",
+   "raw": 1
+  },
+  {
+   "id": "v108",
+   "text": "+385",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Nilson Rojas Bilal Hasan",
+   "raw": 385
+  }
+ ],
+ "gaps": []
+}

@@ -1,0 +1,2525 @@
+{
+ "markov_card": null,
+ "fight": 6,
+ "of": 13,
+ "site_pair": [
+  "Chris Gutierrez",
+  "Cody Haddon"
+ ],
+ "pair": [
+  "Chris Gutierrez",
+  "Cody Haddon"
+ ],
+ "file": "fight_06.html",
+ "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+ "proj_src": "publish",
+ "proj_file": "data/ufc_335_projections.json",
+ "published_at": "2026-12-11T00:52:16.103Z",
+ "rows": [
+  {
+   "id": "v1",
+   "text": "10-4-1",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Chris Gutierrez UFC record",
+   "raw": "10-4-1"
+  },
+  {
+   "id": "v2",
+   "text": "2-0-0",
+   "fmt": "str",
+   "rule": "record",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Cody Haddon UFC record",
+   "raw": "2-0-0"
+  },
+  {
+   "id": "v3",
+   "text": "35.6",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Age a",
+   "raw": 35.6413415468857
+  },
+  {
+   "id": "v4",
+   "text": "28.3",
+   "fmt": "n1",
+   "rule": "age",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Age b",
+   "raw": 28.26009582477755
+  },
+  {
+   "id": "v5",
+   "text": "5'9\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "ht"
+   },
+   "desc": "Height a",
+   "raw": "5'9\""
+  },
+  {
+   "id": "v6",
+   "text": "5'7\"",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "ht"
+   },
+   "desc": "Height b",
+   "raw": "5'7\""
+  },
+  {
+   "id": "v7",
+   "text": "67\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Reach a",
+   "raw": 67
+  },
+  {
+   "id": "v8",
+   "text": "69\"",
+   "fmt": "in",
+   "rule": "bio_reach",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Reach b",
+   "raw": 69
+  },
+  {
+   "id": "v9",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "a",
+    "key": "stance"
+   },
+   "desc": "Stance a",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v10",
+   "text": "Orthodox",
+   "fmt": "str",
+   "rule": "bio",
+   "args": {
+    "side": "b",
+    "key": "stance"
+   },
+   "desc": "Stance b",
+   "raw": "Orthodox"
+  },
+  {
+   "id": "v11",
+   "text": "+302",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model ML Chris Gutierrez",
+   "raw": 0.24854895666509655
+  },
+  {
+   "id": "v12",
+   "text": "24.9%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Model win % Chris Gutierrez",
+   "raw": 0.24854895666509655
+  },
+  {
+   "id": "v13",
+   "text": "+280",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed ML Chris Gutierrez",
+   "raw": 280
+  },
+  {
+   "id": "v14",
+   "text": "26.3%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "a"
+   },
+   "desc": "Listed implied Chris Gutierrez",
+   "raw": 0.2631578947368421
+  },
+  {
+   "id": "v15",
+   "text": "-1.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v12",
+     "v14"
+    ]
+   },
+   "desc": "Edge ML Chris Gutierrez",
+   "raw": -0.014608938071745542
+  },
+  {
+   "id": "v16",
+   "text": "-302",
+   "fmt": "mlp",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model ML Cody Haddon",
+   "raw": 0.7514510433349034
+  },
+  {
+   "id": "v17",
+   "text": "75.1%",
+   "fmt": "pct1",
+   "rule": "pub_win",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Model win % Cody Haddon",
+   "raw": 0.7514510433349034
+  },
+  {
+   "id": "v18",
+   "text": "-333",
+   "fmt": "ml",
+   "rule": "pub_ml",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed ML Cody Haddon",
+   "raw": -333
+  },
+  {
+   "id": "v19",
+   "text": "76.9%",
+   "fmt": "pct1",
+   "rule": "pub_ml_imp",
+   "args": {
+    "side": "b"
+   },
+   "desc": "Listed implied Cody Haddon",
+   "raw": 0.76905311778291
+  },
+  {
+   "id": "v20",
+   "text": "-1.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v17",
+     "v19"
+    ]
+   },
+   "desc": "Edge ML Cody Haddon",
+   "raw": -0.017602074448006544
+  },
+  {
+   "id": "v21",
+   "text": "-133",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD",
+   "raw": 0.5703734739724704
+  },
+  {
+   "id": "v22",
+   "text": "57.0%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd"
+   },
+   "desc": "Model GTD %",
+   "raw": 0.5703734739724704
+  },
+  {
+   "id": "v23",
+   "text": "-145",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes",
+    "field": "cost"
+   },
+   "desc": "Market GTD yes",
+   "raw": -145
+  },
+  {
+   "id": "v24",
+   "text": "59.2%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "Yes"
+   },
+   "desc": "Market GTD implied",
+   "raw": 0.5918367346938775
+  },
+  {
+   "id": "v25",
+   "text": "-2.1%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v22",
+     "v24"
+    ]
+   },
+   "desc": "Edge GTD vs market",
+   "raw": -0.02146326072140714
+  },
+  {
+   "id": "v26",
+   "text": "+133",
+   "fmt": "mlp",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD",
+   "raw": 0.4296265260275296
+  },
+  {
+   "id": "v27",
+   "text": "43.0%",
+   "fmt": "pct1",
+   "rule": "pub",
+   "args": {
+    "key": "gtd",
+    "inv": true
+   },
+   "desc": "Model ITD %",
+   "raw": 0.4296265260275296
+  },
+  {
+   "id": "v28",
+   "text": "+110",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No",
+    "field": "cost"
+   },
+   "desc": "Market ITD no",
+   "raw": 110
+  },
+  {
+   "id": "v29",
+   "text": "47.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "fight_distance",
+    "label": "No"
+   },
+   "desc": "Market ITD implied",
+   "raw": 0.47619047619047616
+  },
+  {
+   "id": "v30",
+   "text": "-4.7%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v27",
+     "v29"
+    ]
+   },
+   "desc": "Edge ITD vs market",
+   "raw": -0.046563950162946566
+  },
+  {
+   "id": "v31",
+   "text": "+540",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Chris Gutierrez",
+   "raw": 0.15616904626786465
+  },
+  {
+   "id": "v32",
+   "text": "15.6%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "dec"
+   },
+   "desc": "Model dec % Chris Gutierrez",
+   "raw": 0.15616904626786465
+  },
+  {
+   "id": "v33",
+   "text": "+425",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Chris Gutierrez Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Chris Gutierrez",
+   "raw": 425
+  },
+  {
+   "id": "v34",
+   "text": "19.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Chris Gutierrez Points"
+   },
+   "desc": "Market dec implied Chris Gutierrez",
+   "raw": 0.19047619047619047
+  },
+  {
+   "id": "v35",
+   "text": "-3.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v32",
+     "v34"
+    ]
+   },
+   "desc": "Edge dec Chris Gutierrez",
+   "raw": -0.03430714420832581
+  },
+  {
+   "id": "v36",
+   "text": "+1400",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Chris Gutierrez",
+   "raw": 0.06666697394292777
+  },
+  {
+   "id": "v37",
+   "text": "6.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "ko"
+   },
+   "desc": "Model ko % Chris Gutierrez",
+   "raw": 0.06666697394292777
+  },
+  {
+   "id": "v38",
+   "text": "+900",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Chris Gutierrez KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Chris Gutierrez",
+   "raw": 900
+  },
+  {
+   "id": "v39",
+   "text": "10.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Chris Gutierrez KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Chris Gutierrez",
+   "raw": 0.1
+  },
+  {
+   "id": "v40",
+   "text": "-3.3%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v37",
+     "v39"
+    ]
+   },
+   "desc": "Edge ko Chris Gutierrez",
+   "raw": -0.03333302605707224
+  },
+  {
+   "id": "v41",
+   "text": "+3789",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Chris Gutierrez",
+   "raw": 0.025712936454304135
+  },
+  {
+   "id": "v42",
+   "text": "2.6%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "sub"
+   },
+   "desc": "Model sub % Chris Gutierrez",
+   "raw": 0.025712936454304135
+  },
+  {
+   "id": "v43",
+   "text": "+2400",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Chris Gutierrez Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Chris Gutierrez",
+   "raw": 2400
+  },
+  {
+   "id": "v44",
+   "text": "4.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Chris Gutierrez Submission"
+   },
+   "desc": "Market sub implied Chris Gutierrez",
+   "raw": 0.04
+  },
+  {
+   "id": "v45",
+   "text": "-1.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v42",
+     "v44"
+    ]
+   },
+   "desc": "Edge sub Chris Gutierrez",
+   "raw": -0.014287063545695866
+  },
+  {
+   "id": "v46",
+   "text": "+982",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Chris Gutierrez",
+   "raw": 0.09237991039723191
+  },
+  {
+   "id": "v47",
+   "text": "9.2%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "a",
+    "k": "itd"
+   },
+   "desc": "Model itd % Chris Gutierrez",
+   "raw": 0.09237991039723191
+  },
+  {
+   "id": "v48",
+   "text": "+614",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Chris Gutierrez KO/TKO/DQ",
+     "Chris Gutierrez Submission"
+    ]
+   },
+   "desc": "Market ITD price Chris Gutierrez",
+   "raw": 0.14
+  },
+  {
+   "id": "v49",
+   "text": "14.0%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Chris Gutierrez KO/TKO/DQ",
+     "Chris Gutierrez Submission"
+    ]
+   },
+   "desc": "Market ITD implied Chris Gutierrez",
+   "raw": 0.14
+  },
+  {
+   "id": "v50",
+   "text": "-4.8%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v47",
+     "v49"
+    ]
+   },
+   "desc": "Edge itd Chris Gutierrez",
+   "raw": -0.047620089602768104
+  },
+  {
+   "id": "v51",
+   "text": "+141",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec ML Cody Haddon",
+   "raw": 0.41420442770460575
+  },
+  {
+   "id": "v52",
+   "text": "41.4%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "dec"
+   },
+   "desc": "Model dec % Cody Haddon",
+   "raw": 0.41420442770460575
+  },
+  {
+   "id": "v53",
+   "text": "+120",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Cody Haddon Points",
+    "field": "cost"
+   },
+   "desc": "Market dec Cody Haddon",
+   "raw": 120
+  },
+  {
+   "id": "v54",
+   "text": "45.5%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Cody Haddon Points"
+   },
+   "desc": "Market dec implied Cody Haddon",
+   "raw": 0.45454545454545453
+  },
+  {
+   "id": "v55",
+   "text": "-4.0%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v52",
+     "v54"
+    ]
+   },
+   "desc": "Edge dec Cody Haddon",
+   "raw": -0.04034102684084878
+  },
+  {
+   "id": "v56",
+   "text": "+379",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko ML Cody Haddon",
+   "raw": 0.20883467591850607
+  },
+  {
+   "id": "v57",
+   "text": "20.9%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "ko"
+   },
+   "desc": "Model ko % Cody Haddon",
+   "raw": 0.20883467591850607
+  },
+  {
+   "id": "v58",
+   "text": "+230",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Cody Haddon KO/TKO/DQ",
+    "field": "cost"
+   },
+   "desc": "Market ko Cody Haddon",
+   "raw": 230
+  },
+  {
+   "id": "v59",
+   "text": "30.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Cody Haddon KO/TKO/DQ"
+   },
+   "desc": "Market ko implied Cody Haddon",
+   "raw": 0.30303030303030304
+  },
+  {
+   "id": "v60",
+   "text": "-9.4%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v57",
+     "v59"
+    ]
+   },
+   "desc": "Edge ko Cody Haddon",
+   "raw": -0.09419562711179696
+  },
+  {
+   "id": "v61",
+   "text": "+679",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub ML Cody Haddon",
+   "raw": 0.12841193971179163
+  },
+  {
+   "id": "v62",
+   "text": "12.8%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "sub"
+   },
+   "desc": "Model sub % Cody Haddon",
+   "raw": 0.12841193971179163
+  },
+  {
+   "id": "v63",
+   "text": "+650",
+   "fmt": "ml",
+   "rule": "bp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Cody Haddon Submission",
+    "field": "cost"
+   },
+   "desc": "Market sub Cody Haddon",
+   "raw": 650
+  },
+  {
+   "id": "v64",
+   "text": "13.3%",
+   "fmt": "pct1",
+   "rule": "bp_imp",
+   "args": {
+    "market": "method_of_victory",
+    "label": "Cody Haddon Submission"
+   },
+   "desc": "Market sub implied Cody Haddon",
+   "raw": 0.13333333333333333
+  },
+  {
+   "id": "v65",
+   "text": "-0.5%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v62",
+     "v64"
+    ]
+   },
+   "desc": "Edge sub Cody Haddon",
+   "raw": -0.004921393621541703
+  },
+  {
+   "id": "v66",
+   "text": "+197",
+   "fmt": "mlp",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd ML Cody Haddon",
+   "raw": 0.3372466156302977
+  },
+  {
+   "id": "v67",
+   "text": "33.7%",
+   "fmt": "pct1",
+   "rule": "pub_meth",
+   "args": {
+    "side": "b",
+    "k": "itd"
+   },
+   "desc": "Model itd % Cody Haddon",
+   "raw": 0.3372466156302977
+  },
+  {
+   "id": "v68",
+   "text": "+129",
+   "fmt": "mlp",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Cody Haddon KO/TKO/DQ",
+     "Cody Haddon Submission"
+    ]
+   },
+   "desc": "Market ITD price Cody Haddon",
+   "raw": 0.4363636363636364
+  },
+  {
+   "id": "v69",
+   "text": "43.6%",
+   "fmt": "pct1",
+   "rule": "bp_imp_sum",
+   "args": {
+    "market": "method_of_victory",
+    "labels": [
+     "Cody Haddon KO/TKO/DQ",
+     "Cody Haddon Submission"
+    ]
+   },
+   "desc": "Market ITD implied Cody Haddon",
+   "raw": 0.4363636363636364
+  },
+  {
+   "id": "v70",
+   "text": "-9.9%",
+   "fmt": "spp",
+   "rule": "edge",
+   "args": {
+    "of": [
+     "v67",
+     "v69"
+    ]
+   },
+   "desc": "Edge itd Cody Haddon",
+   "raw": -0.09911702073333872
+  },
+  {
+   "id": "v71",
+   "text": "-333",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Chris Gutierrez",
+     "Cody Haddon"
+    ],
+    "side": "b"
+   },
+   "desc": "LH open ML Cody Haddon",
+   "raw": -333
+  },
+  {
+   "id": "v72",
+   "text": "-345",
+   "fmt": "ml",
+   "rule": "lh_open_ml",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Chris Gutierrez",
+     "Cody Haddon"
+    ],
+    "side": "b",
+    "at": "current"
+   },
+   "desc": "LH current ML Cody Haddon",
+   "raw": -345
+  },
+  {
+   "id": "v73",
+   "text": "0.8",
+   "fmt": "pts",
+   "rule": "lh_drift_abs",
+   "args": {
+    "lh": "data/embeds/line_history_ufc_335.json",
+    "pair": [
+     "Chris Gutierrez",
+     "Cody Haddon"
+    ]
+   },
+   "desc": "LH drift pts",
+   "raw": 0.008000000000000007
+  },
+  {
+   "id": "v74",
+   "text": "38%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "target.head"
+   },
+   "desc": "Target head Chris Gutierrez",
+   "raw": 0.3788
+  },
+  {
+   "id": "v75",
+   "text": "11%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "target.body"
+   },
+   "desc": "Target body Chris Gutierrez",
+   "raw": 0.1128
+  },
+  {
+   "id": "v76",
+   "text": "51%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Chris Gutierrez",
+   "raw": 0.5084
+  },
+  {
+   "id": "v77",
+   "text": "74%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "target.head"
+   },
+   "desc": "Target head Cody Haddon",
+   "raw": 0.7411
+  },
+  {
+   "id": "v78",
+   "text": "24%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "target.body"
+   },
+   "desc": "Target body Cody Haddon",
+   "raw": 0.2437
+  },
+  {
+   "id": "v79",
+   "text": "2%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "target.leg"
+   },
+   "desc": "Target leg Cody Haddon",
+   "raw": 0.0152
+  },
+  {
+   "id": "v80",
+   "text": "15",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights a",
+   "raw": 15
+  },
+  {
+   "id": "v81",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "ufc_fights"
+   },
+   "desc": "Power section fights b",
+   "raw": 2
+  },
+  {
+   "id": "v82",
+   "text": "31%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet a",
+   "raw": 0.3079
+  },
+  {
+   "id": "v83",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 a",
+   "raw": 1
+  },
+  {
+   "id": "v84",
+   "text": "5",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count a",
+   "raw": 5
+  },
+  {
+   "id": "v85",
+   "text": "56%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "power_w"
+   },
+   "desc": "Power: drops or stops them on the feet b",
+   "raw": 0.5575
+  },
+  {
+   "id": "v86",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "last5.power"
+   },
+   "desc": "Power: drops or stops them on the feet last5 b",
+   "raw": 1
+  },
+  {
+   "id": "v87",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "power_fights"
+   },
+   "desc": "Power: drops or stops them on the feet count b",
+   "raw": 1
+  },
+  {
+   "id": "v88",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Bantamweight",
+    "key": "power"
+   },
+   "desc": "Division share Power: drops or stops them on the feet",
+   "raw": 0.1975
+  },
+  {
+   "id": "v89",
+   "text": "7%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped a",
+   "raw": 0.0671
+  },
+  {
+   "id": "v90",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 a",
+   "raw": 0
+  },
+  {
+   "id": "v91",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count a",
+   "raw": 1
+  },
+  {
+   "id": "v92",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "dropped_w"
+   },
+   "desc": "Durability: gets dropped or stopped b",
+   "raw": 0.0
+  },
+  {
+   "id": "v93",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "last5.dropped"
+   },
+   "desc": "Durability: gets dropped or stopped last5 b",
+   "raw": 0
+  },
+  {
+   "id": "v94",
+   "text": "0",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "dropped_fights"
+   },
+   "desc": "Durability: gets dropped or stopped count b",
+   "raw": 0
+  },
+  {
+   "id": "v95",
+   "text": "22%",
+   "fmt": "pct0",
+   "rule": "em_div",
+   "args": {
+    "wc": "Bantamweight",
+    "key": "dropped"
+   },
+   "desc": "Division share Durability: gets dropped or stopped",
+   "raw": 0.216
+  },
+  {
+   "id": "v96",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Chris Gutierrez",
+   "raw": 3
+  },
+  {
+   "id": "v97",
+   "text": "7",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Chris Gutierrez",
+   "raw": 7
+  },
+  {
+   "id": "v98",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "outcomes.l.dec"
+   },
+   "desc": "Outcome ldec Chris Gutierrez",
+   "raw": 3
+  },
+  {
+   "id": "v99",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "outcomes.w.ko"
+   },
+   "desc": "Outcome wko Cody Haddon",
+   "raw": 1
+  },
+  {
+   "id": "v100",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "outcomes.w.dec"
+   },
+   "desc": "Outcome wdec Cody Haddon",
+   "raw": 1
+  },
+  {
+   "id": "v101",
+   "text": "73%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Chris Gutierrez",
+   "raw": 0.7333
+  },
+  {
+   "id": "v102",
+   "text": "+1.8",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Chris Gutierrez",
+   "raw": 1.805
+  },
+  {
+   "id": "v103",
+   "text": "15",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Chris Gutierrez",
+   "raw": 15
+  },
+  {
+   "id": "v104",
+   "text": "71%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Chris Gutierrez",
+   "raw": 0.7143
+  },
+  {
+   "id": "v105",
+   "text": "+1.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Chris Gutierrez",
+   "raw": 1.601
+  },
+  {
+   "id": "v106",
+   "text": "14",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Chris Gutierrez",
+   "raw": 14
+  },
+  {
+   "id": "v107",
+   "text": "82%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Chris Gutierrez",
+   "raw": 0.8182
+  },
+  {
+   "id": "v108",
+   "text": "+2.5",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Chris Gutierrez",
+   "raw": 2.545
+  },
+  {
+   "id": "v109",
+   "text": "11",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Chris Gutierrez",
+   "raw": 11
+  },
+  {
+   "id": "v110",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.0.won"
+   },
+   "desc": "R1 won Cody Haddon",
+   "raw": 1.0
+  },
+  {
+   "id": "v111",
+   "text": "+6.7",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.0.diff_pm"
+   },
+   "desc": "R1 diff Cody Haddon",
+   "raw": 6.7
+  },
+  {
+   "id": "v112",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.0.fights"
+   },
+   "desc": "R1 fights Cody Haddon",
+   "raw": 2
+  },
+  {
+   "id": "v113",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.1.won"
+   },
+   "desc": "R2 won Cody Haddon",
+   "raw": 1.0
+  },
+  {
+   "id": "v114",
+   "text": "+4.6",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.1.diff_pm"
+   },
+   "desc": "R2 diff Cody Haddon",
+   "raw": 4.594
+  },
+  {
+   "id": "v115",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.1.fights"
+   },
+   "desc": "R2 fights Cody Haddon",
+   "raw": 2
+  },
+  {
+   "id": "v116",
+   "text": "100%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.2.won"
+   },
+   "desc": "R3 won Cody Haddon",
+   "raw": 1.0
+  },
+  {
+   "id": "v117",
+   "text": "+7.4",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.2.diff_pm"
+   },
+   "desc": "R3 diff Cody Haddon",
+   "raw": 7.4
+  },
+  {
+   "id": "v118",
+   "text": "1",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "rounds.2.fights"
+   },
+   "desc": "R3 fights Cody Haddon",
+   "raw": 1
+  },
+  {
+   "id": "v119",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 0",
+   "raw": -6
+  },
+  {
+   "id": "v120",
+   "text": "+3",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 1",
+   "raw": 3
+  },
+  {
+   "id": "v121",
+   "text": "+17",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.2.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 2",
+   "raw": 17
+  },
+  {
+   "id": "v122",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.3.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 3",
+   "raw": 12
+  },
+  {
+   "id": "v123",
+   "text": "+28",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.4.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 4",
+   "raw": 28
+  },
+  {
+   "id": "v124",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.5.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 5",
+   "raw": 4
+  },
+  {
+   "id": "v125",
+   "text": "+8",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.6.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 6",
+   "raw": 8
+  },
+  {
+   "id": "v126",
+   "text": "+0",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.7.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 7",
+   "raw": 0
+  },
+  {
+   "id": "v127",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.8.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 8",
+   "raw": 6
+  },
+  {
+   "id": "v128",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.9.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 9",
+   "raw": -4
+  },
+  {
+   "id": "v129",
+   "text": "-2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.10.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 10",
+   "raw": -2
+  },
+  {
+   "id": "v130",
+   "text": "+27",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.11.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 11",
+   "raw": 27
+  },
+  {
+   "id": "v131",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.12.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 12",
+   "raw": 6
+  },
+  {
+   "id": "v132",
+   "text": "+16",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.13.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 13",
+   "raw": 16
+  },
+  {
+   "id": "v133",
+   "text": "+15",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.14.rw.0.2"
+   },
+   "desc": "R1 fight diff Chris Gutierrez 14",
+   "raw": 15
+  },
+  {
+   "id": "v134",
+   "text": "-11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 0",
+   "raw": -11
+  },
+  {
+   "id": "v135",
+   "text": "+6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 1",
+   "raw": 6
+  },
+  {
+   "id": "v136",
+   "text": "+2",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.2.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 2",
+   "raw": 2
+  },
+  {
+   "id": "v137",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.3.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 3",
+   "raw": 11
+  },
+  {
+   "id": "v138",
+   "text": "+21",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.4.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 4",
+   "raw": 21
+  },
+  {
+   "id": "v139",
+   "text": "+4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.5.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 5",
+   "raw": 4
+  },
+  {
+   "id": "v140",
+   "text": "+11",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.7.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 7",
+   "raw": 11
+  },
+  {
+   "id": "v141",
+   "text": "+19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.8.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 8",
+   "raw": 19
+  },
+  {
+   "id": "v142",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.9.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 9",
+   "raw": -6
+  },
+  {
+   "id": "v143",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.10.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 10",
+   "raw": 12
+  },
+  {
+   "id": "v144",
+   "text": "+25",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.11.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 11",
+   "raw": 25
+  },
+  {
+   "id": "v145",
+   "text": "+12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.12.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 12",
+   "raw": 12
+  },
+  {
+   "id": "v146",
+   "text": "+24",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.13.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 13",
+   "raw": 24
+  },
+  {
+   "id": "v147",
+   "text": "-24",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.14.rw.1.2"
+   },
+   "desc": "R2 fight diff Chris Gutierrez 14",
+   "raw": -24
+  },
+  {
+   "id": "v148",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.0.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 0",
+   "raw": 7
+  },
+  {
+   "id": "v149",
+   "text": "-4",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 1",
+   "raw": -4
+  },
+  {
+   "id": "v150",
+   "text": "+24",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.2.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 2",
+   "raw": 24
+  },
+  {
+   "id": "v151",
+   "text": "+7",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.3.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 3",
+   "raw": 7
+  },
+  {
+   "id": "v152",
+   "text": "+23",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.4.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 4",
+   "raw": 23
+  },
+  {
+   "id": "v153",
+   "text": "+9",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.5.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 5",
+   "raw": 9
+  },
+  {
+   "id": "v154",
+   "text": "+30",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.8.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 8",
+   "raw": 30
+  },
+  {
+   "id": "v155",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.9.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 9",
+   "raw": 20
+  },
+  {
+   "id": "v156",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.10.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 10",
+   "raw": 20
+  },
+  {
+   "id": "v157",
+   "text": "-10",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.12.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 12",
+   "raw": -10
+  },
+  {
+   "id": "v158",
+   "text": "+14",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "fights.13.rw.2.2"
+   },
+   "desc": "R3 fight diff Chris Gutierrez 13",
+   "raw": 14
+  },
+  {
+   "id": "v159",
+   "text": "+38",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "fights.0.rw.0.2"
+   },
+   "desc": "R1 fight diff Cody Haddon 0",
+   "raw": 38
+  },
+  {
+   "id": "v160",
+   "text": "+29",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "fights.1.rw.0.2"
+   },
+   "desc": "R1 fight diff Cody Haddon 1",
+   "raw": 29
+  },
+  {
+   "id": "v161",
+   "text": "+13",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "fights.0.rw.1.2"
+   },
+   "desc": "R2 fight diff Cody Haddon 0",
+   "raw": 13
+  },
+  {
+   "id": "v162",
+   "text": "+20",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "fights.1.rw.1.2"
+   },
+   "desc": "R2 fight diff Cody Haddon 1",
+   "raw": 20
+  },
+  {
+   "id": "v163",
+   "text": "+37",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "fights.1.rw.2.2"
+   },
+   "desc": "R3 fight diff Cody Haddon 1",
+   "raw": 37
+  },
+  {
+   "id": "v164",
+   "text": "0.29",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 a",
+   "raw": 0.295
+  },
+  {
+   "id": "v165",
+   "text": "2.71",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.td15"
+   },
+   "desc": "Takedowns /15 b",
+   "raw": 2.705
+  },
+  {
+   "id": "v166",
+   "text": "31%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy a",
+   "raw": 0.3077
+  },
+  {
+   "id": "v167",
+   "text": "40%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.td_acc"
+   },
+   "desc": "TD accuracy b",
+   "raw": 0.4
+  },
+  {
+   "id": "v168",
+   "text": "68%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence a",
+   "raw": 0.6786
+  },
+  {
+   "id": "v169",
+   "text": "83%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.tdd"
+   },
+   "desc": "TD defence b",
+   "raw": 0.8333
+  },
+  {
+   "id": "v170",
+   "text": "4%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control a",
+   "raw": 0.0442
+  },
+  {
+   "id": "v171",
+   "text": "32%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.ctrl"
+   },
+   "desc": "Time in control b",
+   "raw": 0.3163
+  },
+  {
+   "id": "v172",
+   "text": "-18.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted a",
+   "raw": -0.18
+  },
+  {
+   "id": "v173",
+   "text": "+10.0%",
+   "fmt": "spp",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.adj_net_ctrl"
+   },
+   "desc": "Net control, opp-adjusted b",
+   "raw": 0.0997
+  },
+  {
+   "id": "v174",
+   "text": "23%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled a",
+   "raw": 0.2268
+  },
+  {
+   "id": "v175",
+   "text": "20%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.ctrl_ag"
+   },
+   "desc": "Time controlled b",
+   "raw": 0.1976
+  },
+  {
+   "id": "v176",
+   "text": "0.07",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 a",
+   "raw": 0.074
+  },
+  {
+   "id": "v177",
+   "text": "0.00",
+   "fmt": "n2",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "grap.sub15"
+   },
+   "desc": "Sub attempts /15 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v178",
+   "text": "+1.75",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Chris Gutierrez",
+   "raw": 1.751
+  },
+  {
+   "id": "v179",
+   "text": "+6.18",
+   "fmt": "s2",
+   "rule": "em_sum",
+   "args": {
+    "fighter": "Cody Haddon",
+    "paths": [
+     "target_diff.head",
+     "target_diff.body",
+     "target_diff.leg"
+    ]
+   },
+   "desc": "Total diff Cody Haddon",
+   "raw": 6.177
+  },
+  {
+   "id": "v180",
+   "text": "+1.77",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff a",
+   "raw": 1.771
+  },
+  {
+   "id": "v181",
+   "text": "+6.02",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "sos.adj_sd"
+   },
+   "desc": "Opp-adjusted diff b",
+   "raw": 6.02
+  },
+  {
+   "id": "v182",
+   "text": "+0.36",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min a",
+   "raw": 0.359
+  },
+  {
+   "id": "v183",
+   "text": "+4.87",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "target_diff.head"
+   },
+   "desc": "Head diff /min b",
+   "raw": 4.869
+  },
+  {
+   "id": "v184",
+   "text": "-0.07",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min a",
+   "raw": -0.074
+  },
+  {
+   "id": "v185",
+   "text": "+1.49",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "target_diff.body"
+   },
+   "desc": "Body diff /min b",
+   "raw": 1.488
+  },
+  {
+   "id": "v186",
+   "text": "+1.47",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min a",
+   "raw": 1.466
+  },
+  {
+   "id": "v187",
+   "text": "-0.18",
+   "fmt": "s2",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "target_diff.leg"
+   },
+   "desc": "Leg diff /min b",
+   "raw": -0.18
+  },
+  {
+   "id": "v188",
+   "text": "74%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "hdef"
+   },
+   "desc": "Head defence a",
+   "raw": 0.7415
+  },
+  {
+   "id": "v189",
+   "text": "69%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "hdef"
+   },
+   "desc": "Head defence b",
+   "raw": 0.6911
+  },
+  {
+   "id": "v190",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "ufc_fights"
+   },
+   "desc": "Head defence sample Cody Haddon",
+   "raw": 2
+  },
+  {
+   "id": "v191",
+   "text": "13.4",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min a",
+   "raw": 13.445
+  },
+  {
+   "id": "v192",
+   "text": "11.1",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "pace.min"
+   },
+   "desc": "Avg fight, min b",
+   "raw": 11.092
+  },
+  {
+   "id": "v193",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "pace.n"
+   },
+   "desc": "Avg fight, min sample Cody Haddon",
+   "raw": 2
+  },
+  {
+   "id": "v194",
+   "text": "7%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Chris Gutierrez",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 a",
+   "raw": 0.0714
+  },
+  {
+   "id": "v195",
+   "text": "0%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "pace.r1"
+   },
+   "desc": "Finished in R1 b",
+   "raw": 0.0
+  },
+  {
+   "id": "v196",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Cody Haddon",
+    "path": "pace.n"
+   },
+   "desc": "Finished in R1 sample Cody Haddon",
+   "raw": 2
+  },
+  {
+   "id": "v197",
+   "text": "+403",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 0,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez Farid Basharat",
+   "raw": 403
+  },
+  {
+   "id": "v198",
+   "text": "-148",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez John Castaneda",
+   "raw": -148
+  },
+  {
+   "id": "v199",
+   "text": "-588",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 2,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez Quang Le",
+   "raw": -588
+  },
+  {
+   "id": "v200",
+   "text": "+295",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 3,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez Song Yadong",
+   "raw": 295
+  },
+  {
+   "id": "v201",
+   "text": "-208",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 5,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez Pedro Munhoz",
+   "raw": -208
+  },
+  {
+   "id": "v202",
+   "text": "-250",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 6,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez Frankie Edgar",
+   "raw": -250
+  },
+  {
+   "id": "v203",
+   "text": "+115",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "a",
+    "i": 7,
+    "key": "od.mc"
+   },
+   "desc": "Close Chris Gutierrez Batgerel Danaa",
+   "raw": 115
+  },
+  {
+   "id": "v204",
+   "text": "-172",
+   "fmt": "ml",
+   "rule": "fight",
+   "args": {
+    "side": "b",
+    "i": 1,
+    "key": "od.mc"
+   },
+   "desc": "Close Cody Haddon Dan Argueta",
+   "raw": -172
+  }
+ ],
+ "gaps": []
+}
