@@ -534,8 +534,8 @@ def check(D, htmlfile, G):
             exp_pub = json.loads(Path(REPO / reg["proj_file"]).read_text()).get("published_at") if (reg.get("proj_file") or "").endswith("projections.json") else None
             lm_ = sh_(lrec["current"]["t"]) if lrec.get("current") and lrec.get("open") else (sh_(lrec["open"]["t"]) + " (opener only)" if lrec.get("open") else "n/a")
             want_line = f'Data as of: sheet {sh_(exp_pub) if exp_pub else "n/a"} · odds {sh_(G["ODDS"]["updated_at"])}' + (f' · BFO {sh_(G["PROPS"]["pulled_at"])}' if G.get("PROPS") else "") + f' · line move {lm_}'
-            want_line += ' · <a href="https://szerillo.github.io/ufc-projections/form/corrections.html" target="_blank" rel="noopener">Corrections</a>'
-            if not (REPO / "form/corrections.html").exists(): bad.append(("footer", "corrections", "form/corrections.html missing"))
+            # no Corrections page or link on Fight Form (Sean Dec 11)
+            if re.search(r"(?i)corrections\.html|>\s*corrections\s*<", page): bad.append(("footer", "corrections", "Corrections text/link present (removed Dec 11)"))
             if H.unescape(st_.group(1)) != want_line: bad.append(("footer", "stamps", f"{H.unescape(st_.group(1))!r} != {want_line!r}"))
         # the decision-model accuracy quoted in the Cardio key must match labs.json
         acc_ = re.search(r"decisions (\d+)% of the time", page)
@@ -1049,7 +1049,7 @@ def negative(D, G, slug):
         ("embed: one round-trend point moved (fight 07)", plant_text("fight_07.html", lambda s_: s_[:s_.index('data-part="trend"')] + re.sub(r'(<circle cx="[\d.]+" cy=")([\d.]+)(" r="4")', lambda m: m.group(1) + f"{float(m.group(2)) + 9:.1f}" + m.group(3), s_[s_.index('data-part="trend"'):], count=1))),   # scoped to the trend chart (the price path also draws r=4 circles)
         ("embed: a steady line drawn as 'Steady' where it moved 7 pts (fight 13)", plant_text("fight_13.html", lambda s_: s_.replace('class="mvrow"', 'class="mvrow mvq"', 1))),
         ("embed: Duncan's at-the-floor note removed (fight 07)", plant_text("fight_07.html", lambda s_: s_.replace("Duncan: R3 sits right at the 15-minute floor; thin sample.", "", 1))),
-        ("embed: Corrections link dropped from the footer (fight 03)", plant_text("fight_03.html", lambda s_: s_.replace('>Corrections</a>', '></a>', 1))),
+        ("embed: Corrections link put back in the footer (fight 03)", plant_text("fight_03.html", lambda s_: s_.replace('</div></div></div>\n<script>', ' · <a href="https://szerillo.github.io/ufc-projections/form/corrections.html" target="_blank" rel="noopener">Corrections</a></div></div></div>\n<script>', 1))),
         ("embed: a below-floor round drawn as a full dot (fight 08)", plant_text("fight_08.html", lambda s_: s_.replace('<circle class="thin" ', '<circle ', 1))),
         ("embed: T1 'never confirmed' line removed (fight 06)", plant_text("fight_06.html", lambda s_: s_.replace("Never confirmed on new cards", "Confirmed", 1))),
         ("embed: manual-price tag put back on Sanches (fight 01)", plant_text("fight_01.html", lambda s_: s_.replace('<td class="l nm"><i class="dot bc"></i>', '<td class="l nm"><i class="dot bc"></i><div class="mpl">manual price</div>', 1))),
@@ -1192,6 +1192,7 @@ def negative(D, G, slug):
             ("props: a US book posts a main-event line after the build (source file)", props_new_line),
             ("props: an exchange price counted as a book (source file: Kalshi renamed DraftKings)", props_exchange),
             ("page: 'What these numbers mean' put back", plant_any(lambda s_: s_.replace('@@NOPE@@', '').replace('<div class="note lsrc">', '<details class="xpl"><summary>What these numbers mean</summary></details><div class="note lsrc">', 1))),
+            ("page: the Corrections link put back in the footer (removed Sean Dec 11)", plant_any(lambda s_: s_.replace('</div></div></div>\n<script>', ' · <a href="https://szerillo.github.io/ufc-projections/form/corrections.html" target="_blank" rel="noopener">Corrections</a></div></div></div>\n<script>', 1))),
             ("page: the Market column put back on the moneyline", plant_any(lambda s_: s_.replace("<th>Listed</th><th>Edge</th>", "<th>Listed</th><th>Market</th><th>Edge</th>", 1))),
             ("published: the line move opener off by one", bump_rule("lh_open_ml")),
             ("published: a fighter reach off by one", bump_rule("bio_reach")),

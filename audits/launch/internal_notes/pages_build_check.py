@@ -45,7 +45,7 @@ def status(p):
 internal = sorted(planned | {p for p in tracked if pages_excluded(p, pats) and not any(s.startswith(("_", ".")) for s in p.split("/"))})
 not404 = [p for p in internal if status(p) != 404]
 check(f"R3 {len(internal)} excluded paths return 404 (incl. rendered .html of each .md)", not not404, not404[:6])
-sample = ["index.html", "form/app.js", "form/style.css", "form/corrections.html", "form/data/index.json", "embed.html"]
+sample = ["index.html", "form/app.js", "form/style.css", "form/data/index.json", "embed.html"]
 sample += sorted(p for p in A if p.startswith("embeds/"))[:1] + sorted(p for p in A if p.startswith("data/cards/") and p.endswith(".csv"))[:1]
 sample += sorted(p for p in A if "/" not in p and p.endswith("_fight_form.html"))[:1]
 bad = [(p, status(p)) for p in sample if status(p) != 200]

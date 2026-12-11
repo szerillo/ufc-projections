@@ -24,9 +24,9 @@ async def main():
         pg = await ctx.new_page(); errs = []
         pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
         pg.on("pageerror", lambda e: errs.append(str(e)))
-        for i, h in enumerate(R + ["corrections"]):
+        for i, h in enumerate(R):   # Dec 11 (Sean): Corrections page removed
             errs.clear()
-            url = BASE + "/form/corrections.html" if h == "corrections" else f"{BASE}/index.html?r={i}{h}"
+            url = f"{BASE}/index.html?r={i}{h}"
             try: await pg.goto(url, wait_until="load", timeout=30000)
             except Exception as ex: print("GOTO FAIL", h, ex); continue
             await pg.wait_for_timeout(1500)
