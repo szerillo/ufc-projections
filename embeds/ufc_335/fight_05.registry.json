@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T00:52:16.103Z",
+ "published_at": "2026-12-11T18:14:55.000Z",
  "rows": [
   {
    "id": "v1",
@@ -202,25 +202,25 @@
   },
   {
    "id": "v17",
-   "text": "+459",
+   "text": "+563",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.17880066062807043
+   "raw": 0.15086813568898033
   },
   {
    "id": "v18",
-   "text": "17.9%",
+   "text": "15.1%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.17880066062807043
+   "raw": 0.15086813568898033
   },
   {
    "id": "v19",
@@ -249,7 +249,7 @@
   },
   {
    "id": "v21",
-   "text": "+5.4%",
+   "text": "+2.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -259,11 +259,11 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": 0.05380066062807043
+   "raw": 0.02586813568898033
   },
   {
    "id": "v22",
-   "text": "-459",
+   "text": "-563",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -271,11 +271,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.8211993393719296
+   "raw": 0.8491318643110197
   },
   {
    "id": "v23",
-   "text": "82.1%",
+   "text": "84.9%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -283,11 +283,11 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.8211993393719296
+   "raw": 0.8491318643110197
   },
   {
    "id": "v24",
-   "text": "-1400",
+   "text": "-1494",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -296,11 +296,11 @@
     "field": "cost"
    },
    "desc": "Market ITD no",
-   "raw": -1400
+   "raw": -1494
   },
   {
    "id": "v25",
-   "text": "93.3%",
+   "text": "93.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -308,11 +308,11 @@
     "label": "No"
    },
    "desc": "Market ITD implied",
-   "raw": 0.9333333333333333
+   "raw": 0.9372647427854455
   },
   {
    "id": "v26",
-   "text": "-11.2%",
+   "text": "-8.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -322,11 +322,11 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": -0.11213399396140378
+   "raw": -0.08813287847442575
   },
   {
    "id": "v27",
-   "text": "+641",
+   "text": "+834",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -334,11 +334,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Quentin Pasley",
-   "raw": 0.134972577265986
+   "raw": 0.1070400523268959
   },
   {
    "id": "v28",
-   "text": "13.5%",
+   "text": "10.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -346,7 +346,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Quentin Pasley",
-   "raw": 0.134972577265986
+   "raw": 0.1070400523268959
   },
   {
    "id": "v29",
@@ -375,7 +375,7 @@
   },
   {
    "id": "v31",
-   "text": "+3.5%",
+   "text": "+0.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -385,11 +385,11 @@
     ]
    },
    "desc": "Edge dec Quentin Pasley",
-   "raw": 0.03497257726598599
+   "raw": 0.00704005232689589
   },
   {
    "id": "v32",
-   "text": "+126",
+   "text": "+140",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -397,11 +397,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Quentin Pasley",
-   "raw": 0.4428825998024871
+   "raw": 0.41716294365756
   },
   {
    "id": "v33",
-   "text": "44.3%",
+   "text": "41.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -409,7 +409,7 @@
     "k": "ko"
    },
    "desc": "Model ko % Quentin Pasley",
-   "raw": 0.4428825998024871
+   "raw": 0.41716294365756
   },
   {
    "id": "v34",
@@ -438,7 +438,7 @@
   },
   {
    "id": "v36",
-   "text": "-3.3%",
+   "text": "-5.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -448,11 +448,11 @@
     ]
    },
    "desc": "Edge ko Quentin Pasley",
-   "raw": -0.033307876387989044
+   "raw": -0.05902753253291615
   },
   {
    "id": "v37",
-   "text": "+544",
+   "text": "+379",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -460,11 +460,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Quentin Pasley",
-   "raw": 0.1552958662664303
+   "raw": 0.2089480473504475
   },
   {
    "id": "v38",
-   "text": "15.5%",
+   "text": "20.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -472,7 +472,7 @@
     "k": "sub"
    },
    "desc": "Model sub % Quentin Pasley",
-   "raw": 0.1552958662664303
+   "raw": 0.2089480473504475
   },
   {
    "id": "v39",
@@ -501,7 +501,7 @@
   },
   {
    "id": "v41",
-   "text": "-15.2%",
+   "text": "-9.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -511,11 +511,11 @@
     ]
    },
    "desc": "Edge sub Quentin Pasley",
-   "raw": -0.1523964414258774
+   "raw": -0.09874426034186021
   },
   {
    "id": "v42",
-   "text": "-149",
+   "text": "-167",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -523,11 +523,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Quentin Pasley",
-   "raw": 0.5981784660689174
+   "raw": 0.6261109910080075
   },
   {
    "id": "v43",
-   "text": "59.8%",
+   "text": "62.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -535,7 +535,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Quentin Pasley",
-   "raw": 0.5981784660689174
+   "raw": 0.6261109910080075
   },
   {
    "id": "v44",
@@ -569,7 +569,7 @@
   },
   {
    "id": "v46",
-   "text": "-18.6%",
+   "text": "-15.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -579,7 +579,7 @@
     ]
    },
    "desc": "Edge itd Quentin Pasley",
-   "raw": -0.18570431781386643
+   "raw": -0.15777179287477638
   },
   {
    "id": "v47",
@@ -873,7 +873,7 @@
   },
   {
    "id": "v69",
-   "text": "0.6",
+   "text": "0.5",
    "fmt": "pts",
    "rule": "lh_drift_abs",
    "args": {
@@ -884,7 +884,7 @@
     ]
    },
    "desc": "LH drift pts",
-   "raw": 0.006000000000000005
+   "raw": 0.0050000000000000044
   },
   {
    "id": "v70",

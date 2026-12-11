@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T00:52:16.103Z",
+ "published_at": "2026-12-11T18:14:55.000Z",
  "rows": [
   {
    "id": "v1",
@@ -248,25 +248,25 @@
   },
   {
    "id": "v21",
-   "text": "-202",
+   "text": "-216",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.6691869191861493
+   "raw": 0.6838374519871413
   },
   {
    "id": "v22",
-   "text": "66.9%",
+   "text": "68.4%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.6691869191861493
+   "raw": 0.6838374519871413
   },
   {
    "id": "v23",
@@ -295,7 +295,7 @@
   },
   {
    "id": "v25",
-   "text": "-9.8%",
+   "text": "-8.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -305,11 +305,11 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": -0.09825494127896706
+   "raw": -0.08360440847797501
   },
   {
    "id": "v26",
-   "text": "+202",
+   "text": "+216",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -317,11 +317,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.33081308081385075
+   "raw": 0.3161625480128587
   },
   {
    "id": "v27",
-   "text": "33.1%",
+   "text": "31.6%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -329,7 +329,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.33081308081385075
+   "raw": 0.3161625480128587
   },
   {
    "id": "v28",
@@ -358,7 +358,7 @@
   },
   {
    "id": "v30",
-   "text": "+3.2%",
+   "text": "+1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -368,11 +368,11 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": 0.03230561812728361
+   "raw": 0.017655085326291564
   },
   {
    "id": "v31",
-   "text": "+132",
+   "text": "+125",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -380,11 +380,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Brandon Moreno",
-   "raw": 0.430205832199008
+   "raw": 0.4448563650000001
   },
   {
    "id": "v32",
-   "text": "43.0%",
+   "text": "44.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -392,7 +392,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Brandon Moreno",
-   "raw": 0.430205832199008
+   "raw": 0.4448563650000001
   },
   {
    "id": "v33",
@@ -421,7 +421,7 @@
   },
   {
    "id": "v35",
-   "text": "-12.5%",
+   "text": "-11.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -431,11 +431,11 @@
     ]
    },
    "desc": "Edge dec Brandon Moreno",
-   "raw": -0.1253497233565476
+   "raw": -0.1106991905555555
   },
   {
    "id": "v36",
-   "text": "+708",
+   "text": "+774",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -443,11 +443,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Brandon Moreno",
-   "raw": 0.12377492869799489
+   "raw": 0.114353865
   },
   {
    "id": "v37",
-   "text": "12.4%",
+   "text": "11.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -455,7 +455,7 @@
     "k": "ko"
    },
    "desc": "Model ko % Brandon Moreno",
-   "raw": 0.12377492869799489
+   "raw": 0.114353865
   },
   {
    "id": "v38",
@@ -484,7 +484,7 @@
   },
   {
    "id": "v40",
-   "text": "-0.1%",
+   "text": "-1.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -494,11 +494,11 @@
     ]
    },
    "desc": "Edge ko Brandon Moreno",
-   "raw": -0.0012250713020051096
+   "raw": -0.010646135000000001
   },
   {
    "id": "v41",
-   "text": "+834",
+   "text": "+882",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -506,11 +506,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Brandon Moreno",
-   "raw": 0.10702423910299722
+   "raw": 0.10179476999999999
   },
   {
    "id": "v42",
-   "text": "10.7%",
+   "text": "10.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -518,7 +518,7 @@
     "k": "sub"
    },
    "desc": "Model sub % Brandon Moreno",
-   "raw": 0.10702423910299722
+   "raw": 0.10179476999999999
   },
   {
    "id": "v43",
@@ -547,7 +547,7 @@
   },
   {
    "id": "v45",
-   "text": "+0.2%",
+   "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -557,11 +557,11 @@
     ]
    },
    "desc": "Edge sub Brandon Moreno",
-   "raw": 0.0017610812082603788
+   "raw": -0.0034683878947368435
   },
   {
    "id": "v46",
-   "text": "+333",
+   "text": "+363",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -569,11 +569,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Brandon Moreno",
-   "raw": 0.2307991678009921
+   "raw": 0.216148635
   },
   {
    "id": "v47",
-   "text": "23.1%",
+   "text": "21.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -581,7 +581,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Brandon Moreno",
-   "raw": 0.2307991678009921
+   "raw": 0.216148635
   },
   {
    "id": "v48",
@@ -615,7 +615,7 @@
   },
   {
    "id": "v50",
-   "text": "+0.1%",
+   "text": "-1.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -625,7 +625,7 @@
     ]
    },
    "desc": "Edge itd Brandon Moreno",
-   "raw": 0.0005360099062552692
+   "raw": -0.01411452289473683
   },
   {
    "id": "v51",
@@ -902,7 +902,7 @@
   },
   {
    "id": "v72",
-   "text": "-238",
+   "text": "-241",
    "fmt": "ml",
    "rule": "lh_open_ml",
    "args": {
@@ -915,11 +915,11 @@
     "at": "current"
    },
    "desc": "LH current ML Brandon Moreno",
-   "raw": -238
+   "raw": -241
   },
   {
    "id": "v73",
-   "text": "3.1",
+   "text": "3.3",
    "fmt": "pts",
    "rule": "lh_drift_abs",
    "args": {
@@ -930,7 +930,7 @@
     ]
    },
    "desc": "LH drift pts",
-   "raw": 0.031000000000000028
+   "raw": 0.03300000000000003
   },
   {
    "id": "v74",

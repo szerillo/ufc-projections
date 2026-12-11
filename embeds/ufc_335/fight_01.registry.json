@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T00:52:16.103Z",
+ "published_at": "2026-12-11T18:14:55.000Z",
  "rows": [
   {
    "id": "v1",
@@ -190,29 +190,29 @@
   },
   {
    "id": "v16",
-   "text": "+157",
+   "text": "+162",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.3895877417400611
+   "raw": 0.38111413414030193
   },
   {
    "id": "v17",
-   "text": "39.0%",
+   "text": "38.1%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.3895877417400611
+   "raw": 0.38111413414030193
   },
   {
    "id": "v18",
-   "text": "+161",
+   "text": "+158",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -221,11 +221,11 @@
     "field": "cost"
    },
    "desc": "Market GTD yes",
-   "raw": 161
+   "raw": 158
   },
   {
    "id": "v19",
-   "text": "38.3%",
+   "text": "38.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -233,11 +233,11 @@
     "label": "Yes"
    },
    "desc": "Market GTD implied",
-   "raw": 0.3831417624521073
+   "raw": 0.3875968992248062
   },
   {
    "id": "v20",
-   "text": "+0.6%",
+   "text": "-0.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -247,11 +247,11 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": 0.006445979287953818
+   "raw": -0.006482765084504294
   },
   {
    "id": "v21",
-   "text": "-157",
+   "text": "-162",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -259,11 +259,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.610412258259939
+   "raw": 0.6188858658596981
   },
   {
    "id": "v22",
-   "text": "61.0%",
+   "text": "61.9%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -271,11 +271,11 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.610412258259939
+   "raw": 0.6188858658596981
   },
   {
    "id": "v23",
-   "text": "-212",
+   "text": "-210",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -284,11 +284,11 @@
     "field": "cost"
    },
    "desc": "Market ITD no",
-   "raw": -212
+   "raw": -210
   },
   {
    "id": "v24",
-   "text": "67.9%",
+   "text": "67.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -296,11 +296,11 @@
     "label": "No"
    },
    "desc": "Market ITD implied",
-   "raw": 0.6794871794871795
+   "raw": 0.6774193548387096
   },
   {
    "id": "v25",
-   "text": "-6.9%",
+   "text": "-5.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -310,7 +310,7 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": -0.06907492122724057
+   "raw": -0.05853348897901156
   },
   {
    "id": "v26",
@@ -464,7 +464,7 @@
   },
   {
    "id": "v38",
-   "text": "+375",
+   "text": "+426",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -473,11 +473,11 @@
     "field": "cost"
    },
    "desc": "Market sub Roque Conceicao",
-   "raw": 375
+   "raw": 426
   },
   {
    "id": "v39",
-   "text": "21.1%",
+   "text": "19.0%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -485,11 +485,11 @@
     "label": "Roque Conceicao Moreira Junior Submission"
    },
    "desc": "Market sub implied Roque Conceicao",
-   "raw": 0.21052631578947367
+   "raw": 0.19011406844106463
   },
   {
    "id": "v40",
-   "text": "-2.2%",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -499,7 +499,7 @@
     ]
    },
    "desc": "Edge sub Roque Conceicao",
-   "raw": -0.021863195485722353
+   "raw": -0.001450948137313307
   },
   {
    "id": "v41",
@@ -527,7 +527,7 @@
   },
   {
    "id": "v43",
-   "text": "+103",
+   "text": "+112",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -538,11 +538,11 @@
     ]
    },
    "desc": "Market ITD price Roque Conceicao",
-   "raw": 0.49301219149568837
+   "raw": 0.47259994414727935
   },
   {
    "id": "v44",
-   "text": "49.3%",
+   "text": "47.3%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -553,11 +553,11 @@
     ]
    },
    "desc": "Market ITD implied Roque Conceicao",
-   "raw": 0.49301219149568837
+   "raw": 0.47259994414727935
   },
   {
    "id": "v45",
-   "text": "-5.0%",
+   "text": "-3.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -567,11 +567,11 @@
     ]
    },
    "desc": "Edge itd Roque Conceicao",
-   "raw": -0.05043918409896303
+   "raw": -0.030026936750554012
   },
   {
    "id": "v46",
-   "text": "+460",
+   "text": "+488",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -579,11 +579,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Nilson Rojas",
-   "raw": 0.17855143373987642
+   "raw": 0.1700778261401172
   },
   {
    "id": "v47",
-   "text": "17.9%",
+   "text": "17.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -591,7 +591,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Nilson Rojas",
-   "raw": 0.17855143373987642
+   "raw": 0.1700778261401172
   },
   {
    "id": "v48",
@@ -620,7 +620,7 @@
   },
   {
    "id": "v50",
-   "text": "+2.5%",
+   "text": "+1.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -630,11 +630,11 @@
     ]
    },
    "desc": "Edge dec Nilson Rojas",
-   "raw": 0.024705279893722565
+   "raw": 0.016231672293963356
   },
   {
    "id": "v51",
-   "text": "+632",
+   "text": "+594",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -642,11 +642,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Nilson Rojas",
-   "raw": 0.13665581831786625
+   "raw": 0.14409852479488544
   },
   {
    "id": "v52",
-   "text": "13.7%",
+   "text": "14.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -654,7 +654,7 @@
     "k": "ko"
    },
    "desc": "Model ko % Nilson Rojas",
-   "raw": 0.13665581831786625
+   "raw": 0.14409852479488544
   },
   {
    "id": "v53",
@@ -683,7 +683,7 @@
   },
   {
    "id": "v55",
-   "text": "-8.6%",
+   "text": "-7.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -693,11 +693,11 @@
     ]
    },
    "desc": "Edge ko Nilson Rojas",
-   "raw": -0.08556640390435596
+   "raw": -0.07812369742733677
   },
   {
    "id": "v56",
-   "text": "+3107",
+   "text": "+3004",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -705,11 +705,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Nilson Rojas",
-   "raw": 0.031183432545347355
+   "raw": 0.03221433366808738
   },
   {
    "id": "v57",
-   "text": "3.1%",
+   "text": "3.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -717,7 +717,7 @@
     "k": "sub"
    },
    "desc": "Model sub % Nilson Rojas",
-   "raw": 0.031183432545347355
+   "raw": 0.03221433366808738
   },
   {
    "id": "v58",
@@ -746,7 +746,7 @@
   },
   {
    "id": "v60",
-   "text": "-1.6%",
+   "text": "-1.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -756,11 +756,11 @@
     ]
    },
    "desc": "Edge sub Nilson Rojas",
-   "raw": -0.016435615073700262
+   "raw": -0.015404713950960235
   },
   {
    "id": "v61",
-   "text": "+496",
+   "text": "+467",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -768,11 +768,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Nilson Rojas",
-   "raw": 0.1678392508632136
+   "raw": 0.17631285846297282
   },
   {
    "id": "v62",
-   "text": "16.8%",
+   "text": "17.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -780,7 +780,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Nilson Rojas",
-   "raw": 0.1678392508632136
+   "raw": 0.17631285846297282
   },
   {
    "id": "v63",
@@ -814,7 +814,7 @@
   },
   {
    "id": "v65",
-   "text": "-10.2%",
+   "text": "-9.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -824,7 +824,7 @@
     ]
    },
    "desc": "Edge itd Nilson Rojas",
-   "raw": -0.10200201897805622
+   "raw": -0.09352841137829701
   },
   {
    "id": "v66",
