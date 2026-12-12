@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T18:14:55.000Z",
+ "published_at": "2026-12-12T00:41:09.550Z",
  "rows": [
   {
    "id": "v1",
@@ -716,7 +716,7 @@
   },
   {
    "id": "v58",
-   "text": "+350",
+   "text": "+375",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -725,11 +725,11 @@
     "field": "cost"
    },
    "desc": "Market ko John Yannis",
-   "raw": 350
+   "raw": 375
   },
   {
    "id": "v59",
-   "text": "22.2%",
+   "text": "21.1%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -737,11 +737,11 @@
     "label": "John Yannis KO/TKO/DQ"
    },
    "desc": "Market ko implied John Yannis",
-   "raw": 0.2222222222222222
+   "raw": 0.21052631578947367
   },
   {
    "id": "v60",
-   "text": "-1.3%",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -751,7 +751,7 @@
     ]
    },
    "desc": "Edge ko John Yannis",
-   "raw": -0.012700768055321887
+   "raw": -0.0010048616225733498
   },
   {
    "id": "v61",
@@ -779,7 +779,7 @@
   },
   {
    "id": "v63",
-   "text": "+1700",
+   "text": "+1800",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -788,11 +788,11 @@
     "field": "cost"
    },
    "desc": "Market sub John Yannis",
-   "raw": 1700
+   "raw": 1800
   },
   {
    "id": "v64",
-   "text": "5.6%",
+   "text": "5.3%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -800,11 +800,11 @@
     "label": "John Yannis Submission"
    },
    "desc": "Market sub implied John Yannis",
-   "raw": 0.05555555555555555
+   "raw": 0.05263157894736842
   },
   {
    "id": "v65",
-   "text": "-1.2%",
+   "text": "-1.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -814,7 +814,7 @@
     ]
    },
    "desc": "Edge sub John Yannis",
-   "raw": -0.01245471426679487
+   "raw": -0.009530737658607735
   },
   {
    "id": "v66",
@@ -842,7 +842,7 @@
   },
   {
    "id": "v68",
-   "text": "+260",
+   "text": "+280",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -853,11 +853,11 @@
     ]
    },
    "desc": "Market ITD price John Yannis",
-   "raw": 0.2777777777777778
+   "raw": 0.2631578947368421
   },
   {
    "id": "v69",
-   "text": "27.8%",
+   "text": "26.3%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -868,11 +868,11 @@
     ]
    },
    "desc": "Market ITD implied John Yannis",
-   "raw": 0.2777777777777778
+   "raw": 0.2631578947368421
   },
   {
    "id": "v70",
-   "text": "-2.5%",
+   "text": "-1.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -882,7 +882,7 @@
     ]
    },
    "desc": "Edge itd John Yannis",
-   "raw": -0.025155482322116784
+   "raw": -0.010535599281181085
   },
   {
    "id": "v71",
@@ -902,7 +902,7 @@
   },
   {
    "id": "v72",
-   "text": "+132",
+   "text": "+135",
    "fmt": "ml",
    "rule": "lh_open_ml",
    "args": {
@@ -915,11 +915,11 @@
     "at": "current"
    },
    "desc": "LH current ML John Yannis",
-   "raw": 132
+   "raw": 135
   },
   {
    "id": "v73",
-   "text": "2.9",
+   "text": "3.1",
    "fmt": "pts",
    "rule": "lh_drift_abs",
    "args": {
@@ -930,7 +930,7 @@
     ]
    },
    "desc": "LH drift pts",
-   "raw": 0.029000000000000026
+   "raw": 0.031000000000000028
   },
   {
    "id": "v74",

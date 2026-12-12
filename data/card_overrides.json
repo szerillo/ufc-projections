@@ -100,21 +100,12 @@
     "add": [],
     "cancel": [],
     "replace": [],
-    "five_rounds": [],
+    "five_rounds": [["Alex Pereira", "Sergei Pavlovich"]],
     "five_rounds_sources": {
       "_doc": "Five-round bouts each source shows, any reason (title or not). check_rounds.py: all sources must agree, else UNVERIFIED (fails); the non-title, non-main ones must equal five_rounds.",
-      "UFC.com event page ufc-335, 2026-12-09 15:50 UTC (no bout is labelled a title bout or five rounds; the main event is five rounds as the main event)": [
-        [
-          "Charles Oliveira",
-          "Diego Lopes"
-        ]
-      ],
-      "UFC.com event page ufc-335, read in Chrome 2026-12-07 17:15 UTC for the Markov run (main event five rounds; co-main listed as a Heavyweight Bout, three rounds)": [
-        [
-          "Charles Oliveira",
-          "Diego Lopes"
-        ]
-      ]
+      "_superseded_1211": "Dec 11 (Kirk; Sean: the co-main is five rounds, sheet tag 265-5 published 2026-12-12 00:41Z): the two UFC.com event-page reads (Dec 7, Dec 9) show no round count for the co-main, so they are replaced by two sources that state it.",
+      "espn.com mma/story/_/id/50095462/alex-pereira-set-take-sergei-pavlovich-ufc-335 (Brett Okamoto, Oct 4 2026), read 2026-12-12 00:5x UTC: 'Pereira (13-4) will face Pavlovich (21-3) in a five-round co-main event'; the main event (BMF) is five rounds": [["Charles Oliveira", "Diego Lopes"], ["Alex Pereira", "Sergei Pavlovich"]],
+      "en.wikipedia.org/wiki/UFC_335, read 2026-12-12 00:4x UTC: 'scheduled to meet in a five-round heavyweight co-main event bout'; the main event is five rounds": [["Charles Oliveira", "Diego Lopes"], ["Alex Pereira", "Sergei Pavlovich"]]
     },
     "title": [],
     "order": [

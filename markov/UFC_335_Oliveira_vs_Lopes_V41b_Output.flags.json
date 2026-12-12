@@ -147,11 +147,11 @@
   },
   {
    "fight_order": 2,
-   "text": "Heavyweight, 3R: P(dec) 21.6%, ends in R1 47.0%. Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
+   "text": "Heavyweight, 5R: P(dec) 21.6%, ends in R1 32.2%. The engine caps the heavyweight finish chance at 70%, a cap already reached at 3 rounds, so five rounds spread the same finishes over more time (expected minutes 11.5, was 7.0). Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
   },
   {
-   "fight_order": 2,
-   "text": "Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%."
+   "fight_order": 9,
+   "text": "Violence fights (method props, not totals): Tafa-Pasley ends in R1 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%; Pereira-Pavlovich 32.2% (five rounds)."
   },
   {
    "fight_order": 4,
@@ -204,7 +204,7 @@
  ],
  "notes_extra": [
   "Card 12 (second card after the 10-card Markov grading window). Engine V4.1b template, data dicts only (template sha256 751015ab, engine code outside the data dicts byte-identical); PYTHONHASHSEED=0, two runs byte-identical (output sha256 dfbb1ed3...).",
-  "Card per UFC.com (checked Thu Dec 10 2026): 13 bouts, 5 main card, 4 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich listed on UFC.com as a Heavyweight Bout (no title), simmed at 3 rounds.",
+  "Card per UFC.com (checked Thu Dec 10 2026): 13 bouts, 5 main card, 4 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich is a five-round Heavyweight Bout (no title; ESPN, Oct 4), rerun at 5 rounds on Dec 11 with the same inputs and seed.",
   "UFC.com, UFCStats and BFO list the same 13 bouts.",
   "Dog/fav set from the US 4-book median (FanDuel, Caesars, BetRivers, Unibet) on BFO, scraped Mon Dec 7 ~12:20 ET (bouts 4 and 12: Thu Dec 10 ~00:35 ET, Gordon +194 / Green -240, Hill +205 / Dyer -265); BFO split the card across two event IDs (4393 and 4394). Every bout name lists the underdog first (A = dog). No near pick'em (closest: Lopes +123 / Oliveira -154).",
   "Sheet rule (v4.7): Pinas de-vigs to 84.9% (-867 / +525), so the 80%+ favorite rule fires on fight 5 in the sheet. No other favorite reaches 80% (next: Pasley 74.1%, Haddon 72.9%).",

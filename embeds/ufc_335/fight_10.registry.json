@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T18:14:55.000Z",
+ "published_at": "2026-12-12T00:41:09.550Z",
  "rows": [
   {
    "id": "v1",
@@ -716,7 +716,7 @@
   },
   {
    "id": "v58",
-   "text": "+475",
+   "text": "+500",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -725,11 +725,11 @@
     "field": "cost"
    },
    "desc": "Market ko Jared Gordon",
-   "raw": 475
+   "raw": 500
   },
   {
    "id": "v59",
-   "text": "17.4%",
+   "text": "16.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -737,11 +737,11 @@
     "label": "Jared Gordon KO/TKO/DQ"
    },
    "desc": "Market ko implied Jared Gordon",
-   "raw": 0.17391304347826086
+   "raw": 0.16666666666666666
   },
   {
    "id": "v60",
-   "text": "-5.8%",
+   "text": "-5.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -751,7 +751,7 @@
     ]
    },
    "desc": "Edge ko Jared Gordon",
-   "raw": -0.058157525459392956
+   "raw": -0.05091114864779875
   },
   {
    "id": "v61",
@@ -842,7 +842,7 @@
   },
   {
    "id": "v68",
-   "text": "+360",
+   "text": "+376",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -853,11 +853,11 @@
     ]
    },
    "desc": "Market ITD price Jared Gordon",
-   "raw": 0.21739130434782608
+   "raw": 0.21014492753623187
   },
   {
    "id": "v69",
-   "text": "21.7%",
+   "text": "21.0%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -868,11 +868,11 @@
     ]
    },
    "desc": "Market ITD implied Jared Gordon",
-   "raw": 0.21739130434782608
+   "raw": 0.21014492753623187
   },
   {
    "id": "v70",
-   "text": "-7.3%",
+   "text": "-6.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -882,7 +882,7 @@
     ]
    },
    "desc": "Edge itd Jared Gordon",
-   "raw": -0.07277449095159969
+   "raw": -0.06552811414000548
   },
   {
    "id": "v71",
@@ -902,7 +902,7 @@
   },
   {
    "id": "v72",
-   "text": "+200",
+   "text": "+198",
    "fmt": "ml",
    "rule": "lh_open_ml",
    "args": {
@@ -915,11 +915,11 @@
     "at": "current"
    },
    "desc": "LH current ML Jared Gordon",
-   "raw": 200
+   "raw": 198
   },
   {
    "id": "v73",
-   "text": "0.8",
+   "text": "0.9",
    "fmt": "pts",
    "rule": "lh_drift_abs",
    "args": {
@@ -930,7 +930,7 @@
     ]
    },
    "desc": "LH drift pts",
-   "raw": 0.007999999999999896
+   "raw": 0.008999999999999897
   },
   {
    "id": "v74",

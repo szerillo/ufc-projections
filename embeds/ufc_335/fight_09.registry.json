@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T18:14:55.000Z",
+ "published_at": "2026-12-12T00:41:09.550Z",
  "rows": [
   {
    "id": "v1",
@@ -132,25 +132,25 @@
   },
   {
    "id": "v11",
-   "text": "-630",
+   "text": "-754",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model ML Damian Pinas",
-   "raw": 0.8629557462686568
+   "raw": 0.8829557462686567
   },
   {
    "id": "v12",
-   "text": "86.3%",
+   "text": "88.3%",
    "fmt": "pct1",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model win % Damian Pinas",
-   "raw": 0.8629557462686568
+   "raw": 0.8829557462686567
   },
   {
    "id": "v13",
@@ -176,7 +176,7 @@
   },
   {
    "id": "v15",
-   "text": "-7.0%",
+   "text": "-5.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -186,29 +186,29 @@
     ]
    },
    "desc": "Edge ML Damian Pinas",
-   "raw": -0.07037758706467656
+   "raw": -0.050377587064676654
   },
   {
    "id": "v16",
-   "text": "+630",
+   "text": "+754",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model ML Chris Ewert",
-   "raw": 0.13704425373134327
+   "raw": 0.11704425373134326
   },
   {
    "id": "v17",
-   "text": "13.7%",
+   "text": "11.7%",
    "fmt": "pct1",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model win % Chris Ewert",
-   "raw": 0.13704425373134327
+   "raw": 0.11704425373134326
   },
   {
    "id": "v18",
@@ -234,7 +234,7 @@
   },
   {
    "id": "v20",
-   "text": "+1.9%",
+   "text": "-0.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -244,29 +244,29 @@
     ]
    },
    "desc": "Edge ML Chris Ewert",
-   "raw": 0.01939719490781386
+   "raw": -0.0006028050921861455
   },
   {
    "id": "v21",
-   "text": "+706",
+   "text": "+719",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.12411177447073003
+   "raw": 0.1221043159867375
   },
   {
    "id": "v22",
-   "text": "12.4%",
+   "text": "12.2%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.12411177447073003
+   "raw": 0.1221043159867375
   },
   {
    "id": "v23",
@@ -295,7 +295,7 @@
   },
   {
    "id": "v25",
-   "text": "-0.1%",
+   "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -305,11 +305,11 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": -0.0008882255292699676
+   "raw": -0.002895684013262498
   },
   {
    "id": "v26",
-   "text": "-706",
+   "text": "-719",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -317,11 +317,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.8758882255292699
+   "raw": 0.8778956840132625
   },
   {
    "id": "v27",
-   "text": "87.6%",
+   "text": "87.8%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -329,7 +329,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.8758882255292699
+   "raw": 0.8778956840132625
   },
   {
    "id": "v28",
@@ -358,7 +358,7 @@
   },
   {
    "id": "v30",
-   "text": "-6.0%",
+   "text": "-5.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -368,11 +368,11 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": -0.059595645438471956
+   "raw": -0.057588186954479426
   },
   {
    "id": "v31",
-   "text": "+953",
+   "text": "+930",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -380,11 +380,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Damian Pinas",
-   "raw": 0.09492513208955225
+   "raw": 0.09712513208955224
   },
   {
    "id": "v32",
-   "text": "9.5%",
+   "text": "9.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -392,11 +392,11 @@
     "k": "dec"
    },
    "desc": "Model dec % Damian Pinas",
-   "raw": 0.09492513208955225
+   "raw": 0.09712513208955224
   },
   {
    "id": "v33",
-   "text": "+1048",
+   "text": "+1100",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -405,11 +405,11 @@
     "field": "cost"
    },
    "desc": "Market dec Damian Pinas",
-   "raw": 1048
+   "raw": 1100
   },
   {
    "id": "v34",
-   "text": "8.7%",
+   "text": "8.3%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -417,11 +417,11 @@
     "label": "Damian Pinas Points"
    },
    "desc": "Market dec implied Damian Pinas",
-   "raw": 0.08710801393728224
+   "raw": 0.08333333333333333
   },
   {
    "id": "v35",
-   "text": "+0.8%",
+   "text": "+1.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -431,11 +431,11 @@
     ]
    },
    "desc": "Edge dec Damian Pinas",
-   "raw": 0.007817118152270014
+   "raw": 0.013791798756218915
   },
   {
    "id": "v36",
-   "text": "-204",
+   "text": "-219",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -443,11 +443,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Damian Pinas",
-   "raw": 0.6705166148507463
+   "raw": 0.6860566148507463
   },
   {
    "id": "v37",
-   "text": "67.1%",
+   "text": "68.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -455,11 +455,11 @@
     "k": "ko"
    },
    "desc": "Model ko % Damian Pinas",
-   "raw": 0.6705166148507463
+   "raw": 0.6860566148507463
   },
   {
    "id": "v38",
-   "text": "-445",
+   "text": "-450",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -468,11 +468,11 @@
     "field": "cost"
    },
    "desc": "Market ko Damian Pinas",
-   "raw": -445
+   "raw": -450
   },
   {
    "id": "v39",
-   "text": "81.7%",
+   "text": "81.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -480,11 +480,11 @@
     "label": "Damian Pinas KO/TKO/DQ"
    },
    "desc": "Market ko implied Damian Pinas",
-   "raw": 0.8165137614678899
+   "raw": 0.8181818181818182
   },
   {
    "id": "v40",
-   "text": "-14.6%",
+   "text": "-13.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -494,11 +494,11 @@
     ]
    },
    "desc": "Edge ko Damian Pinas",
-   "raw": -0.14599714661714358
+   "raw": -0.13212520333107192
   },
   {
    "id": "v41",
-   "text": "+925",
+   "text": "+902",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -506,11 +506,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Damian Pinas",
-   "raw": 0.0975139993283582
+   "raw": 0.0997739993283582
   },
   {
    "id": "v42",
-   "text": "9.8%",
+   "text": "10.0%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -518,11 +518,11 @@
     "k": "sub"
    },
    "desc": "Model sub % Damian Pinas",
-   "raw": 0.0975139993283582
+   "raw": 0.0997739993283582
   },
   {
    "id": "v43",
-   "text": "+724",
+   "text": "+750",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -531,11 +531,11 @@
     "field": "cost"
    },
    "desc": "Market sub Damian Pinas",
-   "raw": 724
+   "raw": 750
   },
   {
    "id": "v44",
-   "text": "12.1%",
+   "text": "11.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -543,11 +543,11 @@
     "label": "Damian Pinas Submission"
    },
    "desc": "Market sub implied Damian Pinas",
-   "raw": 0.12135922330097088
+   "raw": 0.11764705882352941
   },
   {
    "id": "v45",
-   "text": "-2.4%",
+   "text": "-1.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -557,11 +557,11 @@
     ]
    },
    "desc": "Edge sub Damian Pinas",
-   "raw": -0.02384522397261267
+   "raw": -0.017873059495171206
   },
   {
    "id": "v46",
-   "text": "-331",
+   "text": "-367",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -569,11 +569,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Damian Pinas",
-   "raw": 0.7680306141791046
+   "raw": 0.7858306141791045
   },
   {
    "id": "v47",
-   "text": "76.8%",
+   "text": "78.6%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -581,11 +581,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Damian Pinas",
-   "raw": 0.7680306141791046
+   "raw": 0.7858306141791045
   },
   {
    "id": "v48",
-   "text": "-1510",
+   "text": "-1458",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -596,11 +596,11 @@
     ]
    },
    "desc": "Market ITD price Damian Pinas",
-   "raw": 0.9378729847688607
+   "raw": 0.9358288770053477
   },
   {
    "id": "v49",
-   "text": "93.8%",
+   "text": "93.6%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -611,11 +611,11 @@
     ]
    },
    "desc": "Market ITD implied Damian Pinas",
-   "raw": 0.9378729847688607
+   "raw": 0.9358288770053477
   },
   {
    "id": "v50",
-   "text": "-17.0%",
+   "text": "-15.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -625,11 +625,11 @@
     ]
    },
    "desc": "Edge itd Damian Pinas",
-   "raw": -0.16984237058975615
+   "raw": -0.14999826282624318
   },
   {
    "id": "v51",
-   "text": "+3326",
+   "text": "+3903",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -637,11 +637,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Chris Ewert",
-   "raw": 0.02918664238117778
+   "raw": 0.024979183897185262
   },
   {
    "id": "v52",
-   "text": "2.9%",
+   "text": "2.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -649,7 +649,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Chris Ewert",
-   "raw": 0.02918664238117778
+   "raw": 0.024979183897185262
   },
   {
    "id": "v53",
@@ -678,7 +678,7 @@
   },
   {
    "id": "v55",
-   "text": "-1.8%",
+   "text": "-2.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -688,11 +688,11 @@
     ]
    },
    "desc": "Edge dec Chris Ewert",
-   "raw": -0.018432405237869837
+   "raw": -0.022639863721862354
   },
   {
    "id": "v56",
-   "text": "+1108",
+   "text": "+1315",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -700,11 +700,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Chris Ewert",
-   "raw": 0.08279385865820844
+   "raw": 0.07066985146870727
   },
   {
    "id": "v57",
-   "text": "8.3%",
+   "text": "7.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -712,11 +712,11 @@
     "k": "ko"
    },
    "desc": "Model ko % Chris Ewert",
-   "raw": 0.08279385865820844
+   "raw": 0.07066985146870727
   },
   {
    "id": "v58",
-   "text": "+1092",
+   "text": "+1200",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -725,11 +725,11 @@
     "field": "cost"
    },
    "desc": "Market ko Chris Ewert",
-   "raw": 1092
+   "raw": 1200
   },
   {
    "id": "v59",
-   "text": "8.4%",
+   "text": "7.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -737,11 +737,11 @@
     "label": "Christopher Ewert KO/TKO/DQ"
    },
    "desc": "Market ko implied Chris Ewert",
-   "raw": 0.08389261744966443
+   "raw": 0.07692307692307693
   },
   {
    "id": "v60",
-   "text": "-0.1%",
+   "text": "-0.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -751,11 +751,11 @@
     ]
    },
    "desc": "Edge ko Chris Ewert",
-   "raw": -0.0010987587914559893
+   "raw": -0.006253225454369654
   },
   {
    "id": "v61",
-   "text": "+3890",
+   "text": "+4574",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -763,11 +763,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Chris Ewert",
-   "raw": 0.025063752691957045
+   "raw": 0.02139521836545073
   },
   {
    "id": "v62",
-   "text": "2.5%",
+   "text": "2.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -775,11 +775,11 @@
     "k": "sub"
    },
    "desc": "Model sub % Chris Ewert",
-   "raw": 0.025063752691957045
+   "raw": 0.02139521836545073
   },
   {
    "id": "v63",
-   "text": "+3139",
+   "text": "+3500",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -788,11 +788,11 @@
     "field": "cost"
    },
    "desc": "Market sub Chris Ewert",
-   "raw": 3139
+   "raw": 3500
   },
   {
    "id": "v64",
-   "text": "3.1%",
+   "text": "2.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -800,7 +800,7 @@
     "label": "Christopher Ewert Submission"
    },
    "desc": "Market sub implied Chris Ewert",
-   "raw": 0.030873726458783574
+   "raw": 0.027777777777777776
   },
   {
    "id": "v65",
@@ -814,11 +814,11 @@
     ]
    },
    "desc": "Edge sub Chris Ewert",
-   "raw": -0.005809973766826529
+   "raw": -0.006382559412327047
   },
   {
    "id": "v66",
-   "text": "+827",
+   "text": "+986",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -826,11 +826,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Chris Ewert",
-   "raw": 0.10785761135016549
+   "raw": 0.092065069834158
   },
   {
    "id": "v67",
-   "text": "10.8%",
+   "text": "9.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -838,11 +838,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Chris Ewert",
-   "raw": 0.10785761135016549
+   "raw": 0.092065069834158
   },
   {
    "id": "v68",
-   "text": "+771",
+   "text": "+855",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -853,11 +853,11 @@
     ]
    },
    "desc": "Market ITD price Chris Ewert",
-   "raw": 0.114766343908448
+   "raw": 0.1047008547008547
   },
   {
    "id": "v69",
-   "text": "11.5%",
+   "text": "10.5%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -868,11 +868,11 @@
     ]
    },
    "desc": "Market ITD implied Chris Ewert",
-   "raw": 0.114766343908448
+   "raw": 0.1047008547008547
   },
   {
    "id": "v70",
-   "text": "-0.7%",
+   "text": "-1.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -882,7 +882,7 @@
     ]
    },
    "desc": "Edge itd Chris Ewert",
-   "raw": -0.006908732558282518
+   "raw": -0.012635784866696698
   },
   {
    "id": "v71",

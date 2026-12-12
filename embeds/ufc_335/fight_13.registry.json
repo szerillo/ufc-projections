@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T18:14:55.000Z",
+ "published_at": "2026-12-12T00:41:09.550Z",
  "rows": [
   {
    "id": "v1",
@@ -132,25 +132,25 @@
   },
   {
    "id": "v11",
-   "text": "-139",
+   "text": "-136",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model ML Charles Oliveira",
-   "raw": 0.5815579045643153
+   "raw": 0.5771121428571429
   },
   {
    "id": "v12",
-   "text": "58.2%",
+   "text": "57.7%",
    "fmt": "pct1",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model win % Charles Oliveira",
-   "raw": 0.5815579045643153
+   "raw": 0.5771121428571429
   },
   {
    "id": "v13",
@@ -176,7 +176,7 @@
   },
   {
    "id": "v15",
-   "text": "-1.8%",
+   "text": "-2.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -186,55 +186,55 @@
     ]
    },
    "desc": "Edge ML Charles Oliveira",
-   "raw": -0.018442095435684647
+   "raw": -0.022887857142857126
   },
   {
    "id": "v16",
-   "text": "+139",
+   "text": "+136",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model ML Diego Lopes",
-   "raw": 0.4184420954356846
+   "raw": 0.42288785714285715
   },
   {
    "id": "v17",
-   "text": "41.8%",
+   "text": "42.3%",
    "fmt": "pct1",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model win % Diego Lopes",
-   "raw": 0.4184420954356846
+   "raw": 0.42288785714285715
   },
   {
    "id": "v18",
-   "text": "+135",
+   "text": "+130",
    "fmt": "ml",
    "rule": "pub_ml",
    "args": {
     "side": "b"
    },
    "desc": "Listed ML Diego Lopes",
-   "raw": 135
+   "raw": 130
   },
   {
    "id": "v19",
-   "text": "42.6%",
+   "text": "43.5%",
    "fmt": "pct1",
    "rule": "pub_ml_imp",
    "args": {
     "side": "b"
    },
    "desc": "Listed implied Diego Lopes",
-   "raw": 0.425531914893617
+   "raw": 0.43478260869565216
   },
   {
    "id": "v20",
-   "text": "-0.7%",
+   "text": "-1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -244,7 +244,7 @@
     ]
    },
    "desc": "Edge ML Diego Lopes",
-   "raw": -0.007089819457932411
+   "raw": -0.011894751552795013
   },
   {
    "id": "v21",
@@ -255,18 +255,18 @@
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.3146518450571715
+   "raw": 0.3141490421102666
   },
   {
    "id": "v22",
-   "text": "31.5%",
+   "text": "31.4%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.3146518450571715
+   "raw": 0.3141490421102666
   },
   {
    "id": "v23",
@@ -305,7 +305,7 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": -0.0028084724031459674
+   "raw": -0.003311275350050824
   },
   {
    "id": "v26",
@@ -317,11 +317,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.6853481549428285
+   "raw": 0.6858509578897334
   },
   {
    "id": "v27",
-   "text": "68.5%",
+   "text": "68.6%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -329,7 +329,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.6853481549428285
+   "raw": 0.6858509578897334
   },
   {
    "id": "v28",
@@ -358,7 +358,7 @@
   },
   {
    "id": "v30",
-   "text": "-6.8%",
+   "text": "-6.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -368,11 +368,11 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": -0.06773826481025791
+   "raw": -0.06723546186335305
   },
   {
    "id": "v31",
-   "text": "+306",
+   "text": "+308",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -380,11 +380,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Charles Oliveira",
-   "raw": 0.24645740515316353
+   "raw": 0.2448914548973269
   },
   {
    "id": "v32",
-   "text": "24.6%",
+   "text": "24.5%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -392,7 +392,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Charles Oliveira",
-   "raw": 0.24645740515316353
+   "raw": 0.2448914548973269
   },
   {
    "id": "v33",
@@ -421,7 +421,7 @@
   },
   {
    "id": "v35",
-   "text": "+3.8%",
+   "text": "+3.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -431,11 +431,11 @@
     ]
    },
    "desc": "Edge dec Charles Oliveira",
-   "raw": 0.038124071819830185
+   "raw": 0.036558121563993545
   },
   {
    "id": "v36",
-   "text": "+670",
+   "text": "+679",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -443,11 +443,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Charles Oliveira",
-   "raw": 0.1299172643682257
+   "raw": 0.12836111968073838
   },
   {
    "id": "v37",
-   "text": "13.0%",
+   "text": "12.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -455,11 +455,11 @@
     "k": "ko"
    },
    "desc": "Model ko % Charles Oliveira",
-   "raw": 0.1299172643682257
+   "raw": 0.12836111968073838
   },
   {
    "id": "v38",
-   "text": "+350",
+   "text": "+360",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -468,11 +468,11 @@
     "field": "cost"
    },
    "desc": "Market ko Charles Oliveira",
-   "raw": 350
+   "raw": 360
   },
   {
    "id": "v39",
-   "text": "22.2%",
+   "text": "21.7%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -480,11 +480,11 @@
     "label": "Charles Oliveira KO/TKO/DQ"
    },
    "desc": "Market ko implied Charles Oliveira",
-   "raw": 0.2222222222222222
+   "raw": 0.21739130434782608
   },
   {
    "id": "v40",
-   "text": "-9.2%",
+   "text": "-8.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -494,11 +494,11 @@
     ]
    },
    "desc": "Edge ko Charles Oliveira",
-   "raw": -0.0923049578539965
+   "raw": -0.0890301846670877
   },
   {
    "id": "v41",
-   "text": "+387",
+   "text": "+391",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -506,11 +506,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Charles Oliveira",
-   "raw": 0.2051832350429261
+   "raw": 0.2038595682790776
   },
   {
    "id": "v42",
-   "text": "20.5%",
+   "text": "20.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -518,7 +518,7 @@
     "k": "sub"
    },
    "desc": "Model sub % Charles Oliveira",
-   "raw": 0.2051832350429261
+   "raw": 0.2038595682790776
   },
   {
    "id": "v43",
@@ -547,7 +547,7 @@
   },
   {
    "id": "v45",
-   "text": "-4.5%",
+   "text": "-4.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -557,11 +557,11 @@
     ]
    },
    "desc": "Edge sub Charles Oliveira",
-   "raw": -0.0448167649570739
+   "raw": -0.04614043172092239
   },
   {
    "id": "v46",
-   "text": "+198",
+   "text": "+201",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -569,11 +569,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Charles Oliveira",
-   "raw": 0.33510049941115183
+   "raw": 0.33222068795981596
   },
   {
    "id": "v47",
-   "text": "33.5%",
+   "text": "33.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -581,11 +581,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Charles Oliveira",
-   "raw": 0.33510049941115183
+   "raw": 0.33222068795981596
   },
   {
    "id": "v48",
-   "text": "+112",
+   "text": "+114",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -596,11 +596,11 @@
     ]
    },
    "desc": "Market ITD price Charles Oliveira",
-   "raw": 0.4722222222222222
+   "raw": 0.46739130434782605
   },
   {
    "id": "v49",
-   "text": "47.2%",
+   "text": "46.7%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -611,11 +611,11 @@
     ]
    },
    "desc": "Market ITD implied Charles Oliveira",
-   "raw": 0.4722222222222222
+   "raw": 0.46739130434782605
   },
   {
    "id": "v50",
-   "text": "-13.7%",
+   "text": "-13.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -625,11 +625,11 @@
     ]
    },
    "desc": "Edge itd Charles Oliveira",
-   "raw": -0.13712172281107038
+   "raw": -0.1351706163880101
   },
   {
    "id": "v51",
-   "text": "+1366",
+   "text": "+1344",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -637,11 +637,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Diego Lopes",
-   "raw": 0.06819443990400793
+   "raw": 0.06925758721293974
   },
   {
    "id": "v52",
-   "text": "6.8%",
+   "text": "6.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -649,7 +649,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Diego Lopes",
-   "raw": 0.06819443990400793
+   "raw": 0.06925758721293974
   },
   {
    "id": "v53",
@@ -678,7 +678,7 @@
   },
   {
    "id": "v55",
-   "text": "-7.5%",
+   "text": "-7.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -688,11 +688,11 @@
     ]
    },
    "desc": "Edge dec Diego Lopes",
-   "raw": -0.07466270295313492
+   "raw": -0.0735995556442031
   },
   {
    "id": "v56",
-   "text": "+272",
+   "text": "+268",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -700,11 +700,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Diego Lopes",
-   "raw": 0.2691477005639491
+   "raw": 0.2717331079093009
   },
   {
    "id": "v57",
-   "text": "26.9%",
+   "text": "27.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -712,7 +712,7 @@
     "k": "ko"
    },
    "desc": "Model ko % Diego Lopes",
-   "raw": 0.2691477005639491
+   "raw": 0.2717331079093009
   },
   {
    "id": "v58",
@@ -741,7 +741,7 @@
   },
   {
    "id": "v60",
-   "text": "+0.2%",
+   "text": "+0.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -751,11 +751,11 @@
     ]
    },
    "desc": "Edge ko Diego Lopes",
-   "raw": 0.0024810338972824364
+   "raw": 0.005066441242634223
   },
   {
    "id": "v61",
-   "text": "+1133",
+   "text": "+1121",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -763,11 +763,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Diego Lopes",
-   "raw": 0.08109995496772757
+   "raw": 0.08189716202061653
   },
   {
    "id": "v62",
-   "text": "8.1%",
+   "text": "8.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -775,7 +775,7 @@
     "k": "sub"
    },
    "desc": "Model sub % Diego Lopes",
-   "raw": 0.08109995496772757
+   "raw": 0.08189716202061653
   },
   {
    "id": "v63",
@@ -804,7 +804,7 @@
   },
   {
    "id": "v65",
-   "text": "-4.4%",
+   "text": "-4.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -814,11 +814,11 @@
     ]
    },
    "desc": "Edge sub Diego Lopes",
-   "raw": -0.04390004503227243
+   "raw": -0.04310283797938347
   },
   {
    "id": "v66",
-   "text": "+186",
+   "text": "+183",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -826,11 +826,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Diego Lopes",
-   "raw": 0.3502476555316767
+   "raw": 0.3536302699299174
   },
   {
    "id": "v67",
-   "text": "35.0%",
+   "text": "35.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -838,7 +838,7 @@
     "k": "itd"
    },
    "desc": "Model itd % Diego Lopes",
-   "raw": 0.3502476555316767
+   "raw": 0.3536302699299174
   },
   {
    "id": "v68",
@@ -872,7 +872,7 @@
   },
   {
    "id": "v70",
-   "text": "-4.1%",
+   "text": "-3.8%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -882,7 +882,7 @@
     ]
    },
    "desc": "Edge itd Diego Lopes",
-   "raw": -0.04141901113498997
+   "raw": -0.038036396736749245
   },
   {
    "id": "v71",
@@ -919,7 +919,7 @@
   },
   {
    "id": "v73",
-   "text": "0.4",
+   "text": "0.2",
    "fmt": "pts",
    "rule": "lh_drift_abs",
    "args": {
@@ -930,7 +930,7 @@
     ]
    },
    "desc": "LH drift pts",
-   "raw": 0.0040000000000000036
+   "raw": 0.0020000000000000018
   },
   {
    "id": "v74",

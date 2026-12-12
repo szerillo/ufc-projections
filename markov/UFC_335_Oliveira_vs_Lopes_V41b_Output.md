@@ -1,6 +1,6 @@
 # UFC 335: OLIVEIRA vs LOPES, V4.1b MARKOV OUTPUT
 **Dec 12, 2026 | T-Mobile Arena, Las Vegas | V4.1b + §1d | 100K sims | market-blind | dual shrunk/RAW archived | seed PYTHONHASHSEED=0**
-13 bouts per UFC.com (checked Thu Dec 10 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 3R: UFC.com lists it as a Heavyweight Bout with no title), fights 6-9 = prelims, fights 10-13 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Bouts 4 and 12 use the same median scraped Thu Dec 10 ~00:35 ET. Data: 9 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 9 fighters. D-code active on 3 dogs. Props posted at US books for bouts 1, 4 and 12. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
+13 bouts per UFC.com (checked Thu Dec 10 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 5R: a five-round co-main with no title; rerun at 5 rounds Dec 11, same inputs and seed), fights 6-9 = prelims, fights 10-13 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Bouts 4 and 12 use the same median scraped Thu Dec 10 ~00:35 ET. Data: 9 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 9 fighters. D-code active on 3 dogs. Props posted at US books for bouts 1, 4 and 12. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.
 
 **Card and data checks (verified on UFCStats and Sherdog):**
 - UFC.com, UFCStats (event fa2fca260beeb9c0) and BFO list the same 13 bouts (names, order, weight classes).
@@ -21,7 +21,7 @@
 | Fight | Underdog | Dog Win % (shrunk) | Dog Win % (raw sim) | Dog DEC% of wins | Fav DEC% of wins | K code | Flags |
 |---|---|---|---|---|---|---|---|
 | 1 | Lopes (+123) | 54.5% | 54.9% | 4% | Oliveira 58% |  | ML lean (Lopes); 5R main event |
-| 2 | Pereira (+163) | 42.8% | 39.3% | 39% | Pavlovich 9% |  | HW; no flag (+6.5 shrunk) |
+| 2 | Pereira (+163) | 43.2% | 39.9% | 40% | Pavlovich 8% |  | HW 5R; no flag (+6.9 shrunk) |
 | 3 | C. Johnson (+183) | 52.5% | 52.8% | 66% | Moreno 57% |  | ML lean (Johnson) |
 | 4 | Gordon (+194) | 35.8% | 34.2% | 30% | Green 55% |  | no flag (+3.3 shrunk); catchweight |
 | 5 | Ewert (+525) [SYN, D-FLAG] | 38.6% | 12.0% | 15% | Pinas 41% | D | vetoed (D-code) + artifact; Pinas 80%+ rule (sheet); Pinas P(KD) clamped |
@@ -39,7 +39,7 @@ Per-side method table (shrunk win % split into DEC / KO / SUB; each side's three
 | Fight | Dog | Dog win % | Dog DEC | Dog KO | Dog SUB | Fav | Fav win % | Fav DEC | Fav KO | Fav SUB | K code |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Diego Lopes | 54.5 | 2.0 | 41.1 | 11.4 | Charles Oliveira | 45.5 | 26.3 | 10.9 | 8.3 |  |
-| 2 | Alex Pereira | 42.8 | 16.7 | 21.1 | 5.0 | Sergei Pavlovich | 57.2 | 4.9 | 52.0 | 0.3 |  |
+| 2 | Alex Pereira | 43.2 | 17.2 | 20.7 | 5.3 | Sergei Pavlovich | 56.8 | 4.5 | 52.0 | 0.3 |  |
 | 3 | Charles Johnson | 52.5 | 34.5 | 15.7 | 2.3 | Brandon Moreno | 47.5 | 27.3 | 15.5 | 4.7 |  |
 | 4 | Jared Gordon | 35.8 | 10.8 | 23.4 | 1.6 | King Green | 64.2 | 35.6 | 20.3 | 8.3 |  |
 | 5 | Chris Ewert | 38.6 | 5.7 | 24.8 | 8.1 | Damian Pinas | 61.4 | 25.0 | 34.9 | 1.5 | D |
@@ -61,7 +61,7 @@ Reading the table: dog win % is the shrunk sim number (out of 100); Dog DEC% and
 | Fight | P(dec) | Mkt GTD (devig) | Gap | R1 | R2 | R3 | R4 | R5 | ExpMin |
 |---|---|---|---|---|---|---|---|---|---|
 | Lopes-Oliveira (LW 5R) | 28.4 | 28.6 | -0.2 | 27.4 | 20.6 | 12.4 | 6.4 | 4.8 | 13.0 |
-| Pereira-Pavlovich (HW) | 21.6 | - | - | 47.0 | 22.3 | 9.1 |  |  | 7.0 |
+| Pereira-Pavlovich (HW 5R) | 21.6 | - | - | 32.2 | 22.6 | 12.8 | 6.1 | 4.6 | 11.5 |
 | C. Johnson-Moreno | 61.7 | - | - | 17.9 | 13.2 | 7.2 |  |  | 11.6 |
 | Gordon-Green (catchweight) | 46.4 | 39.2 | +7.2 | 27.1 | 17.6 | 8.9 |  |  | 10.0 |
 | Ewert-Pinas | 30.7 | - | - | 38.8 | 21.0 | 9.5 |  |  | 8.2 |
@@ -83,8 +83,8 @@ Reading the table: dog win % is the shrunk sim number (out of 100); Dog DEC% and
 ## 2-7. KEY PROPS
 - (fight 1) Main event (5R): GTD +230 / ITD -310 de-vig GTD 28.6% vs model 28.4% (gap -0.2): no duration flag. 5R GTD rule does not fire (listed GTD under 40%). O2.5 -104 / U2.5 -116 de-vig over 48.7% vs model 45.5%. O4.5 not posted.
 - (fight 1) SS 5R: Oliveira 51.2 mean / 45.8 median and Lopes 44.5 / 39.1 over 13.0 expected minutes. Mean-set lines: lean the under. Lopes P(KD) 34%; Oliveira 1.59 projected TDs (80/47/21).
-- (fight 2) Heavyweight, 3R: P(dec) 21.6%, ends in R1 47.0%. Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted.
-- (fight 2) Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%.
+- (fight 2) Heavyweight, 5R: P(dec) 21.6%, ends in R1 32.2%. The engine caps the heavyweight finish chance at 70%, a cap already reached at 3 rounds, so five rounds spread the same finishes over more time (expected minutes 11.5, was 7.0 at 3 rounds). Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted.
+- (fight 9) Violence fights (method props, not totals): Tafa-Pasley ends in R1 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%; Pereira-Pavlovich 32.2% (five rounds).
 - (fight 4) Green-Gordon: no ML flag (Gordon 35.8 shrunk / 34.2 raw vs 32.5 market, +3.3) and no duration flag (P(dec) 46.4 vs GTD +138 de-vig 39.2, +7.2, under the 8-point bar). O2.5 +102 / -137 de-vig over 46.1 vs model 50.7. Green is off a R1 KO loss (Ribovics, Oct 2026) and 40.3; Gordon is on an L3 and 38.3. Catchweight simmed with LW division means.
 - (fight 4) SS: Green 52.9 mean / 47.5 median, Gordon 44.8 / 39.4 over 10.0 expected minutes. TDs: Gordon 1.00 (63/26/8), Green 0.87 (58/22/6). P(KD): Green 13%, Gordon 11%.
 - (fight 5) Pinas P(KD) 40% clamped (5 KDs in 10.2 UFC-side minutes): treat it and the fav -3.5 (44.4%) as artifacts. Ewert SYN (DWCS only). Both TD projections 0.00 (no UFC TD data).
@@ -270,17 +270,16 @@ Reading the table: dog win % is the shrunk sim number (out of 100); Dog DEC% and
 - Spreads: fav (Moreno) -3.5 24.2%; fav -9.5 20.2%
 - ML: C. Johnson shrunk 52.5% / raw 52.8%; market de-vig 33.5% (edge +19.0); confidence 90%
 
-### Alex Pereira vs Sergei Pavlovich (HW, 3R)
-- P(decision) 21.6%; rounds R1 47.0% / R2 22.3% / R3 9.1%; O1.5 40.3%, O2.5 25.8%
-- Finishes: Pereira 26.1% (KO 21.1 / Sub 5.0), Pavlovich 52.3% (KO 52.0 / Sub 0.3); ITD 70.0%
-- Win split (shrunk): Pereira 42.8 = DEC 16.7 + KO 21.1 + SUB 5.0; Pavlovich 57.2 = DEC 4.9 + KO 52.0 + SUB 0.3
-- Decision share of own win: Pereira 39%, Pavlovich 9%
-- Expected minutes: 7.0
-- Sig strikes: Pereira mean 30.2 / median 24.8; Pavlovich mean 28.9 / median 23.5
-- Takedowns: Pereira proj 0.03, P(>=1) 5% P(>=2) 0% P(>=3) 0%; Pavlovich proj 0.11, P(>=1) 10% P(>=2) 1% P(>=3) 0%
-- P(scores KD): Pereira 8%, Pavlovich 17%
-- Spreads: fav (Pavlovich) -3.5 53.1%; fav -9.5 52.3%
-- ML: Pereira shrunk 42.8% / raw 39.3%; market de-vig 36.3% (edge +6.5); confidence 67%
+### Alex Pereira vs Sergei Pavlovich (HW, 5R)
+- P(decision) 21.6%; rounds R1 32.2% / R2 22.6% / R3 12.8% / R4 6.1% / R5 4.6%; O1.5 67.8%, O2.5 45.2%
+- Finishes: Pereira 26.0% (KO 20.7 / Sub 5.3), Pavlovich 52.3% (KO 52.0 / Sub 0.3); ITD 70.0% (heavyweight cap, same as at 3 rounds)
+- Win split (shrunk): Pereira 43.2 = DEC 17.2 + KO 20.7 + SUB 5.3; Pavlovich 56.8 = DEC 4.5 + KO 52.0 + SUB 0.3
+- Decision share of own win: Pereira 40%, Pavlovich 8%
+- Expected minutes: 11.5
+- Sig strikes: Pereira mean 49.4 / median about 35; Pavlovich mean 47.2 / median about 35 (78% of sims end early, so lines set at the mean favor the under)
+- Takedowns: Pereira proj 0.05, P(>=1) 5% P(>=2) 0%; Pavlovich proj 0.18, P(>=1) 17% P(>=2) 1%
+- Round betting: Pereira R1 10.5 / R2 7.5 / R3 4.3 / R4 2.1 / R5 1.6 / DEC 17.2; Pavlovich R1 21.7 / R2 15.1 / R3 8.5 / R4 4.0 / R5 3.0 / DEC 4.5
+- ML: Pereira shrunk 43.2% / raw 39.9%; market de-vig 36.3% (edge +6.9); confidence 67%
 
 ### Diego Lopes vs Charles Oliveira (LW, 5R)
 - P(decision) 28.4%; rounds R1 27.4% / R2 20.6% / R3 12.4% / R4 6.4% / R5 4.8%; O1.5 61.5%, O2.5 45.5%
@@ -297,7 +296,7 @@ Reading the table: dog win % is the shrunk sim number (out of 100); Dog DEC% and
 ## ARCHIVE (paste block: fight, P(A) shrunk, P(A) RAW, P(dec), exp_min, R1-R5)
 ```
 Diego Lopes vs Charles Oliveira	54.5	54.9	28.4	13.0	27.4	20.6	12.4	6.4	4.8
-Alex Pereira vs Sergei Pavlovich	42.8	39.3	21.6	7.0	47.0	22.3	9.1	0.0	0.0
+Alex Pereira vs Sergei Pavlovich	43.2	39.9	21.6	11.5	32.2	22.6	12.8	6.1	4.6
 Charles Johnson vs Brandon Moreno	52.5	52.8	61.7	11.6	17.9	13.2	7.2	0.0	0.0
 Jared Gordon vs King Green	35.8	34.2	46.4	10.0	27.1	17.6	8.9	0.0	0.0
 Chris Ewert vs Damian Pinas	38.6	12.0	30.7	8.2	38.8	21.0	9.5	0.0	0.0

@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T18:14:55.000Z",
+ "published_at": "2026-12-12T00:41:09.550Z",
  "rows": [
   {
    "id": "v1",
@@ -248,25 +248,25 @@
   },
   {
    "id": "v21",
-   "text": "-133",
+   "text": "-132",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.5703734739724704
+   "raw": 0.5692152957619713
   },
   {
    "id": "v22",
-   "text": "57.0%",
+   "text": "56.9%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.5703734739724704
+   "raw": 0.5692152957619713
   },
   {
    "id": "v23",
@@ -295,7 +295,7 @@
   },
   {
    "id": "v25",
-   "text": "-2.1%",
+   "text": "-2.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -305,11 +305,11 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": -0.02146326072140714
+   "raw": -0.022621438931906268
   },
   {
    "id": "v26",
-   "text": "+133",
+   "text": "+132",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -317,11 +317,11 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.4296265260275296
+   "raw": 0.4307847042380287
   },
   {
    "id": "v27",
-   "text": "43.0%",
+   "text": "43.1%",
    "fmt": "pct1",
    "rule": "pub",
    "args": {
@@ -329,7 +329,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.4296265260275296
+   "raw": 0.4307847042380287
   },
   {
    "id": "v28",
@@ -358,7 +358,7 @@
   },
   {
    "id": "v30",
-   "text": "-4.7%",
+   "text": "-4.5%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -368,11 +368,11 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": -0.046563950162946566
+   "raw": -0.04540577195244744
   },
   {
    "id": "v31",
-   "text": "+540",
+   "text": "+541",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -380,7 +380,7 @@
     "k": "dec"
    },
    "desc": "Model dec ML Chris Gutierrez",
-   "raw": 0.15616904626786465
+   "raw": 0.15592001043597778
   },
   {
    "id": "v32",
@@ -392,11 +392,11 @@
     "k": "dec"
    },
    "desc": "Model dec % Chris Gutierrez",
-   "raw": 0.15616904626786465
+   "raw": 0.15592001043597778
   },
   {
    "id": "v33",
-   "text": "+425",
+   "text": "+451",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -405,11 +405,11 @@
     "field": "cost"
    },
    "desc": "Market dec Chris Gutierrez",
-   "raw": 425
+   "raw": 451
   },
   {
    "id": "v34",
-   "text": "19.0%",
+   "text": "18.1%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -417,11 +417,11 @@
     "label": "Chris Gutierrez Points"
    },
    "desc": "Market dec implied Chris Gutierrez",
-   "raw": 0.19047619047619047
+   "raw": 0.18148820326678766
   },
   {
    "id": "v35",
-   "text": "-3.4%",
+   "text": "-2.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -431,11 +431,11 @@
     ]
    },
    "desc": "Edge dec Chris Gutierrez",
-   "raw": -0.03430714420832581
+   "raw": -0.025568192830809883
   },
   {
    "id": "v36",
-   "text": "+1400",
+   "text": "+1360",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -443,11 +443,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Chris Gutierrez",
-   "raw": 0.06666697394292777
+   "raw": 0.0684872889336732
   },
   {
    "id": "v37",
-   "text": "6.7%",
+   "text": "6.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -455,11 +455,11 @@
     "k": "ko"
    },
    "desc": "Model ko % Chris Gutierrez",
-   "raw": 0.06666697394292777
+   "raw": 0.0684872889336732
   },
   {
    "id": "v38",
-   "text": "+900",
+   "text": "+847",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -468,11 +468,11 @@
     "field": "cost"
    },
    "desc": "Market ko Chris Gutierrez",
-   "raw": 900
+   "raw": 847
   },
   {
    "id": "v39",
-   "text": "10.0%",
+   "text": "10.6%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -480,11 +480,11 @@
     "label": "Chris Gutierrez KO/TKO/DQ"
    },
    "desc": "Market ko implied Chris Gutierrez",
-   "raw": 0.1
+   "raw": 0.10559662090813093
   },
   {
    "id": "v40",
-   "text": "-3.3%",
+   "text": "-3.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -494,11 +494,11 @@
     ]
    },
    "desc": "Edge ko Chris Gutierrez",
-   "raw": -0.03333302605707224
+   "raw": -0.03710933197445773
   },
   {
    "id": "v41",
-   "text": "+3789",
+   "text": "+4042",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -506,11 +506,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Chris Gutierrez",
-   "raw": 0.025712936454304135
+   "raw": 0.02414165729544556
   },
   {
    "id": "v42",
-   "text": "2.6%",
+   "text": "2.4%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -518,11 +518,11 @@
     "k": "sub"
    },
    "desc": "Model sub % Chris Gutierrez",
-   "raw": 0.025712936454304135
+   "raw": 0.02414165729544556
   },
   {
    "id": "v43",
-   "text": "+2400",
+   "text": "+2668",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -531,11 +531,11 @@
     "field": "cost"
    },
    "desc": "Market sub Chris Gutierrez",
-   "raw": 2400
+   "raw": 2668
   },
   {
    "id": "v44",
-   "text": "4.0%",
+   "text": "3.6%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -543,11 +543,11 @@
     "label": "Chris Gutierrez Submission"
    },
    "desc": "Market sub implied Chris Gutierrez",
-   "raw": 0.04
+   "raw": 0.036127167630057806
   },
   {
    "id": "v45",
-   "text": "-1.4%",
+   "text": "-1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -557,11 +557,11 @@
     ]
    },
    "desc": "Edge sub Chris Gutierrez",
-   "raw": -0.014287063545695866
+   "raw": -0.011985510334612245
   },
   {
    "id": "v46",
-   "text": "+982",
+   "text": "+980",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -569,11 +569,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Chris Gutierrez",
-   "raw": 0.09237991039723191
+   "raw": 0.09262894622911876
   },
   {
    "id": "v47",
-   "text": "9.2%",
+   "text": "9.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -581,11 +581,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Chris Gutierrez",
-   "raw": 0.09237991039723191
+   "raw": 0.09262894622911876
   },
   {
    "id": "v48",
-   "text": "+614",
+   "text": "+606",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -596,11 +596,11 @@
     ]
    },
    "desc": "Market ITD price Chris Gutierrez",
-   "raw": 0.14
+   "raw": 0.14172378853818873
   },
   {
    "id": "v49",
-   "text": "14.0%",
+   "text": "14.2%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -611,11 +611,11 @@
     ]
    },
    "desc": "Market ITD implied Chris Gutierrez",
-   "raw": 0.14
+   "raw": 0.14172378853818873
   },
   {
    "id": "v50",
-   "text": "-4.8%",
+   "text": "-4.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -625,11 +625,11 @@
     ]
    },
    "desc": "Edge itd Chris Gutierrez",
-   "raw": -0.047620089602768104
+   "raw": -0.04909484230906998
   },
   {
    "id": "v51",
-   "text": "+141",
+   "text": "+142",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -637,11 +637,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Cody Haddon",
-   "raw": 0.41420442770460575
+   "raw": 0.4132952853259935
   },
   {
    "id": "v52",
-   "text": "41.4%",
+   "text": "41.3%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -649,7 +649,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Cody Haddon",
-   "raw": 0.41420442770460575
+   "raw": 0.4132952853259935
   },
   {
    "id": "v53",
@@ -678,7 +678,7 @@
   },
   {
    "id": "v55",
-   "text": "-4.0%",
+   "text": "-4.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -688,11 +688,11 @@
     ]
    },
    "desc": "Edge dec Cody Haddon",
-   "raw": -0.04034102684084878
+   "raw": -0.04125016921946101
   },
   {
    "id": "v56",
-   "text": "+379",
+   "text": "+384",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -700,11 +700,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Cody Haddon",
-   "raw": 0.20883467591850607
+   "raw": 0.20652252177308827
   },
   {
    "id": "v57",
-   "text": "20.9%",
+   "text": "20.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -712,11 +712,11 @@
     "k": "ko"
    },
    "desc": "Model ko % Cody Haddon",
-   "raw": 0.20883467591850607
+   "raw": 0.20652252177308827
   },
   {
    "id": "v58",
-   "text": "+230",
+   "text": "+253",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -725,11 +725,11 @@
     "field": "cost"
    },
    "desc": "Market ko Cody Haddon",
-   "raw": 230
+   "raw": 253
   },
   {
    "id": "v59",
-   "text": "30.3%",
+   "text": "28.3%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -737,11 +737,11 @@
     "label": "Cody Haddon KO/TKO/DQ"
    },
    "desc": "Market ko implied Cody Haddon",
-   "raw": 0.30303030303030304
+   "raw": 0.28328611898017
   },
   {
    "id": "v60",
-   "text": "-9.4%",
+   "text": "-7.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -751,11 +751,11 @@
     ]
    },
    "desc": "Edge ko Cody Haddon",
-   "raw": -0.09419562711179696
+   "raw": -0.0767635972070817
   },
   {
    "id": "v61",
-   "text": "+679",
+   "text": "+660",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -763,11 +763,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Cody Haddon",
-   "raw": 0.12841193971179163
+   "raw": 0.13163323623582163
   },
   {
    "id": "v62",
-   "text": "12.8%",
+   "text": "13.2%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -775,11 +775,11 @@
     "k": "sub"
    },
    "desc": "Model sub % Cody Haddon",
-   "raw": 0.12841193971179163
+   "raw": 0.13163323623582163
   },
   {
    "id": "v63",
-   "text": "+650",
+   "text": "+596",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -788,11 +788,11 @@
     "field": "cost"
    },
    "desc": "Market sub Cody Haddon",
-   "raw": 650
+   "raw": 596
   },
   {
    "id": "v64",
-   "text": "13.3%",
+   "text": "14.4%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -800,11 +800,11 @@
     "label": "Cody Haddon Submission"
    },
    "desc": "Market sub implied Cody Haddon",
-   "raw": 0.13333333333333333
+   "raw": 0.14367816091954022
   },
   {
    "id": "v65",
-   "text": "-0.5%",
+   "text": "-1.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -814,11 +814,11 @@
     ]
    },
    "desc": "Edge sub Cody Haddon",
-   "raw": -0.004921393621541703
+   "raw": -0.012044924683718594
   },
   {
    "id": "v66",
-   "text": "+197",
+   "text": "+196",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -826,11 +826,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Cody Haddon",
-   "raw": 0.3372466156302977
+   "raw": 0.3381557580089099
   },
   {
    "id": "v67",
-   "text": "33.7%",
+   "text": "33.8%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -838,11 +838,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Cody Haddon",
-   "raw": 0.3372466156302977
+   "raw": 0.3381557580089099
   },
   {
    "id": "v68",
-   "text": "+129",
+   "text": "+134",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -853,11 +853,11 @@
     ]
    },
    "desc": "Market ITD price Cody Haddon",
-   "raw": 0.4363636363636364
+   "raw": 0.4269642798997102
   },
   {
    "id": "v69",
-   "text": "43.6%",
+   "text": "42.7%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -868,11 +868,11 @@
     ]
    },
    "desc": "Market ITD implied Cody Haddon",
-   "raw": 0.4363636363636364
+   "raw": 0.4269642798997102
   },
   {
    "id": "v70",
-   "text": "-9.9%",
+   "text": "-8.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -882,7 +882,7 @@
     ]
    },
    "desc": "Edge itd Cody Haddon",
-   "raw": -0.09911702073333872
+   "raw": -0.0888085218908003
   },
   {
    "id": "v71",
@@ -902,7 +902,7 @@
   },
   {
    "id": "v72",
-   "text": "-345",
+   "text": "-357",
    "fmt": "ml",
    "rule": "lh_open_ml",
    "args": {
@@ -915,11 +915,11 @@
     "at": "current"
    },
    "desc": "LH current ML Cody Haddon",
-   "raw": -345
+   "raw": -357
   },
   {
    "id": "v73",
-   "text": "0.6",
+   "text": "0.9",
    "fmt": "pts",
    "rule": "lh_drift_abs",
    "args": {
@@ -930,7 +930,7 @@
     ]
    },
    "desc": "LH drift pts",
-   "raw": 0.006000000000000005
+   "raw": 0.009000000000000008
   },
   {
    "id": "v74",

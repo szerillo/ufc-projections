@@ -14,7 +14,7 @@
  "event": "form/data/events/2026-12-12-ufc-335-oliveira-vs-lopes.json",
  "proj_src": "publish",
  "proj_file": "data/ufc_335_projections.json",
- "published_at": "2026-12-11T18:14:55.000Z",
+ "published_at": "2026-12-12T00:41:09.550Z",
  "rows": [
   {
    "id": "v1",
@@ -132,14 +132,14 @@
   },
   {
    "id": "v11",
-   "text": "+170",
+   "text": "+169",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "a"
    },
    "desc": "Model ML Alex Pereira",
-   "raw": 0.37052376712328766
+   "raw": 0.37112376712328765
   },
   {
    "id": "v12",
@@ -150,7 +150,7 @@
     "side": "a"
    },
    "desc": "Model win % Alex Pereira",
-   "raw": 0.37052376712328766
+   "raw": 0.37112376712328765
   },
   {
    "id": "v13",
@@ -186,18 +186,18 @@
     ]
    },
    "desc": "Edge ML Alex Pereira",
-   "raw": -0.02947623287671236
+   "raw": -0.02887623287671237
   },
   {
    "id": "v16",
-   "text": "-170",
+   "text": "-169",
    "fmt": "mlp",
    "rule": "pub_win",
    "args": {
     "side": "b"
    },
    "desc": "Model ML Sergei Pavlovich",
-   "raw": 0.6294762328767123
+   "raw": 0.6288762328767123
   },
   {
    "id": "v17",
@@ -208,7 +208,7 @@
     "side": "b"
    },
    "desc": "Model win % Sergei Pavlovich",
-   "raw": 0.6294762328767123
+   "raw": 0.6288762328767123
   },
   {
    "id": "v18",
@@ -234,7 +234,7 @@
   },
   {
    "id": "v20",
-   "text": "-1.3%",
+   "text": "-1.4%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -244,18 +244,18 @@
     ]
    },
    "desc": "Edge ML Sergei Pavlovich",
-   "raw": -0.013380909980430622
+   "raw": -0.013980909980430556
   },
   {
    "id": "v21",
-   "text": "+422",
+   "text": "+421",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
     "key": "gtd"
    },
    "desc": "Model GTD",
-   "raw": 0.19153257239020516
+   "raw": 0.191961203391896
   },
   {
    "id": "v22",
@@ -266,7 +266,7 @@
     "key": "gtd"
    },
    "desc": "Model GTD %",
-   "raw": 0.19153257239020516
+   "raw": 0.191961203391896
   },
   {
    "id": "v23",
@@ -295,7 +295,7 @@
   },
   {
    "id": "v25",
-   "text": "-0.1%",
+   "text": "-0.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -305,11 +305,11 @@
     ]
    },
    "desc": "Edge GTD vs market",
-   "raw": -0.0007751199174871604
+   "raw": -0.0003464889157963058
   },
   {
    "id": "v26",
-   "text": "-422",
+   "text": "-421",
    "fmt": "mlp",
    "rule": "pub",
    "args": {
@@ -317,7 +317,7 @@
     "inv": true
    },
    "desc": "Model ITD",
-   "raw": 0.8084674276097948
+   "raw": 0.808038796608104
   },
   {
    "id": "v27",
@@ -329,7 +329,7 @@
     "inv": true
    },
    "desc": "Model ITD %",
-   "raw": 0.8084674276097948
+   "raw": 0.808038796608104
   },
   {
    "id": "v28",
@@ -358,7 +358,7 @@
   },
   {
    "id": "v30",
-   "text": "-5.8%",
+   "text": "-5.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -368,11 +368,11 @@
     ]
    },
    "desc": "Edge ITD vs market",
-   "raw": -0.058199239056871854
+   "raw": -0.05862787005856274
   },
   {
    "id": "v31",
-   "text": "+1567",
+   "text": "+1552",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -380,11 +380,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Alex Pereira",
-   "raw": 0.05997203971897229
+   "raw": 0.06052607072066313
   },
   {
    "id": "v32",
-   "text": "6.0%",
+   "text": "6.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -392,7 +392,7 @@
     "k": "dec"
    },
    "desc": "Model dec % Alex Pereira",
-   "raw": 0.05997203971897229
+   "raw": 0.06052607072066313
   },
   {
    "id": "v33",
@@ -421,7 +421,7 @@
   },
   {
    "id": "v35",
-   "text": "-2.7%",
+   "text": "-2.6%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -431,11 +431,11 @@
     ]
    },
    "desc": "Edge dec Alex Pereira",
-   "raw": -0.026984482020158143
+   "raw": -0.026430451018467305
   },
   {
    "id": "v36",
-   "text": "+259",
+   "text": "+256",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -443,11 +443,11 @@
     "k": "ko"
    },
    "desc": "Model ko ML Alex Pereira",
-   "raw": 0.27890422372253815
+   "raw": 0.2812836548831057
   },
   {
    "id": "v37",
-   "text": "27.9%",
+   "text": "28.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -455,7 +455,7 @@
     "k": "ko"
    },
    "desc": "Model ko % Alex Pereira",
-   "raw": 0.27890422372253815
+   "raw": 0.2812836548831057
   },
   {
    "id": "v38",
@@ -484,7 +484,7 @@
   },
   {
    "id": "v40",
-   "text": "-5.4%",
+   "text": "-5.2%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -494,11 +494,11 @@
     ]
    },
    "desc": "Edge ko Alex Pereira",
-   "raw": -0.05442910961079517
+   "raw": -0.05204967845022762
   },
   {
    "id": "v41",
-   "text": "+3060",
+   "text": "+3311",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -506,11 +506,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Alex Pereira",
-   "raw": 0.03164750368177722
+   "raw": 0.029314041519518837
   },
   {
    "id": "v42",
-   "text": "3.2%",
+   "text": "2.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -518,11 +518,11 @@
     "k": "sub"
    },
    "desc": "Model sub % Alex Pereira",
-   "raw": 0.03164750368177722
+   "raw": 0.029314041519518837
   },
   {
    "id": "v43",
-   "text": "+2200",
+   "text": "+2500",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -531,11 +531,11 @@
     "field": "cost"
    },
    "desc": "Market sub Alex Pereira",
-   "raw": 2200
+   "raw": 2500
   },
   {
    "id": "v44",
-   "text": "4.3%",
+   "text": "3.8%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -543,11 +543,11 @@
     "label": "Alex Pereira Submission"
    },
    "desc": "Market sub implied Alex Pereira",
-   "raw": 0.043478260869565216
+   "raw": 0.038461538461538464
   },
   {
    "id": "v45",
-   "text": "-1.2%",
+   "text": "-0.9%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -557,7 +557,7 @@
     ]
    },
    "desc": "Edge sub Alex Pereira",
-   "raw": -0.011830757187787998
+   "raw": -0.009147496942019627
   },
   {
    "id": "v46",
@@ -569,7 +569,7 @@
     "k": "itd"
    },
    "desc": "Model itd ML Alex Pereira",
-   "raw": 0.31055172740431536
+   "raw": 0.3105976964026245
   },
   {
    "id": "v47",
@@ -581,11 +581,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Alex Pereira",
-   "raw": 0.31055172740431536
+   "raw": 0.3105976964026245
   },
   {
    "id": "v48",
-   "text": "+165",
+   "text": "+169",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -596,11 +596,11 @@
     ]
    },
    "desc": "Market ITD price Alex Pereira",
-   "raw": 0.37681159420289856
+   "raw": 0.3717948717948718
   },
   {
    "id": "v49",
-   "text": "37.7%",
+   "text": "37.2%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -611,11 +611,11 @@
     ]
    },
    "desc": "Market ITD implied Alex Pereira",
-   "raw": 0.37681159420289856
+   "raw": 0.3717948717948718
   },
   {
    "id": "v50",
-   "text": "-6.6%",
+   "text": "-6.1%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -625,11 +625,11 @@
     ]
    },
    "desc": "Edge itd Alex Pereira",
-   "raw": -0.0662598667985832
+   "raw": -0.06119717539224728
   },
   {
    "id": "v51",
-   "text": "+660",
+   "text": "+661",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -637,11 +637,11 @@
     "k": "dec"
    },
    "desc": "Model dec ML Sergei Pavlovich",
-   "raw": 0.13156053267123285
+   "raw": 0.13143513267123288
   },
   {
    "id": "v52",
-   "text": "13.2%",
+   "text": "13.1%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -649,11 +649,11 @@
     "k": "dec"
    },
    "desc": "Model dec % Sergei Pavlovich",
-   "raw": 0.13156053267123285
+   "raw": 0.13143513267123288
   },
   {
    "id": "v53",
-   "text": "+700",
+   "text": "+724",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -662,11 +662,11 @@
     "field": "cost"
    },
    "desc": "Market dec Sergei Pavlovich",
-   "raw": 700
+   "raw": 724
   },
   {
    "id": "v54",
-   "text": "12.5%",
+   "text": "12.1%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -674,11 +674,11 @@
     "label": "Sergey Pavlovich Points"
    },
    "desc": "Market dec implied Sergei Pavlovich",
-   "raw": 0.125
+   "raw": 0.12135922330097088
   },
   {
    "id": "v55",
-   "text": "+0.7%",
+   "text": "+1.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -688,11 +688,11 @@
     ]
    },
    "desc": "Edge dec Sergei Pavlovich",
-   "raw": 0.006560532671232855
+   "raw": 0.01007590937026201
   },
   {
    "id": "v56",
-   "text": "+119",
+   "text": "+118",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -700,7 +700,7 @@
     "k": "ko"
    },
    "desc": "Model ko ML Sergei Pavlovich",
-   "raw": 0.4576292213013698
+   "raw": 0.4584507737671233
   },
   {
    "id": "v57",
@@ -712,11 +712,11 @@
     "k": "ko"
    },
    "desc": "Model ko % Sergei Pavlovich",
-   "raw": 0.4576292213013698
+   "raw": 0.4584507737671233
   },
   {
    "id": "v58",
-   "text": "-125",
+   "text": "-120",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -725,11 +725,11 @@
     "field": "cost"
    },
    "desc": "Market ko Sergei Pavlovich",
-   "raw": -125
+   "raw": -120
   },
   {
    "id": "v59",
-   "text": "55.6%",
+   "text": "54.5%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -737,11 +737,11 @@
     "label": "Sergey Pavlovich KO/TKO/DQ"
    },
    "desc": "Market ko implied Sergei Pavlovich",
-   "raw": 0.5555555555555556
+   "raw": 0.5454545454545454
   },
   {
    "id": "v60",
-   "text": "-9.8%",
+   "text": "-8.7%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -751,11 +751,11 @@
     ]
    },
    "desc": "Edge ko Sergei Pavlovich",
-   "raw": -0.09792633425418579
+   "raw": -0.08700377168742213
   },
   {
    "id": "v61",
-   "text": "+2382",
+   "text": "+2465",
    "fmt": "mlp",
    "rule": "pub_meth",
    "args": {
@@ -763,11 +763,11 @@
     "k": "sub"
    },
    "desc": "Model sub ML Sergei Pavlovich",
-   "raw": 0.04028647890410962
+   "raw": 0.0389903264383562
   },
   {
    "id": "v62",
-   "text": "4.0%",
+   "text": "3.9%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -775,11 +775,11 @@
     "k": "sub"
    },
    "desc": "Model sub % Sergei Pavlovich",
-   "raw": 0.04028647890410962
+   "raw": 0.0389903264383562
   },
   {
    "id": "v63",
-   "text": "+2183",
+   "text": "+2296",
    "fmt": "ml",
    "rule": "bp",
    "args": {
@@ -788,11 +788,11 @@
     "field": "cost"
    },
    "desc": "Market sub Sergei Pavlovich",
-   "raw": 2183
+   "raw": 2296
   },
   {
    "id": "v64",
-   "text": "4.4%",
+   "text": "4.2%",
    "fmt": "pct1",
    "rule": "bp_imp",
    "args": {
@@ -800,11 +800,11 @@
     "label": "Sergey Pavlovich Submission"
    },
    "desc": "Market sub implied Sergei Pavlovich",
-   "raw": 0.043802014892685065
+   "raw": 0.041736227045075125
   },
   {
    "id": "v65",
-   "text": "-0.4%",
+   "text": "-0.3%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -814,7 +814,7 @@
     ]
    },
    "desc": "Edge sub Sergei Pavlovich",
-   "raw": -0.003515535988575444
+   "raw": -0.0027459006067189276
   },
   {
    "id": "v66",
@@ -826,11 +826,11 @@
     "k": "itd"
    },
    "desc": "Model itd ML Sergei Pavlovich",
-   "raw": 0.49791570020547943
+   "raw": 0.4974411002054795
   },
   {
    "id": "v67",
-   "text": "49.8%",
+   "text": "49.7%",
    "fmt": "pct1",
    "rule": "pub_meth",
    "args": {
@@ -838,11 +838,11 @@
     "k": "itd"
    },
    "desc": "Model itd % Sergei Pavlovich",
-   "raw": 0.49791570020547943
+   "raw": 0.4974411002054795
   },
   {
    "id": "v68",
-   "text": "-150",
+   "text": "-142",
    "fmt": "mlp",
    "rule": "bp_imp_sum",
    "args": {
@@ -853,11 +853,11 @@
     ]
    },
    "desc": "Market ITD price Sergei Pavlovich",
-   "raw": 0.5993575704482407
+   "raw": 0.5871907724996206
   },
   {
    "id": "v69",
-   "text": "59.9%",
+   "text": "58.7%",
    "fmt": "pct1",
    "rule": "bp_imp_sum",
    "args": {
@@ -868,11 +868,11 @@
     ]
    },
    "desc": "Market ITD implied Sergei Pavlovich",
-   "raw": 0.5993575704482407
+   "raw": 0.5871907724996206
   },
   {
    "id": "v70",
-   "text": "-10.1%",
+   "text": "-9.0%",
    "fmt": "spp",
    "rule": "edge",
    "args": {
@@ -882,7 +882,7 @@
     ]
    },
    "desc": "Edge itd Sergei Pavlovich",
-   "raw": -0.10144187024276125
+   "raw": -0.0897496722941411
   },
   {
    "id": "v71",
@@ -1378,6 +1378,78 @@
   },
   {
    "id": "v111",
+   "text": "33%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "rounds.3.won"
+   },
+   "desc": "R4 won Alex Pereira",
+   "raw": 0.3333
+  },
+  {
+   "id": "v112",
+   "text": "+2.1",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "rounds.3.diff_pm"
+   },
+   "desc": "R4 diff Alex Pereira",
+   "raw": 2.133
+  },
+  {
+   "id": "v113",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "rounds.3.fights"
+   },
+   "desc": "R4 fights Alex Pereira",
+   "raw": 3
+  },
+  {
+   "id": "v114",
+   "text": "50%",
+   "fmt": "pct0",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "rounds.4.won"
+   },
+   "desc": "R5 won Alex Pereira",
+   "raw": 0.5
+  },
+  {
+   "id": "v115",
+   "text": "+1.9",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "rounds.4.diff_pm"
+   },
+   "desc": "R5 diff Alex Pereira",
+   "raw": 1.853
+  },
+  {
+   "id": "v116",
+   "text": "2",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "rounds.4.fights"
+   },
+   "desc": "R5 fights Alex Pereira",
+   "raw": 2
+  },
+  {
+   "id": "v117",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1389,7 +1461,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v112",
+   "id": "v118",
    "text": "+1.9",
    "fmt": "s1",
    "rule": "em",
@@ -1401,7 +1473,7 @@
    "raw": 1.854
   },
   {
-   "id": "v113",
+   "id": "v119",
    "text": "12",
    "fmt": "int",
    "rule": "em",
@@ -1413,7 +1485,7 @@
    "raw": 12
   },
   {
-   "id": "v114",
+   "id": "v120",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1425,7 +1497,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v115",
+   "id": "v121",
    "text": "-1.1",
    "fmt": "s1",
    "rule": "em",
@@ -1437,7 +1509,7 @@
    "raw": -1.133
   },
   {
-   "id": "v116",
+   "id": "v122",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1449,7 +1521,7 @@
    "raw": 3
   },
   {
-   "id": "v117",
+   "id": "v123",
    "text": "67%",
    "fmt": "pct0",
    "rule": "em",
@@ -1461,7 +1533,7 @@
    "raw": 0.6667
   },
   {
-   "id": "v118",
+   "id": "v124",
    "text": "+0.9",
    "fmt": "s1",
    "rule": "em",
@@ -1473,7 +1545,7 @@
    "raw": 0.867
   },
   {
-   "id": "v119",
+   "id": "v125",
    "text": "3",
    "fmt": "int",
    "rule": "em",
@@ -1485,7 +1557,7 @@
    "raw": 3
   },
   {
-   "id": "v120",
+   "id": "v126",
    "text": "-12",
    "fmt": "sint",
    "rule": "em",
@@ -1497,7 +1569,7 @@
    "raw": -12
   },
   {
-   "id": "v121",
+   "id": "v127",
    "text": "+24",
    "fmt": "sint",
    "rule": "em",
@@ -1509,7 +1581,7 @@
    "raw": 24
   },
   {
-   "id": "v122",
+   "id": "v128",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1521,7 +1593,7 @@
    "raw": 7
   },
   {
-   "id": "v123",
+   "id": "v129",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1533,7 +1605,7 @@
    "raw": 5
   },
   {
-   "id": "v124",
+   "id": "v130",
    "text": "+20",
    "fmt": "sint",
    "rule": "em",
@@ -1545,7 +1617,7 @@
    "raw": 20
   },
   {
-   "id": "v125",
+   "id": "v131",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1557,7 +1629,7 @@
    "raw": 12
   },
   {
-   "id": "v126",
+   "id": "v132",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1569,7 +1641,7 @@
    "raw": 0
   },
   {
-   "id": "v127",
+   "id": "v133",
    "text": "-4",
    "fmt": "sint",
    "rule": "em",
@@ -1581,7 +1653,7 @@
    "raw": -4
   },
   {
-   "id": "v128",
+   "id": "v134",
    "text": "+5",
    "fmt": "sint",
    "rule": "em",
@@ -1593,7 +1665,7 @@
    "raw": 5
   },
   {
-   "id": "v129",
+   "id": "v135",
    "text": "+0",
    "fmt": "sint",
    "rule": "em",
@@ -1605,7 +1677,7 @@
    "raw": 0
   },
   {
-   "id": "v130",
+   "id": "v136",
    "text": "+10",
    "fmt": "sint",
    "rule": "em",
@@ -1617,7 +1689,7 @@
    "raw": 10
   },
   {
-   "id": "v131",
+   "id": "v137",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1629,7 +1701,7 @@
    "raw": 11
   },
   {
-   "id": "v132",
+   "id": "v138",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1641,7 +1713,7 @@
    "raw": 6
   },
   {
-   "id": "v133",
+   "id": "v139",
    "text": "-30",
    "fmt": "sint",
    "rule": "em",
@@ -1653,7 +1725,7 @@
    "raw": -30
   },
   {
-   "id": "v134",
+   "id": "v140",
    "text": "-11",
    "fmt": "sint",
    "rule": "em",
@@ -1665,7 +1737,7 @@
    "raw": -11
   },
   {
-   "id": "v135",
+   "id": "v141",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1677,7 +1749,7 @@
    "raw": 7
   },
   {
-   "id": "v136",
+   "id": "v142",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1689,7 +1761,7 @@
    "raw": 11
   },
   {
-   "id": "v137",
+   "id": "v143",
    "text": "+8",
    "fmt": "sint",
    "rule": "em",
@@ -1701,7 +1773,7 @@
    "raw": 8
   },
   {
-   "id": "v138",
+   "id": "v144",
    "text": "+13",
    "fmt": "sint",
    "rule": "em",
@@ -1713,7 +1785,7 @@
    "raw": 13
   },
   {
-   "id": "v139",
+   "id": "v145",
    "text": "+3",
    "fmt": "sint",
    "rule": "em",
@@ -1725,7 +1797,7 @@
    "raw": 3
   },
   {
-   "id": "v140",
+   "id": "v146",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1737,7 +1809,7 @@
    "raw": -3
   },
   {
-   "id": "v141",
+   "id": "v147",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1749,7 +1821,7 @@
    "raw": 2
   },
   {
-   "id": "v142",
+   "id": "v148",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1761,7 +1833,7 @@
    "raw": 2
   },
   {
-   "id": "v143",
+   "id": "v149",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1773,7 +1845,7 @@
    "raw": 4
   },
   {
-   "id": "v144",
+   "id": "v150",
    "text": "+6",
    "fmt": "sint",
    "rule": "em",
@@ -1785,7 +1857,7 @@
    "raw": 6
   },
   {
-   "id": "v145",
+   "id": "v151",
    "text": "+9",
    "fmt": "sint",
    "rule": "em",
@@ -1797,7 +1869,7 @@
    "raw": 9
   },
   {
-   "id": "v146",
+   "id": "v152",
    "text": "-6",
    "fmt": "sint",
    "rule": "em",
@@ -1809,7 +1881,7 @@
    "raw": -6
   },
   {
-   "id": "v147",
+   "id": "v153",
    "text": "+36",
    "fmt": "sint",
    "rule": "em",
@@ -1821,7 +1893,67 @@
    "raw": 36
   },
   {
-   "id": "v148",
+   "id": "v154",
+   "text": "-12",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "fights.2.rw.3.2"
+   },
+   "desc": "R4 fight diff Alex Pereira 2",
+   "raw": -12
+  },
+  {
+   "id": "v155",
+   "text": "+48",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "fights.3.rw.3.2"
+   },
+   "desc": "R4 fight diff Alex Pereira 3",
+   "raw": 48
+  },
+  {
+   "id": "v156",
+   "text": "-5",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "fights.9.rw.3.2"
+   },
+   "desc": "R4 fight diff Alex Pereira 9",
+   "raw": -5
+  },
+  {
+   "id": "v157",
+   "text": "-6",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "fights.2.rw.4.2"
+   },
+   "desc": "R5 fight diff Alex Pereira 2",
+   "raw": -6
+  },
+  {
+   "id": "v158",
+   "text": "+19",
+   "fmt": "sint",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "fights.9.rw.4.2"
+   },
+   "desc": "R5 fight diff Alex Pereira 9",
+   "raw": 19
+  },
+  {
+   "id": "v159",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -1833,7 +1965,7 @@
    "raw": 7
   },
   {
-   "id": "v149",
+   "id": "v160",
    "text": "-2",
    "fmt": "sint",
    "rule": "em",
@@ -1845,7 +1977,7 @@
    "raw": -2
   },
   {
-   "id": "v150",
+   "id": "v161",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1857,7 +1989,7 @@
    "raw": 4
   },
   {
-   "id": "v151",
+   "id": "v162",
    "text": "-11",
    "fmt": "sint",
    "rule": "em",
@@ -1869,7 +2001,7 @@
    "raw": -11
   },
   {
-   "id": "v152",
+   "id": "v163",
    "text": "-9",
    "fmt": "sint",
    "rule": "em",
@@ -1881,7 +2013,7 @@
    "raw": -9
   },
   {
-   "id": "v153",
+   "id": "v164",
    "text": "+22",
    "fmt": "sint",
    "rule": "em",
@@ -1893,7 +2025,7 @@
    "raw": 22
   },
   {
-   "id": "v154",
+   "id": "v165",
    "text": "+21",
    "fmt": "sint",
    "rule": "em",
@@ -1905,7 +2037,7 @@
    "raw": 21
   },
   {
-   "id": "v155",
+   "id": "v166",
    "text": "+11",
    "fmt": "sint",
    "rule": "em",
@@ -1917,7 +2049,7 @@
    "raw": 11
   },
   {
-   "id": "v156",
+   "id": "v167",
    "text": "+4",
    "fmt": "sint",
    "rule": "em",
@@ -1929,7 +2061,7 @@
    "raw": 4
   },
   {
-   "id": "v157",
+   "id": "v168",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1941,7 +2073,7 @@
    "raw": 12
   },
   {
-   "id": "v158",
+   "id": "v169",
    "text": "+12",
    "fmt": "sint",
    "rule": "em",
@@ -1953,7 +2085,7 @@
    "raw": 12
   },
   {
-   "id": "v159",
+   "id": "v170",
    "text": "-9",
    "fmt": "sint",
    "rule": "em",
@@ -1965,7 +2097,7 @@
    "raw": -9
   },
   {
-   "id": "v160",
+   "id": "v171",
    "text": "+2",
    "fmt": "sint",
    "rule": "em",
@@ -1977,7 +2109,7 @@
    "raw": 2
   },
   {
-   "id": "v161",
+   "id": "v172",
    "text": "-3",
    "fmt": "sint",
    "rule": "em",
@@ -1989,7 +2121,7 @@
    "raw": -3
   },
   {
-   "id": "v162",
+   "id": "v173",
    "text": "-16",
    "fmt": "sint",
    "rule": "em",
@@ -2001,7 +2133,7 @@
    "raw": -16
   },
   {
-   "id": "v163",
+   "id": "v174",
    "text": "+16",
    "fmt": "sint",
    "rule": "em",
@@ -2013,7 +2145,7 @@
    "raw": 16
   },
   {
-   "id": "v164",
+   "id": "v175",
    "text": "+7",
    "fmt": "sint",
    "rule": "em",
@@ -2025,7 +2157,7 @@
    "raw": 7
   },
   {
-   "id": "v165",
+   "id": "v176",
    "text": "-10",
    "fmt": "sint",
    "rule": "em",
@@ -2037,7 +2169,7 @@
    "raw": -10
   },
   {
-   "id": "v166",
+   "id": "v177",
    "text": "+1.5",
    "fmt": "s1",
    "rule": "em",
@@ -2049,7 +2181,7 @@
    "raw": 1.469
   },
   {
-   "id": "v167",
+   "id": "v178",
    "text": "+0.1",
    "fmt": "s1",
    "rule": "em",
@@ -2061,7 +2193,7 @@
    "raw": 0.056
   },
   {
-   "id": "v168",
+   "id": "v179",
    "text": "+2.0",
    "fmt": "s1",
    "rule": "em",
@@ -2073,7 +2205,7 @@
    "raw": 1.96
   },
   {
-   "id": "v169",
+   "id": "v180",
    "text": "+1.9",
    "fmt": "s1",
    "rule": "em",
@@ -2085,7 +2217,7 @@
    "raw": 1.854
   },
   {
-   "id": "v170",
+   "id": "v181",
    "text": "-1.1",
    "fmt": "s1",
    "rule": "em",
@@ -2097,7 +2229,7 @@
    "raw": -1.133
   },
   {
-   "id": "v171",
+   "id": "v182",
    "text": "+0.9",
    "fmt": "s1",
    "rule": "em",
@@ -2109,7 +2241,55 @@
    "raw": 0.867
   },
   {
-   "id": "v172",
+   "id": "v183",
+   "text": "3",
+   "fmt": "int",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "r45.fights"
+   },
+   "desc": "Fights to R4+ a",
+   "raw": 3
+  },
+  {
+   "id": "v184",
+   "text": "4.8",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "r45.landed_pm_13"
+   },
+   "desc": "Output R1-3 /min a",
+   "raw": 4.846
+  },
+  {
+   "id": "v185",
+   "text": "5.9",
+   "fmt": "n1",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "r45.landed_pm_45"
+   },
+   "desc": "Output R4-5 /min a",
+   "raw": 5.893
+  },
+  {
+   "id": "v186",
+   "text": "+2.0",
+   "fmt": "s1",
+   "rule": "em",
+   "args": {
+    "fighter": "Alex Pereira",
+    "path": "r45.diff_pm_45"
+   },
+   "desc": "Diff R4-5 /min a",
+   "raw": 2.042
+  },
+  {
+   "id": "v187",
    "text": "0.11",
    "fmt": "n2",
    "rule": "em",
@@ -2121,7 +2301,7 @@
    "raw": 0.108
   },
   {
-   "id": "v173",
+   "id": "v188",
    "text": "0.47",
    "fmt": "n2",
    "rule": "em",
@@ -2133,7 +2313,7 @@
    "raw": 0.473
   },
   {
-   "id": "v174",
+   "id": "v189",
    "text": "50%",
    "fmt": "pct0",
    "rule": "em",
@@ -2145,7 +2325,7 @@
    "raw": 0.5
   },
   {
-   "id": "v175",
+   "id": "v190",
    "text": "25%",
    "fmt": "pct0",
    "rule": "em",
@@ -2157,7 +2337,7 @@
    "raw": 0.25
   },
   {
-   "id": "v176",
+   "id": "v191",
    "text": "80%",
    "fmt": "pct0",
    "rule": "em",
@@ -2169,7 +2349,7 @@
    "raw": 0.8
   },
   {
-   "id": "v177",
+   "id": "v192",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -2181,7 +2361,7 @@
    "raw": 0.75
   },
   {
-   "id": "v178",
+   "id": "v193",
    "text": "2%",
    "fmt": "pct0",
    "rule": "em",
@@ -2193,7 +2373,7 @@
    "raw": 0.0189
   },
   {
-   "id": "v179",
+   "id": "v194",
    "text": "12%",
    "fmt": "pct0",
    "rule": "em",
@@ -2205,7 +2385,7 @@
    "raw": 0.1203
   },
   {
-   "id": "v180",
+   "id": "v195",
    "text": "-16.7%",
    "fmt": "spp",
    "rule": "em",
@@ -2217,7 +2397,7 @@
    "raw": -0.1672
   },
   {
-   "id": "v181",
+   "id": "v196",
    "text": "+11.7%",
    "fmt": "spp",
    "rule": "em",
@@ -2229,7 +2409,7 @@
    "raw": 0.1169
   },
   {
-   "id": "v182",
+   "id": "v197",
    "text": "22%",
    "fmt": "pct0",
    "rule": "em",
@@ -2241,7 +2421,7 @@
    "raw": 0.2243
   },
   {
-   "id": "v183",
+   "id": "v198",
    "text": "3%",
    "fmt": "pct0",
    "rule": "em",
@@ -2253,7 +2433,7 @@
    "raw": 0.0313
   },
   {
-   "id": "v184",
+   "id": "v199",
    "text": "0.22",
    "fmt": "n2",
    "rule": "em",
@@ -2265,7 +2445,7 @@
    "raw": 0.216
   },
   {
-   "id": "v185",
+   "id": "v200",
    "text": "0.00",
    "fmt": "n2",
    "rule": "em",
@@ -2277,7 +2457,7 @@
    "raw": 0.0
   },
   {
-   "id": "v186",
+   "id": "v201",
    "text": "+1.29",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2293,7 +2473,7 @@
    "raw": 1.287
   },
   {
-   "id": "v187",
+   "id": "v202",
    "text": "+0.92",
    "fmt": "s2",
    "rule": "em_sum",
@@ -2309,7 +2489,7 @@
    "raw": 0.9150000000000001
   },
   {
-   "id": "v188",
+   "id": "v203",
    "text": "+1.60",
    "fmt": "s2",
    "rule": "em",
@@ -2321,7 +2501,7 @@
    "raw": 1.597
   },
   {
-   "id": "v189",
+   "id": "v204",
    "text": "+1.16",
    "fmt": "s2",
    "rule": "em",
@@ -2333,7 +2513,7 @@
    "raw": 1.157
   },
   {
-   "id": "v190",
+   "id": "v205",
    "text": "+0.31",
    "fmt": "s2",
    "rule": "em",
@@ -2345,7 +2525,7 @@
    "raw": 0.309
   },
   {
-   "id": "v191",
+   "id": "v206",
    "text": "+1.96",
    "fmt": "s2",
    "rule": "em",
@@ -2357,7 +2537,7 @@
    "raw": 1.955
   },
   {
-   "id": "v192",
+   "id": "v207",
    "text": "+0.45",
    "fmt": "s2",
    "rule": "em",
@@ -2369,7 +2549,7 @@
    "raw": 0.446
   },
   {
-   "id": "v193",
+   "id": "v208",
    "text": "-0.13",
    "fmt": "s2",
    "rule": "em",
@@ -2381,7 +2561,7 @@
    "raw": -0.126
   },
   {
-   "id": "v194",
+   "id": "v209",
    "text": "+0.53",
    "fmt": "s2",
    "rule": "em",
@@ -2393,7 +2573,7 @@
    "raw": 0.532
   },
   {
-   "id": "v195",
+   "id": "v210",
    "text": "-0.91",
    "fmt": "s2",
    "rule": "em",
@@ -2405,7 +2585,7 @@
    "raw": -0.914
   },
   {
-   "id": "v196",
+   "id": "v211",
    "text": "64%",
    "fmt": "pct0",
    "rule": "em",
@@ -2417,7 +2597,7 @@
    "raw": 0.6376
   },
   {
-   "id": "v197",
+   "id": "v212",
    "text": "68%",
    "fmt": "pct0",
    "rule": "em",
@@ -2429,7 +2609,7 @@
    "raw": 0.679
   },
   {
-   "id": "v198",
+   "id": "v213",
    "text": "10.7",
    "fmt": "n1",
    "rule": "em",
@@ -2441,7 +2621,7 @@
    "raw": 10.705
   },
   {
-   "id": "v199",
+   "id": "v214",
    "text": "5.3",
    "fmt": "n1",
    "rule": "em",
@@ -2453,7 +2633,7 @@
    "raw": 5.286
   },
   {
-   "id": "v200",
+   "id": "v215",
    "text": "23%",
    "fmt": "pct0",
    "rule": "em",
@@ -2465,7 +2645,7 @@
    "raw": 0.2308
   },
   {
-   "id": "v201",
+   "id": "v216",
    "text": "75%",
    "fmt": "pct0",
    "rule": "em",
@@ -2477,7 +2657,7 @@
    "raw": 0.75
   },
   {
-   "id": "v202",
+   "id": "v217",
    "text": "-110",
    "fmt": "ml",
    "rule": "fight",
@@ -2490,7 +2670,7 @@
    "raw": -110
   },
   {
-   "id": "v203",
+   "id": "v218",
    "text": "+210",
    "fmt": "ml",
    "rule": "fight",
@@ -2503,7 +2683,7 @@
    "raw": 210
   },
   {
-   "id": "v204",
+   "id": "v219",
    "text": "-120",
    "fmt": "ml",
    "rule": "fight",
@@ -2516,7 +2696,7 @@
    "raw": -120
   },
   {
-   "id": "v205",
+   "id": "v220",
    "text": "-476",
    "fmt": "ml",
    "rule": "fight",
@@ -2529,7 +2709,7 @@
    "raw": -476
   },
   {
-   "id": "v206",
+   "id": "v221",
    "text": "-161",
    "fmt": "ml",
    "rule": "fight",
@@ -2542,7 +2722,7 @@
    "raw": -161
   },
   {
-   "id": "v207",
+   "id": "v222",
    "text": "-141",
    "fmt": "ml",
    "rule": "fight",
@@ -2555,7 +2735,7 @@
    "raw": -141
   },
   {
-   "id": "v208",
+   "id": "v223",
    "text": "-125",
    "fmt": "ml",
    "rule": "fight",
@@ -2568,7 +2748,7 @@
    "raw": -125
   },
   {
-   "id": "v209",
+   "id": "v224",
    "text": "-110",
    "fmt": "ml",
    "rule": "fight",
@@ -2581,7 +2761,7 @@
    "raw": -110
   },
   {
-   "id": "v210",
+   "id": "v225",
    "text": "+115",
    "fmt": "ml",
    "rule": "fight",
@@ -2594,7 +2774,7 @@
    "raw": 115
   },
   {
-   "id": "v211",
+   "id": "v226",
    "text": "+185",
    "fmt": "ml",
    "rule": "fight",
@@ -2607,7 +2787,7 @@
    "raw": 185
   },
   {
-   "id": "v212",
+   "id": "v227",
    "text": "+107",
    "fmt": "ml",
    "rule": "fight",
@@ -2620,7 +2800,7 @@
    "raw": 107
   },
   {
-   "id": "v213",
+   "id": "v228",
    "text": "-202",
    "fmt": "ml",
    "rule": "fight",
@@ -2633,7 +2813,7 @@
    "raw": -202
   },
   {
-   "id": "v214",
+   "id": "v229",
    "text": "-556",
    "fmt": "ml",
    "rule": "fight",
@@ -2646,7 +2826,7 @@
    "raw": -556
   },
   {
-   "id": "v215",
+   "id": "v230",
    "text": "-263",
    "fmt": "ml",
    "rule": "fight",
@@ -2659,7 +2839,7 @@
    "raw": -263
   },
   {
-   "id": "v216",
+   "id": "v231",
    "text": "-294",
    "fmt": "ml",
    "rule": "fight",
@@ -2672,7 +2852,7 @@
    "raw": -294
   },
   {
-   "id": "v217",
+   "id": "v232",
    "text": "-227",
    "fmt": "ml",
    "rule": "fight",
@@ -2685,7 +2865,7 @@
    "raw": -227
   },
   {
-   "id": "v218",
+   "id": "v233",
    "text": "-107",
    "fmt": "ml",
    "rule": "fight",
@@ -2698,7 +2878,7 @@
    "raw": -107
   },
   {
-   "id": "v219",
+   "id": "v234",
    "text": "+120",
    "fmt": "ml",
    "rule": "fight",
@@ -2711,7 +2891,7 @@
    "raw": 120
   },
   {
-   "id": "v220",
+   "id": "v235",
    "text": "-200",
    "fmt": "ml",
    "rule": "fight",
@@ -2724,7 +2904,7 @@
    "raw": -200
   },
   {
-   "id": "v221",
+   "id": "v236",
    "text": "-159",
    "fmt": "ml",
    "rule": "fight",

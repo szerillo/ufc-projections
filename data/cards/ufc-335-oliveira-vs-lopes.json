@@ -6,9 +6,9 @@
  "engine_version": "V4.1b",
  "partial": true,
  "notes": [
-  "13 bouts per UFC.com (checked Thu Dec 10 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 3R: UFC.com lists it as a Heavyweight Bout with no title), fights 6-9 = prelims, fights 10-13 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Bouts 4 and 12 use the same median scraped Thu Dec 10 ~00:35 ET. Data: 9 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 9 fighters. D-code active on 3 dogs. Props posted at US books for bouts 1, 4 and 12. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
+  "13 bouts per UFC.com (checked Thu Dec 10 2026). Fight 1 = main event (5R LW, BMF), fight 2 = co-main (HW, 5R: a five-round co-main with no title; rerun at 5 rounds Dec 11, same inputs and seed), fights 6-9 = prelims, fights 10-13 = early prelims. Every bout name lists the BFO underdog first (A = dog), using the 4-book US median (FanDuel, Caesars, BetRivers, Unibet) scraped Mon Dec 7 ~12:20 ET; closest to a pick'em: Lopes +123 / Oliveira -154. Bouts 4 and 12 use the same median scraped Thu Dec 10 ~00:35 ET. Data: 9 real Oddsbreaker matchups (event tab), 5 real sides from the Any UFC Matchup tab (Pinas, Junior Tafa, Wellmaker, Yannis, Rojas) and SYN on 3 DWCS-only fighters (Ewert, Pasley, Conceicao). §1d active on 9 fighters. D-code active on 3 dogs. Props posted at US books for bouts 1, 4 and 12. Run is reproducible: two seeded runs byte-identical, sha256 in the run log.",
   "Card 12 (second card after the 10-card Markov grading window). Engine V4.1b template, data dicts only (template sha256 751015ab, engine code outside the data dicts byte-identical); PYTHONHASHSEED=0, two runs byte-identical (output sha256 dfbb1ed3...).",
-  "Card per UFC.com (checked Thu Dec 10 2026): 13 bouts, 5 main card, 4 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich listed on UFC.com as a Heavyweight Bout (no title), simmed at 3 rounds.",
+  "Card per UFC.com (checked Thu Dec 10 2026): 13 bouts, 5 main card, 4 prelims, 4 early prelims, red corner order preserved in the fight numbers. Main event is a five-round BMF bout. Co-main Pereira vs Pavlovich is a five-round Heavyweight Bout (no title; ESPN, Oct 4), rerun at 5 rounds on Dec 11 with the same inputs and seed.",
   "UFC.com, UFCStats and BFO list the same 13 bouts.",
   "Dog/fav set from the US 4-book median (FanDuel, Caesars, BetRivers, Unibet) on BFO, scraped Mon Dec 7 ~12:20 ET (bouts 4 and 12: Thu Dec 10 ~00:35 ET, Gordon +194 / Green -240, Hill +205 / Dyer -265); BFO split the card across two event IDs (4393 and 4394). Every bout name lists the underdog first (A = dog). No near pick'em (closest: Lopes +123 / Oliveira -154).",
   "After the vig is removed, Pinas is the only favorite at 80% or more (84.9%, -867 / +525). Next: Pasley 74.1%, Haddon 72.9%.",
@@ -25,7 +25,7 @@
   "Real Oddsbreaker data for bouts 4 and 12 (UFC 335 event tab). No SYN.",
   "Per-fighter finish, SS median, TD ladder and P(KD) are in the source doc only; SS mean and TD projection come from the raw-stats CSV."
  ],
- "archive_tsv": "Diego Lopes vs Charles Oliveira\t54.5\t54.9\t28.4\t13.0\t27.4\t20.6\t12.4\t6.4\t4.8\nAlex Pereira vs Sergei Pavlovich\t42.8\t39.3\t21.6\t7.0\t47.0\t22.3\t9.1\t0.0\t0.0\nCharles Johnson vs Brandon Moreno\t52.5\t52.8\t61.7\t11.6\t17.9\t13.2\t7.2\t0.0\t0.0\nJared Gordon vs King Green\t35.8\t34.2\t46.4\t10.0\t27.1\t17.6\t8.9\t0.0\t0.0\nChris Ewert vs Damian Pinas\t38.6\t12.0\t30.7\t8.2\t38.8\t21.0\t9.5\t0.0\t0.0\nKyler Phillips vs Ethyn Ewing\t38.2\t28.6\t65.3\t11.9\t16.1\t12.0\t6.6\t0.0\t0.0\nChase Hooper vs Chris Padilla\t37.8\t30.3\t45.2\t9.9\t27.8\t18.1\t9.0\t0.0\t0.0\nChris Gutierrez vs Cody Haddon\t31.9\t17.0\t59.7\t11.4\t19.1\t13.7\t7.5\t0.0\t0.0\nJunior Tafa vs Quentin Pasley\t44.1\t30.4\t24.3\t7.4\t43.8\t22.5\t9.3\t0.0\t0.0\nJacqueline Cavalcanti vs Michelle Montague\t56.8\t67.0\t84.4\t13.6\t6.9\t5.5\t3.2\t0.0\t0.0\nJohn Yannis vs Malcolm Wellmaker\t53.2\t60.5\t30.7\t8.2\t38.3\t21.4\t9.6\t0.0\t0.0\nAngela Hill vs Shanelle Dyer\t32.2\t17.6\t78.5\t13.1\t9.4\t7.6\t4.5\t0.0\t0.0\nNilson Rojas vs Roque Conceicao\t51.4\t54.6\t32.7\t8.5\t36.9\t20.9\t9.5\t0.0\t0.0",
+ "archive_tsv": "Diego Lopes vs Charles Oliveira\t54.5\t54.9\t28.4\t13.0\t27.4\t20.6\t12.4\t6.4\t4.8\nAlex Pereira vs Sergei Pavlovich\t43.2\t39.9\t21.6\t11.5\t32.2\t22.6\t12.8\t6.1\t4.6\nCharles Johnson vs Brandon Moreno\t52.5\t52.8\t61.7\t11.6\t17.9\t13.2\t7.2\t0.0\t0.0\nJared Gordon vs King Green\t35.8\t34.2\t46.4\t10.0\t27.1\t17.6\t8.9\t0.0\t0.0\nChris Ewert vs Damian Pinas\t38.6\t12.0\t30.7\t8.2\t38.8\t21.0\t9.5\t0.0\t0.0\nKyler Phillips vs Ethyn Ewing\t38.2\t28.6\t65.3\t11.9\t16.1\t12.0\t6.6\t0.0\t0.0\nChase Hooper vs Chris Padilla\t37.8\t30.3\t45.2\t9.9\t27.8\t18.1\t9.0\t0.0\t0.0\nChris Gutierrez vs Cody Haddon\t31.9\t17.0\t59.7\t11.4\t19.1\t13.7\t7.5\t0.0\t0.0\nJunior Tafa vs Quentin Pasley\t44.1\t30.4\t24.3\t7.4\t43.8\t22.5\t9.3\t0.0\t0.0\nJacqueline Cavalcanti vs Michelle Montague\t56.8\t67.0\t84.4\t13.6\t6.9\t5.5\t3.2\t0.0\t0.0\nJohn Yannis vs Malcolm Wellmaker\t53.2\t60.5\t30.7\t8.2\t38.3\t21.4\t9.6\t0.0\t0.0\nAngela Hill vs Shanelle Dyer\t32.2\t17.6\t78.5\t13.1\t9.4\t7.6\t4.5\t0.0\t0.0\nNilson Rojas vs Roque Conceicao\t51.4\t54.6\t32.7\t8.5\t36.9\t20.9\t9.5\t0.0\t0.0",
  "fights": [
   {
    "order": 1,
@@ -124,19 +124,19 @@
    "order": 2,
    "bout": "Alex Pereira vs Sergei Pavlovich",
    "weight_class": "Heavyweight",
-   "rounds": 3,
+   "rounds": 5,
    "is_main_event": false,
    "fighters": [
     {
      "name": "Alex Pereira",
      "side": "dog",
      "market_odds": 163,
-     "model_win_shrunk": 42.8,
-     "model_win_raw": 39.3,
-     "dec_share_of_wins": 39.0,
+     "model_win_shrunk": 43.2,
+     "model_win_raw": 39.9,
+     "dec_share_of_wins": 40.0,
      "badges": [],
-     "ss_mean": 30.2,
-     "td_proj": 0.03,
+     "ss_mean": 49.4,
+     "td_proj": 0.05,
      "tape": {
       "age": 39.4,
       "height": "6' 4\"",
@@ -166,12 +166,12 @@
      "name": "Sergei Pavlovich",
      "side": "fav",
      "market_odds": -200,
-     "model_win_shrunk": 57.2,
-     "model_win_raw": 60.7,
-     "dec_share_of_wins": 9.0,
+     "model_win_shrunk": 56.8,
+     "model_win_raw": 60.1,
+     "dec_share_of_wins": 8.0,
      "badges": [],
-     "ss_mean": 28.9,
-     "td_proj": 0.11,
+     "ss_mean": 47.2,
+     "td_proj": 0.18,
      "tape": {
       "age": 34.6,
       "height": "6' 3\"",
@@ -203,11 +203,13 @@
     "market_gtd_devig": null,
     "gap": null,
     "round_dist": [
-     47.0,
-     22.3,
-     9.1
+     32.2,
+     22.6,
+     12.8,
+     6.1,
+     4.6
     ],
-    "exp_minutes": 7.0
+    "exp_minutes": 11.5
    },
    "result": null
   },
@@ -1370,11 +1372,11 @@
   },
   {
    "fight_order": 2,
-   "text": "Heavyweight, 3R: P(dec) 21.6%, ends in R1 47.0%. Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
+   "text": "Heavyweight, 5R: P(dec) 21.6%, ends in R1 32.2%. The engine caps the heavyweight finish chance at 70%, a cap already reached at 3 rounds, so five rounds spread the same finishes over more time (expected minutes 11.5, was 7.0). Pavlovich finishes 52.3% (KO 52.0). Pereira is off a R2 KO loss to Gane and 39.4, so the KO grid on him reads 2.79 (age and off-KO multipliers stack above the 2.50 base clamp). HW GTD lean is paused (display only); no HW props posted."
   },
   {
-   "fight_order": 2,
-   "text": "Violence fights (method props, not totals): Pereira-Pavlovich ends in R1 47.0%; Tafa-Pasley 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%."
+   "fight_order": 9,
+   "text": "Violence fights (method props, not totals): Tafa-Pasley ends in R1 43.8%; Ewert-Pinas 38.8%; Yannis-Wellmaker 38.3%; Rojas-Conceicao 36.9%; Pereira-Pavlovich 32.2% (five rounds)."
   },
   {
    "fight_order": 4,
