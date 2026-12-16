@@ -12,6 +12,11 @@ const startLabel = (f) => { if (!f.start || !window.__built) return ""; const ag
 // needs a current line treats it as having no odds; the fight page still shows the opener (f.odds_open).
 const usOnly = (d) => { if (d && Array.isArray(d.fights)) for (const f of d.fights) if (f.odds && !f.odds.close) { f.odds_open = f.odds.open; f.odds = null; } return d; };
 const getJSON = (p) => cache[p] || (cache[p] = fetch(DATA + p).then(r => { if (!r.ok) throw new Error(p + " " + r.status); return r.json(); }).then(d => p.startsWith("events/") ? usOnly(d) : d));
+// 12/16: weight-class labels. Feeds send "Light_Heavyweight" / "Catch Weight"; the short form used in tables must not
+// produce "CWWeight". wcName = full label, wcShort = table label.
+const wcName = (w) => String(w || "").replace(/_/g, " ").replace(/\s+/g, " ").replace(/^Catch ?weight$/i, "Catchweight").replace(/^Catch Weight$/i, "Catchweight").trim();
+const wcShort = (w) => { const n = wcName(w); if (/^catchweight$/i.test(n)) return "CW"; if (/^open weight$/i.test(n)) return "Open";
+  return n.replace("Women's ", "W ").replace("Light Heavyweight", "LHW").replace(/weight$/i, "").trim(); };
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ml = (v) => v == null ? "—" : (v > 0 ? "+" + v : "" + v);
 const pct = (p, d = 1) => p == null ? "—" : (p * 100).toFixed(d) + "%";
@@ -98,7 +103,7 @@ function ppTable(lines, opts = {}) {
       <td class="b" title="Form Figure for this performance">${x.fg == null ? "—" : Math.round(x.fg)}</td>
       <td class="mth">${esc(shortMethod(x.m))}${x.ti ? ' <span class="pk-chip">Title</span>' : ""}${x.dt ? ` <small class="dim">${esc(x.dt)}</small>` : ""}</td>
       <td>${x.rd || "—"}${x.sc ? "/" + x.sc : ""} ${esc(x.t || "")}</td>
-      <td class="l dim">${esc((x.wc || "").replace("Women's ", "W ").replace("weight", "").replace("Light Heavy", "LHW").replace("Catch ", "CW"))}</td>
+      <td class="l dim">${esc(wcShort(x.wc))}</td>
       <td class="b">${ml(od.mc)}</td>
       <td class="${cls(mv)}" title="open ${ml(od.mo)} → close ${ml(od.mc)}">${mv == null ? "—" : signed(mv)}</td>
       <td>${s ? s[0] + "-" + s[1] : "—"}</td>
@@ -197,7 +202,7 @@ function cardTable(ev) {
     html += `<tr class="click" data-href="#/fight/${ev.slug}/${f.n}">
       <td class="c dim">${f.n}</td>
       <td class="name"><span class="${wa ? "W" : ""}">${esc(f.a.name)}</span> <span class="dim">vs</span> <span class="${wb ? "W" : ""}">${esc(f.b.name)}</span> ${f.title ? '<span class="pill k">Title</span>' : ""} ${rec}
-        <small>${esc(f.wc || "")}${f.sched ? " · " + f.sched + "R" : ""} · Fig ${f.form ? f.form.ra.toFixed(0) + " / " + f.form.rb.toFixed(0) : "—"}</small></td>
+        <small>${esc(wcName(f.wc))}${f.sched ? " · " + f.sched + "R" : ""} · Fig ${f.form ? f.form.ra.toFixed(0) + " / " + f.form.rb.toFixed(0) : "—"}</small></td>
       <td>${o.open}</td><td>${o.close}</td>
       <td class="${cls(o.mv)}" title="Move in ${esc(f.a.name)} implied win %">${o.mv == null ? "—" : signed(o.mv)}</td>
       <td title="Bias-adjusted fair win % for ${esc(f.a.name)}">${o.pa == null ? "—" : (fair(o.pa) * 100).toFixed(0) + "%"}</td>
@@ -336,6 +341,19 @@ window.addEventListener("message", (e) => { if (!e.data || e.data.type !== "ufc-
   document.querySelectorAll("iframe.v4f").forEach(f => { if (f.contentWindow === e.source) f.style.height = (e.data.height + 2) + "px"; }); });
 
 /* ---------- views ---------- */
+/* 12/16: the home page always shows the next UFC card. Until fight week builds the full card (odds, Form, projections),
+   form/data/next_card.json (scripts/next_card.py, ESPN's public schedule) supplies the date, venue and bouts. */
+async function nextCardBlock() {
+  let nc = null; try { nc = await getJSON("next_card.json"); } catch (e) { nc = null; }
+  if (!nc || !nc.bouts || !nc.bouts.length || Date.parse(nc.date + "T23:59:59Z") < Date.now() - 864e5)
+    return `<div class="banner">Next card: schedule not posted yet.</div>`;
+  const seg = nc.bouts.some(b => b.seg);
+  const rows = nc.bouts.map((b, i) => `<tr><td class="c dim">${nc.bouts.length - i}</td><td class="l b">${esc(b.a)}</td><td class="c dim">vs</td><td class="l b">${esc(b.b)}</td><td class="l dim" title="${esc(wcName(b.wc))}">${esc(wcShort(b.wc))}</td>${seg ? `<td class="l dim">${esc(b.seg || "")}</td>` : ""}</tr>`).join("");
+  return `<h2>Next up · ${esc(nc.name)}</h2><div class="sub">${fdate(nc.date)} · ${esc([nc.venue, nc.city].filter(Boolean).join(", "))}</div>
+    <div class="tw" style="margin-top:8px"><table><thead><tr><th class="c">#</th><th class="l">Fighter</th><th></th><th class="l">Fighter</th><th class="l">Division</th>${seg ? '<th class="l">Card</th>' : ""}</tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="note">Bout list from the public schedule (${esc(nc.source || "schedule")}, read ${esc((nc.fetched_at || "").slice(0, 10))}). Prices, Form ratings and projections are added in fight week.</div>`;
+}
+
 async function vHome() {
   const idx = await getJSON("index.json");
   let html = "";
@@ -343,7 +361,7 @@ async function vHome() {
     const ev = await getJSON(`events/${u.slug}.json`); await Promise.all([overlayLive(ev), overlaySheet(ev)]);
     html += `<h2>Next up · ${esc(ev.name)}</h2><div class="sub">${fdate(ev.date)} · ${esc(ev.location)} · <a href="#/card/${ev.slug}" style="text-decoration:underline">full card page</a></div><div style="height:8px"></div>${cardTable(ev)}${v4Block(ev)}${priceBoard(ev)}${methodBoard(ev)}<p><a class="btn" href="#/sheet/${ev.slug}">Printable form sheet →</a></p>`;
   }
-  if (!idx.upcoming.length) html += `<div class="banner">No upcoming card loaded yet.</div>`;
+  if (!idx.upcoming.length) html += await nextCardBlock();
   html += `<h2>Recent cards</h2><div class="cards">` + idx.events.slice(0, 12).map(e => `<a href="#/card/${e.slug}"><b>${esc(e.name)}</b><span>${fdate(e.date)} · ${e.nf} fights${e.model ? " · model" : ""}</span><br><span>${esc(e.main)}</span></a>`).join("") + `</div>
     <p><a class="btn" href="#/cards">All ${idx.counts.events} cards →</a></p>
     <h2>What's in the Form</h2>
@@ -391,7 +409,7 @@ async function vFight(slug, n) {
   const layA = pa[0] ? daysBetween(ev.date, pa[0].d) : null, layB = pb[0] ? daysBetween(ev.date, pb[0].d) : null;
 
   let html = `<div class="crumbs"><a href="#/">Home</a> › <a href="#/card/${ev.slug}">${esc(ev.name)}</a> › Fight ${f.n}</div>
-  <div class="sub"><span class="pill k">Fight ${f.n}</span> ${f.title ? '<span class="pill y">Title</span>' : ""} ${esc(f.wc || "")}${f.sched ? " · " + f.sched + " rounds" : ""} · ${fdate(ev.date)} · ${esc(ev.location)}</div>
+  <div class="sub"><span class="pill k">Fight ${f.n}</span> ${f.title ? '<span class="pill y">Title</span>' : ""} ${esc(wcName(f.wc))}${f.sched ? " · " + f.sched + " rounds" : ""} · ${fdate(ev.date)} · ${esc(ev.location)}</div>
   <div class="bout"><div class="f r">${flink(f.a)}<small>UFC ${ga.rec} · Fig ${f.form ? f.form.ra.toFixed(0) : "—"} · Elo ${f.a.elo || "—"} · ${streak(pa)}</small></div><div class="vs">vs</div><div class="f">${flink(f.b)}<small>UFC ${gb.rec} · Fig ${f.form ? f.form.rb.toFixed(0) : "—"} · Elo ${f.b.elo || "—"} · ${streak(pb)}</small></div></div>`;
   if (final && f.result) html += `<div class="banner"><b>Result:</b> ${resultText(f)}${f.result.details ? " — " + esc(f.result.details.replace(/\.(?=[A-Z])/g, ". ")) : ""}${f.result.ref ? " · Ref " + esc(f.result.ref) : ""}</div>`;
 
@@ -519,7 +537,7 @@ async function vFighter(slug) {
   $app.innerHTML = `<div class="crumbs"><a href="#/">Home</a> › <a href="#/fighters">Fighters</a> › ${esc(F.name)}</div>
     <h2>${esc(F.name)}</h2>
     ${F.dup_name ? '<div class="banner">Two UFC fighters share this name. Their fights are combined on this page.</div>' : ""}
-    <div class="stats"><div><b>${g.rec}</b><span>UFC record</span></div><div><b>${F.fig == null ? "—" : F.fig.toFixed(1)}</b><span>Form Figure rating</span></div><div><b>${F.elo || "—"}</b><span>Elo</span></div><div><b>${streak(F.fights)}</b><span>Streak</span></div><div><b>${age ? age.toFixed(1) : "—"}</b><span>Age</span></div><div><b>${bioHeld(b, "ht") ? "held · sources differ" : esc(b.ht || "—")}</b><span>Height</span></div><div><b>${b.reach ? b.reach + '"' : "not listed"}</b><span>Reach</span></div><div><b>${esc(b.stance || "not listed")}</b><span>Stance</span></div><div><b>${F.fights[0] ? esc(F.fights[0].wc.replace("Women's ", "W ")) : "—"}</b><span>Last weight</span></div></div>
+    <div class="stats"><div><b>${g.rec}</b><span>UFC record</span></div><div><b>${F.fig == null ? "—" : F.fig.toFixed(1)}</b><span>Form Figure rating</span></div><div><b>${F.elo || "—"}</b><span>Elo</span></div><div><b>${streak(F.fights)}</b><span>Streak</span></div><div><b>${age ? age.toFixed(1) : "—"}</b><span>Age</span></div><div><b>${bioHeld(b, "ht") ? "held · sources differ" : esc(b.ht || "—")}</b><span>Height</span></div><div><b>${b.reach ? b.reach + '"' : "not listed"}</b><span>Reach</span></div><div><b>${esc(b.stance || "not listed")}</b><span>Stance</span></div><div><b>${F.fights[0] ? esc(wcName(F.fights[0].wc).replace("Women's ", "W ")) : "—"}</b><span>Last weight</span></div></div>
     <div class="grid3" style="margin-top:14px">
       <div class="box"><h3 style="margin-top:0">Striking</h3><div class="kv"><span>SLpM</span><span>${v(g.slpm)}</span></div><div class="kv"><span>SApM</span><span>${v(g.sapm)}</span></div><div class="kv"><span>Diff / min</span><span class="${cls(g.diff)}">${g.diff == null ? "—" : signed(g.diff, 2)}</span></div><div class="kv"><span>Accuracy / defense</span><span>${pc(g.acc)} / ${pc(g.def)}</span></div><div class="kv"><span>R1 diff / min</span><span class="${cls(g.r1diff)}">${g.r1diff == null ? "—" : signed(g.r1diff, 2)}</span></div><div class="kv"><span>R3+ diff / min (${g.latemin.toFixed(0)} min)</span><span class="${cls(g.latediff)}">${g.latediff == null ? "—" : signed(g.latediff, 2)}</span></div><div class="kv"><span>KD per 15 (for-against)</span><span>${v(g.kd15)} - ${v(g.okd15)}</span></div></div>
       <div class="box"><h3 style="margin-top:0">Grappling</h3><div class="kv"><span>TD per 15</span><span>${v(g.td15)}</span></div><div class="kv"><span>TD acc / def</span><span>${pc(g.tdacc)} / ${pc(g.tdd)}</span></div><div class="kv"><span>Control %</span><span>${pc(g.ctrlp)}</span></div><div class="kv"><span>Controlled %</span><span>${pc(g.octrlp)}</span></div><div class="kv"><span>Sub att per 15</span><span>${v(g.sub15)}</span></div></div>
@@ -707,7 +725,7 @@ async function vSheet(slug) {
     const pa = A ? A.fights.filter(x => x.d < ev.date) : [], pb = B ? B.fights.filter(x => x.d < ev.date) : [], ga = agg(pa), gb = agg(pb), o = oddsCells(f), fm = f.form || {};
     const ba = (A && A.bio) || {}, bb = (B && B.bio) || {}, v = (x, d = 2) => x == null ? "—" : x.toFixed(d), ag = (b_) => { const a_ = ageAt(b_.dob, ev.date); return a_ ? a_.toFixed(1) : "—"; };
     const side = (x, g, b_, fig, P) => `<b>${esc(x.name)}</b> · UFC ${g.rec} · Fig ${fig == null ? "—" : fig.toFixed(0)} · age ${ag(b_)} · ${bioHeld(b_, "ht") ? "height held (sources differ)" : esc(b_.ht || "—")} / ${b_.reach ? b_.reach + '"' : "—"} · ${esc(b_.stance || "—")} · SLpM ${v(g.slpm)} / SApM ${v(g.sapm)} · TD15 ${v(g.td15)} · TDD ${g.tdd == null ? "—" : (g.tdd * 100).toFixed(0) + "%"} · Ctrl ${g.ctrlp == null ? "—" : (g.ctrlp * 100).toFixed(0) + "%"} · layoff ${P[0] ? daysBetween(ev.date, P[0].d) + "d" : "debut"}`;
-    html += `<section class="sheet"><div class="pp-head"><div class="n"><span class="pill k">${f.n}</span> <a href="#/fight/${ev.slug}/${f.n}">${esc(f.a.name)} vs ${esc(f.b.name)}</a></div><div class="sub">${esc(f.wc || "")}${f.sched ? " · " + f.sched + "R" : ""} · ${o.close.replace(/<\/?b>/g, "")}${o.pa != null ? " · fair " + (fair(o.pa) * 100).toFixed(0) + "%" : ""}${heldLine(f) ? " · " + esc(heldLine(f)) : ""}${fm.p != null ? " · Form " + (fm.p * 100).toFixed(0) + "%" + (reachNote(ev, f) ? " (" + esc(reachNote(ev, f)) + ")" : "") : ""}${(() => { const M = methodRows(f); return M ? " · GTD " + (M.gtd * 100).toFixed(0) + "%" : ""; })()}${f.model && f.model.a.win != null ? " · model " + f.model.a.win.toFixed(0) + "/" + f.model.b.win.toFixed(0) : ""}</div></div>
+    html += `<section class="sheet"><div class="pp-head"><div class="n"><span class="pill k">${f.n}</span> <a href="#/fight/${ev.slug}/${f.n}">${esc(f.a.name)} vs ${esc(f.b.name)}</a></div><div class="sub">${esc(wcName(f.wc))}${f.sched ? " · " + f.sched + "R" : ""} · ${o.close.replace(/<\/?b>/g, "")}${o.pa != null ? " · fair " + (fair(o.pa) * 100).toFixed(0) + "%" : ""}${heldLine(f) ? " · " + esc(heldLine(f)) : ""}${fm.p != null ? " · Form " + (fm.p * 100).toFixed(0) + "%" + (reachNote(ev, f) ? " (" + esc(reachNote(ev, f)) + ")" : "") : ""}${(() => { const M = methodRows(f); return M ? " · GTD " + (M.gtd * 100).toFixed(0) + "%" : ""; })()}${f.model && f.model.a.win != null ? " · model " + f.model.a.win.toFixed(0) + "/" + f.model.b.win.toFixed(0) : ""}</div></div>
       <div class="box" style="font:12px/1.5 var(--mono)">${side(f.a, ga, ba, fm.ra, pa)}<br>${side(f.b, gb, bb, fm.rb, pb)}</div>
       <div style="height:4px"></div>${ppTable(pa, { name: f.a.name, limit: 6 }).replace("<thead>", `<caption>${esc(f.a.name)}</caption><thead>`)}<div style="height:4px"></div>${ppTable(pb, { name: f.b.name, limit: 6 }).replace("<thead>", `<caption>${esc(f.b.name)}</caption><thead>`)}</section>`;
   }

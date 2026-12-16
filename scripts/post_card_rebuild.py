@@ -50,7 +50,7 @@ def main(argv=None):
         except ValueError:
             continue
         ev = json.load(open(p, encoding="utf-8"))
-        if ev.get("status") != "upcoming" or d >= today:
+        if ev.get("status") not in ("upcoming", "awaiting_results") or d >= today:   # 12/16: awaiting cards get results on a later run
             continue
         n_new = 0
         for f in ev.get("fights", []):
@@ -62,7 +62,7 @@ def main(argv=None):
                 elif same(r["w"], B) and same(r["l"], A): win = "b"
                 else: continue
                 old = f.get("result") or {}
-                f["result"] = {**old, "winner": None if r["kind"] == "draw" else win, "kind": r["kind"], "method": r["method"],
+                f["result"] = {**old, "winner": None if r["kind"] in ("draw", "nc") else win, "kind": r["kind"], "method": r["method"],
                                "round": r["round"], "time": r["time"], "source": "UFCStats event page (post_card_rebuild)"}
                 n_new += 1
         done = all(f.get("result") for f in ev.get("fights", []))

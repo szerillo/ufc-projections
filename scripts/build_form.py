@@ -553,6 +553,7 @@ def bp_ml(fight):
 # The sheet ID is deliberately NOT in this repo (the sheet may be editable by anyone holding its link).
 # Supply it at build time: env UFC_SHEET_ID, or a one-line file .form_cache/sheet_id.txt (gitignored).
 SHEET_ID = os.environ.get("UFC_SHEET_ID") or ((REPO / ".form_cache" / "sheet_id.txt").read_text().strip() if (REPO / ".form_cache" / "sheet_id.txt").exists() else "")
+VENUE_FIX = {"T Mobile Arena": "T-Mobile Arena"}   # 12/16: BettingPros drops the hyphen
 SHEET_TABS = {"Snapshots": 2055839074, "Calculator": 1491130651, "Main Card": 0, "Prelims": 69135179, "PropSnap": 564385760}
 
 
@@ -1139,7 +1140,7 @@ def main():
             ra, rb = resolve(an), resolve(bn)
             fa = {"name": ra or an, "slug": slug_of.get(ra), "elo": elo_now.get(ra) if ra else None, "nf": len(fighters[ra]) if ra else 0}
             fb = {"name": rb or bn, "slug": slug_of.get(rb), "elo": elo_now.get(rb) if rb else None, "nf": len(fighters[rb]) if rb else 0}
-            wcl = (bf.get("weight_class") or "").split("(")[0].strip().title()
+            wcl = (bf.get("weight_class") or "").split("(")[0].replace("_", " ").strip().title()   # 12/16: BettingPros sends "Light_Heavyweight"
             if ra and fighters[ra] and max(fighters[ra], key=lambda x: x[0]["date"])[0]["wc"].startswith("Women") and not wcl.startswith("Women"):
                 wcl = "Women's " + wcl
             fobj = {"n": bf["n"], "a": fa, "b": fb, "wc": wcl, "title": False,
@@ -1229,7 +1230,7 @@ def main():
             fo.append(fobj)
         name = d.get("card") or slug
         eslug = f"{edate.isoformat()}-{slugify(name)}"[:90]
-        doc = {"name": name, "slug": eslug, "date": edate.isoformat(), "location": d.get("venue") or "", "status": "upcoming",
+        doc = {"name": name, "slug": eslug, "date": edate.isoformat(), "location": VENUE_FIX.get(d.get("venue") or "", d.get("venue") or ""), "status": "upcoming",
                "url": None, "widget": {"file": w["file"], "title": (w["title"] or "").replace(" · Fight Form", "")} if w else None,
                "odds_updated": d.get("updated_at"), "bp_file": f"data/{slug}_odds.json", "fights": fo}
         doc = card_overrides.apply_doc(slug, doc, OUT / "fighters")
