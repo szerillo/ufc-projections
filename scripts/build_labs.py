@@ -407,6 +407,7 @@ def main():
                     xs.append(sum(a) / len(a)); ys.append(sum(b) / len(b))
         return rnd(float(np.corrcoef(xs, ys)[0, 1]), 2), len(xs)
     up = []
+    out_up_name = None  # 12/16: no upcoming card loaded (between seasons) left this unset and crashed the build
     try:
         idx = json.load(open(D / "index.json"))
         for u in idx.get("upcoming", [])[:1]:
