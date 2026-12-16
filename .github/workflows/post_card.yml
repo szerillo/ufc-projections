@@ -38,6 +38,10 @@ jobs:
           python3 -I scripts/post_card_rebuild.py --results /tmp/results.txt
       - name: Next card for the home page (12/16)
         run: python3 -I scripts/next_card.py || echo "::warning::next_card failed; home page keeps the last next_card.json"
+      - name: Next-card fighters, country + round-by-round stats + debut pages (12/16)
+        run: python3 -I scripts/next_card_fighters.py || echo "::warning::next_card_fighters failed or a fighter has no country; see log"
+      - name: Model page since-June record from new results (12/16)
+        run: python3 -I scripts/model_recs_refresh.py || echo "::warning::model_recs_refresh found a result that changed; run the full build"
       - name: Card guard (stale cards must be gone)
         run: |
           python3 -I scripts/guard_card_status.py --official-dir data/official | tee guard.txt
@@ -47,7 +51,7 @@ jobs:
           set -e
           git config user.name  'post-card-bot'
           git config user.email 'post-card-bot@users.noreply.github.com'
-          git add data/manifest.json form/data/index.json form/data/events/ form/data/next_card.json
+          git add data/manifest.json form/data/index.json form/data/events/ form/data/next_card.json form/data/next_card_fighters.json form/data/fighters/ form/data/search.json form/data/model.json
           if git diff --cached --quiet; then echo "No fought card left in the upcoming slot."; else
             git commit -m "post-card rebuild: results, status, next card ($(date -u +%Y-%m-%d))"
             ok=0; for i in 1 2 3; do if git pull --rebase --quiet && git push; then ok=1; break; fi; sleep 5; done

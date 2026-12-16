@@ -348,10 +348,16 @@ async function nextCardBlock() {
   if (!nc || !nc.bouts || !nc.bouts.length || Date.parse(nc.date + "T23:59:59Z") < Date.now() - 864e5)
     return `<div class="banner">Next card: schedule not posted yet.</div>`;
   const seg = nc.bouts.some(b => b.seg);
-  const rows = nc.bouts.map((b, i) => `<tr><td class="c dim">${nc.bouts.length - i}</td><td class="l b">${esc(b.a)}</td><td class="c dim">vs</td><td class="l b">${esc(b.b)}</td><td class="l dim" title="${esc(wcName(b.wc))}">${esc(wcShort(b.wc))}</td>${seg ? `<td class="l dim">${esc(b.seg || "")}</td>` : ""}</tr>`).join("");
+  // 12/16: country (ESPN) and a link to each fighter's page, from form/data/next_card_fighters.json (scripts/next_card_fighters.py)
+  let X = null; try { X = await getJSON("next_card_fighters.json"); } catch (e) { X = null; }
+  const XF = X && X.date === nc.date ? Object.values(X.fighters || {}) : [];
+  const who = (n) => { const x = XF.find(v => v.name === n); const s = Object.entries((X && X.fighters) || {}).find(([k, v]) => v === x);
+    const nm = x && s ? `<a href="#/fighter/${s[0]}">${esc(n)}</a>` : esc(n);
+    return nm + (x ? `<br><small class="dim" style="font-weight:400">${esc(x.country || "country not listed")}${x.pro ? " · " + esc(x.pro) + " pro" : ""}${x.debut ? " · UFC debut" : ""}</small>` : ""); };
+  const rows = nc.bouts.map((b, i) => `<tr><td class="c dim">${nc.bouts.length - i}</td><td class="l b">${who(b.a)}</td><td class="c dim">vs</td><td class="l b">${who(b.b)}</td><td class="l dim" title="${esc(wcName(b.wc))}">${esc(wcShort(b.wc))}</td>${seg ? `<td class="l dim">${esc(b.seg || "")}</td>` : ""}</tr>`).join("");
   return `<h2>Next up · ${esc(nc.name)}</h2><div class="sub">${fdate(nc.date)} · ${esc([nc.venue, nc.city].filter(Boolean).join(", "))}</div>
     <div class="tw" style="margin-top:8px"><table><thead><tr><th class="c">#</th><th class="l">Fighter</th><th></th><th class="l">Fighter</th><th class="l">Division</th>${seg ? '<th class="l">Card</th>' : ""}</tr></thead><tbody>${rows}</tbody></table></div>
-    <div class="note">Bout list from the public schedule (${esc(nc.source || "schedule")}, read ${esc((nc.fetched_at || "").slice(0, 10))}). Prices, Form ratings and projections are added in fight week.</div>`;
+    <div class="note">Bout list from the public schedule (${esc(nc.source || "schedule")}, read ${esc((nc.fetched_at || "").slice(0, 10))}). Country is the one ESPN lists for each fighter; records are pro records in all promotions. Fighter pages carry round-by-round UFC stats. Prices, Form ratings and projections are added in fight week.</div>`;
 }
 
 async function vHome() {
@@ -516,8 +522,27 @@ ${(() => { const M = methodRows(f); if (!M) return `<tr><td class="l b">Goes the
   $app.innerHTML = html; wireRows();
 }
 
+/* 12/16: country + round-by-round stats for fighters on the next card (form/data/next_card_fighters.json). Plain numbers with
+   +/- signs, so nothing depends on colour. */
+function roundsBox(X) {
+  if (!X) return "";
+  const R = Object.entries(X.rounds || {}).sort((a, b) => +a[0] - +b[0]);
+  const per = (v, n, d = 1) => n ? (v / n).toFixed(d) : "—";
+  let h = `<h3>Round by round (UFC)</h3>`;
+  if (!R.length) return h + `<div class="box note">No UFC rounds on record yet${X.debut ? ": this is a UFC debut" : ""}.</div>`;
+  h += `<div class="tw"><table><thead><tr><th class="l">Round</th><th>Rounds fought</th><th title="Significant strikes landed per round">Landed / rd</th><th title="Significant strikes absorbed per round">Absorbed / rd</th><th title="Landed minus absorbed, per round">Difference / rd</th><th>Takedowns / rd</th><th title="Control time per round">Control / rd</th><th>Knockdowns</th></tr></thead><tbody>` +
+    R.map(([rd, t]) => { const d = t[0] ? (t[1] - t[2]) / t[0] : null; return `<tr><td class="l b">Round ${rd}</td><td class="dim">${t[0]}</td><td>${per(t[1], t[0])}</td><td>${per(t[2], t[0])}</td><td class="b">${d == null ? "—" : signed(d, 1)}</td><td>${per(t[3], t[0], 2)}</td><td>${t[0] ? mmss(Math.round(t[4] / t[0])) : "—"}</td><td>${t[5]}</td></tr>`; }).join("") + `</tbody></table></div>`;
+  if ((X.last || []).length) {
+    const mx = Math.max(...X.last.map(f => f.rows.length));
+    h += `<div class="tw" style="margin-top:8px"><table><thead><tr><th class="l">Last ${X.last.length} UFC fights</th><th class="c">Result</th>${Array.from({ length: mx }, (_, i) => `<th title="Significant strikes landed - absorbed (takedowns)">R${i + 1}</th>`).join("")}</tr></thead><tbody>` +
+      X.last.map(f => `<tr><td class="l">${sdate(f.d)} vs ${esc(f.o)}</td><td class="c b">${esc(f.r)} <small class="dim">${esc(shortMethod(f.m || ""))}</small></td>${Array.from({ length: mx }, (_, i) => { const r = f.rows.find(x => x[0] === i + 1); return `<td>${r ? `${r[1]}-${r[2]}${r[3] ? ` <small class="dim">(${r[3]} TD)</small>` : ""}` : ""}</td>`; }).join("")}</tr>`).join("") + `</tbody></table></div>`;
+  }
+  return h + `<div class="note">Significant strikes and takedowns per round from UFCStats round-by-round rows. Cells read landed-absorbed.</div>`;
+}
+
 async function vFighter(slug) {
   const F = await getJSON(`fighters/${slug}.json`);
+  let NX = null; try { const X = await getJSON("next_card_fighters.json"); NX = (X.fighters || {})[slug] || null; if (NX) NX.card = X.card; } catch (e) { NX = null; }
   const g = agg(F.fights), b = F.bio || {};
   const v = (x, d = 2) => x == null ? "—" : x.toFixed(d), pc = (x) => x == null ? "—" : (x * 100).toFixed(0) + "%";
   // betting record at the close
@@ -537,6 +562,8 @@ async function vFighter(slug) {
   $app.innerHTML = `<div class="crumbs"><a href="#/">Home</a> › <a href="#/fighters">Fighters</a> › ${esc(F.name)}</div>
     <h2>${esc(F.name)}</h2>
     ${F.dup_name ? '<div class="banner">Two UFC fighters share this name. Their fights are combined on this page.</div>' : ""}
+    ${F.debut ? `<div class="banner">UFC debut${NX && NX.card ? " on " + esc(NX.card) : ""}. No UFC fights on record yet${F.camp ? " · camp: " + esc(F.camp) : ""}. Bio from ESPN's public athlete page.</div>` : ""}
+    ${NX ? `<div class="sub" style="margin-bottom:6px">Country: <b>${esc(NX.country || "not listed")}</b>${NX.pro ? ` · pro record ${esc(NX.pro)} (all promotions)` : ""} · fights next on ${esc(NX.card || "the next card")}</div>` : ""}
     <div class="stats"><div><b>${g.rec}</b><span>UFC record</span></div><div><b>${F.fig == null ? "—" : F.fig.toFixed(1)}</b><span>Form Figure rating</span></div><div><b>${F.elo || "—"}</b><span>Elo</span></div><div><b>${streak(F.fights)}</b><span>Streak</span></div><div><b>${age ? age.toFixed(1) : "—"}</b><span>Age</span></div><div><b>${bioHeld(b, "ht") ? "held · sources differ" : esc(b.ht || "—")}</b><span>Height</span></div><div><b>${b.reach ? b.reach + '"' : "not listed"}</b><span>Reach</span></div><div><b>${esc(b.stance || "not listed")}</b><span>Stance</span></div><div><b>${F.fights[0] ? esc(wcName(F.fights[0].wc).replace("Women's ", "W ")) : "—"}</b><span>Last weight</span></div></div>
     <div class="grid3" style="margin-top:14px">
       <div class="box"><h3 style="margin-top:0">Striking</h3><div class="kv"><span>SLpM</span><span>${v(g.slpm)}</span></div><div class="kv"><span>SApM</span><span>${v(g.sapm)}</span></div><div class="kv"><span>Diff / min</span><span class="${cls(g.diff)}">${g.diff == null ? "—" : signed(g.diff, 2)}</span></div><div class="kv"><span>Accuracy / defense</span><span>${pc(g.acc)} / ${pc(g.def)}</span></div><div class="kv"><span>R1 diff / min</span><span class="${cls(g.r1diff)}">${g.r1diff == null ? "—" : signed(g.r1diff, 2)}</span></div><div class="kv"><span>R3+ diff / min (${g.latemin.toFixed(0)} min)</span><span class="${cls(g.latediff)}">${g.latediff == null ? "—" : signed(g.latediff, 2)}</span></div><div class="kv"><span>KD per 15 (for-against)</span><span>${v(g.kd15)} - ${v(g.okd15)}</span></div></div>
@@ -545,6 +572,7 @@ async function vFighter(slug) {
     </div>
     ${spark || figBars ? `<h3>Rating history</h3><div class="grid2"><div class="box">${figBars || ""}</div><div class="box">${spark || ""}</div></div>` : ""}
     ${splitsTable(F)}
+    ${NX ? roundsBox(NX) : ""}
     <div class="box noprint" style="margin-top:12px"><span class="sub">Compare with another fighter: </span><input id="cmpq" placeholder="type a name…" style="padding:5px 8px;border:1px solid var(--rule);background:#ffffff;width:220px"> <span id="cmpdd"></span></div>
     <div class="pp-head"><div class="n">Past performances</div><div class="sub">${F.fights.length} UFC fights · closing lines from 2022 on</div></div>
     ${ppTable(F.fights, { name: F.name })}
@@ -641,8 +669,8 @@ async function vModel() {
     <p class="note">Fight pages for these cards show every input (public picks, opener, Markov, sheet model), the flags and the closing prop market.</p>` : "";
   const twoRec = SB && SB.rec && SB.rec.n ? `<h2>Two records</h2><div class="tw"><table><thead><tr><th class="l">Record</th><th>W-L</th><th>Units</th><th class="l">What it counts</th></tr></thead><tbody>
     <tr><td class="l b">Current model (v4)</td><td class="b">${SB.rec.w}-${SB.rec.n - SB.rec.w}</td><td class="${cls(SB.rec.pnl)}">${signed(SB.rec.pnl, 2)}u</td><td class="l">Only the moneyline picks from the current model version, ${SB.cards} cards so far. Small sample.</td></tr>
-    <tr><td class="l b">Everything since June</td><td class="b">${w}-${R.length - w}</td><td class="${cls(pnl)}">${signed(pnl, 2)}u</td><td class="l">Every moneyline bet the published projections flagged from June on, across all model versions, older ones included.</td></tr>
-    </tbody></table></div><p class="note">Both are shown in full below.</p>` : "";
+    <tr><td class="l b">Everything since June</td><td class="b">${w}-${R.length - w}</td><td class="${cls(pnl)}">${signed(pnl, 2)}u</td><td class="l">Every moneyline bet the published projections flagged from June on, across all model versions, older ones included.${M.recs_through ? ` Graded through ${fdate(M.recs_through)} (${M.recs_cards} cards; cards with no flagged bet add nothing).` : ""}</td></tr>
+    </tbody></table></div><p class="note">Both are shown in full below. The current-model line is read from the model sheet and moves when the full site build reruns; the since-June line is regraded every day from the results.</p>` : "";
   $app.innerHTML = `<div class="crumbs"><a href="#/">Home</a> › Model</div>${twoRec}${sbHtml}<h2>Published projections · June to November</h2>
     <p class="sub">Every moneyline bet the projection widgets flagged, graded automatically against UFCStats results. Stakes: risk 1u on plus money, to win 1u on minus money, at the price listed when the projection was published.</p>
     <div class="stats"><div><b>${w}-${R.length - w}</b><span>Flagged bets</span></div><div><b class="${cls(pnl)}">${signed(pnl, 2)}u</b><span>Profit / loss</span></div><div><b class="${cls(pnl)}">${risk ? signed(pnl / risk * 100) + "%" : "—"}</b><span>ROI on ${risk.toFixed(1)}u risked</span></div><div><b>${withClose.length ? beat + "/" + withClose.length : "—"}</b><span>Beat the closing line</span></div><div><b>${M.brier_model ?? "—"}</b><span>Brier · model (${M.n_both} fights)</span></div><div><b>${M.brier_close ?? "—"}</b><span>Brier · closing line</span></div></div>
